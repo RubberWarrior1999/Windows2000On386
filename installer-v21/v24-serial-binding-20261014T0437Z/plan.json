@@ -1,0 +1,56 @@
+{
+  "source_system_sha256": "8363c6d2a37bf1fc54164d84c4eb70be2f9a6e385a0c6bfcf7eeef58dba054f4",
+  "disk": "C:\\Users\\user\\Downloads\\win2000-386-plan\\vm\\windows2000-386-v24\\windows2000-v24-2gb.img",
+  "changes": [
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0f01",
+      "name": "Service",
+      "type": 1,
+      "value": "sermouse"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0f01",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0f01",
+      "name": "Service",
+      "type": 1,
+      "value": "sermouse"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0f01",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\serial_mouse",
+      "name": "Service",
+      "type": 1,
+      "value": "sermouse"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\serial_mouse",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\serial_mouse",
+      "name": "Service",
+      "type": 1,
+      "value": "sermouse"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\serial_mouse",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    }
+  ],
+  "reason": "SERENUM detected a Microsoft serial mouse but its new instance has no Service or ClassGUID",
+  "scope": "Microsoft/standard serial mouse only; UART executable is unchanged"
+}

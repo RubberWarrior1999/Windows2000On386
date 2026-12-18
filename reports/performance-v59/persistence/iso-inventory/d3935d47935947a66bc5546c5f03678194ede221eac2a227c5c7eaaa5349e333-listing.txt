@@ -1,0 +1,45 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e22.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e23.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e24.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e25.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e26.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e28.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e29.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e2a.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e2f.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e30.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e43.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e45.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e47.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e48.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e4b.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e4c.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e4e.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e4f.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e50.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e51.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e52.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: 00004e53.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: choice.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: choichlp.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: custhelp.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: custom.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: dupauto.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: dupcust.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: install.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: login.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: loginhlp.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: nochoice.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: nooses.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: osauto.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: oschoice.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: oscust.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: rstrterr.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: tools.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: toolshlp.osc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d3935d47935947a66bc5546c5f03678194ede221eac2a227c5c7eaaa5349e333-osc.cab: warning.osc
+
+40 total de archivos.

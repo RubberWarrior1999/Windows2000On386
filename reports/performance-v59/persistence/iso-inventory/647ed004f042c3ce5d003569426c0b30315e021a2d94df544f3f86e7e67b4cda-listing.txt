@@ -1,0 +1,9 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\647ed004f042c3ce5d003569426c0b30315e021a2d94df544f3f86e7e67b4cda-oct200~1.cab: xinput9_1_0_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\647ed004f042c3ce5d003569426c0b30315e021a2d94df544f3f86e7e67b4cda-oct200~1.cab: xinput9_1_0.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\647ed004f042c3ce5d003569426c0b30315e021a2d94df544f3f86e7e67b4cda-oct200~1.cab: oct2005_xinput_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\647ed004f042c3ce5d003569426c0b30315e021a2d94df544f3f86e7e67b4cda-oct200~1.cab: xinput9_1_0_x86.inf
+
+4 total de archivos.

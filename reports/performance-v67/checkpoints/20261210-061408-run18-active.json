@@ -1,0 +1,14 @@
+{
+  "unix": 1796883248.729231,
+  "status": "RUN18_NATIVE_CONFIRMATION_ACTIVE_RETAINED_RUN17_FUNCTIONAL_PASS",
+  "current_state_SHA256": "9c42736d0eb2a6866ce05f7ac1122d6b2bdc20b74ee9209ed11285110f67956b",
+  "prior_archive_SHA256": "02c5d16a495aa857758b8a6e08af5c23fc9cbdf8cd34855d5c1f2297640ec14b",
+  "sources": {
+    "original-boot/run17/functional-result-with-host-certificate-limitation.json": "a5f856b4b70c120af8389c1384181b41d6248aa945b44d698f112c4c30a89246",
+    "slot-archives/v67-math-functional-host-video-certificate-missing.json": "6b25180607ab0cd5d2a2ae52c6dec775fd476a38898cf52ce4871bfd68ca6960",
+    "original-boot/run18/owner.json": "8b5a18da4e476cf3f8c50699de5a195726b8b270fd56589dc1df4eac84c3f6f5",
+    "original-boot/run18/build.json": "35ade3c243dba91a5df8e09fdb1be4baec49ad8c76f459b7eda6b5d67a200ad9",
+    "original-boot/run18/video-observer-preflight.json": "8d94143d800b850ffb699d838e7e66a0e1faf145c8927e36d41687bf81c87d9f"
+  },
+  "live_WORK_not_copied_or_hashed": true
+}

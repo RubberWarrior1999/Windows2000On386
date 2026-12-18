@@ -1,0 +1,65 @@
+[
+  {
+    "UTC": "2026-12-10T09:10:10.2281980Z",
+    "Id": 6006,
+    "RecordId": 73671,
+    "Provider": "EventLog",
+    "Message": "Se detuvo el servicio de Registro de eventos."
+  },
+  {
+    "UTC": "2026-12-10T09:10:17.2649105Z",
+    "Id": 13,
+    "RecordId": 73694,
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Message": "El sistema operativo se está cerrando a la hora del sistema ‎2026‎-‎12‎-‎10T09:10:17.264908200Z."
+  },
+  {
+    "UTC": "2026-12-10T09:14:44.7281297Z",
+    "Id": 12,
+    "RecordId": 73695,
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Message": "El sistema operativo se inició a la hora del sistema ‎2026‎-‎12‎-‎10T09:14:40.500000000Z."
+  },
+  {
+    "UTC": "2026-12-10T09:16:32.5333101Z",
+    "Id": 6005,
+    "RecordId": 73683,
+    "Provider": "EventLog",
+    "Message": "Se inició el servicio de Registro de eventos."
+  },
+  {
+    "UTC": "2026-12-10T09:17:22.9458999Z",
+    "Id": 1074,
+    "RecordId": 73880,
+    "Provider": "User32",
+    "Message": "El proceso C:\\WINDOWS\\servicing\\TrustedInstaller.exe (DESKTOP-IUUG0CE) inició el restart del equipo DESKTOP-IUUG0CE en nombre del usuario NT AUTHORITY\\SYSTEM por el siguiente motivo: Operating System: Upgrade (Planned)\r\n Código de motivo: 0x80020003\r\n Tipo de apagado: restart\r\n Comentario: "
+  },
+  {
+    "UTC": "2026-12-10T09:17:28.4356713Z",
+    "Id": 6006,
+    "RecordId": 73882,
+    "Provider": "EventLog",
+    "Message": "Se detuvo el servicio de Registro de eventos."
+  },
+  {
+    "UTC": "2026-12-10T09:17:31.6396655Z",
+    "Id": 13,
+    "RecordId": 73900,
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Message": "El sistema operativo se está cerrando a la hora del sistema ‎2026‎-‎12‎-‎10T09:17:31.639663900Z."
+  },
+  {
+    "UTC": "2026-12-10T09:17:45.8888861Z",
+    "Id": 12,
+    "RecordId": 73901,
+    "Provider": "Microsoft-Windows-Kernel-General",
+    "Message": "El sistema operativo se inició a la hora del sistema ‎2026‎-‎12‎-‎10T09:17:45.500000000Z."
+  },
+  {
+    "UTC": "2026-12-10T09:18:30.5446798Z",
+    "Id": 6005,
+    "RecordId": 73888,
+    "Provider": "EventLog",
+    "Message": "Se inició el servicio de Registro de eventos."
+  }
+]

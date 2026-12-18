@@ -1,0 +1,211 @@
+{
+  "system": {
+    "bugcheck": [
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "processes": [
+      {
+        "name": "System",
+        "pid": 8,
+        "eprocess": "0xff0e3020"
+      }
+    ],
+    "kernel_present": true,
+    "CR3": "0x30000",
+    "kernel_base": "0x80400000",
+    "screen_text": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "CPU_prefix": "02674780800000000367478000000000c4fd81fc4cfe81fc30a5f0fe680100000303030303030303d4d14b18f67f0000d167478001000000020000003300000004000000151181fc151181fc00030000000000000003020000000000725c00000000000000007f030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c07e01504100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff9bcf080000000000ffffffff0000000000000000fffffffff3cf230000000000ffffffff0000000000000000fffffffff3cf230000000000ffffffff0000000000000000ffffffff93cf100000000000ffffffff0100000000f0dfffff1f000093c0300000000000ff1f000000000000ffffffffffff00008010000000000000ffff000001000000fbfffbff46020000000003007d0500000000000000000000000000000000000000000000",
+  "kernel_source_SHA256": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+  "legacy_summary_source_SHA256": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+  "kernel_MZ": "4d5a",
+  "bugcheck": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "modules": [
+    {
+      "name": "ntoskrnl.exe",
+      "base": 2151677952,
+      "size": 3858688
+    },
+    {
+      "name": "hal.dll",
+      "base": 2147885056,
+      "size": 95456
+    },
+    {
+      "name": "BOOTVID.dll",
+      "base": 4236312576,
+      "size": 12288
+    },
+    {
+      "name": "pci.sys",
+      "base": 4232052736,
+      "size": 61440
+    },
+    {
+      "name": "isapnp.sys",
+      "base": 4232118272,
+      "size": 49152
+    },
+    {
+      "name": "pciide.sys",
+      "base": 4238114816,
+      "size": 4096
+    },
+    {
+      "name": "PCIIDEX.SYS",
+      "base": 4234674176,
+      "size": 24576
+    },
+    {
+      "name": "intelide.sys",
+      "base": 4237295616,
+      "size": 8192
+    },
+    {
+      "name": "MountMgr.sys",
+      "base": 4234706944,
+      "size": 32768
+    },
+    {
+      "name": "ftdisk.sys",
+      "base": 4278013952,
+      "size": 118784
+    },
+    {
+      "name": "Diskperf.sys",
+      "base": 4237303808,
+      "size": 8192
+    },
+    {
+      "name": "WMILIB.SYS",
+      "base": 4238118912,
+      "size": 4096
+    },
+    {
+      "name": "dmload.sys",
+      "base": 4237312000,
+      "size": 8192
+    },
+    {
+      "name": "dmio.sys",
+      "base": 4277874688,
+      "size": 139264
+    },
+    {
+      "name": "PartMgr.sys",
+      "base": 4236328960,
+      "size": 12288
+    },
+    {
+      "name": "atapi.sys",
+      "base": 4277784576,
+      "size": 90112
+    },
+    {
+      "name": "disk.sys",
+      "base": 4234739712,
+      "size": 32768
+    },
+    {
+      "name": "CLASSPNP.SYS",
+      "base": 4232183808,
+      "size": 36864
+    },
+    {
+      "name": "Fastfat.sys",
+      "base": 4277641216,
+      "size": 143360
+    },
+    {
+      "name": "KSecDD.sys",
+      "base": 4277567488,
+      "size": 73728
+    },
+    {
+      "name": "NDIS.sys",
+      "base": 4277399552,
+      "size": 167936
+    },
+    {
+      "name": "Mup.sys",
+      "base": 4277305344,
+      "size": 94208
+    },
+    {
+      "name": "agp440.sys",
+      "base": 4234772480,
+      "size": 24576
+    }
+  ],
+  "processes_with_backlinks": [
+    {
+      "eprocess": 4279119904,
+      "name": "System",
+      "pid": 8,
+      "CR3": 196608,
+      "threadlist": [
+        4279123780,
+        4279123780
+      ]
+    },
+    {
+      "eprocess": 2152214440,
+      "name": "\ufffd1H\ufffd\u0001",
+      "pid": 0,
+      "CR3": 524290,
+      "threadlist": [
+        2152024992,
+        0
+      ]
+    }
+  ],
+  "linear_PC": 4236316949,
+  "PC_bytes": "8b55087402080ad0e9750942b180895508802200ff4dec75c28b45186a018d480858d3e00c025068c4030000e866f9ffff8b451cc1e0080c085068ce030000e8",
+  "PC_module": [
+    {
+      "name": "BOOTVID.dll",
+      "base": 4236312576,
+      "size": 12288
+    }
+  ],
+  "RAM_SHA256": "b670897e99e5d32cc1c75c00f76dc7829cb3e99067800756bee270690c914662",
+  "RAM_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\run02\\diagnostic-1796563540.RAM.gz",
+  "coherent_stopped_snapshot": true,
+  "guest_written": false
+}

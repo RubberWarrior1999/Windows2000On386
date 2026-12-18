@@ -1,0 +1,2888 @@
+{
+ "fix_expected_SHA256": "65e27b063e6271cb820fe225b29a7359367b3c47562ac8dca5edd2985ae4cbd2",
+ "flags_RVA": 3449920,
+ "flags_count": 497,
+ "gates": [
+  {
+   "alternate": {
+    "hash": "1f96e11aa84b6382939365d6ab345918f726416260c0833be62ea33ac7d9fe3b",
+    "instructions": {
+     "0x641dc": "pushfd ",
+     "0x641dd": "cli ",
+     "0x641de": "mov eax, dword ptr [ecx]",
+     "0x641e0": "or eax, eax",
+     "0x641e2": "je 0x641eb",
+     "0x641e4": "push dword ptr [eax]",
+     "0x641e6": "pop dword ptr [ecx]",
+     "0x641e8": "dec dword ptr [ecx + 4]",
+     "0x641eb": "popfd ",
+     "0x641ec": "ret "
+    },
+    "nodes": 10,
+    "range": [
+     410076,
+     410093
+    ],
+    "return_sites": [
+     410092
+    ]
+   },
+   "disk": "53558be98b",
+   "entry": 409968,
+   "export": "ExInterlockedPopEntrySList",
+   "jump": "e967000000",
+   "site": 409992
+  },
+  {
+   "alternate": {
+    "hash": "5668ffa3482aad85dafd7240d5c799c6b735ae94846336c01322b6148acde5dd",
+    "instructions": {
+     "0x641f0": "pushfd ",
+     "0x641f1": "cli ",
+     "0x641f2": "push dword ptr [ecx]",
+     "0x641f4": "pop dword ptr [edx]",
+     "0x641f6": "mov dword ptr [ecx], edx",
+     "0x641f8": "inc dword ptr [ecx + 4]",
+     "0x641fb": "popfd ",
+     "0x641fc": "ret 4"
+    },
+    "nodes": 8,
+    "range": [
+     410096,
+     410111
+    ],
+    "return_sites": [
+     410108
+    ]
+   },
+   "disk": "53558be98b",
+   "entry": 410004,
+   "export": "ExInterlockedPushEntrySList",
+   "jump": "e957000000",
+   "site": 410026
+  },
+  {
+   "alternate": {
+    "hash": "083bfa1992ee67b3aa4626c6f40f628721dd183825626230a53ca022435598ac",
+    "instructions": {
+     "0x64200": "pushfd ",
+     "0x64201": "cli ",
+     "0x64202": "mov eax, dword ptr [ecx]",
+     "0x64204": "or eax, eax",
+     "0x64206": "je 0x64215",
+     "0x64208": "mov dword ptr [ecx], 0",
+     "0x6420e": "mov dword ptr [ecx + 4], 0",
+     "0x64215": "popfd ",
+     "0x64216": "ret "
+    },
+    "nodes": 9,
+    "range": [
+     410112,
+     410135
+    ],
+    "return_sites": [
+     410134
+    ]
+   },
+   "disk": "53558be98b",
+   "entry": 410040,
+   "export": "ExInterlockedFlushSList",
+   "jump": "e943000000",
+   "site": 410064
+  },
+  {
+   "alternate": {
+    "hash": "400724cc2344a4985d9277860a74577ed79f346b66c92a091b788124caa256ba",
+    "instructions": {
+     "0x64278": "push ebx",
+     "0x64279": "push ebp",
+     "0x6427a": "mov ebp, ecx",
+     "0x6427c": "mov ebx, dword ptr [edx]",
+     "0x6427e": "mov ecx, dword ptr [edx + 4]",
+     "0x64281": "mov edx, dword ptr [esp + 0xc]",
+     "0x64285": "mov eax, dword ptr [edx]",
+     "0x64287": "mov edx, dword ptr [edx + 4]",
+     "0x6428a": "pushfd ",
+     "0x6428b": "cli ",
+     "0x6428c": "cmp eax, dword ptr [ebp]",
+     "0x6428f": "jne 0x642a2",
+     "0x64291": "cmp edx, dword ptr [ebp + 4]",
+     "0x64294": "jne 0x642a2",
+     "0x64296": "mov dword ptr [ebp], ebx",
+     "0x64299": "mov dword ptr [ebp + 4], ecx",
+     "0x6429c": "popfd ",
+     "0x6429d": "pop ebp",
+     "0x6429e": "pop ebx",
+     "0x6429f": "ret 8",
+     "0x642a2": "mov eax, dword ptr [ebp]",
+     "0x642a5": "mov edx, dword ptr [ebp + 4]",
+     "0x642a8": "jmp 0x6429c"
+    },
+    "nodes": 23,
+    "range": [
+     410232,
+     410282
+    ],
+    "return_sites": [
+     410271
+    ]
+   },
+   "disk": "53558be98b",
+   "entry": 410204,
+   "export": "ExInterlockedCompareExchange64",
+   "jump": "e917000000",
+   "site": 410222
+  },
+  {
+   "alternate": {
+    "hash": "ec32895f4c9cb24780fb9db94cdc23560c4ad5dfa4ff652d0773b6e63c11ada3",
+    "instructions": {
+     "0x642b4": "push ebp",
+     "0x642b5": "mov ebp, esp",
+     "0x642b7": "sub esp, 8",
+     "0x642ba": "pushfd ",
+     "0x642bb": "cli ",
+     "0x642bc": "mov eax, dword ptr [ebp + 8]",
+     "0x642bf": "mov ecx, dword ptr [eax]",
+     "0x642c1": "mov edx, dword ptr [eax + 4]",
+     "0x642c4": "mov dword ptr [ebp - 8], ecx",
+     "0x642c7": "mov dword ptr [ebp - 4], edx",
+     "0x642ca": "add ecx, dword ptr [ebp + 0xc]",
+     "0x642cd": "adc edx, dword ptr [ebp + 0x10]",
+     "0x642d0": "mov eax, dword ptr [ebp + 8]",
+     "0x642d3": "mov dword ptr [eax], ecx",
+     "0x642d5": "mov dword ptr [eax + 4], edx",
+     "0x642d8": "popfd ",
+     "0x642d9": "mov eax, dword ptr [ebp - 8]",
+     "0x642dc": "mov edx, dword ptr [ebp - 4]",
+     "0x642df": "mov esp, ebp",
+     "0x642e1": "pop ebp",
+     "0x642e2": "ret 0x10"
+    },
+    "nodes": 21,
+    "range": [
+     410292,
+     410341
+    ],
+    "return_sites": [
+     410338
+    ]
+   },
+   "disk": "53558b6c24",
+   "entry": 410344,
+   "export": null,
+   "jump": "e9c7ffffff",
+   "site": 410368
+  }
+ ],
+ "inputs": {
+  "SYSTEM32/AUTOCHK.EXE": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+  "SYSTEM32/HAL.DLL": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+  "SYSTEM32/KERNEL32.DLL": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+  "SYSTEM32/NTDLL.DLL": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+  "SYSTEM32/NTOSKRNL.EXE": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+  "SYSTEM32/V66KRNL.EXE": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+  "SYSTEM32/WIN32K.SYS": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+  "cfg.json": "86b91c28ad845e922dd547129ed891abc69860eea680564ef175ca9c426ad409",
+  "installer-v41/ntoskrnl.exe.manifest.json": "fe852de607d2ac33354897af3ff047bc4cdf9a2a1c8aa4635c05c2644df8fedd",
+  "ram.json": "10eb7d49fd665a51a744d8345eba3cb62d28cdfd2a3ea08d83406b4002cb7735",
+  "reports/performance-v64/profile-workload-r2/counters.json": "b26eb9d790271b2e7a9c4a76c0697e0f53619bba4197ef8ed61b6958bab8a109",
+  "reports/performance-v64/profile-workload-r2/targets.json": "bbf3397d7ca625a4b994cc7c807089c86b35b092058ec4dec663711ab125b3bf",
+  "reports/performance-v64/profile-workload/counters.json": "e9eecf5a6cd2a02307dcd12bbccd11848ae53aaeee56d2a09fe6771efd6a3a87",
+  "reports/performance-v64/profile-workload/targets.json": "bbf3397d7ca625a4b994cc7c807089c86b35b092058ec4dec663711ab125b3bf",
+  "reports/performance-v67/original-boot/run13/checkpoint-1-RAM.gz": "762d59b40d71f4c534cdbba0aeb88212212ae9fc21e2ca9698622db0f0d13be0",
+  "reports/performance-v67/original-boot/run13/checkpoint-1.json": "9bf6ad20636057f91d9268ba9e072b81b0551e9151b02946d3408860474f259a",
+  "reports/performance-v67/original-boot/run13/checkpoint-2-RAM.gz": "90ec941984444469628aa655c85b49d0f74e837a59d7ffc40017cbfc2b7e3d51",
+  "reports/performance-v67/original-boot/run13/checkpoint-2.json": "67b44a9b3c1ced8538e8e9d6b40dd67c1b025b155f0594e11ddcd8e253d3a5cb",
+  "reports/performance-v67/original-boot/run13/checkpoint-3-RAM.gz": "300ba0143fe3d66aec8ed3ee70f10ca9d82fd758c804f6edd5b52ffd1b326415",
+  "reports/performance-v67/original-boot/run13/checkpoint-3.json": "0204caddacf6f6ed73d0c940509f8df69c55d15fe71796dbb7eb5f61d47d6eaf",
+  "reports/performance-v67/original-boot/run13/checkpoint-4-RAM.gz": "b985dd4b9f0b9c585cf2b8b6523f3690f6bb8217da1058b77659d5dd3e871fec",
+  "reports/performance-v67/original-boot/run13/checkpoint-4.json": "e5d4b0c55e64cd536a69f1f6ea5dd047a66eea293152685435d66a131c3aa654",
+  "reports/performance-v67/original-boot/run21/checkpoint-3-RAM.gz": "1f18479e0b9447b77bd764d27c05694da4cc607f2d8f222e7eded99b08d15abc",
+  "reports/performance-v67/original-boot/run21/checkpoint-3.json": "a94a517b684c0e2faa819fca8940d12f49150ef721d7eb17afb26a590dec10a5",
+  "reports/performance-v67/original-boot/run22/checkpoint-4-RAM.gz": "33bd0f614cb86b9113c1e88d6de8e0dc60d4ca3f29df5a2ec94556aa6e1d7b1d",
+  "reports/performance-v67/original-boot/run22/checkpoint-4.json": "0f448f0b03775fc5848b1393a12b3f42f50df39c5f2efdc0c94394eb9e605337"
+ },
+ "module_sites": {
+  "hal.dll+0x1083": {
+   "at_0f": 4227,
+   "disk": "0fa2",
+   "family": "cpuid",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2147885056,
+   "samples": {
+    "r13c1": "8bc9",
+    "r13c2": "8bc9",
+    "r13c3": "8bc9",
+    "r13c4": "8bc9",
+    "r21c3": "8bc9",
+    "r22c4": "8bc9"
+   },
+   "sp4": "0fa2"
+  },
+  "hal.dll+0x7588": {
+   "at_0f": 30088,
+   "disk": "0f32",
+   "family": "rdmsr",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2147885056,
+   "samples": {
+    "r13c1": "0f32",
+    "r13c2": "0f32",
+    "r13c3": "0f32",
+    "r13c4": "0f32",
+    "r21c3": "0f32",
+    "r22c4": "0f32"
+   },
+   "sp4": "0f32"
+  },
+  "hal.dll+0x7598": {
+   "at_0f": 30104,
+   "disk": "0f30",
+   "family": "wrmsr",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2147885056,
+   "samples": {
+    "r13c1": "0f30",
+    "r13c2": "0f30",
+    "r13c3": "0f30",
+    "r13c4": "0f30",
+    "r21c3": "0f30",
+    "r22c4": "0f30"
+   },
+   "sp4": "0f30"
+  },
+  "hal.dll+0x9c87": {
+   "at_0f": 40071,
+   "disk": "0f31",
+   "family": "rdtsc",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2147885056,
+   "samples": {
+    "r13c1": "0f31",
+    "r13c2": "0f31",
+    "r13c3": "0f31",
+    "r13c4": "0f31",
+    "r21c3": "0f31",
+    "r22c4": "0f31"
+   },
+   "sp4": "0f31"
+  },
+  "hal.dll+0xbf6": {
+   "at_0f": 3062,
+   "disk": "0fa2",
+   "family": "cpuid",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2147885056,
+   "samples": {
+    "r13c1": "0fa2",
+    "r13c2": "0fa2",
+    "r13c3": "0fa2",
+    "r13c4": "0fa2",
+    "r21c3": "0fa2",
+    "r22c4": "0fa2"
+   },
+   "sp4": "0fa2"
+  },
+  "hal.dll+0xc30": {
+   "at_0f": 3120,
+   "disk": "0fa2",
+   "family": "cpuid",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2147885056,
+   "samples": {
+    "r13c1": "0fa2",
+    "r13c2": "0fa2",
+    "r13c3": "0fa2",
+    "r13c4": "0fa2",
+    "r21c3": "0fa2",
+    "r22c4": "0fa2"
+   },
+   "sp4": "0fa2"
+  },
+  "kernel32.dll+0xb5c9": {
+   "at_0f": 46538,
+   "disk": "900fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    31500,
+    30959
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2086076416,
+   "samples": {
+    "r13c2": "900fc101",
+    "r13c4": "900fc101",
+    "r22c4": "900fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "kernel32.dll+0xb5dd": {
+   "at_0f": 46558,
+   "disk": "900fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    32469,
+    31852
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2086076416,
+   "samples": {
+    "r13c2": "900fc101",
+    "r13c4": "900fc101",
+    "r22c4": "900fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "kernel32.dll+0xb5f2": {
+   "at_0f": 46579,
+   "disk": "900fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    574,
+    561
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2086076416,
+   "samples": {
+    "r13c2": "900fb111",
+    "r13c4": "900fb111",
+    "r22c4": "900fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "kernel32.dll+0xb608": {
+   "at_0f": 46601,
+   "disk": "900fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    3489,
+    3303
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2086076416,
+   "samples": {
+    "r13c2": "900fb111",
+    "r13c4": "900fb111",
+    "r22c4": "900fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "kernel32.dll+0xb618": {
+   "at_0f": 46617,
+   "disk": "900fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    180,
+    179
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2086076416,
+   "samples": {
+    "r13c2": "900fc101",
+    "r13c4": "900fc101",
+    "r22c4": "900fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x1fd7d": {
+   "at_0f": 130430,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    9,
+    9
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x1fda7": {
+   "at_0f": 130472,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x200ee": {
+   "at_0f": 131311,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    15,
+    15
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x203fe": {
+   "at_0f": 132095,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    43,
+    43
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x20415": {
+   "at_0f": 132118,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    9,
+    9
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x20470": {
+   "at_0f": 132209,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x20483": {
+   "at_0f": 132228,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x20613": {
+   "at_0f": 132628,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f03e0101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x20626": {
+   "at_0f": 132647,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2065d": {
+   "at_0f": 132702,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f0832901"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x20670": {
+   "at_0f": 132721,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f0832901"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x206b2": {
+   "at_0f": 132787,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    11,
+    11
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x20885": {
+   "at_0f": 133254,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    5,
+    5
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x215c1": {
+   "at_0f": 136642,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2160a": {
+   "at_0f": 136715,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    4,
+    4
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x21740": {
+   "at_0f": 137025,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    4,
+    4
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x21a7d": {
+   "at_0f": 137854,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    60,
+    60
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2d5c5": {
+   "at_0f": 185798,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2d5f3": {
+   "at_0f": 185844,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2d626": {
+   "at_0f": 185895,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2d63c": {
+   "at_0f": 185917,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2d654": {
+   "at_0f": 185941,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e0c9": {
+   "at_0f": 188618,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f03e0101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e0f0": {
+   "at_0f": 188657,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e106": {
+   "at_0f": 188679,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e123": {
+   "at_0f": 188708,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e147": {
+   "at_0f": 188744,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e163": {
+   "at_0f": 188772,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e4ba": {
+   "at_0f": 189627,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e73e": {
+   "at_0f": 190271,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f03e0101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e765": {
+   "at_0f": 190310,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e77b": {
+   "at_0f": 190332,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e798": {
+   "at_0f": 190361,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e7bc": {
+   "at_0f": 190397,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2e7d8": {
+   "at_0f": 190425,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2f6dc": {
+   "at_0f": 194269,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2f706": {
+   "at_0f": 194311,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2f71c": {
+   "at_0f": 194333,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2f790": {
+   "at_0f": 194449,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2f86f": {
+   "at_0f": 194672,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2f899": {
+   "at_0f": 194714,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x2f8af": {
+   "at_0f": 194736,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x32d6b": {
+   "at_0f": 208236,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c4": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x32dfc": {
+   "at_0f": 208381,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c4": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x32e15": {
+   "at_0f": 208406,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c4": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x32e4d": {
+   "at_0f": 208462,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": "f03e0101",
+    "r13c2": "f03e0101",
+    "r13c4": "f03e0101",
+    "r22c4": "f03e0101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x32e5c": {
+   "at_0f": 208477,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c4": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x33041": {
+   "at_0f": 208962,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x3312b": {
+   "at_0f": 209196,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f0832901"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x33142": {
+   "at_0f": 209219,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x3337d": {
+   "at_0f": 209790,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntdll.dll+0x335d8": {
+   "at_0f": 210393,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x3370e": {
+   "at_0f": 210703,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x3380b": {
+   "at_0f": 210956,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntdll.dll+0x3387d": {
+   "at_0f": 211070,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntdll.dll+0x33901": {
+   "at_0f": 211202,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntdll.dll+0x33928": {
+   "at_0f": 211241,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntdll.dll+0x33988": {
+   "at_0f": 211337,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntdll.dll+0x339ee": {
+   "at_0f": 211439,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntdll.dll+0x33a4e": {
+   "at_0f": 211535,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntdll.dll+0x33c99": {
+   "at_0f": 212122,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0x3adf2": {
+   "at_0f": 241138,
+   "disk": "0fc8",
+   "family": "bswap",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "1904"
+   },
+   "sp4": "0fc8"
+  },
+  "ntdll.dll+0x3ae04": {
+   "at_0f": 241156,
+   "disk": "0fca",
+   "family": "bswap",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "0090"
+   },
+   "sp4": "0fca"
+  },
+  "ntdll.dll+0x3ae06": {
+   "at_0f": 241158,
+   "disk": "0fc8",
+   "family": "bswap",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c4": null,
+    "r22c4": "9090"
+   },
+   "sp4": "0fc8"
+  },
+  "ntdll.dll+0x3b1f4": {
+   "at_0f": 242165,
+   "disk": "f00fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": "f00fc74d00",
+    "r13c4": "f00fc74d00",
+    "r22c4": "f00fc74d00"
+   },
+   "sp4": "f00fc74d00"
+  },
+  "ntdll.dll+0x3b216": {
+   "at_0f": 242199,
+   "disk": "f00fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": "f00fc74d00",
+    "r13c4": "f00fc74d00",
+    "r22c4": "f00fc74d00"
+   },
+   "sp4": "f00fc74d00"
+  },
+  "ntdll.dll+0x3b232": {
+   "at_0f": 242227,
+   "disk": "f00fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": "f00fc74d00",
+    "r13c4": "f00fc74d00",
+    "r22c4": "f00fc74d00"
+   },
+   "sp4": "f00fc74d00"
+  },
+  "ntdll.dll+0x7f6d": {
+   "at_0f": 32622,
+   "disk": "f00fb14a04",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": "f00fb14a04",
+    "r13c2": "f00fb14a04",
+    "r13c4": "f00fb14a04",
+    "r22c4": "f00fb14a04"
+   },
+   "sp4": "f00fb14a04"
+  },
+  "ntdll.dll+0x8006": {
+   "at_0f": 32775,
+   "disk": "f00fb15104",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    646,
+    640
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": "f00fb15104",
+    "r13c2": "f00fb15104",
+    "r13c4": "f00fb15104",
+    "r22c4": "f00fb15104"
+   },
+   "sp4": "f00fb15104"
+  },
+  "ntdll.dll+0xdf81": {
+   "at_0f": 57218,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": "f00fc101",
+    "r13c4": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0xf025": {
+   "at_0f": 61478,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": "f00fc101",
+    "r13c4": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0xf04e": {
+   "at_0f": 61519,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": "f00fc101",
+    "r13c4": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "ntdll.dll+0xf086": {
+   "at_0f": 61575,
+   "disk": "f00fb111",
+   "family": "cmpxchg",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    52,
+    52
+   ],
+   "profile_reference_va": 2012741632,
+   "samples": {
+    "r13c1": null,
+    "r13c2": "f00fb111",
+    "r13c4": "f00fb111",
+    "r22c4": "f00fb111"
+   },
+   "sp4": "f00fb111"
+  },
+  "ntoskrnl.exe+0x151835": {
+   "at_0f": 1382453,
+   "disk": "0fa2",
+   "family": "cpuid",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c3": null,
+    "r13c4": null,
+    "r21c3": null,
+    "r22c4": null
+   },
+   "sp4": "0fa2"
+  },
+  "ntoskrnl.exe+0x153724": {
+   "at_0f": 1390372,
+   "disk": "0fa2",
+   "family": "cpuid",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c3": null,
+    "r13c4": null,
+    "r21c3": null,
+    "r22c4": null
+   },
+   "sp4": "0fa2"
+  },
+  "ntoskrnl.exe+0x15373d": {
+   "at_0f": 1390397,
+   "disk": "0fa2",
+   "family": "cpuid",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c3": null,
+    "r13c4": null,
+    "r21c3": null,
+    "r22c4": null
+   },
+   "sp4": "0fa2"
+  },
+  "ntoskrnl.exe+0x1539a6": {
+   "at_0f": 1391014,
+   "disk": "0fa2",
+   "family": "cpuid",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c3": null,
+    "r13c4": null,
+    "r21c3": null,
+    "r22c4": null
+   },
+   "sp4": "0fa2"
+  },
+  "ntoskrnl.exe+0x31604": {
+   "at_0f": 202244,
+   "disk": "0f32",
+   "family": "rdmsr",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0f32",
+    "r13c2": "0f32",
+    "r13c3": "0f32",
+    "r13c4": "0f32",
+    "r21c3": "0f32",
+    "r22c4": "0f32"
+   },
+   "sp4": "0f32"
+  },
+  "ntoskrnl.exe+0x31614": {
+   "at_0f": 202260,
+   "disk": "0f30",
+   "family": "wrmsr",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0f30",
+    "r13c2": "0f30",
+    "r13c3": "0f30",
+    "r13c4": "0f30",
+    "r21c3": "0f30",
+    "r22c4": "0f30"
+   },
+   "sp4": "0f30"
+  },
+  "ntoskrnl.exe+0x53861": {
+   "at_0f": 342113,
+   "disk": "0fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0fc74d00",
+    "r13c2": "0fc74d00",
+    "r13c3": "0fc74d00",
+    "r13c4": "0fc74d00",
+    "r21c3": "0fc74d00",
+    "r22c4": "0fc74d00"
+   },
+   "sp4": "0fc74d00"
+  },
+  "ntoskrnl.exe+0x63d21": {
+   "at_0f": 408865,
+   "disk": "0f09",
+   "family": "wbinvd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0f09",
+    "r13c2": "0f09",
+    "r13c3": "0f09",
+    "r13c4": "0f09",
+    "r21c3": "0f09",
+    "r22c4": "0f09"
+   },
+   "sp4": "0f09"
+  },
+  "ntoskrnl.exe+0x64188": {
+   "at_0f": 409992,
+   "disk": "0fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0fc74d00",
+    "r13c2": "0fc74d00",
+    "r13c3": "0fc74d00",
+    "r13c4": "0fc74d00",
+    "r21c3": "0fc74d00",
+    "r22c4": "0fc74d00"
+   },
+   "sp4": "0fc74d00"
+  },
+  "ntoskrnl.exe+0x641aa": {
+   "at_0f": 410026,
+   "disk": "0fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0fc74d00",
+    "r13c2": "0fc74d00",
+    "r13c3": "0fc74d00",
+    "r13c4": "0fc74d00",
+    "r21c3": "0fc74d00",
+    "r22c4": "0fc74d00"
+   },
+   "sp4": "0fc74d00"
+  },
+  "ntoskrnl.exe+0x641d0": {
+   "at_0f": 410064,
+   "disk": "0fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0fc74d00",
+    "r13c2": "0fc74d00",
+    "r13c3": "0fc74d00",
+    "r13c4": "0fc74d00",
+    "r21c3": "0fc74d00",
+    "r22c4": "0fc74d00"
+   },
+   "sp4": "0fc74d00"
+  },
+  "ntoskrnl.exe+0x6426e": {
+   "at_0f": 410222,
+   "disk": "0fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0fc74d00",
+    "r13c2": "0fc74d00",
+    "r13c3": "0fc74d00",
+    "r13c4": "0fc74d00",
+    "r21c3": "0fc74d00",
+    "r22c4": "0fc74d00"
+   },
+   "sp4": "0fc74d00"
+  },
+  "ntoskrnl.exe+0x64300": {
+   "at_0f": 410368,
+   "disk": "0fc74d00",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0fc74d00",
+    "r13c2": "0fc74d00",
+    "r13c3": "0fc74d00",
+    "r13c4": "0fc74d00",
+    "r21c3": "0fc74d00",
+    "r22c4": "0fc74d00"
+   },
+   "sp4": "0fc74d00"
+  },
+  "ntoskrnl.exe+0x6514f": {
+   "at_0f": 414031,
+   "disk": "0f35",
+   "family": "sysexit",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0f35",
+    "r13c2": "0f35",
+    "r13c3": "0f35",
+    "r13c4": "0f35",
+    "r21c3": "0f35",
+    "r22c4": "0f35"
+   },
+   "sp4": "0f35"
+  },
+  "ntoskrnl.exe+0x6908c": {
+   "at_0f": 430220,
+   "disk": "0fc70e",
+   "family": "cmpxchg8b",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0fc70e",
+    "r13c2": "0fc70e",
+    "r13c3": "0fc70e",
+    "r13c4": "0fc70e",
+    "r21c3": "0fc70e",
+    "r22c4": "0fc70e"
+   },
+   "sp4": "0fc70e"
+  },
+  "ntoskrnl.exe+0x86568": {
+   "at_0f": 550248,
+   "disk": "0f09",
+   "family": "wbinvd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0f09",
+    "r13c2": "0f09",
+    "r13c3": "0f09",
+    "r13c4": "0f09",
+    "r21c3": "0f09",
+    "r22c4": "0f09"
+   },
+   "sp4": "0f09"
+  },
+  "ntoskrnl.exe+0x86607": {
+   "at_0f": 550407,
+   "disk": "0f09",
+   "family": "wbinvd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2151677952,
+   "samples": {
+    "r13c1": "0f09",
+    "r13c2": "0f09",
+    "r13c3": "0f09",
+    "r13c4": "0f09",
+    "r21c3": "0f09",
+    "r22c4": "0f09"
+   },
+   "sp4": "0f09"
+  },
+  "win32k.sys+0x13c80": {
+   "at_0f": 81025,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    848,
+    844
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x35612": {
+   "at_0f": 218643,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    29,
+    28
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x48c88": {
+   "at_0f": 298121,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x4cb83": {
+   "at_0f": 314244,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x73179": {
+   "at_0f": 471418,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x731a1": {
+   "at_0f": 471458,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x73e3f": {
+   "at_0f": 474688,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    27,
+    27
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x73e52": {
+   "at_0f": 474707,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    27,
+    27
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x73e76": {
+   "at_0f": 474743,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x73e89": {
+   "at_0f": 474762,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0x86bfa": {
+   "at_0f": 551931,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    10,
+    10
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": "f00fc101",
+    "r13c2": "f00fc101",
+    "r13c3": "f00fc101",
+    "r13c4": "f00fc101",
+    "r21c3": "f00fc101",
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0xa1d7e": {
+   "at_0f": 662911,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": null,
+    "r13c2": "f00fc101",
+    "r13c3": null,
+    "r13c4": "f00fc101",
+    "r21c3": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  },
+  "win32k.sys+0xb09f4": {
+   "at_0f": 723445,
+   "disk": "f00fc101",
+   "family": "xadd",
+   "hist_UD_PC_match_at_0F": [
+    0,
+    0
+   ],
+   "hist_UD_PC_match_at_start": [
+    0,
+    0
+   ],
+   "profile_reference_va": 2684354560,
+   "samples": {
+    "r13c1": null,
+    "r13c2": null,
+    "r13c3": null,
+    "r13c4": null,
+    "r21c3": null,
+    "r22c4": "f00fc101"
+   },
+   "sp4": "f00fc101"
+  }
+ },
+ "ordered_entries_eligible_for_integration": false,
+ "snapshots": {
+  "r13c1": {
+   "fix_full_equal_after_markers": true,
+   "gates_checked": 5,
+   "modules": {
+    "hal.dll": {
+     "base": 2147885056,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "kernel32.dll": {
+     "base": 2086076416,
+     "checked": false,
+     "header_tuple": false,
+     "module_list": false
+    },
+    "ntdll.dll": {
+     "base": 2012741632,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": false
+    },
+    "ntoskrnl.exe": {
+     "base": 2151677952,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "win32k.sys": {
+     "base": 2684354560,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    }
+   }
+  },
+  "r13c2": {
+   "fix_full_equal_after_markers": true,
+   "gates_checked": 5,
+   "modules": {
+    "hal.dll": {
+     "base": 2147885056,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "kernel32.dll": {
+     "base": 2086076416,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": false
+    },
+    "ntdll.dll": {
+     "base": 2012741632,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": false
+    },
+    "ntoskrnl.exe": {
+     "base": 2151677952,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "win32k.sys": {
+     "base": 2684354560,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    }
+   }
+  },
+  "r13c3": {
+   "fix_full_equal_after_markers": true,
+   "gates_checked": 5,
+   "modules": {
+    "hal.dll": {
+     "base": 2147885056,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "kernel32.dll": {
+     "base": 2086076416,
+     "checked": false,
+     "header_tuple": false,
+     "module_list": false
+    },
+    "ntdll.dll": {
+     "base": 2012741632,
+     "checked": false,
+     "header_tuple": false,
+     "module_list": false
+    },
+    "ntoskrnl.exe": {
+     "base": 2151677952,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "win32k.sys": {
+     "base": 2684354560,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    }
+   }
+  },
+  "r13c4": {
+   "fix_full_equal_after_markers": true,
+   "gates_checked": 5,
+   "modules": {
+    "hal.dll": {
+     "base": 2147885056,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "kernel32.dll": {
+     "base": 2086076416,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": false
+    },
+    "ntdll.dll": {
+     "base": 2012741632,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": false
+    },
+    "ntoskrnl.exe": {
+     "base": 2151677952,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "win32k.sys": {
+     "base": 2684354560,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    }
+   }
+  },
+  "r21c3": {
+   "fix_full_equal_after_markers": true,
+   "gates_checked": 5,
+   "modules": {
+    "hal.dll": {
+     "base": 2147885056,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "kernel32.dll": {
+     "base": 2086076416,
+     "checked": false,
+     "header_tuple": false,
+     "module_list": false
+    },
+    "ntdll.dll": {
+     "base": 2012741632,
+     "checked": false,
+     "header_tuple": false,
+     "module_list": false
+    },
+    "ntoskrnl.exe": {
+     "base": 2151677952,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "win32k.sys": {
+     "base": 2684354560,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    }
+   }
+  },
+  "r22c4": {
+   "fix_full_equal_after_markers": true,
+   "gates_checked": 5,
+   "modules": {
+    "hal.dll": {
+     "base": 2147885056,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "kernel32.dll": {
+     "base": 2086076416,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": false
+    },
+    "ntdll.dll": {
+     "base": 2012741632,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": false
+    },
+    "ntoskrnl.exe": {
+     "base": 2151677952,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    },
+    "win32k.sys": {
+     "base": 2684354560,
+     "checked": true,
+     "header_tuple": true,
+     "module_list": true
+    }
+   }
+  }
+ }
+}

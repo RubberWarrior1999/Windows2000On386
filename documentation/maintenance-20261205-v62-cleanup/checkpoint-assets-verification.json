@@ -1,0 +1,135 @@
+{
+  "functional_certificate": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v62\\experimental-functional-checkpoint.json",
+  "functional_certificate_SHA256": "832fa3bf3a7be1a2a62d062e23e196d0b272cdf702260f50ca8e392a0f85ad4f",
+  "configuration_and_all_28_NVR_match": true,
+  "assets": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\86box.cfg",
+      "SHA256": "7505ee269b8eced7451b0bc95415b55631a0988b077e1e2f8ea42d30efe9452a"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\486sp3g.nvr",
+      "SHA256": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\6gxu.bin",
+      "SHA256": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\6gxu.nvr",
+      "SHA256": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\ami495.nvr",
+      "SHA256": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\ap61.bin",
+      "SHA256": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\ap61.nvr",
+      "SHA256": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\asus386.nvr",
+      "SHA256": "633c17c73bf3261d850a4668fff1cf759e398e25e3c490be11b815bca8d7c161"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\atc1762.nvr",
+      "SHA256": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\c747.nvr",
+      "SHA256": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\exp4349.nvr",
+      "SHA256": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\m5ata.nvr",
+      "SHA256": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\mb600n.bin",
+      "SHA256": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\mb600n.nvr",
+      "SHA256": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\mr495.nvr",
+      "SHA256": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\p54tp4xe.bin",
+      "SHA256": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\p54tp4xe.nvr",
+      "SHA256": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\p5a.bin",
+      "SHA256": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\p5a.nvr",
+      "SHA256": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\p6bat.bin",
+      "SHA256": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\p6bat.nvr",
+      "SHA256": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\prosignias31x_bx.bin",
+      "SHA256": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\prosignias31x_bx.nvr",
+      "SHA256": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\s370slm.bin",
+      "SHA256": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\s370slm.nvr",
+      "SHA256": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\v12p.bin",
+      "SHA256": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\v12p.nvr",
+      "SHA256": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\vpc2007.bin",
+      "SHA256": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\nvr\\vpc2007.nvr",
+      "SHA256": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+    }
+  ],
+  "sources_results_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v62\\sources-and-results.zip",
+  "sources_results_archive_SHA256": "20498d41ce1533f67b5512be45085db5a5c820b3cbc18d52131f59851cd586c7",
+  "recovery_dependencies": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\perf_storage_v59.py",
+      "SHA256": "03150782b146fe035bb50f6a6960e98bae8b1616d4e07e87a6bc4e677edca965"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\iso_recovery.py",
+      "SHA256": "fcde7c3540b25575ab8817ea4c843979956aa01014a6da4ec7c6c8d9cb6d2260"
+    }
+  ]
+}

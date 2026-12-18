@@ -1,0 +1,9 @@
+{
+  "original": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\486\\boot.img",
+  "archive": "recovery\\86box-loader-v47.support.gz",
+  "sha256": "3c1efaafe2745d51c60627f4cf8ffb3240434e8fb52a2bfe8b490c82ab671c72",
+  "archive_sha256": "dc8ab17778b720572dce6d401e983ce979ed1e2319806c49c53777c7aa04f2d0",
+  "bytes": 10653696,
+  "roundtrip_verified": true,
+  "not_an_active_second_disk": true
+}

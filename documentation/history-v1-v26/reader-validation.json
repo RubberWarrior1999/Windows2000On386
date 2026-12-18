@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "method": "Node VM with modeled DOM; syntax, bilingual rendering and filters; not a visual browser screenshot",
+  "checks": [
+    "26 chapters ES",
+    "26 chapters EN",
+    "table rendering",
+    "4613-site catalog",
+    "SHLWAPI RVA search",
+    "TCPIP v19 driver filter",
+    "empty filter result",
+    "no network dependency"
+  ]
+}

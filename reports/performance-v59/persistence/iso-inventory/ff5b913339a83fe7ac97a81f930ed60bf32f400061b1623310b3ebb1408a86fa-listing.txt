@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\ff5b913339a83fe7ac97a81f930ed60bf32f400061b1623310b3ebb1408a86fa-feb200~2.cab: d3dx9_29_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\ff5b913339a83fe7ac97a81f930ed60bf32f400061b1623310b3ebb1408a86fa-feb200~2.cab: d3dx9_29.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\ff5b913339a83fe7ac97a81f930ed60bf32f400061b1623310b3ebb1408a86fa-feb200~2.cab: d3dx9_29_w9x.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\ff5b913339a83fe7ac97a81f930ed60bf32f400061b1623310b3ebb1408a86fa-feb200~2.cab: d3dx9_29_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\ff5b913339a83fe7ac97a81f930ed60bf32f400061b1623310b3ebb1408a86fa-feb200~2.cab: feb2006_d3dx9_29_x86.inf
+
+5 total de archivos.

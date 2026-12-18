@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-msvcrt-fp-instrumented-partial",
+  "prior_SHA256": "d462f86a0e9099ce40de78c637fd3fc65b28d4408b4a5ab4d018418d66ba51e1",
+  "after_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

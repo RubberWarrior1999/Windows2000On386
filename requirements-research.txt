@@ -1,0 +1,6 @@
+# Dependencias de análisis. Verificar las versiones registradas en cada informe.
+z3-solver
+capstone
+unicorn
+keystone-engine
+pefile

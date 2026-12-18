@@ -1,0 +1,15 @@
+{
+  "unix": 1796881432.9586046,
+  "status": "RUN16_CONTROLLED_EFFECT_NATIVE_STORAGE_AND_BINDING_PASS",
+  "current_state_SHA256": "a80acf1fd61a746ecea850f71d04d4480a055070ac397a2bdef063fde69e07a8",
+  "prior_archive_SHA256": "7e76160a5b8b37f3d1bee301f0f626353c8e1f7d5cc2631a29a4cf161490b325",
+  "sources": {
+    "original-boot/run16/result.json": "793cbc5fd92a1172040ffabef84487f34752433159e02b00d79446ef08fc6618",
+    "original-boot/run16/waitstate-control-analysis.json": "2645bb57247d0a936196c2199ad79a085e36ce5533be4f009dba46ac81364b78",
+    "original-boot/run16/waitstate-control-binding-audit.json": "73bc70708351c8beee27ef4a823824871c5cd0035a4907c8c51000ba6720180c",
+    "original-boot/run16/prefetch-state-analysis.json": "ca46b5464dd08d6ccb05160603f1411b803ad5290efbd93b3409dcb76b8c2812",
+    "existing-XCHG-NtReadFile-caller-r2.json": "2c285377fffdf444438328c9346d5fc39c0727f27f552d23956edec65075ff1e",
+    "math-functional/build.json": "779e042b58aeb7b66c3c5a294c2aaf4e1bf3dea75b618186fcf710c3c75fd71e"
+  },
+  "canonical_seed_not_modified": true
+}

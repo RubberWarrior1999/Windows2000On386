@@ -1,0 +1,32 @@
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.17
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.16
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.8
+V66_IO_RUNNING checkpoint_hits 0 free_GB 76.14
+V66_IO_RUNNING checkpoint_hits 0 free_GB 73.58
+V66_IO_RUNNING checkpoint_hits 0 free_GB 76.98
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.52
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.52
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.52
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.52
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.52
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.48
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.48
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.48
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.48
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.48
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.48
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 267, in <module>
+    finally:
+    
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 214, in main
+    except (AssertionError,OSError) as error:
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Owned emulator exited before both checkpoints

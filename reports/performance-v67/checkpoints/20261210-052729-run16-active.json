@@ -1,0 +1,15 @@
+{
+  "unix": 1796880449.691676,
+  "status": "RUN16_ACTIVE_CONTROL_ONE_VM_WITH_INDEPENDENT_STATIC_CALLER_PROGRESS",
+  "current_state_SHA256": "a90a1b96c77a40de8b609cfe99466740c0326777f100f00c745860da0b9ccb86",
+  "prior_archive_SHA256": "71d6ba8d0d237f7ad91b966dcdfa73b18d4c3f2aedb5a54528c75b1ccc2b07f3",
+  "sources": {
+    "original-boot/run15/result.json": "a8f393d5031b19163fe254404efb7b8a6b285d63b24a8e8cfcd2d5b3cab0a373",
+    "slot-archives/v67-prefetch-two-seven-native-complete.json": "bfcfe70b822e7146ee95c17da6998da680974087ef5c858e8fde8224d8ea3e04",
+    "original-boot/run16/owner.json": "697c09431036b03c83b3a69db446a745393c9b048d466c8f6698b350551eb035",
+    "original-boot/run16/build.json": "58302800ada93bd9125933ba9e81ef9c0e6ca08b814e3e1be539c19eff78b880",
+    "waitstate-control/configuration-receipt.json": "ef4dfd5d1a2fb3943908ae48f7f1abbd18ee9f78246d51b69d485f477fb8e3b1",
+    "existing-XCHG-NtReadFile-caller.json": "6c9d8e83188993427fb92f5e4d4c8a2a7c7fe570aa5a34f07d2c4544d1f60bf2"
+  },
+  "live_WORK_not_copied_or_hashed": true
+}

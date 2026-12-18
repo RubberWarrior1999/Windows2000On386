@@ -1,0 +1,5577 @@
+{
+ "absent_historical_UD": [
+  [
+   1404745,
+   {
+    "1404745": [
+     287,
+     287
+    ]
+   }
+  ]
+ ],
+ "absent_windows_with_historical_helper": [
+  781039,
+  710920,
+  712627,
+  734689,
+  744810,
+  745756,
+  769673,
+  773076,
+  781120,
+  1098404,
+  1356276,
+  1358510,
+  1402023
+ ],
+ "all_snapshots_absent": 88,
+ "inputs": {
+  "SYSTEM32/AUTOCHK.EXE": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+  "SYSTEM32/HAL.DLL": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+  "SYSTEM32/KERNEL32.DLL": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+  "SYSTEM32/NTDLL.DLL": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+  "SYSTEM32/NTOSKRNL.EXE": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+  "SYSTEM32/V66KRNL.EXE": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+  "SYSTEM32/WIN32K.SYS": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+  "cfg.json": "86b91c28ad845e922dd547129ed891abc69860eea680564ef175ca9c426ad409",
+  "expanded/autochk.exe": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+  "expanded/hal.dll": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+  "expanded/kernel32.dll": "52a28a95bf1db9a9cd5638dac050d59dd47ab22d305b7b3d9e742a1f6a227975",
+  "expanded/ntdll.dll": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+  "expanded/ntoskrnl.exe": "84172dbd7e148dcf6e87c2e75e0c8716b3afcb6041b39802f63fd7fb67d7a152",
+  "expanded/win32k.sys": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+  "installer-v34/interlocked.json": "f7136bb7122be5553105c289898b10ea980315f73e2d084d1a97ee9950355af2",
+  "installer-v34/user/ntdll.dll": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+  "ram.json": "10eb7d49fd665a51a744d8345eba3cb62d28cdfd2a3ea08d83406b4002cb7735",
+  "reports/performance-v64/profile-workload-r2/counters.json": "b26eb9d790271b2e7a9c4a76c0697e0f53619bba4197ef8ed61b6958bab8a109",
+  "reports/performance-v64/profile-workload-r2/targets.json": "bbf3397d7ca625a4b994cc7c807089c86b35b092058ec4dec663711ab125b3bf",
+  "reports/performance-v64/profile-workload/counters.json": "e9eecf5a6cd2a02307dcd12bbccd11848ae53aaeee56d2a09fe6771efd6a3a87",
+  "reports/performance-v64/profile-workload/targets.json": "bbf3397d7ca625a4b994cc7c807089c86b35b092058ec4dec663711ab125b3bf",
+  "reports/performance-v67/original-boot/run13/checkpoint-1-RAM.gz": "762d59b40d71f4c534cdbba0aeb88212212ae9fc21e2ca9698622db0f0d13be0",
+  "reports/performance-v67/original-boot/run13/checkpoint-1.json": "9bf6ad20636057f91d9268ba9e072b81b0551e9151b02946d3408860474f259a",
+  "reports/performance-v67/original-boot/run13/checkpoint-2-RAM.gz": "90ec941984444469628aa655c85b49d0f74e837a59d7ffc40017cbfc2b7e3d51",
+  "reports/performance-v67/original-boot/run13/checkpoint-2.json": "67b44a9b3c1ced8538e8e9d6b40dd67c1b025b155f0594e11ddcd8e253d3a5cb",
+  "reports/performance-v67/original-boot/run13/checkpoint-4-RAM.gz": "b985dd4b9f0b9c585cf2b8b6523f3690f6bb8217da1058b77659d5dd3e871fec",
+  "reports/performance-v67/original-boot/run13/checkpoint-4.json": "e5d4b0c55e64cd536a69f1f6ea5dd047a66eea293152685435d66a131c3aa654",
+  "reports/performance-v67/original-boot/run22/checkpoint-4-RAM.gz": "33bd0f614cb86b9113c1e88d6de8e0dc60d4ca3f29df5a2ec94556aa6e1d7b1d",
+  "reports/performance-v67/original-boot/run22/checkpoint-4.json": "0f448f0b03775fc5848b1393a12b3f42f50df39c5f2efdc0c94394eb9e605337",
+  "validation.json": "3c1f934fd20b88417a965d08cc96723e63488f00e658d7984b09edec1c8102e2"
+ },
+ "kernel32_UD": [
+  {
+   "k32": [
+    {
+     "RVA": 46538,
+     "deliveries": 31500,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fc1"
+     ]
+    },
+    {
+     "RVA": 46558,
+     "deliveries": 32469,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fc1"
+     ]
+    },
+    {
+     "RVA": 46579,
+     "deliveries": 574,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fb1"
+     ]
+    },
+    {
+     "RVA": 46601,
+     "deliveries": 3489,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fb1"
+     ]
+    },
+    {
+     "RVA": 46617,
+     "deliveries": 180,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fc1"
+     ]
+    }
+   ],
+   "trial": 1
+  },
+  {
+   "k32": [
+    {
+     "RVA": 46538,
+     "deliveries": 30959,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fc1"
+     ]
+    },
+    {
+     "RVA": 46558,
+     "deliveries": 31852,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fc1"
+     ]
+    },
+    {
+     "RVA": 46579,
+     "deliveries": 561,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fb1"
+     ]
+    },
+    {
+     "RVA": 46601,
+     "deliveries": 3303,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fb1"
+     ]
+    },
+    {
+     "RVA": 46617,
+     "deliveries": 179,
+     "predecessor_UD": 0,
+     "signatures": [
+      "0fc1"
+     ]
+    }
+   ],
+   "trial": 2
+  }
+ ],
+ "ntdll_confirmed_changes": {
+  "ntdll.dll+0x20613@r22c4": 132627,
+  "ntdll.dll+0x2065d@r22c4": 132701,
+  "ntdll.dll+0x20670@r22c4": 132720,
+  "ntdll.dll+0x2e0c9@r22c4": 188617,
+  "ntdll.dll+0x2e73e@r22c4": 190270,
+  "ntdll.dll+0x32e4d@r13c1": 208461,
+  "ntdll.dll+0x32e4d@r13c2": 208461,
+  "ntdll.dll+0x32e4d@r13c4": 208461,
+  "ntdll.dll+0x32e4d@r22c4": 208461,
+  "ntdll.dll+0x3312b@r22c4": 209195,
+  "ntdll.dll+0x3adf2@r22c4": 241136,
+  "ntdll.dll+0x3ae04@r22c4": 241152,
+  "ntdll.dll+0x3ae06@r22c4": 241152
+ },
+ "ntdll_states": {
+  "r13c1": {
+   "flags": "010101010101010101010101",
+   "mode": 3,
+   "state": 1,
+   "status": 0
+  },
+  "r13c2": {
+   "flags": "010101010101010101010101",
+   "mode": 3,
+   "state": 1,
+   "status": 0
+  },
+  "r13c4": {
+   "flags": "010101010101010101010101",
+   "mode": 3,
+   "state": 1,
+   "status": 0
+  },
+  "r22c4": {
+   "flags": "010101010101010101010101",
+   "mode": 3,
+   "state": 1,
+   "status": 0
+  }
+ },
+ "ntdll_summary": {
+  "r13c1": {
+   "absent": 11,
+   "selected": 1
+  },
+  "r13c2": {
+   "absent": 11,
+   "selected": 1
+  },
+  "r13c4": {
+   "absent": 11,
+   "selected": 1
+  },
+  "r22c4": {
+   "selected": 12
+  }
+ },
+ "ntdll_windows": {
+  "132627": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10140",
+   "replacement": "f03e010190",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "132701": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10148",
+   "replacement": "f0832901f5",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "132720": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10148",
+   "replacement": "f0832901f5",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "133561": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10148",
+   "replacement": "f0832901f5",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "133931": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10140",
+   "replacement": "f03e010190",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "134295": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10148",
+   "replacement": "f0832901f5",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "188617": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10140",
+   "replacement": "f03e010190",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "190270": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10140",
+   "replacement": "f03e010190",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "208461": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10140",
+   "replacement": "f03e010190",
+   "states": {
+    "r13c1": "selected",
+    "r13c2": "selected",
+    "r13c4": "selected",
+    "r22c4": "selected"
+   }
+  },
+  "209195": {
+   "function": null,
+   "kind": "discarded_incdec",
+   "original": "f00fc10148",
+   "replacement": "f0832901f5",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "241136": {
+   "function": "RtlUlongByteSwap",
+   "kind": "bswap_function",
+   "original": "8bc10fc8c3",
+   "replacement": "e91b190400",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  },
+  "241152": {
+   "function": "RtlUlonglongByteSwap",
+   "kind": "bswap_function",
+   "original": "8bd08bc10fca0fc8c3",
+   "replacement": "e91b19040090909090",
+   "states": {
+    "r13c1": "absent",
+    "r13c2": "absent",
+    "r13c4": "absent",
+    "r22c4": "selected"
+   }
+  }
+ },
+ "secondary_linear_only": {
+  "autochk.exe": [
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f340000",
+    "family": "sysenter",
+    "instruction": "call 0x7b07",
+    "manifest": false,
+    "site": 18164,
+    "window_start": 18163
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "8d700f",
+    "family": "xadd",
+    "instruction": "lea esi, [eax + 0xf]",
+    "manifest": false,
+    "site": 18737,
+    "window_start": 18735
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fb111",
+    "family": "cmpxchg",
+    "instruction": "lock cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 19652,
+    "window_start": 19651
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 19695,
+    "window_start": 19694
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x17212",
+    "manifest": false,
+    "site": 94722,
+    "window_start": 94721
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f470000",
+    "family": "cmovcc",
+    "instruction": "call 0x2466d",
+    "manifest": false,
+    "site": 130906,
+    "window_start": 130905
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f32feff",
+    "family": "rdmsr",
+    "instruction": "call 0x78e2",
+    "manifest": false,
+    "site": 149199,
+    "window_start": 149198
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x29168",
+    "manifest": false,
+    "site": 168280,
+    "window_start": 168279
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 172306,
+    "window_start": 172305
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "81e2ffffff0f",
+    "family": "wbinvd",
+    "instruction": "and edx, 0xfffffff",
+    "manifest": false,
+    "site": 177981,
+    "window_start": 177976
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 184430,
+    "window_start": 184428
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 184508,
+    "window_start": 184507
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x2f7c0",
+    "manifest": false,
+    "site": 194480,
+    "window_start": 194479
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fb111",
+    "family": "cmpxchg",
+    "instruction": "lock cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 196077,
+    "window_start": 196076
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 196160,
+    "window_start": 196159
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 196227,
+    "window_start": 196226
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fb111",
+    "family": "cmpxchg",
+    "instruction": "lock cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 196274,
+    "window_start": 196273
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fb111",
+    "family": "cmpxchg",
+    "instruction": "lock cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 196317,
+    "window_start": 196316
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 196403,
+    "window_start": 196402
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 196434,
+    "window_start": 196433
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fb111",
+    "family": "cmpxchg",
+    "instruction": "lock cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 196488,
+    "window_start": 196487
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 196538,
+    "window_start": 196537
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "invlpg",
+    "instruction": "je 0x40208",
+    "manifest": false,
+    "site": 262648,
+    "window_start": 262647
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f45fcff",
+    "family": "cmovcc",
+    "instruction": "call 0xb562",
+    "manifest": false,
+    "site": 290895,
+    "window_start": 290894
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8b0f",
+    "family": "rdpmc",
+    "instruction": "mov ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 316944,
+    "window_start": 316943
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8b0f",
+    "family": "rdpmc",
+    "instruction": "mov ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 327365,
+    "window_start": 327364
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8b0f",
+    "family": "rdpmc",
+    "instruction": "mov ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 327484,
+    "window_start": 327483
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8b0f",
+    "family": "rdpmc",
+    "instruction": "mov ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 327603,
+    "window_start": 327602
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8b0f",
+    "family": "rdpmc",
+    "instruction": "mov ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 327719,
+    "window_start": 327718
+   }
+  ],
+  "hal.dll": [
+   {
+    "class_linear": "aligned",
+    "encoding": "0fa2",
+    "family": "cpuid",
+    "instruction": "cpuid ",
+    "manifest": false,
+    "site": 3331,
+    "window_start": 3331
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 17018,
+    "window_start": 17016
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "xadd",
+    "instruction": "je 0x51a4",
+    "manifest": false,
+    "site": 20884,
+    "window_start": 20883
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 22548,
+    "window_start": 22547
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 23437,
+    "window_start": 23435
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 23449,
+    "window_start": 23448
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 23625,
+    "window_start": 23624
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 24012,
+    "window_start": 24011
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 24294,
+    "window_start": 24293
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 24962,
+    "window_start": 24961
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 25502,
+    "window_start": 25501
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 25799,
+    "window_start": 25798
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c10f",
+    "family": "xadd",
+    "instruction": "add ecx, 0xf",
+    "manifest": false,
+    "site": 28413,
+    "window_start": 28411
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f31",
+    "family": "rdtsc",
+    "instruction": "rdtsc ",
+    "manifest": false,
+    "site": 33474,
+    "window_start": 33474
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f31",
+    "family": "rdtsc",
+    "instruction": "rdtsc ",
+    "manifest": false,
+    "site": 33673,
+    "window_start": 33673
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f31",
+    "family": "rdtsc",
+    "instruction": "rdtsc ",
+    "manifest": false,
+    "site": 33893,
+    "window_start": 33893
+   }
+  ],
+  "kernel32.dll": [],
+  "ntdll.dll": [
+   {
+    "class_linear": "modrm",
+    "encoding": "da0f",
+    "family": "bswap",
+    "instruction": "fimul dword ptr [edi]",
+    "manifest": false,
+    "site": 13544,
+    "window_start": 13543
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 57520,
+    "window_start": 57518
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 57690,
+    "window_start": 57689
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 58053,
+    "window_start": 58052
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "250f0800f0",
+    "family": "invd",
+    "instruction": "and eax, 0xf000080f",
+    "manifest": false,
+    "site": 77808,
+    "window_start": 77807
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 132377,
+    "window_start": 132376
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 132398,
+    "window_start": 132397
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 133508,
+    "window_start": 133507
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 133562,
+    "window_start": 133561
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 133780,
+    "window_start": 133779
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 133932,
+    "window_start": 133931
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 134136,
+    "window_start": 134135
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 134296,
+    "window_start": 134295
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 134311,
+    "window_start": 134310
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 134439,
+    "window_start": 134438
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 135645,
+    "window_start": 135644
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 135774,
+    "window_start": 135773
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 136237,
+    "window_start": 136236
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 136291,
+    "window_start": 136290
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 136343,
+    "window_start": 136342
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 137633,
+    "window_start": 137632
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 137660,
+    "window_start": 137659
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 137722,
+    "window_start": 137721
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 137740,
+    "window_start": 137739
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 138327,
+    "window_start": 138326
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 138612,
+    "window_start": 138611
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 140571,
+    "window_start": 140570
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 140672,
+    "window_start": 140671
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "6681e1ff0f",
+    "family": "xadd",
+    "instruction": "and cx, 0xfff",
+    "manifest": false,
+    "site": 214811,
+    "window_start": 214807
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 215000,
+    "window_start": 214998
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc1c1",
+    "family": "xadd",
+    "instruction": "xadd ecx, eax",
+    "manifest": true,
+    "site": 293774,
+    "window_start": 293774
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "21a2da0fc940",
+    "family": "bswap",
+    "instruction": "and dword ptr [edx + 0x40c90fda], esp",
+    "manifest": false,
+    "site": 296342,
+    "window_start": 296339
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "da0f",
+    "family": "bswap",
+    "instruction": "fimul dword ptr [edi]",
+    "manifest": false,
+    "site": 296390,
+    "window_start": 296389
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "da0f",
+    "family": "bswap",
+    "instruction": "fimul dword ptr [edi]",
+    "manifest": false,
+    "site": 296414,
+    "window_start": 296413
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "bba2da0fc9",
+    "family": "bswap",
+    "instruction": "mov ebx, 0xc90fdaa2",
+    "manifest": false,
+    "site": 297311,
+    "window_start": 297308
+   }
+  ],
+  "ntoskrnl.exe": [
+   {
+    "class_linear": "displacement",
+    "encoding": "13053f0f403a",
+    "family": "cmovcc",
+    "instruction": "adc eax, dword ptr [0x3a400f3f]",
+    "manifest": false,
+    "site": 7112,
+    "window_start": 7109
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 92664,
+    "window_start": 92664
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 92698,
+    "window_start": 92698
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 92732,
+    "window_start": 92732
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 93163,
+    "window_start": 93163
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 93305,
+    "window_start": 93305
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f0b0100",
+    "family": "ud2",
+    "instruction": "call 0x2d414",
+    "manifest": false,
+    "site": 116993,
+    "window_start": 116992
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 120339,
+    "window_start": 120339
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 122897,
+    "window_start": 122897
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 124533,
+    "window_start": 124533
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 148098,
+    "window_start": 148098
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fb10c00",
+    "family": "cmpxchg",
+    "instruction": "call 0xf0eec",
+    "manifest": false,
+    "site": 155097,
+    "window_start": 155096
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 161611,
+    "window_start": 161611
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 166585,
+    "window_start": 166585
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 166612,
+    "window_start": 166612
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 166638,
+    "window_start": 166638
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "rdpmc",
+    "instruction": "jne 0x28b1b",
+    "manifest": false,
+    "site": 166667,
+    "window_start": 166666
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 166869,
+    "window_start": 166869
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 166947,
+    "window_start": 166947
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 167121,
+    "window_start": 167121
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 201599,
+    "window_start": 201599
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 213769,
+    "window_start": 213769
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 245258,
+    "window_start": 245258
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "81e180ffff0f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xfffff80",
+    "manifest": false,
+    "site": 248491,
+    "window_start": 248486
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 255418,
+    "window_start": 255418
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 262246,
+    "window_start": 262246
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "81e280ffff0f",
+    "family": "xadd",
+    "instruction": "and edx, 0xfffff80",
+    "manifest": false,
+    "site": 275312,
+    "window_start": 275307
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 310116,
+    "window_start": 310116
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8b0f",
+    "family": "ud2",
+    "instruction": "mov ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 310927,
+    "window_start": 310926
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 310935,
+    "window_start": 310935
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 318495,
+    "window_start": 318495
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f4b0400",
+    "family": "cmovcc",
+    "instruction": "call 0x944fe",
+    "manifest": false,
+    "site": 326123,
+    "window_start": 326122
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 326531,
+    "window_start": 326531
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 327411,
+    "window_start": 327411
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 327591,
+    "window_start": 327591
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 336871,
+    "window_start": 336871
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 337587,
+    "window_start": 337587
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 337671,
+    "window_start": 337671
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 339422,
+    "window_start": 339422
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 341246,
+    "window_start": 341246
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c10f",
+    "family": "xadd",
+    "instruction": "add ecx, 0xf",
+    "manifest": false,
+    "site": 341835,
+    "window_start": 341833
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc74d00",
+    "family": "cmpxchg8b",
+    "instruction": "cmpxchg8b qword ptr [ebp]",
+    "manifest": false,
+    "site": 342113,
+    "window_start": 342113
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 348061,
+    "window_start": 348061
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 386799,
+    "window_start": 386799
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "eb0f",
+    "family": "rdpmc",
+    "instruction": "jmp 0x5effc",
+    "manifest": false,
+    "site": 389100,
+    "window_start": 389099
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 390124,
+    "window_start": 390124
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc70e",
+    "family": "cmpxchg8b",
+    "instruction": "cmpxchg8b qword ptr [esi]",
+    "manifest": false,
+    "site": 430220,
+    "window_start": 430220
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 545361,
+    "window_start": 545361
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 545382,
+    "window_start": 545382
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 546292,
+    "window_start": 546292
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 546373,
+    "window_start": 546373
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f09",
+    "family": "wbinvd",
+    "instruction": "wbinvd ",
+    "manifest": false,
+    "site": 550630,
+    "window_start": 550630
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f09",
+    "family": "wbinvd",
+    "instruction": "wbinvd ",
+    "manifest": false,
+    "site": 550679,
+    "window_start": 550679
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 550775,
+    "window_start": 550775
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 550797,
+    "window_start": 550797
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 555975,
+    "window_start": 555975
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 556145,
+    "window_start": 556145
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 556877,
+    "window_start": 556877
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 573395,
+    "window_start": 573395
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 576852,
+    "window_start": 576852
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 577013,
+    "window_start": 577013
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 577032,
+    "window_start": 577032
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 577160,
+    "window_start": 577160
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 577179,
+    "window_start": 577179
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 577422,
+    "window_start": 577422
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 580271,
+    "window_start": 580269
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "6681e1ff0f",
+    "family": "xadd",
+    "instruction": "and cx, 0xfff",
+    "manifest": false,
+    "site": 581349,
+    "window_start": 581345
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 581538,
+    "window_start": 581536
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "81e180ffff0f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xfffff80",
+    "manifest": false,
+    "site": 582945,
+    "window_start": 582940
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f4f0800",
+    "family": "cmovcc",
+    "instruction": "call 0x115276",
+    "manifest": false,
+    "site": 590691,
+    "window_start": 590690
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 603296,
+    "window_start": 603296
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 603361,
+    "window_start": 603361
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e8100f0800",
+    "family": "invd",
+    "instruction": "call 0x115276",
+    "manifest": false,
+    "site": 607075,
+    "window_start": 607073
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 659365,
+    "window_start": 659365
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 659388,
+    "window_start": 659388
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 676444,
+    "window_start": 676444
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 693899,
+    "window_start": 693899
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 700943,
+    "window_start": 700943
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 700972,
+    "window_start": 700972
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 701104,
+    "window_start": 701104
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 704179,
+    "window_start": 704179
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 704208,
+    "window_start": 704208
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 704355,
+    "window_start": 704355
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 718096,
+    "window_start": 718096
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 721415,
+    "window_start": 721415
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "0fb70f",
+    "family": "cmovcc",
+    "instruction": "movzx ecx, word ptr [edi]",
+    "manifest": false,
+    "site": 754682,
+    "window_start": 754680
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 769676,
+    "window_start": 769676
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 781039,
+    "window_start": 781039
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 781123,
+    "window_start": 781123
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 783500,
+    "window_start": 783500
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 785828,
+    "window_start": 785828
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 785872,
+    "window_start": 785872
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 787578,
+    "window_start": 787578
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 787601,
+    "window_start": 787601
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 787770,
+    "window_start": 787770
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 787871,
+    "window_start": 787871
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 787964,
+    "window_start": 787964
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 787987,
+    "window_start": 787987
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 788247,
+    "window_start": 788247
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 788422,
+    "window_start": 788422
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 788589,
+    "window_start": 788589
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 788621,
+    "window_start": 788621
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 788647,
+    "window_start": 788647
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 789007,
+    "window_start": 789007
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 791187,
+    "window_start": 791187
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 791235,
+    "window_start": 791235
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 791450,
+    "window_start": 791450
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 791851,
+    "window_start": 791851
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 791947,
+    "window_start": 791947
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 796253,
+    "window_start": 796253
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0xc29e3",
+    "manifest": false,
+    "site": 797139,
+    "window_start": 797138
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0xc36fc",
+    "manifest": false,
+    "site": 800492,
+    "window_start": 800491
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 810880,
+    "window_start": 810880
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 811199,
+    "window_start": 811199
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 811396,
+    "window_start": 811396
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 811516,
+    "window_start": 811516
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 811597,
+    "window_start": 811597
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 813111,
+    "window_start": 813111
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 813865,
+    "window_start": 813865
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 815162,
+    "window_start": 815162
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 816058,
+    "window_start": 816058
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 818426,
+    "window_start": 818426
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "2b0f",
+    "family": "xadd",
+    "instruction": "sub ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 842320,
+    "window_start": 842319
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f4c0800",
+    "family": "cmovcc",
+    "instruction": "call 0x154494",
+    "manifest": false,
+    "site": 850049,
+    "window_start": 850048
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 868726,
+    "window_start": 868726
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "xadd",
+    "instruction": "jne 0xd4519",
+    "manifest": false,
+    "site": 869641,
+    "window_start": 869640
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "eb0f",
+    "family": "rdpmc",
+    "instruction": "jmp 0xd8d4b",
+    "manifest": false,
+    "site": 888123,
+    "window_start": 888122
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 888692,
+    "window_start": 888692
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 888772,
+    "window_start": 888772
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0xdbc25",
+    "manifest": false,
+    "site": 900117,
+    "window_start": 900116
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 909019,
+    "window_start": 909019
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 909234,
+    "window_start": 909234
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 909312,
+    "window_start": 909312
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 909363,
+    "window_start": 909363
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 917341,
+    "window_start": 917341
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 917447,
+    "window_start": 917447
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 940848,
+    "window_start": 940848
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 942727,
+    "window_start": 942727
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f30f8ff",
+    "family": "wrmsr",
+    "instruction": "call 0x6a540",
+    "manifest": false,
+    "site": 947501,
+    "window_start": 947500
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 947528,
+    "window_start": 947528
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 948080,
+    "window_start": 948080
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "250f0800f0",
+    "family": "invd",
+    "instruction": "and eax, 0xf000080f",
+    "manifest": false,
+    "site": 1005420,
+    "window_start": 1005419
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1015436,
+    "window_start": 1015436
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f310000",
+    "family": "rdtsc",
+    "instruction": "call 0xff6b2",
+    "manifest": false,
+    "site": 1033631,
+    "window_start": 1033630
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1051066,
+    "window_start": 1051066
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f34f1ff",
+    "family": "sysenter",
+    "instruction": "call 0x149ec",
+    "manifest": false,
+    "site": 1054169,
+    "window_start": 1054168
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1054699,
+    "window_start": 1054699
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 1072996,
+    "window_start": 1072996
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1077590,
+    "window_start": 1077590
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1077604,
+    "window_start": 1077604
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1077703,
+    "window_start": 1077703
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1077717,
+    "window_start": 1077717
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1077870,
+    "window_start": 1077870
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1077884,
+    "window_start": 1077884
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1078081,
+    "window_start": 1078081
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1078095,
+    "window_start": 1078095
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1078297,
+    "window_start": 1078297
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1078311,
+    "window_start": 1078311
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1080077,
+    "window_start": 1080077
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1080121,
+    "window_start": 1080121
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1080137,
+    "window_start": 1080137
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1080163,
+    "window_start": 1080163
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1080980,
+    "window_start": 1080980
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 1081136,
+    "window_start": 1081136
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 1081160,
+    "window_start": 1081160
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 1081928,
+    "window_start": 1081928
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1081996,
+    "window_start": 1081996
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1082036,
+    "window_start": 1082036
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1082112,
+    "window_start": 1082112
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1082187,
+    "window_start": 1082187
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1082253,
+    "window_start": 1082253
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1082329,
+    "window_start": 1082329
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1082716,
+    "window_start": 1082716
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1083223,
+    "window_start": 1083223
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1083428,
+    "window_start": 1083428
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1083572,
+    "window_start": 1083572
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1083909,
+    "window_start": 1083909
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1083971,
+    "window_start": 1083971
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1084015,
+    "window_start": 1084015
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1084061,
+    "window_start": 1084061
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1084084,
+    "window_start": 1084084
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1084252,
+    "window_start": 1084252
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 1084350,
+    "window_start": 1084350
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1084612,
+    "window_start": 1084612
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1084700,
+    "window_start": 1084700
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 1084751,
+    "window_start": 1084751
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1086122,
+    "window_start": 1086122
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1086362,
+    "window_start": 1086362
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1088594,
+    "window_start": 1088594
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1088623,
+    "window_start": 1088623
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1089600,
+    "window_start": 1089600
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1089643,
+    "window_start": 1089643
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1089694,
+    "window_start": 1089694
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1089734,
+    "window_start": 1089734
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1089773,
+    "window_start": 1089773
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1090858,
+    "window_start": 1090858
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "88460f",
+    "family": "rdpmc",
+    "instruction": "mov byte ptr [esi + 0xf], al",
+    "manifest": false,
+    "site": 1095160,
+    "window_start": 1095158
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1098094,
+    "window_start": 1098094
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1099759,
+    "window_start": 1099759
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1100005,
+    "window_start": 1100005
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1100336,
+    "window_start": 1100336
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1100679,
+    "window_start": 1100679
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1103197,
+    "window_start": 1103197
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1109912,
+    "window_start": 1109912
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x10f030",
+    "manifest": false,
+    "site": 1110048,
+    "window_start": 1110047
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1110482,
+    "window_start": 1110482
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1111487,
+    "window_start": 1111487
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "eb0f",
+    "family": "rdpmc",
+    "instruction": "jmp 0x1196a2",
+    "manifest": false,
+    "site": 1152658,
+    "window_start": 1152657
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f310000",
+    "family": "rdtsc",
+    "instruction": "call 0x122efc",
+    "manifest": false,
+    "site": 1179113,
+    "window_start": 1179112
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "0fb60f",
+    "family": "cmovcc",
+    "instruction": "movzx ecx, byte ptr [edi]",
+    "manifest": false,
+    "site": 1207394,
+    "window_start": 1207392
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1217104,
+    "window_start": 1217104
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "rdpmc",
+    "instruction": "jne 0x12a389",
+    "manifest": false,
+    "site": 1221497,
+    "window_start": 1221496
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1232002,
+    "window_start": 1232002
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1232435,
+    "window_start": 1232435
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1232504,
+    "window_start": 1232504
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fcaf3ff",
+    "family": "bswap",
+    "instruction": "call 0x6a540",
+    "manifest": false,
+    "site": 1235757,
+    "window_start": 1235756
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1240151,
+    "window_start": 1240151
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1240170,
+    "window_start": 1240170
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fb111",
+    "family": "cmpxchg",
+    "instruction": "cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 1240227,
+    "window_start": 1240227
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "rdpmc",
+    "instruction": "je 0x12fbdf",
+    "manifest": false,
+    "site": 1244111,
+    "window_start": 1244110
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "0fb70f",
+    "family": "xadd",
+    "instruction": "movzx ecx, word ptr [edi]",
+    "manifest": false,
+    "site": 1245506,
+    "window_start": 1245504
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 1257497,
+    "window_start": 1257497
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 1258923,
+    "window_start": 1258923
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 1258975,
+    "window_start": 1258975
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f4af0ff",
+    "family": "cmovcc",
+    "instruction": "call 0x38aca",
+    "manifest": false,
+    "site": 1261751,
+    "window_start": 1261750
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1266463,
+    "window_start": 1266463
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1266477,
+    "window_start": 1266477
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1266636,
+    "window_start": 1266636
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1266650,
+    "window_start": 1266650
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1268589,
+    "window_start": 1268589
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1268632,
+    "window_start": 1268632
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1268685,
+    "window_start": 1268685
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1268723,
+    "window_start": 1268723
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1268874,
+    "window_start": 1268874
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1268888,
+    "window_start": 1268888
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1268929,
+    "window_start": 1268929
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1269060,
+    "window_start": 1269060
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fa2f9ff",
+    "family": "cpuid",
+    "instruction": "call 0xe17e4",
+    "manifest": false,
+    "site": 1340881,
+    "window_start": 1340880
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1356279,
+    "window_start": 1356279
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1358513,
+    "window_start": 1358513
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc101",
+    "family": "xadd",
+    "instruction": "xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 1360691,
+    "window_start": 1360691
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "6a0f",
+    "family": "rdpmc",
+    "instruction": "push 0xf",
+    "manifest": false,
+    "site": 1371378,
+    "window_start": 1371377
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x150233",
+    "manifest": false,
+    "site": 1376803,
+    "window_start": 1376802
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x150688",
+    "manifest": false,
+    "site": 1377912,
+    "window_start": 1377911
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f31",
+    "family": "rdtsc",
+    "instruction": "rdtsc ",
+    "manifest": false,
+    "site": 1391048,
+    "window_start": 1391048
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0f0138",
+    "family": "invlpg",
+    "instruction": "invlpg byte ptr [eax]",
+    "manifest": true,
+    "site": 1394794,
+    "window_start": 1394794
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fc0f0ff",
+    "family": "xadd",
+    "instruction": "call 0x6ab24",
+    "manifest": false,
+    "site": 1436433,
+    "window_start": 1436432
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fb1efff",
+    "family": "cmpxchg",
+    "instruction": "call 0x5abb4",
+    "manifest": false,
+    "site": 1440417,
+    "window_start": 1440416
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x163787",
+    "manifest": false,
+    "site": 1455991,
+    "window_start": 1455990
+   }
+  ],
+  "win32k.sys": [
+   {
+    "class_linear": "immediate",
+    "encoding": "e8f80f0900",
+    "family": "wbinvd",
+    "instruction": "call 0x9f5dd",
+    "manifest": false,
+    "site": 58850,
+    "window_start": 58848
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "eb0f",
+    "family": "rdpmc",
+    "instruction": "jmp 0x19806",
+    "manifest": false,
+    "site": 104438,
+    "window_start": 104437
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x1b174",
+    "manifest": false,
+    "site": 110948,
+    "window_start": 110947
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "2b0f",
+    "family": "xadd",
+    "instruction": "sub ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 189300,
+    "window_start": 189299
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc8",
+    "family": "bswap",
+    "instruction": "bswap eax",
+    "manifest": true,
+    "site": 221683,
+    "window_start": 221683
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fca",
+    "family": "bswap",
+    "instruction": "bswap edx",
+    "manifest": true,
+    "site": 221685,
+    "window_start": 221685
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "0fc8",
+    "family": "bswap",
+    "instruction": "bswap eax",
+    "manifest": true,
+    "site": 221718,
+    "window_start": 221718
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "rdpmc",
+    "instruction": "jne 0x36860",
+    "manifest": false,
+    "site": 223312,
+    "window_start": 223311
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 237683,
+    "window_start": 237681
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c10f",
+    "family": "xadd",
+    "instruction": "add ecx, 0xf",
+    "manifest": false,
+    "site": 255436,
+    "window_start": 255434
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255451,
+    "window_start": 255449
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255487,
+    "window_start": 255485
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255515,
+    "window_start": 255513
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255544,
+    "window_start": 255542
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255570,
+    "window_start": 255568
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c10f",
+    "family": "xadd",
+    "instruction": "add ecx, 0xf",
+    "manifest": false,
+    "site": 255874,
+    "window_start": 255872
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255889,
+    "window_start": 255887
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255925,
+    "window_start": 255923
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255953,
+    "window_start": 255951
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 255982,
+    "window_start": 255980
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 256008,
+    "window_start": 256006
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e8b40f0800",
+    "family": "invd",
+    "instruction": "call 0xbff80",
+    "manifest": false,
+    "site": 257993,
+    "window_start": 257991
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e81a0f0800",
+    "family": "invd",
+    "instruction": "call 0xbff80",
+    "manifest": false,
+    "site": 258147,
+    "window_start": 258145
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "2b0f",
+    "family": "xadd",
+    "instruction": "sub ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 269139,
+    "window_start": 269138
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1e80f",
+    "family": "ud2",
+    "instruction": "shr eax, 0xf",
+    "manifest": false,
+    "site": 269647,
+    "window_start": 269645
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "2b0f",
+    "family": "xadd",
+    "instruction": "sub ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 269750,
+    "window_start": 269749
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f90f",
+    "family": "cmovcc",
+    "instruction": "sar ecx, 0xf",
+    "manifest": false,
+    "site": 289212,
+    "window_start": 289210
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "cmovcc",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 290082,
+    "window_start": 290080
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c70f",
+    "family": "xadd",
+    "instruction": "add edi, 0xf",
+    "manifest": false,
+    "site": 290387,
+    "window_start": 290385
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 290582,
+    "window_start": 290580
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c00f",
+    "family": "xadd",
+    "instruction": "add eax, 0xf",
+    "manifest": false,
+    "site": 290606,
+    "window_start": 290604
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f90f",
+    "family": "cmovcc",
+    "instruction": "sar ecx, 0xf",
+    "manifest": false,
+    "site": 291688,
+    "window_start": 291686
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f90f",
+    "family": "cmovcc",
+    "instruction": "sar ecx, 0xf",
+    "manifest": false,
+    "site": 291721,
+    "window_start": 291719
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f90f",
+    "family": "rdpmc",
+    "instruction": "sar ecx, 0xf",
+    "manifest": false,
+    "site": 291753,
+    "window_start": 291751
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f80f",
+    "family": "cmovcc",
+    "instruction": "sar eax, 0xf",
+    "manifest": false,
+    "site": 291784,
+    "window_start": 291782
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f80f",
+    "family": "cmovcc",
+    "instruction": "sar eax, 0xf",
+    "manifest": false,
+    "site": 291803,
+    "window_start": 291801
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1fa0f",
+    "family": "cmovcc",
+    "instruction": "sar edx, 0xf",
+    "manifest": false,
+    "site": 292182,
+    "window_start": 292180
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 301245,
+    "window_start": 301244
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x4a606",
+    "manifest": false,
+    "site": 304630,
+    "window_start": 304629
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "f6460f08",
+    "family": "invd",
+    "instruction": "test byte ptr [esi + 0xf], 8",
+    "manifest": false,
+    "site": 334377,
+    "window_start": 334375
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 349988,
+    "window_start": 349987
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 350296,
+    "window_start": 350295
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 351140,
+    "window_start": 351139
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "0fb64e0f",
+    "family": "xadd",
+    "instruction": "movzx ecx, byte ptr [esi + 0xf]",
+    "manifest": false,
+    "site": 353783,
+    "window_start": 353780
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "8b7c240f",
+    "family": "xadd",
+    "instruction": "mov edi, dword ptr [esp + 0xf]",
+    "manifest": false,
+    "site": 355037,
+    "window_start": 355034
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "8a560f",
+    "family": "xadd",
+    "instruction": "mov dl, byte ptr [esi + 0xf]",
+    "manifest": false,
+    "site": 357765,
+    "window_start": 357763
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f470500",
+    "family": "cmovcc",
+    "instruction": "call 0xafcb3",
+    "manifest": false,
+    "site": 374176,
+    "window_start": 374175
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x61c62",
+    "manifest": false,
+    "site": 400466,
+    "window_start": 400465
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 403564,
+    "window_start": 403563
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 403604,
+    "window_start": 403603
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f350e00",
+    "family": "sysexit",
+    "instruction": "call 0x146fca",
+    "manifest": false,
+    "site": 408247,
+    "window_start": 408246
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f4fffff",
+    "family": "cmovcc",
+    "instruction": "call 0x5909a",
+    "manifest": false,
+    "site": 409991,
+    "window_start": 409990
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 416908,
+    "window_start": 416906
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 416981,
+    "window_start": 416979
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "cmovcc",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 417009,
+    "window_start": 417007
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 417043,
+    "window_start": 417041
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e70f",
+    "family": "xadd",
+    "instruction": "and edi, 0xf",
+    "manifest": false,
+    "site": 417884,
+    "window_start": 417882
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 417924,
+    "window_start": 417922
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 424737,
+    "window_start": 424736
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 430728,
+    "window_start": 430727
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x69f56",
+    "manifest": false,
+    "site": 433990,
+    "window_start": 433989
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "b80f400000",
+    "family": "cmovcc",
+    "instruction": "mov eax, 0x400f",
+    "manifest": false,
+    "site": 444187,
+    "window_start": 444186
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "rdpmc",
+    "instruction": "jne 0x6c8a7",
+    "manifest": false,
+    "site": 444567,
+    "window_start": 444566
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x6dc5b",
+    "manifest": false,
+    "site": 449611,
+    "window_start": 449610
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "c6450f30",
+    "family": "wrmsr",
+    "instruction": "mov byte ptr [ebp + 0xf], 0x30",
+    "manifest": false,
+    "site": 457486,
+    "window_start": 457484
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "c6450f30",
+    "family": "wrmsr",
+    "instruction": "mov byte ptr [ebp + 0xf], 0x30",
+    "manifest": false,
+    "site": 457513,
+    "window_start": 457511
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 461516,
+    "window_start": 461515
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 474212,
+    "window_start": 474211
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 474298,
+    "window_start": 474297
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 474317,
+    "window_start": 474316
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 474468,
+    "window_start": 474467
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 474487,
+    "window_start": 474486
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 474602,
+    "window_start": 474601
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 474884,
+    "window_start": 474883
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 474903,
+    "window_start": 474902
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "300f",
+    "family": "wrmsr",
+    "instruction": "xor byte ptr [edi], cl",
+    "manifest": false,
+    "site": 487203,
+    "window_start": 487202
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "eb0f",
+    "family": "rdpmc",
+    "instruction": "jmp 0x7c163",
+    "manifest": false,
+    "site": 508243,
+    "window_start": 508242
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 513591,
+    "window_start": 513590
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 517248,
+    "window_start": 517247
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fb111",
+    "family": "cmpxchg",
+    "instruction": "lock cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 518634,
+    "window_start": 518633
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fb111",
+    "family": "cmpxchg",
+    "instruction": "lock cmpxchg dword ptr [ecx], edx",
+    "manifest": true,
+    "site": 518757,
+    "window_start": 518756
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f460200",
+    "family": "cmovcc",
+    "instruction": "call 0xa3c46",
+    "manifest": false,
+    "site": 521779,
+    "window_start": 521778
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "830f08",
+    "family": "invd",
+    "instruction": "or dword ptr [edi], 8",
+    "manifest": false,
+    "site": 546598,
+    "window_start": 546597
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 546964,
+    "window_start": 546963
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 547030,
+    "window_start": 547029
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 547305,
+    "window_start": 547304
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f470100",
+    "family": "cmovcc",
+    "instruction": "call 0x9c2b9",
+    "manifest": false,
+    "site": 555942,
+    "window_start": 555941
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 569102,
+    "window_start": 569101
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 569135,
+    "window_start": 569134
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "ud2",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 570989,
+    "window_start": 570987
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "770f",
+    "family": "xadd",
+    "instruction": "ja 0x8cc3b",
+    "manifest": false,
+    "site": 576555,
+    "window_start": 576554
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x8edb2",
+    "manifest": false,
+    "site": 585122,
+    "window_start": 585121
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fb0f7ff",
+    "family": "cmpxchg",
+    "instruction": "call 0x10145",
+    "manifest": false,
+    "site": 610610,
+    "window_start": 610609
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "680f083800",
+    "family": "invd",
+    "instruction": "push 0x38080f",
+    "manifest": false,
+    "site": 637104,
+    "window_start": 637103
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 640651,
+    "window_start": 640650
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 640837,
+    "window_start": 640836
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 641880,
+    "window_start": 641879
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 642612,
+    "window_start": 642611
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0xab9cd",
+    "manifest": false,
+    "site": 702909,
+    "window_start": 702908
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 709907,
+    "window_start": 709906
+   },
+   {
+    "class_linear": "aligned",
+    "encoding": "f00fc101",
+    "family": "xadd",
+    "instruction": "lock xadd dword ptr [ecx], eax",
+    "manifest": true,
+    "site": 710009,
+    "window_start": 710008
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c10f",
+    "family": "xadd",
+    "instruction": "add ecx, 0xf",
+    "manifest": false,
+    "site": 766026,
+    "window_start": 766024
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c20f",
+    "family": "xadd",
+    "instruction": "add edx, 0xf",
+    "manifest": false,
+    "site": 786282,
+    "window_start": 786280
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c10f",
+    "family": "xadd",
+    "instruction": "add ecx, 0xf",
+    "manifest": false,
+    "site": 786294,
+    "window_start": 786292
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 808530,
+    "window_start": 808528
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 808980,
+    "window_start": 808978
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 809511,
+    "window_start": 809509
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "cmovcc",
+    "instruction": "jne 0xc6f70",
+    "manifest": false,
+    "site": 814944,
+    "window_start": 814943
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "cmovcc",
+    "instruction": "jne 0xd12a6",
+    "manifest": false,
+    "site": 856726,
+    "window_start": 856725
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 878883,
+    "window_start": 878881
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "xadd",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 878939,
+    "window_start": 878938
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 878975,
+    "window_start": 878974
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e20f",
+    "family": "rdmsr",
+    "instruction": "and dl, 0xf",
+    "manifest": false,
+    "site": 879085,
+    "window_start": 879083
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "880f",
+    "family": "cmovcc",
+    "instruction": "mov byte ptr [edi], cl",
+    "manifest": false,
+    "site": 879251,
+    "window_start": 879250
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 879274,
+    "window_start": 879273
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e60f",
+    "family": "xadd",
+    "instruction": "and esi, 0xf",
+    "manifest": false,
+    "site": 879450,
+    "window_start": 879448
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e30f",
+    "family": "xadd",
+    "instruction": "and ebx, 0xf",
+    "manifest": false,
+    "site": 879535,
+    "window_start": 879533
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e30f",
+    "family": "rdmsr",
+    "instruction": "and bl, 0xf",
+    "manifest": false,
+    "site": 881169,
+    "window_start": 881167
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "880f",
+    "family": "cmovcc",
+    "instruction": "mov byte ptr [edi], cl",
+    "manifest": false,
+    "site": 881215,
+    "window_start": 881214
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 881244,
+    "window_start": 881242
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 881365,
+    "window_start": 881363
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e20f",
+    "family": "rdmsr",
+    "instruction": "and dl, 0xf",
+    "manifest": false,
+    "site": 881528,
+    "window_start": 881526
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c10f",
+    "family": "xadd",
+    "instruction": "add ecx, 0xf",
+    "manifest": false,
+    "site": 882891,
+    "window_start": 882889
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fc9ffff",
+    "family": "bswap",
+    "instruction": "call 0xdec00",
+    "manifest": false,
+    "site": 926445,
+    "window_start": 926444
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "wbinvd",
+    "instruction": "je 0xedf81",
+    "manifest": false,
+    "site": 974705,
+    "window_start": 974704
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "8d480f",
+    "family": "xadd",
+    "instruction": "lea ecx, [eax + 0xf]",
+    "manifest": false,
+    "site": 1001571,
+    "window_start": 1001569
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c20f",
+    "family": "xadd",
+    "instruction": "add edx, 0xf",
+    "manifest": false,
+    "site": 1001589,
+    "window_start": 1001587
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e30f",
+    "family": "cmovcc",
+    "instruction": "and ebx, 0xf",
+    "manifest": false,
+    "site": 1001984,
+    "window_start": 1001982
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "rdpmc",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1044981,
+    "window_start": 1044979
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "rdpmc",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1045901,
+    "window_start": 1045899
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "rdpmc",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1046411,
+    "window_start": 1046409
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "rdpmc",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1049541,
+    "window_start": 1049539
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fcef3ff",
+    "family": "bswap",
+    "instruction": "call 0x434fd",
+    "manifest": false,
+    "site": 1074922,
+    "window_start": 1074921
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "7e0f",
+    "family": "cmovcc",
+    "instruction": "jle 0x106c9d",
+    "manifest": false,
+    "site": 1076365,
+    "window_start": 1076364
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fa2efff",
+    "family": "cpuid",
+    "instruction": "call 0x225e",
+    "manifest": false,
+    "site": 1081419,
+    "window_start": 1081418
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "xadd",
+    "instruction": "jne 0x10f274",
+    "manifest": false,
+    "site": 1110628,
+    "window_start": 1110627
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "xadd",
+    "instruction": "jne 0x10f42b",
+    "manifest": false,
+    "site": 1111067,
+    "window_start": 1111066
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "750f",
+    "family": "xadd",
+    "instruction": "jne 0x10f5db",
+    "manifest": false,
+    "site": 1111499,
+    "window_start": 1111498
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "740f",
+    "family": "cmovcc",
+    "instruction": "je 0x110709",
+    "manifest": false,
+    "site": 1115897,
+    "window_start": 1115896
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "cmovcc",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 1144973,
+    "window_start": 1144971
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "cmovcc",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 1145048,
+    "window_start": 1145046
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 1145063,
+    "window_start": 1145061
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "xadd",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 1145101,
+    "window_start": 1145099
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "cmovcc",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 1145128,
+    "window_start": 1145126
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e20f",
+    "family": "cmovcc",
+    "instruction": "and edx, 0xf",
+    "manifest": false,
+    "site": 1145231,
+    "window_start": 1145229
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "880f",
+    "family": "cmovcc",
+    "instruction": "mov byte ptr [edi], cl",
+    "manifest": false,
+    "site": 1146034,
+    "window_start": 1146033
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "880f",
+    "family": "cmovcc",
+    "instruction": "mov byte ptr [edi], cl",
+    "manifest": false,
+    "site": 1146297,
+    "window_start": 1146296
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1150517,
+    "window_start": 1150515
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1150610,
+    "window_start": 1150608
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8a0f",
+    "family": "cmovcc",
+    "instruction": "mov cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1153133,
+    "window_start": 1153132
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e20f",
+    "family": "rdmsr",
+    "instruction": "and dl, 0xf",
+    "manifest": false,
+    "site": 1154696,
+    "window_start": 1154694
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e20f",
+    "family": "rdmsr",
+    "instruction": "and dl, 0xf",
+    "manifest": false,
+    "site": 1154763,
+    "window_start": 1154761
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1160158,
+    "window_start": 1160156
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1160233,
+    "window_start": 1160231
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "880f",
+    "family": "rdpmc",
+    "instruction": "mov byte ptr [edi], cl",
+    "manifest": false,
+    "site": 1162138,
+    "window_start": 1162137
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1162522,
+    "window_start": 1162520
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 1162539,
+    "window_start": 1162538
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e20f",
+    "family": "xadd",
+    "instruction": "and dl, 0xf",
+    "manifest": false,
+    "site": 1162555,
+    "window_start": 1162553
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 1162663,
+    "window_start": 1162662
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e20f",
+    "family": "xadd",
+    "instruction": "and dl, 0xf",
+    "manifest": false,
+    "site": 1162691,
+    "window_start": 1162689
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1162731,
+    "window_start": 1162729
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e20f",
+    "family": "xadd",
+    "instruction": "and dl, 0xf",
+    "manifest": false,
+    "site": 1162762,
+    "window_start": 1162760
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e30f",
+    "family": "rdmsr",
+    "instruction": "and bl, 0xf",
+    "manifest": false,
+    "site": 1162879,
+    "window_start": 1162877
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e30f",
+    "family": "rdmsr",
+    "instruction": "and bl, 0xf",
+    "manifest": false,
+    "site": 1163031,
+    "window_start": 1163029
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 1163227,
+    "window_start": 1163226
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1163454,
+    "window_start": 1163452
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1163538,
+    "window_start": 1163536
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "xadd",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1163551,
+    "window_start": 1163549
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1163883,
+    "window_start": 1163881
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1163960,
+    "window_start": 1163958
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e70f",
+    "family": "xadd",
+    "instruction": "and edi, 0xf",
+    "manifest": false,
+    "site": 1164254,
+    "window_start": 1164252
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1164686,
+    "window_start": 1164684
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1165637,
+    "window_start": 1165635
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1165717,
+    "window_start": 1165715
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e70f",
+    "family": "xadd",
+    "instruction": "and edi, 0xf",
+    "manifest": false,
+    "site": 1166010,
+    "window_start": 1166008
+   },
+   {
+    "class_linear": "interior",
+    "encoding": "88040f",
+    "family": "cmovcc",
+    "instruction": "mov byte ptr [edi + ecx], al",
+    "manifest": false,
+    "site": 1167073,
+    "window_start": 1167071
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 1169191,
+    "window_start": 1169190
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e30f",
+    "family": "rdmsr",
+    "instruction": "and bl, 0xf",
+    "manifest": false,
+    "site": 1169255,
+    "window_start": 1169253
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 1169365,
+    "window_start": 1169364
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1169394,
+    "window_start": 1169392
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 1169536,
+    "window_start": 1169535
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1169565,
+    "window_start": 1169563
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1169725,
+    "window_start": 1169723
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1169906,
+    "window_start": 1169904
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1193564,
+    "window_start": 1193562
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1194165,
+    "window_start": 1194163
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1194747,
+    "window_start": 1194745
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8b0f",
+    "family": "xadd",
+    "instruction": "mov ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 1196745,
+    "window_start": 1196744
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8b0f",
+    "family": "xadd",
+    "instruction": "mov ecx, dword ptr [edi]",
+    "manifest": false,
+    "site": 1197024,
+    "window_start": 1197023
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1200260,
+    "window_start": 1200258
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1201661,
+    "window_start": 1201659
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "xadd",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1205998,
+    "window_start": 1205997
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "rdmsr",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1206015,
+    "window_start": 1206014
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "xadd",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1206031,
+    "window_start": 1206030
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "880f",
+    "family": "cmovcc",
+    "instruction": "mov byte ptr [edi], cl",
+    "manifest": false,
+    "site": 1206038,
+    "window_start": 1206037
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "xadd",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1206260,
+    "window_start": 1206259
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "rdmsr",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1206277,
+    "window_start": 1206276
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "xadd",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1206293,
+    "window_start": 1206292
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "880f",
+    "family": "cmovcc",
+    "instruction": "mov byte ptr [edi], cl",
+    "manifest": false,
+    "site": 1206300,
+    "window_start": 1206299
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "xadd",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1206531,
+    "window_start": 1206530
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "rdmsr",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1206548,
+    "window_start": 1206547
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "220f",
+    "family": "xadd",
+    "instruction": "and cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1206564,
+    "window_start": 1206563
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "880f",
+    "family": "cmovcc",
+    "instruction": "mov byte ptr [edi], cl",
+    "manifest": false,
+    "site": 1206571,
+    "window_start": 1206570
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e20f",
+    "family": "rdmsr",
+    "instruction": "and dl, 0xf",
+    "manifest": false,
+    "site": 1208723,
+    "window_start": 1208721
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "rdmsr",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 1208792,
+    "window_start": 1208791
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "8a0f",
+    "family": "cmovcc",
+    "instruction": "mov cl, byte ptr [edi]",
+    "manifest": false,
+    "site": 1249107,
+    "window_start": 1249106
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e10f",
+    "family": "xadd",
+    "instruction": "and ecx, 0xf",
+    "manifest": false,
+    "site": 1249116,
+    "window_start": 1249114
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e70f",
+    "family": "xadd",
+    "instruction": "and edi, 0xf",
+    "manifest": false,
+    "site": 1250630,
+    "window_start": 1250628
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80fcdf5ff",
+    "family": "bswap",
+    "instruction": "call 0x936ed",
+    "manifest": false,
+    "site": 1272282,
+    "window_start": 1272281
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e30f",
+    "family": "rdmsr",
+    "instruction": "and bl, 0xf",
+    "manifest": false,
+    "site": 1284889,
+    "window_start": 1284887
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "xadd",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1285065,
+    "window_start": 1285063
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e30f",
+    "family": "rdmsr",
+    "instruction": "and bl, 0xf",
+    "manifest": false,
+    "site": 1285111,
+    "window_start": 1285109
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "240f",
+    "family": "xadd",
+    "instruction": "and al, 0xf",
+    "manifest": false,
+    "site": 1285192,
+    "window_start": 1285191
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "80e10f",
+    "family": "rdmsr",
+    "instruction": "and cl, 0xf",
+    "manifest": false,
+    "site": 1285210,
+    "window_start": 1285208
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "e80f080000",
+    "family": "invd",
+    "instruction": "call 0x13cce0",
+    "manifest": false,
+    "site": 1295565,
+    "window_start": 1295564
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "8d4f0f",
+    "family": "xadd",
+    "instruction": "lea ecx, [edi + 0xf]",
+    "manifest": false,
+    "site": 1297409,
+    "window_start": 1297407
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f80f",
+    "family": "cmovcc",
+    "instruction": "sar eax, 0xf",
+    "manifest": false,
+    "site": 1297795,
+    "window_start": 1297793
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1fb0f",
+    "family": "cmovcc",
+    "instruction": "sar ebx, 0xf",
+    "manifest": false,
+    "site": 1298322,
+    "window_start": 1298320
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f80f",
+    "family": "cmovcc",
+    "instruction": "sar eax, 0xf",
+    "manifest": false,
+    "site": 1298549,
+    "window_start": 1298547
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f80f",
+    "family": "cmovcc",
+    "instruction": "sar eax, 0xf",
+    "manifest": false,
+    "site": 1298831,
+    "window_start": 1298829
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f80f",
+    "family": "cmovcc",
+    "instruction": "sar eax, 0xf",
+    "manifest": false,
+    "site": 1298846,
+    "window_start": 1298844
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f80f",
+    "family": "cmovcc",
+    "instruction": "sar eax, 0xf",
+    "manifest": false,
+    "site": 1298949,
+    "window_start": 1298947
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1f80f",
+    "family": "cmovcc",
+    "instruction": "sar eax, 0xf",
+    "manifest": false,
+    "site": 1298961,
+    "window_start": 1298959
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1fa0f",
+    "family": "cmovcc",
+    "instruction": "sar edx, 0xf",
+    "manifest": false,
+    "site": 1304273,
+    "window_start": 1304271
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "0fb64f0f",
+    "family": "xadd",
+    "instruction": "movzx ecx, byte ptr [edi + 0xf]",
+    "manifest": false,
+    "site": 1305527,
+    "window_start": 1305524
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "0fb6490f",
+    "family": "xadd",
+    "instruction": "movzx ecx, byte ptr [ecx + 0xf]",
+    "manifest": false,
+    "site": 1305793,
+    "window_start": 1305790
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "0fb6400f",
+    "family": "xadd",
+    "instruction": "movzx eax, byte ptr [eax + 0xf]",
+    "manifest": false,
+    "site": 1314604,
+    "window_start": 1314601
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1fe0f",
+    "family": "cmovcc",
+    "instruction": "sar esi, 0xf",
+    "manifest": false,
+    "site": 1323773,
+    "window_start": 1323771
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1fa0f",
+    "family": "cmovcc",
+    "instruction": "sar edx, 0xf",
+    "manifest": false,
+    "site": 1324488,
+    "window_start": 1324486
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "c1fa0f",
+    "family": "cmovcc",
+    "instruction": "sar edx, 0xf",
+    "manifest": false,
+    "site": 1324501,
+    "window_start": 1324499
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "7c0f",
+    "family": "rdpmc",
+    "instruction": "jl 0x145e07",
+    "manifest": false,
+    "site": 1334775,
+    "window_start": 1334774
+   },
+   {
+    "class_linear": "modrm",
+    "encoding": "0fb70f",
+    "family": "cmovcc",
+    "instruction": "movzx ecx, word ptr [edi]",
+    "manifest": false,
+    "site": 1378104,
+    "window_start": 1378102
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1379244,
+    "window_start": 1379242
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e60f",
+    "family": "xadd",
+    "instruction": "and esi, 0xf",
+    "manifest": false,
+    "site": 1379284,
+    "window_start": 1379282
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "cmovcc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1379349,
+    "window_start": 1379347
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1392590,
+    "window_start": 1392588
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1394411,
+    "window_start": 1394409
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1397049,
+    "window_start": 1397047
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "xadd",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1398958,
+    "window_start": 1398956
+   },
+   {
+    "class_linear": "interior",
+    "encoding": "8d4c0f08",
+    "family": "invd",
+    "instruction": "lea ecx, [edi + ecx + 8]",
+    "manifest": false,
+    "site": 1404078,
+    "window_start": 1404076
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83c70f",
+    "family": "xadd",
+    "instruction": "add edi, 0xf",
+    "manifest": false,
+    "site": 1414590,
+    "window_start": 1414588
+   },
+   {
+    "class_linear": "displacement",
+    "encoding": "8a4e0f",
+    "family": "xadd",
+    "instruction": "mov cl, byte ptr [esi + 0xf]",
+    "manifest": false,
+    "site": 1422339,
+    "window_start": 1422337
+   },
+   {
+    "class_linear": "interior",
+    "encoding": "8b0c0f",
+    "family": "xadd",
+    "instruction": "mov ecx, dword ptr [edi + ecx]",
+    "manifest": false,
+    "site": 1439746,
+    "window_start": 1439744
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "7e0f",
+    "family": "rdpmc",
+    "instruction": "jle 0x1604ef",
+    "manifest": false,
+    "site": 1443039,
+    "window_start": 1443038
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "83e00f",
+    "family": "rdpmc",
+    "instruction": "and eax, 0xf",
+    "manifest": false,
+    "site": 1454700,
+    "window_start": 1454698
+   },
+   {
+    "class_linear": "immediate",
+    "encoding": "730f",
+    "family": "xadd",
+    "instruction": "jae 0x16429e",
+    "manifest": false,
+    "site": 1458830,
+    "window_start": 1458829
+   }
+  ]
+ },
+ "summary": {
+  "autochk.exe": {
+   "aligned": 11,
+   "displacement": 1,
+   "immediate": 12,
+   "modrm": 5
+  },
+  "hal.dll": {
+   "aligned": 4,
+   "immediate": 12
+  },
+  "kernel32.dll": {},
+  "ntdll.dll": {
+   "aligned": 26,
+   "displacement": 1,
+   "immediate": 5,
+   "modrm": 3
+  },
+  "ntoskrnl.exe": {
+   "aligned": 204,
+   "displacement": 2,
+   "immediate": 38,
+   "modrm": 5
+  },
+  "win32k.sys": {
+   "aligned": 35,
+   "displacement": 12,
+   "immediate": 168,
+   "interior": 3,
+   "modrm": 28
+  }
+ }
+}

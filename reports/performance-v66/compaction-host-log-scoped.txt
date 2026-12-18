@@ -1,0 +1,73 @@
+PRIVATE_CAS_VERIFIED v65r2-consumer-b1 REMOVED_RECOVERABLE_PRIVATE_RAW
+PRIVATE_CAS_VERIFIED v65r2-consumer-b2 KEPT_REUSABLE_PRIVATE_SLOT
+PRIVATE_CAS_VERIFIED v65r2-consumer-b3 REMOVED_RECOVERABLE_PRIVATE_RAW
+PRIVATE_CAS_VERIFIED v65r2-consumer-b4 REMOVED_RECOVERABLE_PRIVATE_RAW
+PRIVATE_CAS_VERIFIED v65r2-consumer-b5 REMOVED_RECOVERABLE_PRIVATE_RAW
+PRIVATE_CAS_VERIFIED v65r2-consumer-b7 REMOVED_RECOVERABLE_PRIVATE_RAW
+PRIVATE_CAS_VERIFIED v65r3-consumer-b1 REMOVED_RECOVERABLE_PRIVATE_RAW
+{
+  "unix": 1796538649.5247386,
+  "reason": "compaction complete",
+  "free_bytes": 84805521408,
+  "free_GB_decimal": 84.805521408,
+  "other_projects_may_change_volume_free_space": true,
+  "project_allocated_or_upper_bound": 2893131776,
+  "project_net_growth_bytes": -4547362816,
+  "largest_new_or_grown_files": [
+    {
+      "path": "reports\\performance-v66\\storage-working-baseline.json",
+      "bytes": 1244972,
+      "allocated_or_upper_bound": 1245184
+    },
+    {
+      "path": "reports\\performance-v66\\private-raw-compaction.jsonl",
+      "bytes": 41202,
+      "allocated_or_upper_bound": 45056
+    },
+    {
+      "path": "finalize_research_v65.py",
+      "bytes": 25406,
+      "allocated_or_upper_bound": 28672
+    },
+    {
+      "path": "reports\\performance-v66\\private-raw-compaction.json",
+      "bytes": 24119,
+      "allocated_or_upper_bound": 24576
+    },
+    {
+      "path": "storage_budget_v66.py",
+      "bytes": 4181,
+      "allocated_or_upper_bound": 8192
+    },
+    {
+      "path": "reports\\performance-v66\\storage-samples.jsonl",
+      "bytes": 7999,
+      "allocated_or_upper_bound": 8192
+    },
+    {
+      "path": "v65-finalize-final.log",
+      "bytes": 133,
+      "allocated_or_upper_bound": 4096
+    },
+    {
+      "path": "v65-finalize.log",
+      "bytes": 133,
+      "allocated_or_upper_bound": 4096
+    },
+    {
+      "path": "v65-tests-combined.log",
+      "bytes": 141,
+      "allocated_or_upper_bound": 4096
+    },
+    {
+      "path": "reports\\performance-v66\\compaction-host-log-scoped.txt",
+      "bytes": 499,
+      "allocated_or_upper_bound": 4096
+    },
+    {
+      "path": "reports\\performance-v66\\v65r2-consumer-b1-setup-failure.json",
+      "bytes": 200,
+      "allocated_or_upper_bound": 4096
+    }
+  ]
+}

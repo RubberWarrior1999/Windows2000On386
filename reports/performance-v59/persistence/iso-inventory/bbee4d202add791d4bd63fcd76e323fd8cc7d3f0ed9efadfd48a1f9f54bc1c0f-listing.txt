@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bbee4d202add791d4bd63fcd76e323fd8cc7d3f0ed9efadfd48a1f9f54bc1c0f-ju0275~1.cab: X3DAudio1_4.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bbee4d202add791d4bd63fcd76e323fd8cc7d3f0ed9efadfd48a1f9f54bc1c0f-ju0275~1.cab: X3DAudio1_4_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bbee4d202add791d4bd63fcd76e323fd8cc7d3f0ed9efadfd48a1f9f54bc1c0f-ju0275~1.cab: X3DAudio1_4_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bbee4d202add791d4bd63fcd76e323fd8cc7d3f0ed9efadfd48a1f9f54bc1c0f-ju0275~1.cab: X3DAudio1_4_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bbee4d202add791d4bd63fcd76e323fd8cc7d3f0ed9efadfd48a1f9f54bc1c0f-ju0275~1.cab: Jun2008_X3DAudio_x86.inf
+
+5 total de archivos.

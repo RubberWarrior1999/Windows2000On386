@@ -1,0 +1,13 @@
+{
+  "unix": 1796890436.517882,
+  "status": "RUN21_SINGLE_PRIVATE_VM_ACTIVE_NO_SYSTEM_DLL_FILE_PATCH",
+  "current_state_SHA256": "cccc6a4379e997301e22ba8396879340617ba4e0acfdf3091218dfc1d1d939c6",
+  "prior_archive_SHA256": "58737e569b95b5420330bb254e41bd82ec9deea2c1e15d6ec1a82da08b6692f7",
+  "sources": {
+    "installed-msvcrt-functional/prelaunch-scope.json": "194f545eb8f2fe48b804110fd648425d13bdb97498df158a16f24b0a46e31832",
+    "installed-msvcrt-functional/active-build.json": "bbdb9b11fd141a9019cbbe70fd908bc57748d743d537841151d2169771f71b82",
+    "original-boot/run21/owner.json": "057842d57a19c05e34a785de5433daae25927ae6717cccda3f4987b6d6dee685",
+    "original-boot/run21/build.json": "bbdb9b11fd141a9019cbbe70fd908bc57748d743d537841151d2169771f71b82"
+  },
+  "canonical_seed_not_modified": true
+}

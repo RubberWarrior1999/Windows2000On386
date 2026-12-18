@@ -1,0 +1,139 @@
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksclockf.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksdata.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksinterf.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksproxy.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksuser.dll.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksvpintf.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\msh263.drv.
+E:\i386\IEINFO5.OC_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\IEINFO5.OCX.
+E:\i386\IEFILES5.IN_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\IEFILES5.INF.
+E:\i386\adcjavas.in_ was copied to D:\Program Files\Common Files\System\msadc\adcjavas.inc.
+E:\i386\adcvbs.in_ was copied to D:\Program Files\Common Files\System\msadc\adcvbs.inc.
+E:\i386\handler.re_ was copied to D:\Program Files\Common Files\System\msadc\handler.reg.
+E:\i386\handsafe.re_ was copied to D:\Program Files\Common Files\System\msadc\handsafe.reg.
+E:\i386\handunsf.re_ was copied to D:\Program Files\Common Files\System\msadc\handunsf.reg.
+E:\i386\msadce.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadce.dll.
+E:\i386\msadcer.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcer.dll.
+E:\i386\msadcf.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcf.dll.
+E:\i386\msadcfr.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcfr.dll.
+E:\i386\msadco.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadco.dll.
+E:\i386\msadcor.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcor.dll.
+E:\i386\msadcs.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcs.dll.
+E:\i386\msadds.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadds.dll.
+E:\i386\msaddsr.dl_ was copied to D:\Program Files\Common Files\System\msadc\msaddsr.dll.
+E:\i386\msdaprsr.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdaprsr.dll.
+E:\i386\msdaprst.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdaprst.dll.
+E:\i386\msdfmap.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdfmap.dll.
+E:\i386\msdaremr.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdaremr.dll.
+E:\i386\msdarem.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdarem.dll.
+E:\i386\adojavas.in_ was copied to D:\Program Files\Common Files\System\ado\adojavas.inc.
+E:\i386\adovbs.in_ was copied to D:\Program Files\Common Files\System\ado\adovbs.inc.
+E:\i386\msader15.dl_ was copied to D:\Program Files\Common Files\System\ado\msader15.dll.
+E:\i386\msado15.dl_ was copied to D:\Program Files\Common Files\System\ado\msado15.dll.
+E:\i386\msado20.tl_ was copied to D:\Program Files\Common Files\System\ado\msado20.tlb.
+E:\i386\msado21.tl_ was copied to D:\Program Files\Common Files\System\ado\msado21.tlb.
+E:\i386\msadomd.dl_ was copied to D:\Program Files\Common Files\System\ado\msadomd.dll.
+E:\i386\msador15.dl_ was copied to D:\Program Files\Common Files\System\ado\msador15.dll.
+E:\i386\msadox.dl_ was copied to D:\Program Files\Common Files\System\ado\msadox.dll.
+E:\i386\msadrh15.dl_ was copied to D:\Program Files\Common Files\System\ado\msadrh15.dll.
+E:\i386\msjro.dl_ was copied to D:\Program Files\Common Files\System\ado\msjro.dll.
+E:\i386\msdadc.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdadc.dll.
+E:\i386\msdaenum.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaenum.dll.
+E:\i386\msdaer.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaer.dll.
+E:\i386\msdaora.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaora.dll.
+E:\i386\msdaosp.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaosp.dll.
+E:\i386\msdaps.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaps.dll.
+E:\i386\msdasc.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdasc.dll.
+E:\i386\msdasql.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdasql.dll.
+E:\i386\msdasqlr.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdasqlr.dll.
+E:\i386\msdatl2.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdatl2.dll.
+E:\i386\msdatt.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdatt.dll.
+E:\i386\msdaurl.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaurl.dll.
+E:\i386\msxactps.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msxactps.dll.
+E:\i386\oledb32.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\oledb32.dll.
+E:\i386\oledb32r.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\oledb32r.dll.
+E:\i386\oledb32x.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\oledb32x.dll.
+E:\i386\oledbjvs.in_ was copied to D:\Program Files\Common Files\System\Ole DB\oledbjvs.inc.
+E:\i386\oledbvbs.in_ was copied to D:\Program Files\Common Files\System\Ole DB\oledbvbs.inc.
+E:\i386\sqloledb.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\sqloledb.dll.
+E:\i386\dao360.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll.
+E:\i386\icwconn1.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwconn1.exe.
+E:\i386\phone.ic_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\phone.icw.
+E:\i386\phone.ve_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\phone.ver.
+E:\i386\isign32.dl_ was copied to D:\WINNT.1\system32\isign32.dll.
+E:\i386\mstask.ex_ was copied to D:\WINNT.1\system32\mstask.exe.
+E:\i386\mstask.dl_ was copied to D:\WINNT.1\system32\mstask.dll.
+E:\i386\setup50.ex_ was copied to D:\Program Files\Outlook Express\setup50.exe.
+E:\i386\oemig50.ex_ was copied to D:\Program Files\Outlook Express\oemig50.exe.
+E:\i386\oemiglib.dl_ was copied to D:\Program Files\Outlook Express\oemiglib.dll.
+E:\i386\msoe.hl_ was copied to D:\WINNT.1\help\msoe.hlp.
+E:\i386\msoe.ch_ was copied to D:\WINNT.1\help\msoe.chm.
+E:\i386\msoeres.dl_ was copied to D:\Program Files\Outlook Express\msoeres.dll.
+E:\i386\msoe.dl_ was copied to D:\Program Files\Outlook Express\msoe.dll.
+E:\i386\oeimport.dl_ was copied to D:\Program Files\Outlook Express\oeimport.dll.
+E:\i386\msoe.tx_ was copied to D:\Program Files\Outlook Express\msoe.txt.
+E:\i386\msimn.ex_ was copied to D:\Program Files\Outlook Express\msimn.exe.
+E:\i386\inetcomm.dl_ was copied to D:\WINNT.1\system32\inetcomm.dll.
+E:\i386\inetres.dl_ was copied to D:\WINNT.1\system32\inetres.dll.
+E:\i386\directdb.dl_ was copied to D:\Program Files\Common Files\System\directdb.dll.
+E:\i386\wab.hl_ was copied to D:\WINNT.1\help\wab.hlp.
+E:\i386\wab.ch_ was copied to D:\WINNT.1\help\wab.chm.
+E:\i386\msoeacct.hl_ was copied to D:\WINNT.1\help\msoeacct.hlp.
+E:\i386\wab32res.dl_ was copied to D:\Program Files\Common Files\System\wab32res.dll.
+E:\i386\wab32.dl_ was copied to D:\Program Files\Common Files\System\wab32.dll.
+E:\i386\wabimp.dl_ was copied to D:\Program Files\Outlook Express\wabimp.dll.
+E:\i386\wabfind.dl_ was copied to D:\Program Files\Outlook Express\wabfind.dll.
+E:\i386\wabmig.ex_ was copied to D:\Program Files\Outlook Express\wabmig.exe.
+E:\i386\wab.ex_ was copied to D:\Program Files\Outlook Express\wab.exe.
+E:\i386\msoeacct.dl_ was copied to D:\WINNT.1\system32\msoeacct.dll.
+E:\i386\acctres.dl_ was copied to D:\WINNT.1\system32\acctres.dll.
+E:\i386\msoert2.dl_ was copied to D:\WINNT.1\system32\msoert2.dll.
+E:\i386\msinfo32.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\msinfo32.dll.
+E:\i386\msinfo32.ex_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\msinfo32.exe.
+E:\i386\conf.ex_ was copied to D:\Program Files\NetMeeting\conf.exe.
+E:\i386\nmft.dl_ was copied to D:\Program Files\NetMeeting\nmft.dll.
+E:\i386\nmwb.dl_ was copied to D:\Program Files\NetMeeting\nmwb.dll.
+E:\i386\MST120.DL_ was copied to D:\Program Files\NetMeeting\MST120.DLL.
+E:\i386\MST123.DL_ was copied to D:\Program Files\NetMeeting\MST123.DLL.
+E:\i386\nmcom.dl_ was copied to D:\Program Files\NetMeeting\nmcom.dll.
+E:\i386\callcont.dl_ was copied to D:\Program Files\NetMeeting\callcont.dll.
+E:\i386\nmas.dl_ was copied to D:\Program Files\NetMeeting\nmas.dll.
+E:\i386\mplayer2.ex_ was copied to D:\Program Files\Windows Media Player\mplayer2.exe.
+E:\i386\logagent.ex_ was copied to D:\Program Files\Windows Media Player\logagent.exe.
+E:\i386\laprxy.dl_ was copied to D:\Program Files\Windows Media Player\laprxy.dll.
+E:\i386\npdsplay.dl_ was copied to D:\Program Files\Windows Media Player\npdsplay.dll.
+E:\i386\IEXPLORE.EX_ was copied to D:\Program Files\Internet Explorer\IEXPLORE.EXE.
+E:\i386\HMMAPI.DL_ was copied to D:\Program Files\Internet Explorer\HMMAPI.DLL.
+E:\i386\html32.cn_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\html32.cnv.
+E:\i386\msconv97.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\msconv97.dll.
+E:\i386\mswrd632.wp_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\mswrd632.wpc.
+E:\i386\mswrd832.cn_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\mswrd832.cnv.
+E:\i386\write32.wp_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\write32.wpc.
+E:\i386\INSTALL.IN_ was copied to D:\Program Files\Internet Explorer\SIGNUP\INSTALL.INS.
+E:\i386\DHTMLED.OC_ was copied to D:\Program Files\Common Files\Microsoft Shared\Triedit\DHTMLED.OCX.
+E:\i386\TRIEDIT.DL_ was copied to D:\Program Files\Common Files\Microsoft Shared\Triedit\TRIEDIT.DLL.
+E:\i386\IEINFO5.MO_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\IEINFO5.MOF.
+E:\i386\vgx.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\VGX\vgx.dll.
+E:\i386\adoapt15.re_ was copied to D:\Program Files\Common Files\System\ado\adoapt15.reg.
+E:\i386\adofre15.re_ was copied to D:\Program Files\Common Files\System\ado\adofre15.reg.
+E:\i386\makapt15.ba_ was copied to D:\Program Files\Common Files\System\ado\makapt15.bat.
+E:\i386\makfre15.ba_ was copied to D:\Program Files\Common Files\System\ado\makfre15.bat.
+E:\i386\MDACRdMe.ht_ was copied to D:\Program Files\Common Files\System\ado\MDACReadme.htm.
+E:\i386\sqlsoldb.hl_ was copied to D:\Program Files\Common Files\System\Ole DB\sqlsoldb.hlp.
+E:\i386\icwconn2.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwconn2.exe.
+E:\i386\inetwiz.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\inetwiz.exe.
+E:\i386\isignup.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\isignup.exe.
+E:\i386\icwtutor.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwtutor.exe.
+E:\i386\icwhelp.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwhelp.dll.
+E:\i386\icwconn.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwconn.dll.
+E:\i386\icwutil.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwutil.dll.
+E:\i386\icwres.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwres.dll.
+E:\i386\icwrmind.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwrmind.exe.
+E:\i386\trialoc.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\trialoc.dll.
+E:\i386\icwdl.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwdl.dll.
+E:\i386\icwx25a.du_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwx25a.dun.
+E:\i386\icwx25b.du_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwx25b.dun.
+E:\i386\icwx25c.du_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwx25c.dun.
+E:\i386\icwip.du_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwip.dun.
+E:\i386\state.ic_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\state.icw.
+E:\i386\msicw.is_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\msicw.isp.

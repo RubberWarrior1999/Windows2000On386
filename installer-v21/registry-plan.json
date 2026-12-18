@@ -1,0 +1,1322 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\vm\\windows2000-386-v19-sfc-control\\windows2000-v19-sfc-control-2gb.img",
+  "source_system_sha256": "62e73b39d06e1f21732ce5fddb7b01c3afc54ff6e50e220931b34185a18f5839",
+  "services": {
+    "pciide": {
+      "Start": 0,
+      "Type": 1,
+      "ErrorControl": 1,
+      "Group": "System Bus Extender",
+      "Tag": 3,
+      "ImagePath": "system32\\DRIVERS\\pciide.sys"
+    },
+    "intelide": {
+      "Start": 0,
+      "Type": 1,
+      "ErrorControl": 1,
+      "Group": "System Bus Extender",
+      "Tag": 4,
+      "ImagePath": "system32\\DRIVERS\\intelide.sys"
+    },
+    "inport": {
+      "Start": 1,
+      "Type": 1,
+      "ErrorControl": 1,
+      "Group": "Pointer Port",
+      "Tag": 2,
+      "ImagePath": "system32\\DRIVERS\\inport.sys",
+      "DisplayName": "InPort Adapter Mouse Driver"
+    }
+  },
+  "hardware_mappings": {
+    "pci#cc_0101": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "primary_ide_channel": [
+      "atapi",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "secondary_ide_channel": [
+      "atapi",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "*pnp0600": [
+      "atapi",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "*pnp0f02": [
+      "inport",
+      "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "*pnp0f0d": [
+      "inport",
+      "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_10b9&dev_5215": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_10b9&dev_5229": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_1097&dev_0038": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_1095&dev_0640": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_1095&dev_0646": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_0e11&dev_ae33": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_1222": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_1230": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_7010": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_7111": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_2411": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_2421": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_2441": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_244a": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_244b": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_248a": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_248b": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_24c1": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_24ca": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_24cb": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_24d1": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_24db": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_8086&dev_7199": [
+      "intelide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_1042&dev_1000": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_1039&dev_0601": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_1039&dev_5513": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_10ad&dev_0001": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_10ad&dev_0150": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_105a&dev_4d33": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ],
+    "pci#ven_1106&dev_0571": [
+      "pciide",
+      "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    ]
+  },
+  "changes": [
+    {
+      "key": "ControlSet001\\Services\\pciide",
+      "name": "Start",
+      "type": 4,
+      "value": 0
+    },
+    {
+      "key": "ControlSet001\\Services\\pciide",
+      "name": "Type",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\pciide",
+      "name": "ErrorControl",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\pciide",
+      "name": "Group",
+      "type": 1,
+      "value": "System Bus Extender"
+    },
+    {
+      "key": "ControlSet001\\Services\\pciide",
+      "name": "Tag",
+      "type": 4,
+      "value": 3
+    },
+    {
+      "key": "ControlSet001\\Services\\pciide",
+      "name": "ImagePath",
+      "type": 1,
+      "value": "system32\\DRIVERS\\pciide.sys"
+    },
+    {
+      "key": "ControlSet001\\Services\\intelide",
+      "name": "Start",
+      "type": 4,
+      "value": 0
+    },
+    {
+      "key": "ControlSet001\\Services\\intelide",
+      "name": "Type",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\intelide",
+      "name": "ErrorControl",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\intelide",
+      "name": "Group",
+      "type": 1,
+      "value": "System Bus Extender"
+    },
+    {
+      "key": "ControlSet001\\Services\\intelide",
+      "name": "Tag",
+      "type": 4,
+      "value": 4
+    },
+    {
+      "key": "ControlSet001\\Services\\intelide",
+      "name": "ImagePath",
+      "type": 1,
+      "value": "system32\\DRIVERS\\intelide.sys"
+    },
+    {
+      "key": "ControlSet001\\Services\\inport",
+      "name": "Start",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\inport",
+      "name": "Type",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\inport",
+      "name": "ErrorControl",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\inport",
+      "name": "Group",
+      "type": 1,
+      "value": "Pointer Port"
+    },
+    {
+      "key": "ControlSet001\\Services\\inport",
+      "name": "Tag",
+      "type": 4,
+      "value": 2
+    },
+    {
+      "key": "ControlSet001\\Services\\inport",
+      "name": "ImagePath",
+      "type": 1,
+      "value": "system32\\DRIVERS\\inport.sys"
+    },
+    {
+      "key": "ControlSet001\\Services\\inport",
+      "name": "DisplayName",
+      "type": 1,
+      "value": "InPort Adapter Mouse Driver"
+    },
+    {
+      "key": "ControlSet001\\Services\\inport\\Parameters",
+      "name": "PointerDeviceBaseName",
+      "type": 1,
+      "value": "PointerPort"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#cc_0101",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#cc_0101",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\primary_ide_channel",
+      "name": "Service",
+      "type": 1,
+      "value": "atapi"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\primary_ide_channel",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\secondary_ide_channel",
+      "name": "Service",
+      "type": 1,
+      "value": "atapi"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\secondary_ide_channel",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0600",
+      "name": "Service",
+      "type": 1,
+      "value": "atapi"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0600",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0f02",
+      "name": "Service",
+      "type": 1,
+      "value": "inport"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0f02",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0f0d",
+      "name": "Service",
+      "type": 1,
+      "value": "inport"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0f0d",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_10b9&dev_5215",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_10b9&dev_5215",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_10b9&dev_5229",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_10b9&dev_5229",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1097&dev_0038",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1097&dev_0038",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1095&dev_0640",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1095&dev_0640",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1095&dev_0646",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1095&dev_0646",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_0e11&dev_ae33",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_0e11&dev_ae33",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_1222",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_1222",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_1230",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_1230",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7010",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7010",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7111",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7111",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2411",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2411",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2421",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2421",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2441",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2441",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_244a",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_244a",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_244b",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_244b",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_248a",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_248a",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_248b",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_248b",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24c1",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24c1",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24ca",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24ca",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24cb",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24cb",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24d1",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24d1",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24db",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24db",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7199",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7199",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1042&dev_1000",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1042&dev_1000",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1039&dev_0601",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1039&dev_0601",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1039&dev_5513",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1039&dev_5513",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_10ad&dev_0001",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_10ad&dev_0001",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_10ad&dev_0150",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_10ad&dev_0150",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_105a&dev_4d33",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_105a&dev_4d33",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1106&dev_0571",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\pci#ven_1106&dev_0571",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Services\\pciide",
+      "name": "Start",
+      "type": 4,
+      "value": 0
+    },
+    {
+      "key": "ControlSet002\\Services\\pciide",
+      "name": "Type",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\pciide",
+      "name": "ErrorControl",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\pciide",
+      "name": "Group",
+      "type": 1,
+      "value": "System Bus Extender"
+    },
+    {
+      "key": "ControlSet002\\Services\\pciide",
+      "name": "Tag",
+      "type": 4,
+      "value": 3
+    },
+    {
+      "key": "ControlSet002\\Services\\pciide",
+      "name": "ImagePath",
+      "type": 1,
+      "value": "system32\\DRIVERS\\pciide.sys"
+    },
+    {
+      "key": "ControlSet002\\Services\\intelide",
+      "name": "Start",
+      "type": 4,
+      "value": 0
+    },
+    {
+      "key": "ControlSet002\\Services\\intelide",
+      "name": "Type",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\intelide",
+      "name": "ErrorControl",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\intelide",
+      "name": "Group",
+      "type": 1,
+      "value": "System Bus Extender"
+    },
+    {
+      "key": "ControlSet002\\Services\\intelide",
+      "name": "Tag",
+      "type": 4,
+      "value": 4
+    },
+    {
+      "key": "ControlSet002\\Services\\intelide",
+      "name": "ImagePath",
+      "type": 1,
+      "value": "system32\\DRIVERS\\intelide.sys"
+    },
+    {
+      "key": "ControlSet002\\Services\\inport",
+      "name": "Start",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\inport",
+      "name": "Type",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\inport",
+      "name": "ErrorControl",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\inport",
+      "name": "Group",
+      "type": 1,
+      "value": "Pointer Port"
+    },
+    {
+      "key": "ControlSet002\\Services\\inport",
+      "name": "Tag",
+      "type": 4,
+      "value": 2
+    },
+    {
+      "key": "ControlSet002\\Services\\inport",
+      "name": "ImagePath",
+      "type": 1,
+      "value": "system32\\DRIVERS\\inport.sys"
+    },
+    {
+      "key": "ControlSet002\\Services\\inport",
+      "name": "DisplayName",
+      "type": 1,
+      "value": "InPort Adapter Mouse Driver"
+    },
+    {
+      "key": "ControlSet002\\Services\\inport\\Parameters",
+      "name": "PointerDeviceBaseName",
+      "type": 1,
+      "value": "PointerPort"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#cc_0101",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#cc_0101",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\primary_ide_channel",
+      "name": "Service",
+      "type": 1,
+      "value": "atapi"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\primary_ide_channel",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\secondary_ide_channel",
+      "name": "Service",
+      "type": 1,
+      "value": "atapi"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\secondary_ide_channel",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0600",
+      "name": "Service",
+      "type": 1,
+      "value": "atapi"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0600",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0f02",
+      "name": "Service",
+      "type": 1,
+      "value": "inport"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0f02",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0f0d",
+      "name": "Service",
+      "type": 1,
+      "value": "inport"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0f0d",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_10b9&dev_5215",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_10b9&dev_5215",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_10b9&dev_5229",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_10b9&dev_5229",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1097&dev_0038",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1097&dev_0038",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1095&dev_0640",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1095&dev_0640",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1095&dev_0646",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1095&dev_0646",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_0e11&dev_ae33",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_0e11&dev_ae33",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_1222",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_1222",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_1230",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_1230",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7010",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7010",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7111",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7111",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2411",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2411",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2421",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2421",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2441",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_2441",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_244a",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_244a",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_244b",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_244b",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_248a",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_248a",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_248b",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_248b",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24c1",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24c1",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24ca",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24ca",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24cb",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24cb",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24d1",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24d1",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24db",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_24db",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7199",
+      "name": "Service",
+      "type": 1,
+      "value": "intelide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_8086&dev_7199",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1042&dev_1000",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1042&dev_1000",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1039&dev_0601",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1039&dev_0601",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1039&dev_5513",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1039&dev_5513",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_10ad&dev_0001",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_10ad&dev_0001",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_10ad&dev_0150",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_10ad&dev_0150",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_105a&dev_4d33",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_105a&dev_4d33",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1106&dev_0571",
+      "name": "Service",
+      "type": 1,
+      "value": "pciide"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\pci#ven_1106&dev_0571",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96A-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Enum\\Root\\*PNP0F02\\1_0_21_0_31_0",
+      "name": "Service",
+      "type": 1,
+      "value": "inport"
+    },
+    {
+      "key": "ControlSet001\\Enum\\Root\\*PNP0F02\\1_0_21_0_31_0",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet001\\Enum\\Root\\*PNP0F02\\1_0_21_0_31_0",
+      "name": "ConfigFlags",
+      "type": 4,
+      "value": 0
+    },
+    {
+      "key": "ControlSet002\\Enum\\Root\\*PNP0F02\\1_0_21_0_31_0",
+      "name": "Service",
+      "type": 1,
+      "value": "inport"
+    },
+    {
+      "key": "ControlSet002\\Enum\\Root\\*PNP0F02\\1_0_21_0_31_0",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E96F-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Enum\\Root\\*PNP0F02\\1_0_21_0_31_0",
+      "name": "ConfigFlags",
+      "type": 4,
+      "value": 0
+    }
+  ],
+  "native_pnp_selection": true,
+  "no_kernel_change": true,
+  "guest_tested": false
+}

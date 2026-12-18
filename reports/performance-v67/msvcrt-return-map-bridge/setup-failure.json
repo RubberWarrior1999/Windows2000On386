@@ -1,0 +1,8 @@
+{
+  "status": "IMPORT_SETUP_FAILED_BEFORE_EMULATION",
+  "completed_inputs": 0,
+  "error": "dependency dotted import returned root unicorn module instead of x86_const",
+  "source_SHA256": "b8e61e85ff7cd573deb17f0b9eb91f9bdb35bae48faf32f5856883fa53925ab7",
+  "VM_or_candidate_code_not_modified": true,
+  "not_a_mapping_result": true
+}

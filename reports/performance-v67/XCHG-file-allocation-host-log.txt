@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\prove_xchg_file_allocation_v67.py", line 97, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\prove_xchg_file_allocation_v67.py", line 52, in main
+    scalar=v.s.execute(size_bytes);assert not scalar['events']
+  File "C:\Users\user\Downloads\win2000-386-plan\superopt_ssa_v55.py", line 270, in execute
+    if not any(i.mnemonic in shifts and i.operands[-1].type==d.X86_OP_REG for i in ins):return _EXECUTE_LITERAL(raw,mode)
+                                                                                               ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "v55-typed-arithmetic-model", line 36, in execute
+    for rid,scale in [(mem.base,1),(mem.index,mem.scale)]:
+    
+ValueError: unsupported sbb

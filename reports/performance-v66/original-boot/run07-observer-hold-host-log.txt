@@ -1,0 +1,9 @@
+WAITING_FOR_COMPLETED_WARM_CHECKPOINT_NO_PROCESS_CHANGES
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\hold_recovery_observer_v66.py", line 94, in <module>
+    time.sleep(.25)
+                ^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\hold_recovery_observer_v66.py", line 21, in main
+    assert not (case/'result.json').exists(),'Observer already ended; no action taken'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Observer already ended; no action taken

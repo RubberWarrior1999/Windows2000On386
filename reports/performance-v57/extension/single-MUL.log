@@ -1,0 +1,11 @@
+SINGLE-MUL LOCAL ROUTINE PASS NT4 0xd19a8 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS NT4 0xcd634 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS XP 0x1ce697 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS XP 0x1bb45a 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS XP 0x1ce53e 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS XP 0x1ce697 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS Server2003 0x22aea5 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS Server2003 0x207b52 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS Server2003 0x20fff2 3 source-specific pairs; integration pending
+SINGLE-MUL LOCAL ROUTINE PASS Server2003 0x220552 3 source-specific pairs; integration pending
+OTHER-KERNEL SINGLE-MUL RESEARCH 10 exact local kernels

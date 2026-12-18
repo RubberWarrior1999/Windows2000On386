@@ -1,0 +1,45 @@
+WINDOWS 2000 SETUPLDR: RAMA QUE RECHAZA EL 386
+Estado: localizada y comprobada; ISO y SETUPLDR originales sin modificar.
+Offset de archivo: 0x1F2C6. Original: 74 0B (JE).
+Si AL=0, salta a 0x1F2D3. Si AL!=0, entra en 0x1F2C8.
+Detector en 0x28FD8: AL=1 en modelo AC no escribible (386), AL=0 si AC escribible (486+).
+Mensaje 0x236D, entrada 0x37834, texto 0x37838: Windows 2000 requires an 80486 or later processor.
+Tabla de mensajes: 0x36098. ISO9660 y Joliet: LBA 96868.
+Byte de rama dentro de la ISO: 0xbd512c6
+Bypass candidato: 74 0B -> EB 0B, un byte. Solo probado en memoria; no aplicado.
+12 casos detector+rama y 512 casos de AL pasaron en Unicorn.
+La limitación AC del 386 se modela explícitamente: no equivale a arranque 386 real.
+SHA256 SETUPLDR: c0fee221f5e23687a02912f158276c2dc9303c0f6992133835dfa0101982f892
+SHA256 ISO: 75ae5e4980e074377d3f0c2ab2e82dff0e3f80400da13c8e2d5a1479d2ccda1f
+
+Desensamblado:
+Rama
+   0x1f2bf  e8149d0000               call 0x28fd8
+   0x1f2c4  84c0                     test al, al
+   0x1f2c6  740b                     je 0x1f2d3
+   0x1f2c8  686d230000               push 0x236d
+   0x1f2cd  e84e4a0000               call 0x23d20
+   0x1f2d2  59                       pop ecx
+   0x1f2d3  68ee983100               push 0x3198ee
+   0x1f2d8  57                       push edi
+   0x1f2d9  ff7508                   push dword ptr [ebp + 8]
+   0x1f2dc  e86185ffff               call 0x17842
+Detector
+   0x28fd8  0f20c0                   mov eax, cr0
+   0x28fdb  50                       push eax
+   0x28fdc  25fffffbff               and eax, 0xfffbffff
+   0x28fe1  0f22c0                   mov cr0, eax
+   0x28fe4  9c                       pushfd 
+   0x28fe5  9c                       pushfd 
+   0x28fe6  810c2400000400           or dword ptr [esp], 0x40000
+   0x28fed  9d                       popfd 
+   0x28fee  9c                       pushfd 
+   0x28fef  59                       pop ecx
+   0x28ff0  9d                       popfd 
+   0x28ff1  58                       pop eax
+   0x28ff2  0f22c0                   mov cr0, eax
+   0x28ff5  32c0                     xor al, al
+   0x28ff7  81e100000400             and ecx, 0x40000
+   0x28ffd  7502                     jne 0x29001
+   0x28fff  fec0                     inc al
+   0x29001  c3                       ret 

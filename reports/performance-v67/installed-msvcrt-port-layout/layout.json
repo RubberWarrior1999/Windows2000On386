@@ -1,0 +1,56 @@
+{
+  "status": "SINGLE_PORT_DOES_NOT_FIT_RETAINED_NEGATIVE",
+  "code_bytes": 135,
+  "hot_capacity_bytes": 115,
+  "code": "8b54240431c0f6c20174036a1058f6c20474020c08f6c20874020c04f6c21074020c02f6c22074020c01f6c20274050d000008000fb7ca81e1000c000080fd04742880fd08742880fd0c74280fb7ca81e100030000742281f90002000075050d00000100f6c6107517c380cc01ebdd80cc02ebd880cc03ebd30d00000200ebe40d00000400ebe2",
+  "entry_RVA": 7956,
+  "source_private_alternative_SHA256": "670f83bdb16bc3ea6059babe8ada1b68979c40fd85a068e161634fbc5d891f5e",
+  "source_instructions": 47,
+  "transformations": [
+    {
+      "RVA": 16604,
+      "reason": "match installed DWORD argument read; all32 return proof required"
+    },
+    {
+      "RVA": 16616,
+      "reason": "private four-byte scratch within original sixteen-byte frame"
+    },
+    {
+      "RVA": 16626,
+      "reason": "same EAX bit update; flags require caller proof"
+    },
+    {
+      "RVA": 16634,
+      "reason": "same EAX bit update; flags require caller proof"
+    },
+    {
+      "RVA": 16642,
+      "reason": "same EAX bit update; flags require caller proof"
+    },
+    {
+      "RVA": 16650,
+      "reason": "same EAX bit update; flags require caller proof"
+    },
+    {
+      "RVA": 33942,
+      "reason": "same EAX bit update; flags require caller proof"
+    },
+    {
+      "RVA": 33952,
+      "reason": "same EAX bit update; flags require caller proof"
+    },
+    {
+      "RVA": 33962,
+      "reason": "same EAX bit update; flags require caller proof"
+    }
+  ],
+  "installed_binary_modified": false,
+  "candidate_generated_as_bytes_only": true,
+  "Windows_or_integration_admitted": false,
+  "still_required": [
+    "full DWORD semantics and ABI proof",
+    "private stack/permissions/recovery contract",
+    "actual installed caller liveness and entry closure",
+    "real API, native costs and stability"
+  ]
+}

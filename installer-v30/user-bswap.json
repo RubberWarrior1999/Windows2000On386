@@ -1,0 +1,55 @@
+{
+  "module": "ntdll.dll",
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\ntdll.dll",
+  "original_sha256": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+  "sha256": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b",
+  "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v30\\ntdll.dll",
+  "hook_rva": 32840,
+  "original_prefix": "8d44241089442404",
+  "selector_rva": 509776,
+  "probe_after_popfd_rva": 509831,
+  "state_rva": 509752,
+  "mode_rva": 509756,
+  "status_rva": 509760,
+  "ntprotect_rva": 34780,
+  "selected": [
+    {
+      "rva": 241136,
+      "size": 5,
+      "bytes": "8bc10fc8c3",
+      "window_bytes": "8bc10fc8c3",
+      "window_size": 5,
+      "op": "bswap",
+      "function_template": "RtlUlongByteSwap",
+      "thunk_rva": 509712,
+      "thunk_bytes": "89c89c86e0c1c01086e09dc3",
+      "optimized_instruction_rvas": [
+        241138
+      ],
+      "calling_convention": "Exact original register ABI / near RET"
+    },
+    {
+      "rva": 241152,
+      "size": 9,
+      "bytes": "8bd08bc10fca0fc8c3",
+      "window_bytes": "8bd08bc10fca0fc8c3",
+      "window_size": 9,
+      "op": "bswap",
+      "function_template": "RtlUlonglongByteSwap",
+      "thunk_rva": 509728,
+      "thunk_bytes": "89c289c89c86f2c1c21086f286e0c1c01086e09dc3",
+      "optimized_instruction_rvas": [
+        241156,
+        241158
+      ],
+      "calling_convention": "Exact original register ABI / near RET"
+    }
+  ],
+  "original_base": 2012741632,
+  "image_size": 512000,
+  "selector": "Once per process: 386 AC-bit probe; no CPUID or per-operation CPU test",
+  "scope": "Three BSWAP instructions in the two shared NTDLL exported routines; runtime call frequency was not measured",
+  "other_user_instructions_unchanged": true,
+  "vm_modified": false,
+  "iso_modified": false
+}

@@ -1,0 +1,70 @@
+Private invisible 86Box process 19236
+Invisible checkpoint recovery-i486DX2 30 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-i486DX2 60 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-i486DX2 90 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-i486DX2 120 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-i486DX2 150 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-i486DX2 180 seconds; [] bugcheck ['0x0']
+{
+  "bugcheck": [
+    "0x0"
+  ],
+  "processes": [],
+  "kernel_present": false,
+  "screen_text": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "emulator_CPU": {
+    "pc": "0xe858",
+    "oldpc": "0xe856",
+    "cs_base": "0xf0000",
+    "cr0": "0x60000010",
+    "abrt": 0,
+    "registers": {
+      "eax": "0x6000001e",
+      "ecx": "0x80000000",
+      "edx": "0x80",
+      "ebx": "0x4000",
+      "esp": "0xdd8",
+      "ebp": "0xe00",
+      "esi": "0x1a",
+      "edi": "0x3f"
+    }
+  },
+  "engine": "86Box 5.2",
+  "cpu": "recovery-i486DX2",
+  "invisible": true,
+  "private_desktop_never_activated": true,
+  "gui_input_used": false,
+  "host_screenshots_used": false,
+  "stopped_snapshot": false,
+  "pid": 19236,
+  "elapsed_seconds": 180,
+  "logon_subsystem_started_at_seconds": null,
+  "first_capture_not_before_seconds": 0,
+  "logon_subsystem_observed_seconds": 0
+}

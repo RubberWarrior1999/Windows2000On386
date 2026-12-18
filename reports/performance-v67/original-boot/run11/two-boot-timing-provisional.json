@@ -1,0 +1,37 @@
+{
+  "status": "TWO_BOOT_TIMINGS_PROVISIONAL_NATIVE_STORAGE_PENDING",
+  "boots": [
+    {
+      "creation": [
+        1876339328,
+        31295554
+      ],
+      "all_loads_above_AA": true,
+      "common_nonempty": true,
+      "saved_QPC_ticks_per_pair": [
+        34.23095703125,
+        36.2332763671875
+      ],
+      "QPC_frequency": 1193182
+    },
+    {
+      "creation": [
+        1499029248,
+        31295556
+      ],
+      "all_loads_above_AA": false,
+      "common_nonempty": true,
+      "saved_QPC_ticks_per_pair": [
+        69.916015625,
+        92.126953125
+      ],
+      "QPC_frequency": 1193182
+    }
+  ],
+  "cross_boot_interval": [
+    69.916015625,
+    36.2332763671875
+  ],
+  "cross_boot_interval_nonempty": false,
+  "performance_admitted": false
+}

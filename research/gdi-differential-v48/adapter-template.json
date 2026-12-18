@@ -1,0 +1,23 @@
+{
+  "schema": "differential-project-adapter-v48",
+  "project": "win2000-386-plan",
+  "configured": false,
+  "promotion_allowed": false,
+  "required_local_evidence": {
+    "cpu_profile": null,
+    "emulator_sha256": null,
+    "configuration_sha256": null,
+    "reference_module_sha256": null,
+    "experimental_module_sha256": null,
+    "probe_sha256": null,
+    "probe_supported_imports_and_minimum_OS": null,
+    "bitmap_geometry": null,
+    "local_RVA_coverage": null,
+    "record_decoder_and_complete_field_map": null,
+    "API_return_semantics_and_handle_relations": null,
+    "exception_contracts": null,
+    "four_distinct_boot_identities": null,
+    "fresh_outputs_and_clean_shutdown": null
+  },
+  "inherit_XP_RVAs_costs_or_certificates": false
+}

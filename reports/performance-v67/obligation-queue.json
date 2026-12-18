@@ -1,0 +1,210 @@
+{
+  "version": 67,
+  "catalog_expansion_suspended": true,
+  "one_VM": true,
+  "queue": [
+    {
+      "id": "FAT-WIN32K-OVERLONG1",
+      "priority": 0,
+      "status": "DERIVED_STORAGE_AND_NATIVE_STOP_QUALIFIED",
+      "evidence": [
+        "original-boot/run06/overlong-chain-comparison.json",
+        "original-boot/run06/WIN32K-overlong-chain-repair.json",
+        "original-boot/run07/post-close-qualified-storage.json"
+      ],
+      "protected_reference_not_modified": true,
+      "new_code_optimization": false
+    },
+    {
+      "id": "FS-CSC-82-2239",
+      "priority": 1,
+      "status": "CLOSED_NATIVE_AUTOCHECK_CLEAN_FAT_AND_COLD_WARM_PERSISTENCE_PASS",
+      "question": "Does relocating only CSC00000002 eliminate file corruption?",
+      "closed": [
+        "Original and corrected payload/emulator/config hashes identical",
+        "All9359 logical file hashes preserved during CSC relocation",
+        "48files exact before and after calibration and normal host close",
+        "SYSTEM hive fully recovered498contiguous bins",
+        "Native BootExecute restored",
+        "Actual Autochk completed; recovered chains retained",
+        "Final clean FAT and48 files exact across cold and warm boots"
+      ],
+      "pending": [],
+      "evidence": "io-diagnostic/run03"
+    },
+    {
+      "id": "MSVCRT-WIN9XUPG-40DC",
+      "priority": 2,
+      "status": "R5_DESKTOP_BOOT_NO_QUALIFIED_WORKLOAD_CHECKPOINT",
+      "closed": [
+        "Fresh full-function SMT and real caller",
+        "Conditional code-page equivalence",
+        "Real Windows loader two bases",
+        "65536 inputs+4threads+AV repair+TF+public APIs"
+      ],
+      "pending": [
+        "Installed286773B CRT remains a different source requiring its own proof; do not block other candidates"
+      ],
+      "negative": "msvcrt-integration-r5/run01/bounded-stop.json",
+      "next": "msvcrt-integration-r5",
+      "public_API_applicability": "Fresh source binding proves _controlfp always calls certified helper; real native CW replaces artificial FFFF timing",
+      "prepared_only": [
+        "msvcrt-integration-r3",
+        "msvcrt-integration-r4"
+      ],
+      "actual_case": "msvcrt-integration-r5/run01",
+      "prior_R2_functional_evidence_retained": true,
+      "v67_actual_case": "original-boot/run08",
+      "v67_status": "CLOSED_FINITE_BOTH_APIS_NO_PERFORMANCE_ADMISSION",
+      "image_scope": "Historical private267536byte CRT; installed286773byte System32 CRT requires independent binding/proof",
+      "wait_all_evidence": "wait-all-contract-finding.json",
+      "actual_result": "original-boot/run08/public-api-analysis.json"
+    },
+    {
+      "id": "BOOT-NTOS-CHS",
+      "priority": 3,
+      "status": "LOW_LBA_TIMER200_ORIGINAL_ANIMATION_COLD_WARM_DESKTOP_PASS",
+      "closed": [
+        "Named kernel remained low and exact",
+        "HAL moved to LBA2471392 without code change",
+        "Same HAL relocated to low free clusters without rewriting48files"
+      ],
+      "pending": [
+        "Repeat profile486 boots separately"
+      ],
+      "global_protection_disabled": false,
+      "additional_evidence": [
+        "R5 reached native Phase1Initialization; only System and boot drivers; timer bitmap callbacks sampled repeatedly; no bugcheck",
+        "Exact R5 disk and one32MiB gzip RAM preserved",
+        "R6 changes only NOGUIBOOT and unique marker, all9359+ file hashes preserved except BOOT.INI",
+        "R6 first48 data files pass independent raw comparison",
+        "Recovery profile retains original animation and native Autochk; final report boot-timer200/RESULTADO-ES.md"
+      ]
+    },
+    {
+      "id": "486SP3G-POST",
+      "priority": 4,
+      "status": "FIRMWARE_CONFIG_OPEN",
+      "closed": [
+        "Exact archived128MiB config confirmed",
+        "All4ROM-derived CMOS checksums already valid"
+      ],
+      "pending": [
+        "Test post-default CMOS with valid1994 date and existing geometry",
+        "Qualify boot before timing"
+      ],
+      "negative": "CMOS/repair-receipt.json"
+    },
+    {
+      "id": "CRYPT32-D56A",
+      "priority": 5,
+      "status": "PENDING_OBJECT_CONTRACT_AND_REAL_API_COVERAGE",
+      "closed": [
+        "Private fixture final state",
+        "Four transparent retry cases",
+        "EAX/CF transient differences retained",
+        "Three load savings exceed AA in v65 fixture"
+      ],
+      "pending": [
+        "Child-parent list ownership and lifetime",
+        "Legitimate certificate/store comparison",
+        "Functional observability at exceptions"
+      ],
+      "catalog_remains": 227,
+      "prepared_comparison": "crypto-api/build.json; legitimate certificate and memory stores; not executed",
+      "v67_actual_case": "original-boot/run11",
+      "v67_status": "CLOSED_FINITE_CONTROLLED_FUNCTIONAL_PASS_NO_TIMING_ADMISSION",
+      "actual_result": "original-boot/run11/public-api-analysis.json",
+      "prior_negative": "original-boot/run09/timing-precondition-finding.json"
+    },
+    {
+      "id": "KERNEL32-4D922-4D8A6",
+      "priority": 6,
+      "status": "TWO_ACTIVE_IMAGE_WINDOW_CONTRACTS_REFRESHED",
+      "pending": [
+        "No integration: measured profitability failed. Do not repeat finite campaign for favorable results."
+      ],
+      "no_new_catalog": true,
+      "closed": [
+        "Fresh SAT domain and full GPR/flags equivalence",
+        "Actual DIV implies domain",
+        "Active source references and prefix signatures",
+        "Full DWORD spill ranges disjoint"
+      ],
+      "containing_API": "GetDateFormatW; original and alternatives functionally/debug tested separately. Run20 finite cold/warm costs failed fixed AA policy; originals retained.",
+      "v67_actual_case": "original-boot/run20",
+      "v67_status": "CLOSED_FINITE_BOTH_ALTERNATIVES_NO_PERFORMANCE_ADMISSION",
+      "actual_result": "original-boot/run20/math-cost-analysis.json",
+      "prepared_diagnostic": "math-diagnostic/build.json",
+      "prior_incomplete": "original-boot/run10/early-exit-finding.json"
+    },
+    {
+      "id": "RPCRT4-D299-18527",
+      "priority": 7,
+      "status": "PENDING_LIFETIME_AND_EXCEPTION_OBSERVERS",
+      "pending": [
+        "Close one concrete caller",
+        "Actual Windows frequency and matched cost"
+      ],
+      "no_global_admission": true
+    },
+    {
+      "id": "WIN32K-EOF",
+      "priority": 1,
+      "status": "CLOSED_EXACT_ORIGINAL_LENGTH_AND_CHECKSUM_RESTORED_WRITER_UNKNOWN",
+      "evidence": "original-boot/win32k-length-repair.json"
+    },
+    {
+      "id": "BOOT-ANIMATION-TIMER200",
+      "priority": 1,
+      "status": "CLOSED_COLD_WARM_FUNCTIONAL_NATIVE_STOP_PERSISTENCE_PASS",
+      "evidence": "boot-timer200/recovery-analysis.json"
+    }
+  ],
+  "native_autocheck": {
+    "status": "RESTORED_AND_VERIFIED_EXACT42BYTES",
+    "BootExecute": "autocheck autochk *",
+    "evidence": "reference-gate.json"
+  },
+  "reference": "reference.json",
+  "decision_policy": "One bounded campaign per source/API; admit only if source applicability, complete behavior, recovery, stability and matched AA profitability all pass",
+  "active_campaign": "No active VM; run22 interrupted by host reboot, no final result/native certificate",
+  "qualified_storage_seed": "qualified-working-reference.json",
+  "reference_historical_allocation_limitation": "Original v66 RAW kept immutable; one surplus WIN32K cluster is documented by the new regression gate",
+  "active_v67_checkpoint": "Run21 controlled functional/native PASS; run22 cold72 complete fails fixed smaller-load AA, warm70 durable receipts but QPC RAM lost. No integration.",
+  "consolidated_reference_qualification": "consolidated-reference-qualification.json",
+  "CPU_DX2_status": "FIRMWARE_BLOCK_BEFORE_WINDOWS_CHECKSUM_PROMPT_WITH_VALID_STATIC_NVR",
+  "other_CPU_profiles": "Prepared, not repeated while common firmware issue unresolved",
+  "prepared_math_functional": "math-functional/build.json",
+  "XCHG_narrow_caller_evidence": "existing-XCHG-NtReadFile-caller-r2.json",
+  "qualified_measurement_profile": "original-boot/run16/waitstate-control-binding-audit.json",
+  "remainder_composition": "remainder-composition-r2/composition.json",
+  "remainder_composition_unknown_retained": "remainder-composition/uncertified-attempt.json",
+  "future_math_cost_sources": "math-timing/active-build.json: run20 completed finite campaign, no repeat for favorable results",
+  "independent_analysis": "AAB4B conditional allocation and three snapshot checks pass. Actual RAM uses v41 XCHG. Full lifetime remains open.",
+  "installed_CRT_mapping_evidence": "installed-msvcrt-adaptation-contract/contract.json: full DWORD/256GPR/five defined flags PASS; memory/entries/Windows/costs open",
+  "installed_CRT_contract": "installed-msvcrt-adaptation-contract/contract.json",
+  "installed_CRT_entry_audit": "installed-msvcrt-entry-audit/audit.json",
+  "installed_CRT_memory_composition": "installed-msvcrt-memory-composition/composition.json",
+  "installed_CRT_prepared_functional": "installed-msvcrt-functional/build.json",
+  "installed_CRT_runtime_result": "original-boot/run21/installed-msvcrt-functional-analysis.json",
+  "installed_CRT_caller_memory": "installed-msvcrt-caller-stack-composition/composition.json",
+  "installed_CRT_prepared_timing": "installed-msvcrt-timing/build.json",
+  "installed_CRT_cost_shared_gate": "Both _controlfp and _control87 must pass fixed AA/crossboot policy for the shared helper; no global integration admitted",
+  "XCHG_callee_write_exclusion": "existing-XCHG-NtReadFile-readonly-callee.json",
+  "XCHG_File_type_witness": "existing-XCHG-File-type-snapshot-witness.json",
+  "next_after_run22": "Keep interrupted CAS; do not replay cost for favorable outcomes. Continue source-bound XCHG allocation/MM/entry contracts, then only justified qualified tests.",
+  "session_extension": "session-extension-20261210.json; approximate end16:36:52UTC",
+  "run22_interruption": "original-boot/run22/interruption-recovery-evidence.json",
+  "session_30m_20261212": {
+    "report": "SESSION-W2K-386-30MIN-FINAL.md",
+    "evidence": "session-30m",
+    "integration": false,
+    "priority": [
+      "64250 and 4E8E9 S, Windows debug/recovery and concurrency",
+      "53DCD restore cause and INVLPG",
+      "AAB4B lifetime and fault composition",
+      "WIN32K DF, MDL zero length, QPC EAX"
+    ]
+  }
+}

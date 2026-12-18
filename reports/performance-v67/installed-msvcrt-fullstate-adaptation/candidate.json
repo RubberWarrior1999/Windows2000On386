@@ -1,0 +1,14 @@
+{
+  "status": "FULL_REGISTER_TARGET_ADAPTATION_FITS_NOT_YET_PROVED",
+  "installed_image_SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+  "entry_RVA": 7956,
+  "capacity_bytes": 115,
+  "code_bytes": 115,
+  "code": "8b54240489d083e001c1e004f6c20474020c08f6c20874020c04f6c21074020c02f6c220740140f6c20274050d0000080089d181e1000c0000c1e90209c889d181e10003000075070d00000200eb0a80fd0275050d00000100f6c610750981e2000c0000a800c381e2000c00000d00000400c3",
+  "parent_proposal": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\installed-msvcrt-adaptation\\candidate.json",
+  "parent_proposal_SHA256": "a303946dbb89b0dc77742fef6b861896a1aeb4ef1c834e70c9ec82f00e7eb438",
+  "reason": "Preserve the original EDX rounding-mask output and defined return flags, rather than rely on volatile-register liveness. Fit the same original hot allocation without a thunk or new fetch page.",
+  "binary_or_DLL_modified": false,
+  "catalog_entries_added": 0,
+  "integration_admitted": false
+}

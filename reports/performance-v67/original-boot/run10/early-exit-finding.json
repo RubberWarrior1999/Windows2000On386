@@ -1,0 +1,14 @@
+{
+  "status": "UNCLASSIFIED_EARLY_CONSUMER_EXIT_NO_ADMISSION",
+  "guest_process_lifetime_FILETIME_seconds": 181.966752,
+  "exact_exit_status_not_recorded": true,
+  "no_RAM_checkpoint": true,
+  "no_timing_samples": true,
+  "not_proven_wait_timeout": true,
+  "possible_explicit_exit_paths": [
+    81,
+    98
+  ],
+  "historic_crash_artifacts_unchanged": true,
+  "next_diagnostic": "Original GetDateFormatW only, durable bounded call-stage journal, one-shot owned execution breakpoints, record exact wait/exit codes. No alternative/timing until original completes."
+}

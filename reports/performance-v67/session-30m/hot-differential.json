@@ -1,0 +1,21 @@
+[
+  {
+    "site": "0x4e8e9",
+    "counts": {
+      "xadd": 768,
+      "restore": 256
+    },
+    "trace_hash": "87f7d3e1b85ac50728cdabf5e9c9fd9301a4639aff6b6eca645e9a55da9228b2",
+    "scope": "Synthetic paging metadata in Unicorn. Full memory hook trace including private frame. No asynchronous events or TF. Stop prior to restored original. CAS failed writeback counted, TEST AF undefined."
+  },
+  {
+    "site": "0x64250",
+    "counts": {
+      "equal": 384,
+      "unequal": 384,
+      "restore": 256
+    },
+    "trace_hash": "e0f8fc028f2ccdeef33e35f2fd048d488e540a7b4c7eb11bd25f4b5780f0541d",
+    "scope": "Synthetic paging metadata in Unicorn. Full memory hook trace including private frame. No asynchronous events or TF. Stop prior to restored original. CAS failed writeback counted, TEST AF undefined."
+  }
+]

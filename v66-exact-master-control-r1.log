@@ -1,0 +1,160 @@
+Private invisible 86Box process 18816
+Invisible checkpoint recovery-am386dx 30 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 60 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 90 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 120 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 150 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 180 seconds; ['System', 'smss.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 210 seconds; ['System', 'smss.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 240 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 270 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 300 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 330 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 360 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 390 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 420 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-am386dx 450 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+{
+  "bugcheck": [
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0"
+  ],
+  "processes": [
+    {
+      "name": "System",
+      "pid": 8,
+      "eprocess": "0xff0e3020"
+    },
+    {
+      "name": "smss.exe",
+      "pid": 128,
+      "eprocess": "0xff078d60"
+    },
+    {
+      "name": "csrss.exe",
+      "pid": 148,
+      "eprocess": "0xff0515e0"
+    },
+    {
+      "name": "winlogon.exe",
+      "pid": 168,
+      "eprocess": "0xff04b700"
+    },
+    {
+      "name": "services.exe",
+      "pid": 196,
+      "eprocess": "0xff041020"
+    },
+    {
+      "name": "lsass.exe",
+      "pid": 208,
+      "eprocess": "0xff0415a0"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 392,
+      "eprocess": "0xff029520"
+    },
+    {
+      "name": "spoolsv.exe",
+      "pid": 416,
+      "eprocess": "0xff02e1a0"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 448,
+      "eprocess": "0xff0116c0"
+    },
+    {
+      "name": "regsvc.exe",
+      "pid": 488,
+      "eprocess": "0xff00a680"
+    },
+    {
+      "name": "MSTask.exe",
+      "pid": 252,
+      "eprocess": "0xff007020"
+    },
+    {
+      "name": "userinit.exe",
+      "pid": 556,
+      "eprocess": "0xfeff8940"
+    },
+    {
+      "name": "Explorer.EXE",
+      "pid": 568,
+      "eprocess": "0xffba88a0"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 596,
+      "eprocess": "0xffba63e0"
+    }
+  ],
+  "kernel_present": true,
+  "CR3": "0x30000",
+  "kernel_base": "0x80400000",
+  "screen_text": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "emulator_CPU": {
+    "pc": "0x805e1d84",
+    "oldpc": "0x805e1d84",
+    "cs_base": "0x0",
+    "cr0": "0xfffffffb",
+    "abrt": 0,
+    "pc_bytes": "",
+    "BIOS_ticks": 614607,
+    "low_stack": "",
+    "registers": {
+      "eax": "0x77710",
+      "ecx": "0x77710",
+      "edx": "0x1f15ec",
+      "ebx": "0x80400000",
+      "esp": "0xfebadd64",
+      "ebp": "0xfebadd64",
+      "esi": "0x7c57b5de",
+      "edi": "0x77710"
+    }
+  },
+  "VGA_device_text": [],
+  "engine": "86Box 5.2",
+  "cpu": "recovery-am386dx",
+  "invisible": true,
+  "private_desktop_never_activated": true,
+  "gui_input_used": false,
+  "host_screenshots_used": false,
+  "stopped_snapshot": true,
+  "pid": 18816,
+  "elapsed_seconds": 450,
+  "logon_subsystem_started_at_seconds": 270,
+  "first_capture_not_before_seconds": 0,
+  "logon_subsystem_observed_seconds": 180
+}

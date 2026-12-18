@@ -1,0 +1,7 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\893240caab62abcc0b6def9b59d3ac2b4fd99784384eebdbd8819a644426ac7f-msrdp.cab: msrdp.ocx
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\893240caab62abcc0b6def9b59d3ac2b4fd99784384eebdbd8819a644426ac7f-msrdp.cab: msrdp.inf
+
+2 total de archivos.

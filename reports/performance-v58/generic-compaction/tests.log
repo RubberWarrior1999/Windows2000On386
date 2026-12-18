@@ -1,0 +1,22 @@
+test_cross_page_relocation_rebuild (test_portable_compaction_v58.Tests.test_cross_page_relocation_rebuild) ... ok
+test_data_at_function_end_not_shifted (test_portable_compaction_v58.Tests.test_data_at_function_end_not_shifted) ... ok
+test_dependency_graph_image_isolation (test_portable_compaction_v58.Tests.test_dependency_graph_image_isolation) ... ok
+test_direct_internal_jump_retargeted (test_portable_compaction_v58.Tests.test_direct_internal_jump_retargeted) ... ok
+test_direct_jump_into_removed_instruction_rejected (test_portable_compaction_v58.Tests.test_direct_jump_into_removed_instruction_rejected) ... ok
+test_duplicate_relocation_rejected (test_portable_compaction_v58.Tests.test_duplicate_relocation_rejected) ... ok
+test_explicit_entry_map_does_not_claim_semantics (test_portable_compaction_v58.Tests.test_explicit_entry_map_does_not_claim_semantics) ... ok
+test_external_table_target_retargeted (test_portable_compaction_v58.Tests.test_external_table_target_retargeted) ... ok
+test_new_branch_overflow_rejected (test_portable_compaction_v58.Tests.test_new_branch_overflow_rejected) ... ok
+test_partial_instruction_edit_rejected (test_portable_compaction_v58.Tests.test_partial_instruction_edit_rejected) ... ok
+test_potential_cannot_fund_selector (test_portable_compaction_v58.Tests.test_potential_cannot_fund_selector) ... ok
+test_reloc_source_in_edit_rejected (test_portable_compaction_v58.Tests.test_reloc_source_in_edit_rejected) ... ok
+test_tail_is_only_potential (test_portable_compaction_v58.Tests.test_tail_is_only_potential) ... ok
+test_unknown_interior_entry_rejected (test_portable_compaction_v58.Tests.test_unknown_interior_entry_rejected) ... ok
+test_unsupported_relocation_rejected (test_portable_compaction_v58.Tests.test_unsupported_relocation_rejected) ... ok
+test_use16_branch_requires_wrap_contract (test_portable_compaction_v58.Tests.test_use16_branch_requires_wrap_contract) ... ok
+test_use16_register_layout (test_portable_compaction_v58.Tests.test_use16_register_layout) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.060s
+
+OK

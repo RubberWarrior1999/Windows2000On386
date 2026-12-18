@@ -1,0 +1,523 @@
+{
+  "status": "INSTALLED_SOURCE_DIRECT_ENTRY_AND_FIXUP_AUDIT_PASS_INDIRECT_DEBUG_RUNTIME_OPEN",
+  "source_SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+  "candidate_SHA256": "f50dcb64226ea8c14f6e6abf4f589967f748d021a5b66b1532ecb41325cb1af7",
+  "proof_SHA256": "71a64b29e0cc87608bb0b06acfe95951642db5a1baa599f6506184ba8d6887fa",
+  "analysis_source_SHA256": "2f578c0187ec348d8d7c3dfd48d6862bdcf72b32e30addd0de179c05a1e310b6",
+  "image_base": 2013265920,
+  "changed_byte_count": 106,
+  "changed_byte_RVAs": [
+    7956,
+    7957,
+    7958,
+    7959,
+    7960,
+    7961,
+    7962,
+    7963,
+    7964,
+    7965,
+    7966,
+    7967,
+    7968,
+    7969,
+    7970,
+    7971,
+    7972,
+    7973,
+    7974,
+    7975,
+    7976,
+    7977,
+    7978,
+    7979,
+    7980,
+    7981,
+    7982,
+    7983,
+    7984,
+    7985,
+    7986,
+    7987,
+    7988,
+    7989,
+    7990,
+    7991,
+    7992,
+    7993,
+    7994,
+    7995,
+    7996,
+    7997,
+    7998,
+    7999,
+    8000,
+    8001,
+    8002,
+    8003,
+    8004,
+    8005,
+    8006,
+    8007,
+    8008,
+    8009,
+    8010,
+    8011,
+    8012,
+    8013,
+    8014,
+    8015,
+    8016,
+    8017,
+    8018,
+    8019,
+    8020,
+    8021,
+    8022,
+    8023,
+    8024,
+    8026,
+    8027,
+    8028,
+    8029,
+    8033,
+    8034,
+    8035,
+    8036,
+    8037,
+    8038,
+    8039,
+    8040,
+    8041,
+    8042,
+    8043,
+    8044,
+    8045,
+    8046,
+    8047,
+    8048,
+    8049,
+    8050,
+    8051,
+    8052,
+    8053,
+    8056,
+    8058,
+    8059,
+    8060,
+    8061,
+    8062,
+    8063,
+    8064,
+    8065,
+    8066,
+    8067,
+    8068
+  ],
+  "proposed_hot_range": [
+    7956,
+    8071
+  ],
+  "untouched_owned_cold_range": [
+    73907,
+    73973
+  ],
+  "proposed_code_bytes": 115,
+  "original_hot_bytes": 115,
+  "actual_file_or_page_reduction_bytes": 0,
+  "cold_bytes_not_reclaimed": 66,
+  "code_fetch_pages_old": [
+    1,
+    18
+  ],
+  "code_fetch_pages_new": [
+    1
+  ],
+  "rooted_instruction_count": 70407,
+  "root_count": 1289,
+  "roots_in_owned": {},
+  "all_rooted_direct_references_to_owned": [
+    {
+      "RVA": 7915,
+      "bytes": "e824000000",
+      "text": "call 0x1f14",
+      "target_RVA": 7956,
+      "source_owned": false
+    },
+    {
+      "RVA": 7968,
+      "bytes": "7403",
+      "text": "je 0x1f25",
+      "target_RVA": 7973,
+      "source_owned": true
+    },
+    {
+      "RVA": 7976,
+      "bytes": "7402",
+      "text": "je 0x1f2c",
+      "target_RVA": 7980,
+      "source_owned": true
+    },
+    {
+      "RVA": 7983,
+      "bytes": "7402",
+      "text": "je 0x1f33",
+      "target_RVA": 7987,
+      "source_owned": true
+    },
+    {
+      "RVA": 7990,
+      "bytes": "7402",
+      "text": "je 0x1f3a",
+      "target_RVA": 7994,
+      "source_owned": true
+    },
+    {
+      "RVA": 7997,
+      "bytes": "7402",
+      "text": "je 0x1f41",
+      "target_RVA": 8001,
+      "source_owned": true
+    },
+    {
+      "RVA": 8004,
+      "bytes": "7405",
+      "text": "je 0x1f4b",
+      "target_RVA": 8011,
+      "source_owned": true
+    },
+    {
+      "RVA": 8034,
+      "bytes": "0f854b010100",
+      "text": "jne 0x120b3",
+      "target_RVA": 73907,
+      "source_owned": true
+    },
+    {
+      "RVA": 8043,
+      "bytes": "0f8470010100",
+      "text": "je 0x120e1",
+      "target_RVA": 73953,
+      "source_owned": true
+    },
+    {
+      "RVA": 8051,
+      "bytes": "7505",
+      "text": "jne 0x1f7a",
+      "target_RVA": 8058,
+      "source_owned": true
+    },
+    {
+      "RVA": 8064,
+      "bytes": "0f8565010100",
+      "text": "jne 0x120eb",
+      "target_RVA": 73963,
+      "source_owned": true
+    },
+    {
+      "RVA": 73968,
+      "bytes": "e991fefeff",
+      "text": "jmp 0x1f86",
+      "target_RVA": 8070,
+      "source_owned": true
+    },
+    {
+      "RVA": 73958,
+      "bytes": "e98ffefeff",
+      "text": "jmp 0x1f7a",
+      "target_RVA": 8058,
+      "source_owned": true
+    },
+    {
+      "RVA": 73913,
+      "bytes": "741e",
+      "text": "je 0x120d9",
+      "target_RVA": 73945,
+      "source_owned": true
+    },
+    {
+      "RVA": 73921,
+      "bytes": "740f",
+      "text": "je 0x120d2",
+      "target_RVA": 73938,
+      "source_owned": true
+    },
+    {
+      "RVA": 73925,
+      "bytes": "0f859dfefeff",
+      "text": "jne 0x1f68",
+      "target_RVA": 8040,
+      "source_owned": true
+    },
+    {
+      "RVA": 73933,
+      "bytes": "e996fefeff",
+      "text": "jmp 0x1f68",
+      "target_RVA": 8040,
+      "source_owned": true
+    },
+    {
+      "RVA": 73940,
+      "bytes": "e98ffefeff",
+      "text": "jmp 0x1f68",
+      "target_RVA": 8040,
+      "source_owned": true
+    },
+    {
+      "RVA": 73948,
+      "bytes": "e987fefeff",
+      "text": "jmp 0x1f68",
+      "target_RVA": 8040,
+      "source_owned": true
+    }
+  ],
+  "external_rooted_direct_entries": [
+    {
+      "RVA": 7915,
+      "bytes": "e824000000",
+      "text": "call 0x1f14",
+      "target_RVA": 7956,
+      "source_owned": false
+    }
+  ],
+  "independent_near_branch_byte_scan": [
+    {
+      "RVA": 7915,
+      "target_RVA": 7956,
+      "bytes": "e824000000",
+      "rooted_instruction_boundary": true,
+      "source_owned": false
+    },
+    {
+      "RVA": 8034,
+      "target_RVA": 73907,
+      "bytes": "0f854b010100",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    },
+    {
+      "RVA": 8043,
+      "target_RVA": 73953,
+      "bytes": "0f8470010100",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    },
+    {
+      "RVA": 8064,
+      "target_RVA": 73963,
+      "bytes": "0f8565010100",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    },
+    {
+      "RVA": 73925,
+      "target_RVA": 8040,
+      "bytes": "0f859dfefeff",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    },
+    {
+      "RVA": 73933,
+      "target_RVA": 8040,
+      "bytes": "e996fefeff",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    },
+    {
+      "RVA": 73940,
+      "target_RVA": 8040,
+      "bytes": "e98ffefeff",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    },
+    {
+      "RVA": 73948,
+      "target_RVA": 8040,
+      "bytes": "e987fefeff",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    },
+    {
+      "RVA": 73958,
+      "target_RVA": 8058,
+      "bytes": "e98ffefeff",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    },
+    {
+      "RVA": 73968,
+      "target_RVA": 8070,
+      "bytes": "e991fefeff",
+      "rooted_instruction_boundary": true,
+      "source_owned": true
+    }
+  ],
+  "nonboundary_near_hits_not_proven_entries": [],
+  "exports_in_owned": [],
+  "HIGHLOW_pointers_to_owned": [],
+  "changed_byte_fixups": [],
+  "embedded_debug": [
+    {
+      "type": 2,
+      "RVA": 0,
+      "file_offset": 286720,
+      "bytes": 53,
+      "parsed": "[CV_INFO_PDB20]\n0x46000    0x0   CvHeaderSignature:             0x3031424E\n0x46004    0x4   CvHeaderOffset:                0x0       \n0x46008    0x8   Signature:                     0x4029C7C7\n0x4600C    0xC   Age:                           0x2       \n0x46010    0x10  PdbFileName:                   F:\\9846\\VC61\\boot\\bin\\x86\\msvcrt.pdb"
+    },
+    {
+      "type": 10,
+      "RVA": 0,
+      "file_offset": 0,
+      "bytes": 0,
+      "parsed": "None"
+    },
+    {
+      "type": 0,
+      "RVA": 0,
+      "file_offset": 4278190080,
+      "bytes": 0,
+      "parsed": "None"
+    }
+  ],
+  "embedded_FPO_directory_present": false,
+  "external_PDB_not_loaded_or_certified": true,
+  "caller_instructions": [
+    {
+      "RVA": 7903,
+      "bytes": "55",
+      "text": "push ebp"
+    },
+    {
+      "RVA": 7904,
+      "bytes": "8bec",
+      "text": "mov ebp, esp"
+    },
+    {
+      "RVA": 7906,
+      "bytes": "51",
+      "text": "push ecx"
+    },
+    {
+      "RVA": 7907,
+      "bytes": "56",
+      "text": "push esi"
+    },
+    {
+      "RVA": 7908,
+      "bytes": "9b",
+      "text": "wait "
+    },
+    {
+      "RVA": 7909,
+      "bytes": "d97dfc",
+      "text": "fnstcw word ptr [ebp - 4]"
+    },
+    {
+      "RVA": 7912,
+      "bytes": "ff75fc",
+      "text": "push dword ptr [ebp - 4]"
+    },
+    {
+      "RVA": 7915,
+      "bytes": "e824000000",
+      "text": "call 0x1f14"
+    },
+    {
+      "RVA": 7920,
+      "bytes": "8bf0",
+      "text": "mov esi, eax"
+    },
+    {
+      "RVA": 7922,
+      "bytes": "8b450c",
+      "text": "mov eax, dword ptr [ebp + 0xc]"
+    },
+    {
+      "RVA": 7925,
+      "bytes": "f7d0",
+      "text": "not eax"
+    },
+    {
+      "RVA": 7927,
+      "bytes": "23f0",
+      "text": "and esi, eax"
+    },
+    {
+      "RVA": 7929,
+      "bytes": "8b4508",
+      "text": "mov eax, dword ptr [ebp + 8]"
+    },
+    {
+      "RVA": 7932,
+      "bytes": "23450c",
+      "text": "and eax, dword ptr [ebp + 0xc]"
+    },
+    {
+      "RVA": 7935,
+      "bytes": "0bf0",
+      "text": "or esi, eax"
+    },
+    {
+      "RVA": 7937,
+      "bytes": "56",
+      "text": "push esi"
+    },
+    {
+      "RVA": 7938,
+      "bytes": "e880000000",
+      "text": "call 0x1f87"
+    },
+    {
+      "RVA": 7943,
+      "bytes": "59",
+      "text": "pop ecx"
+    },
+    {
+      "RVA": 7944,
+      "bytes": "89450c",
+      "text": "mov dword ptr [ebp + 0xc], eax"
+    },
+    {
+      "RVA": 7947,
+      "bytes": "59",
+      "text": "pop ecx"
+    },
+    {
+      "RVA": 7948,
+      "bytes": "d96d0c",
+      "text": "fldcw word ptr [ebp + 0xc]"
+    },
+    {
+      "RVA": 7951,
+      "bytes": "8bc6",
+      "text": "mov eax, esi"
+    },
+    {
+      "RVA": 7953,
+      "bytes": "5e",
+      "text": "pop esi"
+    },
+    {
+      "RVA": 7954,
+      "bytes": "c9",
+      "text": "leave "
+    },
+    {
+      "RVA": 7955,
+      "bytes": "c3",
+      "text": "ret "
+    }
+  ],
+  "first_post_call_flag_definition_RVA": 7927,
+  "no_post_call_AF_read_before_flag_kill": true,
+  "unresolved_indirect_transfer_count": 689,
+  "indirect_global_entry_closure": false,
+  "limitations": [
+    "Direct CFG and HIGHLOW coverage is not a proof of every computed/external entry.",
+    "No embedded FPO table found; external CodeView/PDB compatibility is not certified.",
+    "Old cold code retained unchanged and not reclaimed.",
+    "Memory, Windows recovery/debug/API/cost/stability gates remain separate."
+  ],
+  "binary_modified": false,
+  "system_integration_admitted": false
+}

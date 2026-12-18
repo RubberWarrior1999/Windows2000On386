@@ -1,0 +1,8 @@
+{
+  "status": "INCOMPLETE",
+  "checkpoints": [],
+  "native_shutdown": false,
+  "forced_owned_close": false,
+  "error": "AssertionError('VM exited before native certificate')",
+  "elapsed_host_seconds": 1079.7755644998979
+}

@@ -1,0 +1,7 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\273eeab645ef719e69a04c8c365774b4222bc98602400ce859ddf3bef6d60ed4-dxdllr~1.cab: dxdllreg.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\273eeab645ef719e69a04c8c365774b4222bc98602400ce859ddf3bef6d60ed4-dxdllr~1.cab: dxdllreg_x86.inf
+
+2 total de archivos.

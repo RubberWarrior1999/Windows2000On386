@@ -1,0 +1,110 @@
+Windows 2000 SP4 en Am386DX40: iteraciÃ³n 7
+
+La v6 quedÃ³ en HIVESYS.INF por un bucle de reintentos de #PF del shim.
+La instrucciÃ³n era LOCK XADD [ECX],EAX en 804DB57B y la pÃ¡gina tenÃ­a
+PTE 003E6861: presente, supervisor, Write de software y Dirty, sin RW
+de hardware. No habÃ­a nueva instrucciÃ³n desconocida ni bugcheck.
+
+La comprobaciÃ³n procede del propio kernel MP 5.0.2195.7376:
+MmAccessFault prueba el bit 0x800 en 8044C15C y sÃ³lo llama a su rutina
+de marcado si Dirty estÃ¡ limpio (8044C180). Dicha rutina hace OR 0x42
+en 8044F4FC. El 386 puede ensuciar una pÃ¡gina con una escritura de
+supervisor aunque RW estÃ© limpio; MmAccessFault entonces devuelve Ã©xito
+y no establece RW. El shim v6 exigÃ­a RW, provocando el bucle.
+
+V7 admite ese caso sÃ³lo en el kernel MP: direcciÃ³n >= 80000000,
+PTE presente de supervisor, Write de software y Dirty, sin COW ni
+prototype. Se conservan los filtros de CPU, instrucciones exactas,
+PDE, RAM ordinaria y lÃ­mites. No se modifican tablas de pÃ¡ginas.
+PÃ¡ginas de usuario, limpias, de copia al escribir o protegidas siguen
+la ruta nativa de errores. El kernel UP conserva su comportamiento v6.
+
+Pruebas: 12.276 casos diferenciales/guardas y 384 casos adicionales
+que tambiÃ©n verifican que el shim no altere PDE/PTE. Todos pasaron.
+ISO, Joliet, arranque y descompresiÃ³n de los dos CAB verificados.
+ISO SHA256: ecd8b2b9ecff0cb5f3a595ab5593eb55ee7e40731e77504ab1b577ac18c9bdcc
+Kernel MP SHA256: 6fe453341be6a28e5baaee1311accb753570265845b7325515cb6563f0c2754e
+
+VM v7 usa una copia del disco v6 detenido, con particiÃ³n de 2048 MiB
+FAT16, Am386DX40, 387 y 32 MiB. Las VM anteriores quedan preservadas.
+La prueba real estÃ¡ en curso; todavÃ­a no se declara superado HIVESYS,
+instalaciÃ³n completa ni arranque del sistema instalado.
+Ver reports/iteration7-native-pte-evidence.json y demÃ¡s iteration7-*.json.
+
+Resultado inicial observado: la VM v7 (PID 26292) carga el shim completo
+idéntico al construido, CPU familia 3 y un procesador. Captura inicial:
+1684 XADD, 636 CMPXCHG y 1260 INVLPG, sin #UD rechazados ni bugcheck.
+Setup muestra Setup is starting Windows 2000. La etapa HIVESYS sigue
+pendiente de comprobar. Ver reports/iteration7-resident-shim.json.
+
+Setup revisó el disco heredado, efectuó mantenimiento del sistema de
+archivos y solicitó reinicio automático. En esa revisión se ejecutó
+AUTOCHK sin #UD rechazados; diez #PF atendidos. No fue el bloqueo
+original de HIVESYS. La prueba continúa después de ese reinicio.
+
+El reinicio se confirmó por la vuelta al cargador y los contadores en cero.
+La UI quedó minimizada y reportó intervención del usuario; tras un intento
+de recuperación se detuvo la automatización de pantalla. La VM sigue activa.
+Monitor de sólo lectura v7-followup-watch-26292 iniciado por una hora.
+Escribe progress.json cada 30 s y guarda RAM ante #UD desconocido o
+20.000 reintentos #PF atribuidos al mismo EIP/operando. Este último umbral
+es diagnóstico: no modifica ni detiene la VM. HIVESYS aún no se acredita
+superado. El monitor no realiza nuevas correcciones automáticamente.
+
+Nueva comprobación al llegar otra vez a HIVESYS.INF: shim v7 residente
+verificado y CPU familia 3. Durante 120 s no crecieron los diez #PF ni
+apareció #UD desconocido. XADD y CMPXCHG continuaron en sitios distintos.
+Las estructuras nk válidas candidatas en RAM aumentaron de 1267 a 3598,
+y las cabeceras hbin de 109 a 257. Son indicadores de progreso y pueden
+incluir copias en caché; no se presentan como recuento exacto de claves.
+La UI seguía mostrando HIVESYS, pero la construcción del registro avanzaba.
+Después se abrió Configuraciones con cambios de hardware todavía sin aplicar.
+Una nueva captura tuvo las 24 muestras de CPU iguales y RAM estable: pausa
+del emulador. Se pidió aclaración antes de descartar cambios del usuario.
+HIVESYS completado todavía no acreditado. Ver iteration7-hivesys-runtime.json.
+
+Consulta de stepping de Deskpro: se verificó la tabla de CPUs directamente
+en el ejecutable 86Box 5.2. i386dx_deskpro386 usa el mismo CPU_386DX a
+16/20/25 MHz, siempre con DX de reset 0308h. Intel tabla 5-10 identifica
+0308h como D1 y 0303h como B0/B1. Elegir la placa Compaq no selecciona
+un núcleo B0/B1. La identidad de reset no certifica emulación de cada
+errata de silicio. Informe: 86box52-deskpro386-cpu-table.json.
+Mientras se respondía esa consulta, el monitor observó un nuevo reinicio
+del cargador y contadores desde cero. La configuración guardada continúa
+Am386DX40, ASUS ISA-386C y 32 MiB; no se aplicó una migración a Compaq.
+No se modificó hardware desde las herramientas de esta tarea.
+El monitor v7-hivesys-followup-26292 continúa activo.
+
+
+Actualizacion: arranque del sistema instalado (PID 15988).
+El usuario confirma finalizada la primera fase. El inventario offline
+verifica WINNT.1 con SYSTEM de 323584 bytes y SOFTWARE de 552960 bytes.
+El retorno al instalador era causado por MENU.LST, que siempre encadenaba
+SETUPLDR.BIN del CD. Se respaldaron ambos discos con la VM detenida y
+se cambio el valor predeterminado a root (hd0,0), chainloader +1.
+NTLDR y BOOT.INI se conservan; BOOT.INI apunta a WINNT.1. La ISO sigue
+conectada. Solo cambiaron clusters y longitud de MENU.LST; ver
+reports/v7-installed-boot-correction/verification.json.
+Observado el logotipo de Windows 2000 desde el disco. El kernel UP
+esta en RAM fisica 00400000 y su shim coincide exactamente con v7.
+Primeros contadores UP: 1403 XADD, 641 CMPXCHG, 760 INVLPG, sin
+rechazos #UD ni #PF sinteticos. Fase grafica aun en comprobacion.
+El monitor anterior PID 26292 fue detenido con captura preservada.
+
+Verificacion UP tras 120 segundos de observacion: CPU familia 3,
+un procesador, shim residente exacto y hook correcto. 1715 XADD,
+730 CMPXCHG y 760 INVLPG; cero rechazos #UD, cero #PF sinteticos
+y KiBugCheckData en cero. Sigue el logotipo de inicio; esto valida
+la correccion del destino de arranque, no la llegada a Setup grafico.
+Ver reports/iteration7-resident-shim-up.json.
+
+Fallo posterior observado y capturado, PID 15988: STOP 0x1E
+(C000001D, FEF16013, FC81BDCC, 8045FCA0). KSecDD.sys base FEF0C000,
+RVA A013: 0F B1 11 = CMPXCHG [ECX],EDX. Primer #UD no cubierto
+en FEF16013; marco FC81B768. ECX FEF133E0, EDX FF0D28C8, EAX 0.
+Hasta el fallo: 42893 XADD, 21341 CMPXCHG, 1094 INVLPG, cero #PF
+sinteticos y exactamente un rechazo #UD. Captura estable guardada en
+reports/v7-installed-bsod-15988; bugcheck-analysis.json documenta el
+codigo y contadores. No se reinicio ni cambio BOOT.INI; la prueba
+de desactivar el logotipo fue cancelada por el usuario antes de actuar.
+Siguiente cobertura a estudiar: KSecDD.sys reubicado en kernel UP.

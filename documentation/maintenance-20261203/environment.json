@@ -1,0 +1,40 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+  "packages": {
+    "pefile": {
+      "path": "C:\\Users\\user\\Downloads\\xp486-cpuid\\tools\\python\\pefile.py",
+      "version": "2024.8.26"
+    },
+    "capstone": {
+      "path": "C:\\Users\\user\\Downloads\\xp486-cpuid\\tools\\python\\capstone\\__init__.py",
+      "version": "5.0.7"
+    },
+    "keystone": {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\tools\\python\\keystone\\__init__.py",
+      "version": "0.9.2"
+    },
+    "z3": {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\__init__.py",
+      "version": "5.4.1"
+    },
+    "pycdlib": {
+      "path": "C:\\Users\\user\\Downloads\\xp486-cpuid\\tools\\python\\pycdlib\\__init__.py",
+      "version": "not exposed"
+    },
+    "unicorn": {
+      "path": "C:\\Users\\user\\Downloads\\xp486-cpuid\\tools\\python\\unicorn\\__init__.py",
+      "version": "2.1.4"
+    }
+  },
+  "important_local_dependencies": [
+    "nt4-386-audit/emulator52/86Box.exe and its ROMs",
+    "xp486-cpuid/tools/python",
+    "nt4-386-audit/tools/python",
+    "386-cpu-identification-audit/iso-update/microsoft_fdi.py",
+    "Windows expand.exe/makecab.exe",
+    "w64devkit i686 compiler for guest probes"
+  ],
+  "recovery_requires_only": "Python standard library",
+  "installation_or_software_download_performed": false
+}

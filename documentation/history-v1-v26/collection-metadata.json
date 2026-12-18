@@ -1,0 +1,20 @@
+{
+  "generated_utc": "2026-10-14T06:02:56.888928+00:00",
+  "manifest_files": 30,
+  "historical_compiled_records": 56736,
+  "unique_sites_by_module_hash_rva_bytes_domain": 4613,
+  "latest_compiled_records_both_kernels": 8294,
+  "latest_module_identities": 70,
+  "file_offsets_verified_records": 56736,
+  "source_files_archived": 725,
+  "archive_bytes": 4943992,
+  "vm_read_or_changed": false,
+  "notes": [
+    "Historical records repeat sites across iterations/kernels; they are not distinct failures.",
+    "v12/v13 reuse v11 kernel; v20-v26 reuse v19 kernel. v22/v23 reuse ISO v21.",
+    "Module offsets are computed only after exact source SHA256 and instruction bytes match.",
+    "ZIP contains text/code/manifests, not proprietary binaries, RAM, ISOs or disk images.",
+    "Archived text is UTF8 normalized and product-key/product-ID redacted; original hashes are separate.",
+    "The project is a locally rooted build, not a standalone source/dependency distribution."
+  ]
+}

@@ -1,0 +1,23 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Wmsui32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Cnfnot32.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Dumpster.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Emsuix32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Esconf.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Exchange.dsm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Exchng.hlp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Gapi32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Mapi32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Mapisp32.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Mapisrvr.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Mmfmig32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Mspst32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Newprof.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Scanpst.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Scanpst.hlp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Scrptxtn.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9073508da021eba09b7859fbcdf9adfc54f976798bbca20c47b1cd256b0ab91d-98map.cab: Activeex.dll
+
+18 total de archivos.

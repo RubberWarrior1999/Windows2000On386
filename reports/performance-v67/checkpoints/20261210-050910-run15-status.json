@@ -1,0 +1,14 @@
+{
+  "unix": 1796879350.3334372,
+  "status": "RUN15_ACTIVE_COLD_TWO_CHECKPOINTS_WARM_PENDING",
+  "archive": "reports\\performance-v67\\checkpoints\\20261210-050910-before-run15-status.md.gz",
+  "archive_SHA256": "fede58cc5d9f791f00501bac668197ad7fbd3d4b6adef8b3aec2f62214e941ca",
+  "prior_current_state_SHA256": "a460afbf517252237bd5e47ce612e22386757a5009fa8229a5be98f76dfcbc64",
+  "current_state_SHA256": "d870fc06a76fa7a7c851fc516128bc47d8c8e1db3386aa6177a342aaae0748a7",
+  "source_evidence": {
+    "reports\\performance-v67\\original-boot\\run15\\checkpoint-1.json": "ec7688ccf4ebf11565588897cdc3ba3e18ec9afe00a06f391abe59e2a7872058",
+    "reports\\performance-v67\\original-boot\\run15\\checkpoint-2.json": "d30c6216a4fa5e8d3ce5ac607980697585e7e5728cfcc06646fa3d135712b5f4",
+    "reports\\performance-v67\\emulator-prefetch-binary-binding.json": "39cd0f669ddff29c05ca9b82cd63d80d6c1db1f9f3b42a69f52af2cd1b360133"
+  },
+  "WORK_not_copied_or_hashed_while_live": true
+}

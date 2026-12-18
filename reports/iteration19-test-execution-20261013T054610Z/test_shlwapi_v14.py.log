@@ -1,0 +1,18 @@
+[
+  {
+    "kernel": "ntoskrnl.exe",
+    "kernel_sha256": "b4be2f47568ae153e26ccdea08fe2c12996757f3c9ed1879394894f4b3c13a9d",
+    "function": "SHLWAPI ordinal 342",
+    "fault_address": "0x70aab2dd",
+    "cases": 64,
+    "passed": true
+  },
+  {
+    "kernel": "ntkrnlmp.exe",
+    "kernel_sha256": "251b15a25e13dbe31aff27fce1a7ba2db4422d48415b6e9d8d18a1a836301fd6",
+    "function": "SHLWAPI ordinal 342",
+    "fault_address": "0x70aab2dd",
+    "cases": 64,
+    "passed": true
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "unix": 1796891370.7406738,
+  "status": "RUN21_CONTROLLED_FUNCTIONAL_AND_NATIVE_PASS_ARCHIVED_TIMING_PREPARED_ONLY",
+  "current_state_SHA256": "708c27742c8ff3922c14aaa103b3d158aef7e61ab44d3935693bfb0a92d0c431",
+  "prior_archive_SHA256": "4eef614ba15566d9a4bb77ac9b8ee750a0afa763074947a0293ac08168da4e13",
+  "sources": {
+    "original-boot/run21/installed-msvcrt-functional-analysis.json": "838bcee3f66b3f1a7072c94df2c8b06a775aa2a4abed31b591e7fd5e762251c7",
+    "slot-archives/v67-installed-crt-functional-codefault-tf-native-complete.json": "5eec4a8f11bcf963c1d1c16c6dd973210b15d816ca0edc677f77223bfa194235",
+    "installed-msvcrt-caller-stack-composition/composition.json": "79a2cafad86233dda13fea69ca511f8a49a4f461424339ff8a7d6f3888bc73ef",
+    "installed-msvcrt-timing/build.json": "cd5139b9359758247aa31e0feea2ffa21e2fac4c4e58c62d3cf3516ca4f2868f",
+    "installed-msvcrt-timing/compiled-callsite-audit.json": "b95dd7a341f3ce4ab1fe0368c57a9786fd6b975da2cf7b5da008bf65c963c684",
+    "storage-current-report.json": "24aea40ec738afb86a6832ab7e9e9f81270a04eb18fa1acc16c038d57f909577"
+  },
+  "canonical_seed_not_modified": true,
+  "VM_active": false
+}

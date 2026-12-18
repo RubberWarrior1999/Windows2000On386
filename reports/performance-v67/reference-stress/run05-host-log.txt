@@ -1,0 +1,118 @@
+V67_CAMPAIGN_ACTIVATED reference-stress
+V67_HISTORICAL_VM_STARTED 32084
+V67_RUNNING 4 checkpoints [] owner None free_GB 176.56
+V67_RUNNING 65 checkpoints [] owner None free_GB 176.48
+V67_RUNNING 125 checkpoints [] owner None free_GB 176.45
+V67_RUNNING 185 checkpoints [] owner None free_GB 176.4
+V67_RUNNING 246 checkpoints [] owner None free_GB 176.39
+V67_RUNNING 307 checkpoints [] owner None free_GB 176.47
+V67_RUNNING 367 checkpoints [] owner None free_GB 176.44
+V67_RUNNING 428 checkpoints [] owner None free_GB 176.43
+V67_RUNNING 488 checkpoints [] owner None free_GB 176.42
+V67_RUNNING 549 checkpoints [] owner None free_GB 176.4
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_RUNNING 609 checkpoints [] owner 756 free_GB 176.4
+V67_RUNNING 670 checkpoints [] owner 756 free_GB 176.39
+V67_RUNNING 730 checkpoints [] owner 756 free_GB 176.38
+V67_MSVCRT_CHECKPOINT 1 phase 1 failures 0
+V67_RUNNING 874 checkpoints [1] owner 756 free_GB 176.31
+V67_RUNNING 934 checkpoints [1] owner 756 free_GB 176.3
+V67_RUNNING 994 checkpoints [1] owner 756 free_GB 176.29
+V67_RUNNING 1054 checkpoints [1] owner 756 free_GB 176.27
+V67_RUNNING 1114 checkpoints [1] owner 756 free_GB 176.26
+V67_RUNNING 1174 checkpoints [1] owner 756 free_GB 176.25
+V67_RUNNING 1234 checkpoints [1] owner 756 free_GB 176.23
+V67_RUNNING 1295 checkpoints [1] owner 756 free_GB 176.21
+V67_RUNNING 1355 checkpoints [1] owner 756 free_GB 176.2
+V67_RUNNING 1415 checkpoints [1] owner 756 free_GB 176.18
+V67_RUNNING 1476 checkpoints [1] owner 756 free_GB 176.16
+V67_RUNNING 1536 checkpoints [1] owner 756 free_GB 176.0
+V67_RUNNING 1597 checkpoints [1] owner 756 free_GB 175.76
+V67_RUNNING 1657 checkpoints [1] owner 756 free_GB 175.22
+V67_RUNNING 1718 checkpoints [1] owner 756 free_GB 175.21
+V67_RUNNING 1779 checkpoints [1] owner 756 free_GB 175.19
+V67_RUNNING 1839 checkpoints [1] owner 756 free_GB 175.17
+V67_RUNNING 1899 checkpoints [1] owner 756 free_GB 175.15
+V67_RUNNING 1960 checkpoints [1] owner 756 free_GB 175.1
+V67_RUNNING 2021 checkpoints [1] owner 756 free_GB 175.08
+V67_RUNNING 2081 checkpoints [1] owner 756 free_GB 175.07
+V67_RUNNING 2141 checkpoints [1] owner 756 free_GB 175.03
+V67_RUNNING 2202 checkpoints [1] owner 756 free_GB 175.02
+V67_RUNNING 2262 checkpoints [1] owner 756 free_GB 372.53
+V67_RUNNING 2322 checkpoints [1] owner 756 free_GB 372.68
+V67_RUNNING 2382 checkpoints [1] owner 756 free_GB 373.01
+V67_RUNNING 2442 checkpoints [1] owner 756 free_GB 372.97
+V67_RUNNING 2502 checkpoints [1] owner 756 free_GB 373.01
+V67_RUNNING 2563 checkpoints [1] owner 756 free_GB 372.98
+V67_RUNNING 2623 checkpoints [1] owner 756 free_GB 372.47
+V67_RUNNING 2684 checkpoints [1] owner 756 free_GB 372.23
+V67_RUNNING 2744 checkpoints [1] owner 756 free_GB 372.23
+V67_MSVCRT_CHECKPOINT 2 phase 2 failures 0
+V67_RUNNING 2805 checkpoints [1, 2] owner 756 free_GB 372.2
+V67_NONRESIDENT_SAMPLE ValueError('PDE nonresident')
+V67_RUNNING 2865 checkpoints [1, 2] owner None free_GB 372.19
+V67_RUNNING 2926 checkpoints [1, 2] owner None free_GB 372.18
+V67_RUNNING 2986 checkpoints [1, 2] owner None free_GB 372.17
+V67_RUNNING 3046 checkpoints [1, 2] owner None free_GB 372.16
+V67_RUNNING 3107 checkpoints [1, 2] owner None free_GB 372.14
+V67_RUNNING 3167 checkpoints [1, 2] owner None free_GB 372.14
+V67_RUNNING 3227 checkpoints [1, 2] owner None free_GB 372.05
+V67_RUNNING 3288 checkpoints [1, 2] owner None free_GB 371.98
+V67_RUNNING 3349 checkpoints [1, 2] owner None free_GB 371.98
+V67_RUNNING 3409 checkpoints [1, 2] owner None free_GB 371.98
+V67_RUNNING 3469 checkpoints [1, 2] owner None free_GB 371.93
+V67_RUNNING 3529 checkpoints [1, 2] owner None free_GB 371.92
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_RUNNING 3590 checkpoints [1, 2] owner 296 free_GB 371.9
+V67_RUNNING 3650 checkpoints [1, 2] owner 296 free_GB 371.9
+V67_RUNNING 3710 checkpoints [1, 2] owner 296 free_GB 371.88
+V67_RUNNING 3770 checkpoints [1, 2] owner 296 free_GB 371.88
+V67_MSVCRT_CHECKPOINT 3 phase 1 failures 0
+V67_RUNNING 3831 checkpoints [1, 2, 3] owner 296 free_GB 371.84
+V67_RUNNING 3892 checkpoints [1, 2, 3] owner 296 free_GB 371.83
+V67_RUNNING 3952 checkpoints [1, 2, 3] owner 296 free_GB 371.82
+V67_RUNNING 4013 checkpoints [1, 2, 3] owner 296 free_GB 371.81
+V67_RUNNING 4073 checkpoints [1, 2, 3] owner 296 free_GB 371.8
+V67_RUNNING 4134 checkpoints [1, 2, 3] owner 296 free_GB 371.8
+V67_RUNNING 4195 checkpoints [1, 2, 3] owner 296 free_GB 371.67
+V67_RUNNING 4256 checkpoints [1, 2, 3] owner 296 free_GB 371.66
+V67_RUNNING 4316 checkpoints [1, 2, 3] owner 296 free_GB 371.66
+V67_RUNNING 4376 checkpoints [1, 2, 3] owner 296 free_GB 371.62
+V67_RUNNING 4436 checkpoints [1, 2, 3] owner 296 free_GB 371.61
+V67_RUNNING 4496 checkpoints [1, 2, 3] owner 296 free_GB 371.59
+V67_RUNNING 4556 checkpoints [1, 2, 3] owner 296 free_GB 371.58
+V67_RUNNING 4616 checkpoints [1, 2, 3] owner 296 free_GB 371.7
+V67_MSVCRT_CHECKPOINT 4 phase 3 failures 0
+V67_RUNNING 4686 checkpoints [1, 2, 3, 4] owner 296 free_GB 371.66
+V67_RUNNING 4747 checkpoints [1, 2, 3, 4] owner 296 free_GB 371.65
+{"status": "INCOMPLETE", "checkpoints": [1, 2, 3, 4], "native_shutdown": false, "forced_owned_close": false, "coverage_misses": [], "consumer_failures": 0, "error": "AssertionError()", "diagnostic_host_close": {"request": "WM_CLOSE on exact owned hidden desktop windows", "windows": [{"handle": 1641548406, "title": "vm - 86Box 5.2 [build 8000]"}], "process_exited": true, "exit_code": 0, "forced": false, "Windows_clean_shutdown": false}, "elapsed_host_seconds": 4769.155766799988}
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from v67_common import OUT; import shutil; f=OUT/'reference-stress'; [(shutil.copyfile(f/n,f/('r3-'+n))) for n in ['active-build.json','activation.json','activation-gate.json']]; import activate_campaign_v67 as a; a.main('reference-stress'); import run_msvcrt_v67 as r; r.main(5,build_file=str(f/'active-build.json'))
+                                                                                                                                                                                                                                                                                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 152, in main
+    if not attach:(case/'owner.json').write_text(json.dumps(dict(pid=pi.dwProcessId,desktop=name,executable=str(reader.exe),slot=str(WORK)),indent=2))
+                                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 26, in read
+    return probe.read(self.h,self.pointer+at,n)
+               ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 18, in p
+    assert len(candidates)==1,'Configured guest RAM allocation is ambiguous'
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 16, in physical
+    def capture(self,h,base):
+               ^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,557 @@
+{
+  "status": "EXISTING_SITE_RELATED_DEVICE_CALLEE_NONSTACK_WRITE_EXCLUSION_PASS_CONDITIONAL",
+  "analysis_source_SHA256": "441c14a4c9a03a0d92cadec45ddcc64dcb6465ecf9d5c9158990bca032eed2de",
+  "source_kernel_SHA256": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+  "parent_caller_audit_SHA256": "2c285377fffdf444438328c9346d5fc39c0727f27f552d23956edec65075ff1e",
+  "existing_site_RVA": 699211,
+  "functions": [
+    {
+      "entry_RVA": 124912,
+      "instructions": [
+        {
+          "RVA": 124912,
+          "bytes": "56",
+          "text": "push esi"
+        },
+        {
+          "RVA": 124913,
+          "bytes": "8b742408",
+          "text": "mov esi, dword ptr [esp + 8]"
+        },
+        {
+          "RVA": 124917,
+          "bytes": "57",
+          "text": "push edi"
+        },
+        {
+          "RVA": 124918,
+          "bytes": "8b4608",
+          "text": "mov eax, dword ptr [esi + 8]"
+        },
+        {
+          "RVA": 124921,
+          "bytes": "85c0",
+          "text": "test eax, eax"
+        },
+        {
+          "RVA": 124923,
+          "bytes": "740b",
+          "text": "je 0x1e808"
+        },
+        {
+          "RVA": 124925,
+          "bytes": "8b4008",
+          "text": "mov eax, dword ptr [eax + 8]"
+        },
+        {
+          "RVA": 124928,
+          "bytes": "85c0",
+          "text": "test eax, eax"
+        },
+        {
+          "RVA": 124930,
+          "bytes": "7404",
+          "text": "je 0x1e808"
+        },
+        {
+          "RVA": 124932,
+          "bytes": "8bf8",
+          "text": "mov edi, eax"
+        },
+        {
+          "RVA": 124934,
+          "bytes": "eb1c",
+          "text": "jmp 0x1e824"
+        },
+        {
+          "RVA": 124936,
+          "bytes": "f6462d08",
+          "text": "test byte ptr [esi + 0x2d], 8"
+        },
+        {
+          "RVA": 124940,
+          "bytes": "7513",
+          "text": "jne 0x1e821"
+        },
+        {
+          "RVA": 124942,
+          "bytes": "8b4604",
+          "text": "mov eax, dword ptr [esi + 4]"
+        },
+        {
+          "RVA": 124945,
+          "bytes": "8b4024",
+          "text": "mov eax, dword ptr [eax + 0x24]"
+        },
+        {
+          "RVA": 124948,
+          "bytes": "85c0",
+          "text": "test eax, eax"
+        },
+        {
+          "RVA": 124950,
+          "bytes": "7409",
+          "text": "je 0x1e821"
+        },
+        {
+          "RVA": 124952,
+          "bytes": "8b4008",
+          "text": "mov eax, dword ptr [eax + 8]"
+        },
+        {
+          "RVA": 124955,
+          "bytes": "85c0",
+          "text": "test eax, eax"
+        },
+        {
+          "RVA": 124957,
+          "bytes": "8bf8",
+          "text": "mov edi, eax"
+        },
+        {
+          "RVA": 124959,
+          "bytes": "7503",
+          "text": "jne 0x1e824"
+        },
+        {
+          "RVA": 124961,
+          "bytes": "8b7e04",
+          "text": "mov edi, dword ptr [esi + 4]"
+        },
+        {
+          "RVA": 124964,
+          "bytes": "837f1000",
+          "text": "cmp dword ptr [edi + 0x10], 0"
+        },
+        {
+          "RVA": 124968,
+          "bytes": "7425",
+          "text": "je 0x1e84f"
+        },
+        {
+          "RVA": 124970,
+          "bytes": "f6462e80",
+          "text": "test byte ptr [esi + 0x2e], 0x80"
+        },
+        {
+          "RVA": 124974,
+          "bytes": "7417",
+          "text": "je 0x1e847"
+        },
+        {
+          "RVA": 124976,
+          "bytes": "8b4674",
+          "text": "mov eax, dword ptr [esi + 0x74]"
+        },
+        {
+          "RVA": 124979,
+          "bytes": "85c0",
+          "text": "test eax, eax"
+        },
+        {
+          "RVA": 124981,
+          "bytes": "7410",
+          "text": "je 0x1e847"
+        },
+        {
+          "RVA": 124983,
+          "bytes": "50",
+          "text": "push eax"
+        },
+        {
+          "RVA": 124984,
+          "bytes": "57",
+          "text": "push edi"
+        },
+        {
+          "RVA": 124985,
+          "bytes": "e89c5c0000",
+          "text": "call 0x244da"
+        },
+        {
+          "RVA": 124990,
+          "bytes": "84c0",
+          "text": "test al, al"
+        },
+        {
+          "RVA": 124992,
+          "bytes": "7405",
+          "text": "je 0x1e847"
+        },
+        {
+          "RVA": 124994,
+          "bytes": "8b4674",
+          "text": "mov eax, dword ptr [esi + 0x74]"
+        },
+        {
+          "RVA": 124997,
+          "bytes": "eb0a",
+          "text": "jmp 0x1e851"
+        },
+        {
+          "RVA": 124999,
+          "bytes": "57",
+          "text": "push edi"
+        },
+        {
+          "RVA": 125000,
+          "bytes": "e8e9feffff",
+          "text": "call 0x1e736"
+        },
+        {
+          "RVA": 125005,
+          "bytes": "8bf8",
+          "text": "mov edi, eax"
+        },
+        {
+          "RVA": 125007,
+          "bytes": "8bc7",
+          "text": "mov eax, edi"
+        },
+        {
+          "RVA": 125009,
+          "bytes": "5f",
+          "text": "pop edi"
+        },
+        {
+          "RVA": 125010,
+          "bytes": "5e",
+          "text": "pop esi"
+        },
+        {
+          "RVA": 125011,
+          "bytes": "c20400",
+          "text": "ret 4"
+        }
+      ],
+      "direct_calls": [
+        {
+          "RVA": 124985,
+          "target_RVA": 148698
+        },
+        {
+          "RVA": 125000,
+          "target_RVA": 124726
+        }
+      ],
+      "data_reads": [
+        {
+          "RVA": 124913,
+          "bytes": 4,
+          "operand": "esi, dword ptr [esp + 8]"
+        },
+        {
+          "RVA": 124918,
+          "bytes": 4,
+          "operand": "eax, dword ptr [esi + 8]"
+        },
+        {
+          "RVA": 124925,
+          "bytes": 4,
+          "operand": "eax, dword ptr [eax + 8]"
+        },
+        {
+          "RVA": 124964,
+          "bytes": 4,
+          "operand": "dword ptr [edi + 0x10], 0"
+        },
+        {
+          "RVA": 124970,
+          "bytes": 1,
+          "operand": "byte ptr [esi + 0x2e], 0x80"
+        },
+        {
+          "RVA": 124976,
+          "bytes": 4,
+          "operand": "eax, dword ptr [esi + 0x74]"
+        },
+        {
+          "RVA": 124994,
+          "bytes": 4,
+          "operand": "eax, dword ptr [esi + 0x74]"
+        },
+        {
+          "RVA": 124936,
+          "bytes": 1,
+          "operand": "byte ptr [esi + 0x2d], 8"
+        },
+        {
+          "RVA": 124942,
+          "bytes": 4,
+          "operand": "eax, dword ptr [esi + 4]"
+        },
+        {
+          "RVA": 124945,
+          "bytes": 4,
+          "operand": "eax, dword ptr [eax + 0x24]"
+        },
+        {
+          "RVA": 124952,
+          "bytes": 4,
+          "operand": "eax, dword ptr [eax + 8]"
+        },
+        {
+          "RVA": 124961,
+          "bytes": 4,
+          "operand": "edi, dword ptr [esi + 4]"
+        }
+      ],
+      "private_stack_operations": [
+        {
+          "RVA": 124912,
+          "operation": "push",
+          "operand": "esi"
+        },
+        {
+          "RVA": 124917,
+          "operation": "push",
+          "operand": "edi"
+        },
+        {
+          "RVA": 124983,
+          "operation": "push",
+          "operand": "eax"
+        },
+        {
+          "RVA": 124984,
+          "operation": "push",
+          "operand": "edi"
+        },
+        {
+          "RVA": 124985,
+          "operation": "call",
+          "operand": "0x244da"
+        },
+        {
+          "RVA": 125009,
+          "operation": "pop",
+          "operand": "edi"
+        },
+        {
+          "RVA": 125010,
+          "operation": "pop",
+          "operand": "esi"
+        },
+        {
+          "RVA": 125011,
+          "operation": "ret",
+          "operand": "4"
+        },
+        {
+          "RVA": 124999,
+          "operation": "push",
+          "operand": "edi"
+        },
+        {
+          "RVA": 125000,
+          "operation": "call",
+          "operand": "0x1e736"
+        }
+      ],
+      "nonstack_memory_writes": 0,
+      "indirect_calls_or_jumps": 0,
+      "IF_manipulating_instructions": []
+    },
+    {
+      "entry_RVA": 148698,
+      "instructions": [
+        {
+          "RVA": 148698,
+          "bytes": "fa",
+          "text": "cli "
+        },
+        {
+          "RVA": 148699,
+          "bytes": "8b442404",
+          "text": "mov eax, dword ptr [esp + 4]"
+        },
+        {
+          "RVA": 148703,
+          "bytes": "3b442408",
+          "text": "cmp eax, dword ptr [esp + 8]"
+        },
+        {
+          "RVA": 148707,
+          "bytes": "7409",
+          "text": "je 0x244ee"
+        },
+        {
+          "RVA": 148709,
+          "bytes": "8b4010",
+          "text": "mov eax, dword ptr [eax + 0x10]"
+        },
+        {
+          "RVA": 148712,
+          "bytes": "85c0",
+          "text": "test eax, eax"
+        },
+        {
+          "RVA": 148714,
+          "bytes": "7407",
+          "text": "je 0x244f3"
+        },
+        {
+          "RVA": 148716,
+          "bytes": "ebf1",
+          "text": "jmp 0x244df"
+        },
+        {
+          "RVA": 148718,
+          "bytes": "fb",
+          "text": "sti "
+        },
+        {
+          "RVA": 148719,
+          "bytes": "b001",
+          "text": "mov al, 1"
+        },
+        {
+          "RVA": 148721,
+          "bytes": "eb03",
+          "text": "jmp 0x244f6"
+        },
+        {
+          "RVA": 148723,
+          "bytes": "fb",
+          "text": "sti "
+        },
+        {
+          "RVA": 148724,
+          "bytes": "32c0",
+          "text": "xor al, al"
+        },
+        {
+          "RVA": 148726,
+          "bytes": "c20800",
+          "text": "ret 8"
+        }
+      ],
+      "direct_calls": [],
+      "data_reads": [
+        {
+          "RVA": 148699,
+          "bytes": 4,
+          "operand": "eax, dword ptr [esp + 4]"
+        },
+        {
+          "RVA": 148703,
+          "bytes": 4,
+          "operand": "eax, dword ptr [esp + 8]"
+        },
+        {
+          "RVA": 148709,
+          "bytes": 4,
+          "operand": "eax, dword ptr [eax + 0x10]"
+        }
+      ],
+      "private_stack_operations": [
+        {
+          "RVA": 148726,
+          "operation": "ret",
+          "operand": "8"
+        }
+      ],
+      "nonstack_memory_writes": 0,
+      "indirect_calls_or_jumps": 0,
+      "IF_manipulating_instructions": [
+        148698,
+        148723,
+        148718
+      ]
+    },
+    {
+      "entry_RVA": 124726,
+      "instructions": [
+        {
+          "RVA": 124726,
+          "bytes": "8b442404",
+          "text": "mov eax, dword ptr [esp + 4]"
+        },
+        {
+          "RVA": 124730,
+          "bytes": "8b4810",
+          "text": "mov ecx, dword ptr [eax + 0x10]"
+        },
+        {
+          "RVA": 124733,
+          "bytes": "85c9",
+          "text": "test ecx, ecx"
+        },
+        {
+          "RVA": 124735,
+          "bytes": "7404",
+          "text": "je 0x1e745"
+        },
+        {
+          "RVA": 124737,
+          "bytes": "8bc1",
+          "text": "mov eax, ecx"
+        },
+        {
+          "RVA": 124739,
+          "bytes": "ebf5",
+          "text": "jmp 0x1e73a"
+        },
+        {
+          "RVA": 124741,
+          "bytes": "c20400",
+          "text": "ret 4"
+        }
+      ],
+      "direct_calls": [],
+      "data_reads": [
+        {
+          "RVA": 124726,
+          "bytes": 4,
+          "operand": "eax, dword ptr [esp + 4]"
+        },
+        {
+          "RVA": 124730,
+          "bytes": 4,
+          "operand": "ecx, dword ptr [eax + 0x10]"
+        }
+      ],
+      "private_stack_operations": [
+        {
+          "RVA": 124741,
+          "operation": "ret",
+          "operand": "4"
+        }
+      ],
+      "nonstack_memory_writes": 0,
+      "indirect_calls_or_jumps": 0,
+      "IF_manipulating_instructions": []
+    }
+  ],
+  "discharged_property": "IoGetRelatedDeviceObject and both direct callees do not write nonstack memory on their ordinary instruction paths. Thus they cannot decrement the referenced FILE_OBJECT header count by a data store in this closure.",
+  "preconditions": [
+    "Valid ordinary kernel call/return stack, disjoint from FILE_OBJECT/device/global storage.",
+    "Only normal decoded paths, immutable code, readable device linkage; exception/interrupt handlers are outside this data-write exclusion."
+  ],
+  "IF_effects_of_existing_callee_retained": true,
+  "callee_is_not_claimed_side_effect_free_in_all_senses": true,
+  "new_type_initialization_finding": {
+    "function_prologue_candidate_RVA": 1354490,
+    "initializer_local_offset": -84,
+    "zero_assignment_RVA": 1354545,
+    "local_field_offset": -52,
+    "offset_within_initializer": 32,
+    "File_type_output_address_push_RVA": 1354890,
+    "ObCreateObjectType_call_RVA": 1354957,
+    "source_call_target_RVA": 884392,
+    "still_unproved": "Meaning/consumption and preservation of field+0x20 across prior calls. Do not infer NonPagedPool allocation or permissions from this local zero alone."
+  },
+  "remaining": [
+    "Other four caller calls and exception paths.",
+    "Object allocation/pool/page permissions/COW/width and lifetime composition.",
+    "Complete entry closure, recovery/ordering, measured costs and private Windows integration."
+  ],
+  "documentation_context": {
+    "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/ns-wdm-_file_object",
+    "scope": "Modern documentation identifies Busy as the synchronous-use system member. It does not prove this exact Windows2000 layout/pool/permissions; read-only to drivers does not mean a read-only MM page."
+  },
+  "new_catalog_entries": 0,
+  "kernel_modified": false,
+  "system_integration_admitted": false,
+  "new_dynamic_frequency_measured": false
+}

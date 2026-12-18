@@ -1,0 +1,154 @@
+{
+  "sources": {
+    "nt4-386-audit/session-30min-20261212/SESSION-30MIN-FINAL.md": "ce8fc79d40b007dcc0f03a1a3837638f52863ea24317e6ad9e876e61368722e7",
+    "xp386-port/session-20261212-233441/checkpoints/cpu.json": "486d8e8d38758ab33f7cac44ee1caebf427d9ff4c88312544979f94ce9730f57",
+    "xp386-port/session-20261212-233441/mdl/RESULT.md": "024ddab049b636584d3b11747fecf5e5bd3dd16d26b8034736601134c61ae959",
+    "xp386-port/session-20261212-233441/bench/CMP/results.json": "fccc7e50758f1f595cdb132233f7b5eb86af6b59f3a86bec11983de01b511f4b",
+    "xp386-port/session-20261212-233441/bench/XADD/results.json": "bbbdccf595b9e1aa4cd237e65cb524eb57634fee9bf666b2576d1ff54b6a5403",
+    "win2000-386-plan/reports/performance-v67/session-30m/timing.json": "533406f83baaca6d3c4419a2e94cc2a7ba183f718a12fd3bf49a69fd1ba355d1",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/candidate.json": "ee36a1f0a55da64d16679f0b6f4b6fad589c610856f9fefe3a261eadf0f22e21",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/prefix-mov-at-call.smt2": "41f7eba1dce788013669523bd2ef59018af864173d65e65e1c48fdf5de32a503",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/prefix-push-at-service.smt2": "c60cf0b59b0498afa5b168a37cf4037706c41cb702f66484881ab2d7ce1c1906",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/prefix-push-eax-before-stub.smt2": "30821887cc6ba92c4661deb2afc213ea8cac340ce11136f13347101a36ebdbb0",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/prefix-wrong-post-decrement.smt2": "1a67f0de232a32986b5965f8b5c2c0c785cc59bd4089431042ea74fa54e2cfc9",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/prefix-interior-entry.smt2": "ea5300d7e7bc0b9087a928cbc1725f3d3bdb9a3ebbf390bf63c6ee0758a935ad",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal_model.json": "f92d04a6d6536a4b8fa08a6caf6c137822e3103f77363cebcd8fb58f22098324",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-valid-latch-is-carry.smt2": "e0d8026a7906b71021d12ac11c56900a147585c35e94156f5f7218550a438c29",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-do-not-ignore-zero.smt2": "d9322b476bf929167c3c2624de7be0517e63c954aa1b0a1d16e2fcbc41795d52",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-offset-in-period.smt2": "6c3fb8071ab3a52139d6885a2d8b976a0a9d1ea6994f415b7c613ef86af27173",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-ADD-ADC.smt2": "1d1c2929a930d50f81bc8fa270a540ce67e6551b2e7823e180c55322df8d5f0f",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-missing-carry.smt2": "f291b817e3aafda0bf3eade103b5317b2b03261404ef0a88722671f49f735c08",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-high-low-order.smt2": "75e15a0065a8e2805fe205d89f34a69fa01c9e075df922778f1f60b87f70fdd0",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-descending-within-one-period.smt2": "3c662edfb26d6e7147c438cb31147bfc2ef5d95236d884cc3db112b386a26569",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-one-base-advance.smt2": "d9804f45573ebb5e3ed3e2f6015abc7ca3fe1852a4e46accb4a9a4b88fd44780",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-uncounted-reload.smt2": "61e5e647955c6ff23c93366f736e3df0f8113ae7ab464bd57f8365f36f27893a",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-unguarded-u64-wrap.smt2": "5bdcd09496ac9010ec951f4b3521536fdc0cd0cb3013d7ff5c1f9375ae34b3c9",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-short-32-delta.smt2": "8c6ce3a18cca152b35c40d870411ada808016ac55fa100cd7b46e7b7acba3301",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-long-32-delta.smt2": "0c53951db52806cdb6d80b6a63f687e44f34203bd8708cf9cd51a4d50f65134a",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hal-IF0-no-blind-monotonicity.smt2": "680e9138b66ac6b6ea164e6d2fe9df229462fbe8728f86ff44e437ed870f6a2f",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/mdl.json": "9bd3bc724ad96139cc69991bf539a15d6087a58a99c087a3f89aed31b7dcd32f",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/mdl-positive.smt2": "65eda0e0372d2c9ff6ca3dd91cf150726c82213c824eb73cab7679622d7dc2ca",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/mdl-capacity.smt2": "e4b9d16d220ad2378c26988695bcc3c782aa094f02f6112c4c543b59595ff120",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/mdl-always-same-size-field.smt2": "cee0fb63d955f9b10f425a7342f0219edfa9a90bce07dfbbe431cc28ce13c243",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/mdl-zero-length-EDX.smt2": "32b9a416d460cbd0192dbd8a3a2d23f10e4f03a2299add7a287b7c634ece929f",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/mdl-fault-EAX-at-flags-store.smt2": "9455b539120de8a869c77b0d1a7aed62442bb84f7f8184411f137bd4eb931c5b",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/timing.json": "9d7ede241769dde3b01dee5013da438bb8ae9b34c15917bf0f49ae5e2950ce1d",
+    "win2000-386-plan/reports/performance-v67/session-30m/clock/hot.json": "3621c4335dcf90bc688b388ece2190002d2b4643c3eb9759c63e6684d95a3ed9"
+  },
+  "NT4": "alias, cpu-specific PIT only",
+  "XP": [
+    {
+      "kind": "CMP",
+      "groups": 12,
+      "functional": 2062,
+      "AA": 12
+    },
+    {
+      "kind": "XADD",
+      "groups": 6,
+      "functional": 1038,
+      "AA": 6
+    }
+  ],
+  "paired_PIT": [
+    {
+      "profile": "am386-dx40",
+      "median": {
+        "Q-AA": 0.0,
+        "Q-MOV-BB": -0.01396825183975845,
+        "Q-PUSH-BB": 0.0,
+        "Q-MOV": 0.0,
+        "Q-PUSH": 1.9974600130854583,
+        "Q-MOV-reverse": 0.0,
+        "Q-PUSH-reverse": 1.9834917612457
+      },
+      "bounds": {
+        "Q-AA": [
+          -0.0279365036795169,
+          0.0279365036795169
+        ],
+        "Q-MOV-BB": [
+          -0.0279365036795169,
+          0.0279365036795169
+        ],
+        "Q-PUSH-BB": [
+          -0.0279365036795169,
+          0.0558730073590338
+        ],
+        "Q-MOV": [
+          -0.0279365036795169,
+          0.0
+        ],
+        "Q-PUSH": [
+          1.9834917612457,
+          2.0393647686047336
+        ],
+        "Q-MOV-reverse": [
+          0.0,
+          0.0279365036795169
+        ],
+        "Q-PUSH-reverse": [
+          1.9834917612457,
+          2.011428264925217
+        ]
+      },
+      "control_envelope": 0.0558730073590338,
+      "worst_push_minus_noise": 1.927618753886666
+    },
+    {
+      "profile": "intel-dx2-66",
+      "median": {
+        "Q-AA": 0.0,
+        "Q-MOV-BB": 0.0,
+        "Q-PUSH-BB": 0.02328041950012655,
+        "Q-MOV": 0.0,
+        "Q-PUSH": 1.0010580385054417,
+        "Q-MOV-reverse": 0.0465608390002531,
+        "Q-PUSH-reverse": 0.9777776190053151
+      },
+      "bounds": {
+        "Q-AA": [
+          0.0,
+          0.0465608390002531
+        ],
+        "Q-MOV-BB": [
+          0.0,
+          0.0
+        ],
+        "Q-PUSH-BB": [
+          0.0,
+          0.0465608390002531
+        ],
+        "Q-MOV": [
+          0.0,
+          0.0
+        ],
+        "Q-PUSH": [
+          0.9777776190053151,
+          1.0243384580055683
+        ],
+        "Q-MOV-reverse": [
+          0.0465608390002531,
+          0.0465608390002531
+        ],
+        "Q-PUSH-reverse": [
+          0.9777776190053151,
+          1.0243384580055683
+        ]
+      },
+      "control_envelope": 0.0465608390002531,
+      "worst_push_minus_noise": 0.931216780005062
+    }
+  ],
+  "independent_check": "Raw chronological quartet magnitudes, labels and signs from coordinator. Min/max are empirical, not confidence intervals.",
+  "z3_version": "5.4.1",
+  "SMT2_readback": {
+    "unsat": 12,
+    "sat": 11
+  },
+  "SMT_by_experiment": {
+    "candidate": 5,
+    "hal_model": 13,
+    "mdl": 5
+  }
+}

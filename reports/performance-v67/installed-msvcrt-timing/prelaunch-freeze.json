@@ -1,0 +1,8 @@
+{
+  "active_build_SHA256": "d355f55dafd65a193d7d56e154427a8e5eeb3a4ad518a19951a270196ddd92e7",
+  "analysis_source_SHA256": "55f4d0544b4205842cac337ba53a36c9390d1bc6efddeaaedede7bf48c581139",
+  "matched_parser_SHA256": "e5c456af9ff0121d600b3cfb13ef44da69e3c9734c0b8655c20b8569a0a5e194",
+  "system_integration_admitted": false,
+  "all_new_markers_absent": true,
+  "one_finite_campaign": true
+}

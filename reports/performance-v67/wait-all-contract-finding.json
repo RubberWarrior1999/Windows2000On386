@@ -1,0 +1,36 @@
+{
+  "status": "HARNESS_FALSE_FAILURE_CONFIRMED",
+  "source": "https://learn.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-waitformultipleobjects",
+  "recorded_status": 3,
+  "nCount": 4,
+  "wait_all": true,
+  "individual_waits": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "thread_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "iterations": [
+    65536,
+    65536,
+    65536,
+    65536
+  ],
+  "original_artifacts_unchanged": true,
+  "prolonged_stability_completed": false,
+  "msvcrt_run03_exit96_reclassification": "Compatible with the same faulty predicate, but exact WaitAll status was not recorded there; not proven",
+  "system_regression_demonstrated": false,
+  "deterministic_worker_hashes_verified": true,
+  "expected_worker_hashes": [
+    3130593844,
+    3314361157,
+    1324692566,
+    2545960295
+  ]
+}

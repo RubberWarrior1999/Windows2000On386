@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 212, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 173, in main
+    assert k.WaitForSingleObject(pi.hProcess,2000)==258,'Owned emulator exited before both checkpoints'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Owned emulator exited before both checkpoints

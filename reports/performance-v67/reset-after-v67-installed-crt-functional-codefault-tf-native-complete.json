@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-installed-crt-functional-codefault-tf-native-complete",
+  "prior_SHA256": "394ba677d7c47288dcc2e038cf86c43db8790ad9913dd8ceb425e3bb636add05",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

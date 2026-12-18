@@ -1,0 +1,158 @@
+{
+  "0x4e8e9": {
+    "old": [
+      {
+        "start": "0x2d759e",
+        "ordinary_interior_entries": [],
+        "cmp": "0x2d75a8",
+        "examined": 16,
+        "kills": [
+          [
+            "0x2d75e1",
+            "mov",
+            "eax, dword ptr [edx*4 - 0x3fd00000]"
+          ],
+          [
+            "0x2d7680",
+            "popal",
+            ""
+          ]
+        ]
+      }
+    ],
+    "new": [
+      {
+        "start": "0x2d759e",
+        "ordinary_interior_entries": [],
+        "cmp": "0x2d75a1",
+        "examined": 16,
+        "kills": [
+          [
+            "0x2d75da",
+            "mov",
+            "eax, dword ptr [edx*4 - 0x3fd00000]"
+          ],
+          [
+            "0x2d7679",
+            "popal",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  "0x64250": {
+    "old": [
+      {
+        "start": "0x2f850d",
+        "ordinary_interior_entries": [],
+        "cmp": "0x2f8517",
+        "examined": 12,
+        "kills": [
+          [
+            "0x2f8537",
+            "lea",
+            "eax, [ebp - 0x60]"
+          ],
+          [
+            "0x2f8887",
+            "popal",
+            ""
+          ]
+        ]
+      },
+      {
+        "start": "0x2f85f6",
+        "ordinary_interior_entries": [],
+        "cmp": "0x2f8600",
+        "examined": 12,
+        "kills": [
+          [
+            "0x2f8620",
+            "lea",
+            "eax, [ebp - 0x60]"
+          ],
+          [
+            "0x2f8887",
+            "popal",
+            ""
+          ]
+        ]
+      },
+      {
+        "start": "0x2f86f9",
+        "ordinary_interior_entries": [],
+        "cmp": "0x2f8703",
+        "examined": 12,
+        "kills": [
+          [
+            "0x2f8723",
+            "lea",
+            "eax, [ebp - 0x60]"
+          ],
+          [
+            "0x2f8887",
+            "popal",
+            ""
+          ]
+        ]
+      }
+    ],
+    "new": [
+      {
+        "start": "0x2f850d",
+        "ordinary_interior_entries": [],
+        "cmp": "0x2f8513",
+        "examined": 12,
+        "kills": [
+          [
+            "0x2f8533",
+            "lea",
+            "eax, [ebp - 0x60]"
+          ],
+          [
+            "0x2f8875",
+            "popal",
+            ""
+          ]
+        ]
+      },
+      {
+        "start": "0x2f85f2",
+        "ordinary_interior_entries": [],
+        "cmp": "0x2f85f5",
+        "examined": 12,
+        "kills": [
+          [
+            "0x2f8615",
+            "lea",
+            "eax, [ebp - 0x60]"
+          ],
+          [
+            "0x2f8875",
+            "popal",
+            ""
+          ]
+        ]
+      },
+      {
+        "start": "0x2f86ee",
+        "ordinary_interior_entries": [],
+        "cmp": "0x2f86f1",
+        "examined": 12,
+        "kills": [
+          [
+            "0x2f8711",
+            "lea",
+            "eax, [ebp - 0x60]"
+          ],
+          [
+            "0x2f8875",
+            "popal",
+            ""
+          ]
+        ]
+      }
+    ]
+  }
+}

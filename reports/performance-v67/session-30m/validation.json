@@ -1,0 +1,71 @@
+{
+  "checked": 116,
+  "benches": [
+    {
+      "file": "hot-pit-r2\\reports\\am386-dx40\\result.json",
+      "sha": "b2045731194f7bb344dd7ab88b8dd84bef5ce42ed7b46b4a90c2df6e3b5467a5",
+      "pid": 22500,
+      "iterations": 76800
+    },
+    {
+      "file": "hot-pit-r2\\reports\\intel-dx2-66\\result.json",
+      "sha": "c20dab0fc39e88b7b9ec62a371831bf813f21a7c8952de80f824dede2bad306f",
+      "pid": 11840,
+      "iterations": 76800
+    },
+    {
+      "file": "hot-scale173\\reports\\am386-dx40\\result.json",
+      "sha": "c6868c368c63665a3644bce28d991ec57effb0bb51d08d2b95c52982eb031f70",
+      "pid": 1452,
+      "iterations": 33216
+    },
+    {
+      "file": "hot-scale173\\reports\\intel-dx2-66\\result.json",
+      "sha": "16ff3364d97b9ec6312a928718c675880f25c87467576838586954f8989094ae",
+      "pid": 14460,
+      "iterations": 33216
+    },
+    {
+      "file": "pit\\reports\\am386-dx40\\result.json",
+      "sha": "3b4d9f4e379b2cc583909067288b907b7d2b833354e24c7b1139ff16dd1412c8",
+      "pid": 18964,
+      "iterations": 115200
+    },
+    {
+      "file": "pit\\reports\\intel-dx2-66\\result.json",
+      "sha": "70cdbb1700ce1f47b03690386dc79431ab17ac54bf25627e005643224884c4a6",
+      "pid": 13916,
+      "iterations": 115200
+    },
+    {
+      "file": "pit-conservative\\reports\\am386-dx40\\result.json",
+      "sha": "64906823ddcec004e1e61061593645f82de2414c25644d304fd4392cc2e4b33c",
+      "pid": 8856,
+      "iterations": 76800
+    }
+  ],
+  "logical": 5291954,
+  "largest": [
+    [
+      555064,
+      "audit\\cfg.json"
+    ],
+    [
+      500448,
+      "audit\\ram.json"
+    ],
+    [
+      279905,
+      "clock\\hot.json"
+    ],
+    [
+      239032,
+      "hot-scale173\\manifest.json"
+    ],
+    [
+      239032,
+      "hot-pit-r2\\manifest.json"
+    ]
+  ],
+  "free": 201796485120
+}

@@ -1,0 +1,4 @@
+﻿-------------------------------------------
+10/06/2026 18:13:59
+	Administrative privileged user logged on.
+	Parsing template defltwk.inf.

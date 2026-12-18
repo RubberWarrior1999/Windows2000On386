@@ -1,0 +1,26 @@
+V65_R2_LAUNCH 5 am5x86-133 launcher_SHA256 5d39411b439047abc9e6ee206785bd3c3af7b2e5303b05c2c7e9a1c61b108dac
+{
+  "SHA256": "71bd4ea06c53a3ea1a15dc2a3d25f5565853a21fe7e484c7ee5938adee266ba3",
+  "logical_bytes": 2265661440,
+  "allocated_bytes": 758218752,
+  "source_manifest_SHA256": "3a19ed9c9bd23df546dc2763c93bf02ef9ddb500e96c1764cb00eb7d0c691bb8",
+  "sparse": true,
+  "readback_verified": true
+}
+PROFILE_PROGRESS 30 None 0
+PROFILE_PROGRESS 60 None 0
+PROFILE_PROGRESS 90 None 0
+PROFILE_PROGRESS 120 None 0
+PROFILE_PROGRESS 150 None 0
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_contracts_perf_v65_r2.py", line 101, in <module>
+  File "C:\Users\user\Downloads\win2000-386-plan\run_contracts_perf_v65_r2.py", line 97, in main
+    exec(compile(source, 'v65-r2-owned-launcher', 'exec'), scope)
+    ^^^^^^^^^^^^^^^^^^^^
+  File "v65-r2-owned-launcher", line 31, in main
+    """
+    
+  File "v65-source-bound-hidden-consumer-pilot", line 27, in run
+    for module,base,rv,n,kind,life in [('kernel32.dll',0x7c570000,0x36371,8,'candidate','permanent'),('ntdll.dll',0x77f80000,0x1608e,16,'export_entry','permanent'),('ntdll.dll',0x77f80000,0x160a0,3,'candidate','permanent'),('hal.dll',0x80062000,0x14226,13,'candidate','discardable_INIT'),('hal.dll',0x80062000,0x143a6,12,'candidate','discardable_INIT')]:
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Owned VM exited unexpectedly

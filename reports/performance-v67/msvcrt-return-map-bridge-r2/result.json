@@ -1,0 +1,38 @@
+{
+  "status": "LOW16_RETURN_MAP_APPLICABILITY_EQUAL",
+  "images": [
+    {
+      "name": "installed",
+      "SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+      "RVA": 7956
+    },
+    {
+      "name": "private-original",
+      "SHA256": "10b7483ac554b79c81c1039332a846bbd3e2ecac742b4de41e1dee56db900ffc",
+      "RVA": 16604
+    },
+    {
+      "name": "private-alternative",
+      "SHA256": "670f83bdb16bc3ea6059babe8ada1b68979c40fd85a068e161634fbc5d891f5e",
+      "RVA": 16604
+    }
+  ],
+  "counterexamples": [],
+  "all_65536_inputs_completed": true,
+  "VM_started": false,
+  "DLLs_modified": false,
+  "actual_API_cost_or_x87_hardware_behavior_measured": false,
+  "upper16_symbolic_proof": false,
+  "full_register_flags_or_caller_contract_closed": false,
+  "system_integration_admitted": false,
+  "completed_low16_inputs": 65536,
+  "installed_vs_private_original_mismatches": 0,
+  "installed_vs_private_alternative_mismatches": 0,
+  "ordered_return_stream_SHA256": [
+    "93aa8a034949106e449d11f542ce790d8d1980963353b0ecabf40061e517447b",
+    "93aa8a034949106e449d11f542ce790d8d1980963353b0ecabf40061e517447b",
+    "93aa8a034949106e449d11f542ce790d8d1980963353b0ecabf40061e517447b"
+  ],
+  "elapsed_host_seconds": 22.16860460001044,
+  "scope": "Only return EAX for zero-extended16bit arguments on exact images. This does not prove upper16 independence, nonvolatile registers, flags, all entries, public API behavior, cost or admission. Private run08 performance rejection remains in force."
+}

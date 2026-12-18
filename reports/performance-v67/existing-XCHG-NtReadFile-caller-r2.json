@@ -1,0 +1,150 @@
+{
+  "status": "ONE_EXISTING_XCHG_SITE_TYPED_CALLER_NORMAL_FLOW_BOUND_NOT_ADMITTED",
+  "analysis_source_SHA256": "7c6497a1b37c96d1450590c1e6989671f7a782011bd6de26f17fff75c459490f",
+  "source_kernel_SHA256": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+  "catalog_SHA256": "e2146e97629de8655687b1aa1b7443d25c9d0f9d3dcebfc5a8205ee89d022110",
+  "existing_site_RVA": 699211,
+  "historical_helper_entries": 725,
+  "new_dynamic_frequency_measured": false,
+  "root_export": {
+    "name": "NtReadFile",
+    "RVA": 698664
+  },
+  "normal_CFG_instruction_count": 458,
+  "source_signatures": {
+    "0xaa953": "33db",
+    "0xaa970": "538d45e450ff75b8ff35687f47006a01ff7508",
+    "0xaa983": "e8283cfaff",
+    "0xaa988": "3bc30f8c5b050000",
+    "0xaab27": "8b7de48b472ca8020f84970100008d474489857cffffffba010000008b8d7cffffff8b01",
+    "0xaab4b": "0fb11175fb3bc3"
+  },
+  "dominating_normal_flow": [
+    698664,
+    698665,
+    698667,
+    698669,
+    698674,
+    698679,
+    698685,
+    698686,
+    698693,
+    698694,
+    698695,
+    698701,
+    698702,
+    698703,
+    698704,
+    698707,
+    698709,
+    698712,
+    698715,
+    698718,
+    698721,
+    698727,
+    698733,
+    698736,
+    698737,
+    698740,
+    698741,
+    698744,
+    698750,
+    698752,
+    698755,
+    698760,
+    698762,
+    698768,
+    698771,
+    698776,
+    698779,
+    698782,
+    699110,
+    699113,
+    699166,
+    699169,
+    699172,
+    699175,
+    699178,
+    699181,
+    699183,
+    699189,
+    699192,
+    699198,
+    699203,
+    699209,
+    699211
+  ],
+  "open_edges": [],
+  "reference_call": {
+    "RVA": 698755,
+    "target_RVA": 320944,
+    "exported_type_global_RVA": 491368,
+    "type": "IoFileObjectType",
+    "requested_access": 1,
+    "output_stack_offset": -28,
+    "reference_failure_branch_cannot_reach_site_in_this_graph": true
+  },
+  "field_dataflow": {
+    "object_stack_offset": -28,
+    "flag_offset": 44,
+    "flag_mask": 2,
+    "exchange_operand": "referenced file object + 0x44",
+    "exchange_value": 1,
+    "directly_visible_dereference_before_site": false
+  },
+  "calls_on_success_corridor": [
+    {
+      "RVA": 698771,
+      "target": 124912,
+      "export": "IoGetRelatedDeviceObject",
+      "opaque_call": true
+    },
+    {
+      "RVA": 698824,
+      "target": 613540,
+      "export": "ProbeForWrite",
+      "opaque_call": true
+    },
+    {
+      "RVA": 698861,
+      "target": 607498,
+      "export": "ExRaiseDatatypeMisalignment",
+      "opaque_call": true
+    },
+    {
+      "RVA": 698883,
+      "target": 607486,
+      "export": "ExRaiseAccessViolation",
+      "opaque_call": true
+    },
+    {
+      "RVA": 699134,
+      "target": 320944,
+      "export": "ObReferenceObjectByHandle",
+      "opaque_call": true
+    }
+  ],
+  "visible_entry_checks": {
+    "normal_loop_branch_only_to_first_instruction": true,
+    "only_normal_predecessor_of_retry_JNE": 699211,
+    "external_function_exports_inside_window": [],
+    "PE_HIGHLOW_relocated_pointers_into_window": [],
+    "whole_program_indirect_entry_closure": false,
+    "exception_restart_state_closure": false
+  },
+  "API_contract_source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-obreferenceobjectbyhandle",
+  "API_contract_scope": "On success, validates the requested type and increments the returned object reference count. This graph alone does not prove every callee, exception or entry.",
+  "still_open": [
+    "Exception and nonlocal control-flow edges, indirect/alternate entries",
+    "Opaque callee effects and complete reference ownership through every path",
+    "Actual mapping residency, alignment, permissions, COW and fault behavior",
+    "Failed CAS transactions versus implicit-locked XCHG observers and ordering",
+    "Actual completed-operation/retry frequency and matched containing API cost",
+    "Private integrated Windows stability"
+  ],
+  "replacement_applied": false,
+  "global_contract_closed": false,
+  "integration_admitted": false,
+  "new_candidates_added": 0,
+  "real_file_or_page_savings": 0
+}

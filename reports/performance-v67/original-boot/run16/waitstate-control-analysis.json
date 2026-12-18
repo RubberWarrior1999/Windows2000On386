@@ -1,0 +1,82 @@
+{
+  "status": "CONTROLLED_CONFIG_REMOVES_MEASURED_WARM_SLOWDOWN",
+  "baseline_qualified": true,
+  "control_qualified": true,
+  "prefetch_normalized": true,
+  "cold_process_CPU_comparison": [
+    {
+      "iterations": 262144,
+      "control_over_baseline_cold_process_CPU": 1.0
+    },
+    {
+      "iterations": 1048576,
+      "control_over_baseline_cold_process_CPU": 1.0
+    },
+    {
+      "iterations": 4194304,
+      "control_over_baseline_cold_process_CPU": 1.0017152658662092
+    }
+  ],
+  "warm_over_cold": [
+    {
+      "iterations": 262144,
+      "QPC_seconds_warm_over_cold": 1.0045981346813428,
+      "GetTickCount_ms_warm_over_cold": 1.0018552875695732,
+      "process_CPU_seconds_warm_over_cold": 1.0
+    },
+    {
+      "iterations": 1048576,
+      "QPC_seconds_warm_over_cold": 0.9989608110292589,
+      "GetTickCount_ms_warm_over_cold": 0.9995402298850574,
+      "process_CPU_seconds_warm_over_cold": 1.0
+    },
+    {
+      "iterations": 4194304,
+      "QPC_seconds_warm_over_cold": 1.0074651862208683,
+      "GetTickCount_ms_warm_over_cold": 1.0066688896298766,
+      "process_CPU_seconds_warm_over_cold": 1.00513698630137
+    }
+  ],
+  "baseline_warm_over_cold": [
+    {
+      "iterations": 262144,
+      "QPC_seconds_warm_over_cold": 1.4766671843453953,
+      "GetTickCount_ms_warm_over_cold": 1.4722222222222223,
+      "process_CPU_seconds_warm_over_cold": 1.4722222222222223
+    },
+    {
+      "iterations": 1048576,
+      "QPC_seconds_warm_over_cold": 1.4751171506734333,
+      "GetTickCount_ms_warm_over_cold": 1.4760809567617295,
+      "process_CPU_seconds_warm_over_cold": 1.4758620689655175
+    },
+    {
+      "iterations": 4194304,
+      "QPC_seconds_warm_over_cold": 1.5514780612602508,
+      "GetTickCount_ms_warm_over_cold": 1.5519200181776869,
+      "process_CPU_seconds_warm_over_cold": 1.476843910806175
+    }
+  ],
+  "decision_bounds_declared_before_control_launch": {
+    "cold_CPU": [
+      0.95,
+      1.05
+    ],
+    "warm_CPU": [
+      0.9,
+      1.1
+    ],
+    "warm_QPC_and_GTC": [
+      0.85,
+      1.15
+    ]
+  },
+  "unchanged_guest_executable_SHA256": "1a555be2ce4940b1856a8a187d469629125d5e461573a283c4822d70f742e2be",
+  "configuration_receipt_SHA256": "ef4dfd5d1a2fb3943908ae48f7f1abbd18ee9f78246d51b69d485f477fb8e3b1",
+  "baseline_analysis_SHA256": "5c969d538d6aedacd09831e47e57acbef7adcfef48e68bb932b4040a19490bd4",
+  "control_analysis_SHA256": "ca46b5464dd08d6ccb05160603f1411b803ad5290efbd93b3409dcb76b8c2812",
+  "guest_code_optimization_admitted": false,
+  "hardware_clock_certified": false,
+  "exact_emulator_source_build_proven": false,
+  "scope": "Controlled standard memory-timing configuration experiment in the exact5.2 interpreter. No emulator binary, OS binary, global guest timer or protected reference change. No production promotion."
+}

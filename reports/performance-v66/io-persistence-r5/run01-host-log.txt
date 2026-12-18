@@ -1,0 +1,35 @@
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.17
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.17
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.16
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.14
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.12
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.11
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.09
+V66_IO_CHECKPOINT 1 phase 2 RAM records True raw exact True
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.04
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.03
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.01
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.98
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.97
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.96
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.96
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.94
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.93
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.92
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.9
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.88
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.87
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.85
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.83
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.82
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.8
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.79
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.77
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 247, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 194, in main
+    assert k.WaitForSingleObject(pi.hProcess,2000)==258,'Owned emulator exited before both checkpoints'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Owned emulator exited before both checkpoints

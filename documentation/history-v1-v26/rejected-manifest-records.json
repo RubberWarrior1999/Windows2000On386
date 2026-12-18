@@ -1,0 +1,2366 @@
+[
+  {
+    "iteration": 6,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v6\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 6,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v6\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 7,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v7\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 7,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v7\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 8,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v8\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 8,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v8\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 9,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v9\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 9,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v9\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 10,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v10\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 10,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v10\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 11,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v11\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 11,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v11\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v14\\ntkrnlmp.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 14,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v14\\ntoskrnl.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v15\\ntkrnlmp.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 15,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v15\\ntoskrnl.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v16\\ntkrnlmp.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 16,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v16\\ntoskrnl.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v17\\ntkrnlmp.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 17,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v17\\ntoskrnl.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v18\\ntkrnlmp.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 18,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v18\\ntoskrnl.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntkrnlmp.exe",
+    "manifest": "installer-v19\\ntkrnlmp.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 8500,
+    "size": 2,
+    "bytes": "0fc9",
+    "asm": "bswap ecx",
+    "op": "bswap",
+    "dest_register": "ecx",
+    "module_name": "autochk.exe",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 10657,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 10873,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 10897,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 10921,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 10945,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 10969,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 11041,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 12097,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  },
+  {
+    "iteration": 19,
+    "handler_kernel": "ntoskrnl.exe",
+    "manifest": "installer-v19\\ntoskrnl.exe.manifest.json",
+    "rva": 12345,
+    "size": 5,
+    "bytes": "0fb17469b5",
+    "asm": "cmpxchg dword ptr [ecx + ebp*2 - 0x4b], esi",
+    "op": "cmpxchg",
+    "source_register": "esi",
+    "memory": {
+      "base": "ecx",
+      "index": "ebp",
+      "scale": 2,
+      "displacement": -75
+    },
+    "module_name": "apcups.dll",
+    "reason": "Partial relocated DWORD overlap; not a validated instruction"
+  }
+]

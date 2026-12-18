@@ -1,0 +1,156 @@
+{
+  "start": "2026-12-15T01:42:39.463137+00:00",
+  "new_deletions": 0,
+  "previous_cleanup": {
+    "removed_this_pass": 6,
+    "removed": [
+      {
+        "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\disk.img",
+        "case": "v62-native-resume",
+        "SHA256": "71bd4ea06c53a3ea1a15dc2a3d25f5565853a21fe7e484c7ee5938adee266ba3",
+        "bytes": 2265661440,
+        "allocated_bytes": 758218752,
+        "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v62-native-resume-disk-CAS.json",
+        "manifest_SHA256": "3a19ed9c9bd23df546dc2763c93bf02ef9ddb500e96c1764cb00eb7d0c691bb8",
+        "time": 1797298238.396547,
+        "phase": "REMOVED",
+        "exclusive_handle": true,
+        "plan_SHA256": "2e1e386dff00a5cba8158e3ce8b56b394c9595d419e65969719cbf3958c61239",
+        "guide_SHA256": "fc964cfde9a6e2c4ec9b03cbc6e301a10f5e0f86c52302e93bfbaa2c64a509b2"
+      },
+      {
+        "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v64-profile-b1\\vm\\disk.img",
+        "case": "v64-profile-b1",
+        "SHA256": "04ec97360ed7e91c868aa4b90000667a76e0113c294ffb7a6d741d7aff1c62f6",
+        "bytes": 2265661440,
+        "allocated_bytes": 758452224,
+        "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v64-profile-b1-disk-CAS.json",
+        "manifest_SHA256": "8965bcb3c5cbedc9fb008e3e2d01c3bde9fffd3027e332ec240645753aa7db4d",
+        "time": 1797298256.0342927,
+        "phase": "REMOVED",
+        "exclusive_handle": true,
+        "plan_SHA256": "2e1e386dff00a5cba8158e3ce8b56b394c9595d419e65969719cbf3958c61239",
+        "guide_SHA256": "fc964cfde9a6e2c4ec9b03cbc6e301a10f5e0f86c52302e93bfbaa2c64a509b2"
+      },
+      {
+        "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v64-profile-b2\\vm\\disk.img",
+        "case": "v64-profile-b2",
+        "SHA256": "a02be3d842bd94617db6f34dc22513fce7abe542d5b13e7d452a100dcb7a0274",
+        "bytes": 2265661440,
+        "allocated_bytes": 758452224,
+        "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v64-profile-b2-disk-CAS.json",
+        "manifest_SHA256": "516ce36f1a61c78a8b2981a9423ab67b724258518e065a9d5659f804df9a36fd",
+        "time": 1797298277.4567373,
+        "phase": "REMOVED",
+        "exclusive_handle": true,
+        "plan_SHA256": "2e1e386dff00a5cba8158e3ce8b56b394c9595d419e65969719cbf3958c61239",
+        "guide_SHA256": "fc964cfde9a6e2c4ec9b03cbc6e301a10f5e0f86c52302e93bfbaa2c64a509b2"
+      },
+      {
+        "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65-consumer-b1\\vm\\disk.img",
+        "case": "v65-consumer-b1",
+        "SHA256": "5118c1fe46f4102b9f6ab8bb27f3043b3456d4f42cf6afc5dd827da5f5677564",
+        "bytes": 2265661440,
+        "allocated_bytes": 758235136,
+        "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v65-consumer-b1-disk-CAS.json",
+        "manifest_SHA256": "22e8b5c62f9d63a34e210fac042439a1e7ca75e2f0144a8a33a18cdb192cf252",
+        "time": 1797298294.6639986,
+        "phase": "REMOVED",
+        "exclusive_handle": true,
+        "plan_SHA256": "2e1e386dff00a5cba8158e3ce8b56b394c9595d419e65969719cbf3958c61239",
+        "guide_SHA256": "fc964cfde9a6e2c4ec9b03cbc6e301a10f5e0f86c52302e93bfbaa2c64a509b2"
+      },
+      {
+        "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65-consumer-b2\\vm\\disk.img",
+        "case": "v65-consumer-b2",
+        "SHA256": "5a2713afb52df02f08b0691bf62881cd803258614998e9ba5a05b92d64bab8d4",
+        "bytes": 2265661440,
+        "allocated_bytes": 758235136,
+        "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v65-consumer-b2-disk-CAS.json",
+        "manifest_SHA256": "2d276a19827c78ca6aedaf9f36f8b8c30083318696194a09a1a0fa7429470d9d",
+        "time": 1797298317.080058,
+        "phase": "REMOVED",
+        "exclusive_handle": true,
+        "plan_SHA256": "2e1e386dff00a5cba8158e3ce8b56b394c9595d419e65969719cbf3958c61239",
+        "guide_SHA256": "fc964cfde9a6e2c4ec9b03cbc6e301a10f5e0f86c52302e93bfbaa2c64a509b2"
+      },
+      {
+        "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65r2-consumer-b2\\vm\\disk.img",
+        "case": "v65r2-consumer-b2",
+        "SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+        "bytes": 2265661440,
+        "allocated_bytes": 760754176,
+        "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v66-timer200-native-recovery-final-disk-CAS.json",
+        "manifest_SHA256": "0b3e44c51c71a3eb2f2347057aabf26afb35374f1ea4665291a0c4f0d452afd2",
+        "time": 1797298340.7514265,
+        "phase": "REMOVED",
+        "exclusive_handle": true,
+        "plan_SHA256": "2e1e386dff00a5cba8158e3ce8b56b394c9595d419e65969719cbf3958c61239",
+        "guide_SHA256": "fc964cfde9a6e2c4ec9b03cbc6e301a10f5e0f86c52302e93bfbaa2c64a509b2"
+      }
+    ],
+    "deferred": [],
+    "logical_bytes_removed": 13593968640,
+    "allocated_bytes_of_removed_files": 4552347648,
+    "free_before": 85964931072,
+    "free_after": 90249097216,
+    "volume_free_delta_may_include_other_activity": true,
+    "remaining_project_images": [
+      "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm\\disk.img"
+    ],
+    "remaining_Windows2000_ISOs": [
+      "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso"
+    ],
+    "one_disk_one_ISO": true,
+    "keep_disk_SHA256": "c6e3ad80ceedc6beda50b472ba9902131463cb8fc48e7d7001699e34ae50c7fb",
+    "keep_ISO_SHA256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+    "strict_binaries_sources_CAS_and_other_projects_modified": false
+  },
+  "verified_disks": [
+    {
+      "case": "v62-native-resume",
+      "sha256": "71bd4ea06c53a3ea1a15dc2a3d25f5565853a21fe7e484c7ee5938adee266ba3",
+      "bytes": 2265661440,
+      "allocated_before": 758218752
+    },
+    {
+      "case": "v64-profile-b1",
+      "sha256": "04ec97360ed7e91c868aa4b90000667a76e0113c294ffb7a6d741d7aff1c62f6",
+      "bytes": 2265661440,
+      "allocated_before": 758452224
+    },
+    {
+      "case": "v64-profile-b2",
+      "sha256": "a02be3d842bd94617db6f34dc22513fce7abe542d5b13e7d452a100dcb7a0274",
+      "bytes": 2265661440,
+      "allocated_before": 758452224
+    },
+    {
+      "case": "v65-consumer-b1",
+      "sha256": "5118c1fe46f4102b9f6ab8bb27f3043b3456d4f42cf6afc5dd827da5f5677564",
+      "bytes": 2265661440,
+      "allocated_before": 758235136
+    },
+    {
+      "case": "v65-consumer-b2",
+      "sha256": "5a2713afb52df02f08b0691bf62881cd803258614998e9ba5a05b92d64bab8d4",
+      "bytes": 2265661440,
+      "allocated_before": 758235136
+    },
+    {
+      "case": "v65r2-consumer-b2",
+      "sha256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+      "bytes": 2265661440,
+      "allocated_before": 760754176
+    }
+  ],
+  "sidecars_verified": 205,
+  "completed": "2026-12-15T01:47:41.978497+00:00",
+  "verified": true,
+  "logical_removed_previous": 13593968640,
+  "allocated_removed_previous": 4552347648,
+  "keep": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm\\disk.img",
+  "keep_sha256": "c6e3ad80ceedc6beda50b472ba9902131463cb8fc48e7d7001699e34ae50c7fb",
+  "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso",
+  "iso_sha256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e"
+}

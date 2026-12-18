@@ -1,0 +1,102 @@
+{
+  "version": 55,
+  "status": "EXPERIMENTAL_NOT_PROMOTED",
+  "authorization": "User request: maximize functional OS performance with independent 386/486 profiles while retaining strict reference",
+  "strict_reference": {
+    "preserved": true,
+    "ISO": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso",
+    "sha256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+    "note": "Preserved reference media; this does not newly certify every existing patch as strictly equivalent or Windows-stable."
+  },
+  "experimental_debug_contract": {
+    "original_TF_DB_trace_required": false,
+    "original_internal_instruction_addresses_required": false,
+    "fewer_instructions_allowed": true,
+    "internal_register_and_flag_changes_allowed_only_if_functionally_irrelevant": true,
+    "debugging_modified_code_must_work": true,
+    "fault_recovery_must_work": true
+  },
+  "mandatory": [
+    "Functional behavior and observation-point liveness/preconditions",
+    "Memory transaction width, permissions, COW, data integrity",
+    "Atomicity, concurrency and memory ordering",
+    "Calling convention, stack integrity and correct exception recovery",
+    "Ring0/Ring3 isolation and CPU-specific paths",
+    "All reachable entries, references, relocations and occupied/free byte maps",
+    "Reproducible profile-specific performance and stable Windows operation before promotion"
+  ],
+  "profiles": {
+    "strict-reference": {
+      "experimental": false,
+      "preserve_original_debug_contract": true
+    },
+    "maxperf-am386-dx40": {
+      "experimental": true,
+      "CPU_level": 3,
+      "promotion": "BLOCKED_PENDING_WINDOWS_VALIDATION"
+    },
+    "maxperf-intel-dx2-66": {
+      "experimental": true,
+      "CPU_level": 4,
+      "promotion": "BLOCKED_PENDING_WINDOWS_VALIDATION"
+    },
+    "maxperf-intel-dx4-100": {
+      "experimental": true,
+      "CPU_level": 4,
+      "promotion": "BLOCKED_PENDING_WINDOWS_VALIDATION"
+    },
+    "maxperf-amd-am5x86-133": {
+      "experimental": true,
+      "CPU_level": 4,
+      "promotion": "BLOCKED_PENDING_WINDOWS_VALIDATION"
+    },
+    "native-higher": {
+      "experimental": false,
+      "retain_original_code": true
+    },
+    "maxperf-amd-am5x86-160": {
+      "experimental": true,
+      "CPU_level": 4,
+      "configured_MHz": 160,
+      "physical_overclock_certified": false,
+      "promotion": "BLOCKED_PENDING_WINDOWS_VALIDATION"
+    }
+  },
+  "release_gates": [
+    "Z3 functional and precondition proofs",
+    "Component differential and fault-recovery tests",
+    "Concurrency/atomicity tests for affected operations",
+    "Installer, boot, desktop and applications on disposable guests",
+    "Prolonged stability under identical configurations",
+    "Strict-versus-maxperf Windows performance comparison",
+    "Reproducible performance improvement for each selected CPU profile"
+  ],
+  "never_auto_recover": [
+    "Memory/exception behavior failures",
+    "Unproved preconditions or entries",
+    "Atomicity/concurrency failures",
+    "Isolation or COW failures"
+  ],
+  "active_ISO_mutation": false,
+  "production_promotion": false,
+  "superoptimization": {
+    "SSA": true,
+    "widths": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "window_stages": [
+      "3-5",
+      "6-8",
+      "9-16",
+      "basic block up to32"
+    ],
+    "source": "superopt_ssa_v55.py",
+    "DP": "superopt_chains_v55.py",
+    "budgets": "reports/superopt-v55/real-catalog.json",
+    "Pareto": "reports/superopt-v55/costs/results.json",
+    "promotion": false
+  }
+}

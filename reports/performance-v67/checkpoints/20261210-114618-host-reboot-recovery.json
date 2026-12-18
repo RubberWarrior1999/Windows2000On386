@@ -1,0 +1,14 @@
+{
+  "unix": 1796903178.9936671,
+  "status": "HOST_REBOOT_INTERRUPTION_PRESERVED_FIVE_HOUR_EXTENSION_ACTIVE_NO_VM",
+  "current_state_SHA256": "c5040e3f51b44179fbf827d769f2a59f61aeba7c11de0ccfaf504ac628f90d5e",
+  "prior_archive_SHA256": "40d8bca56dc1231761369ad9bfdcf3531ac087ffd5b295ac00d1cc78c96101c0",
+  "interruptions_SHA256": "dfbed6088cec6841b42e494e6aafd7f7ec4695178431b5427a12368929572ec6",
+  "sources": {
+    "session-extension-20261210.json": "ca740017940790a0020f745391ade85f794a126bc9aec64f300f83be1390c461",
+    "original-boot/run22/interruption-recovery-evidence.json": "9bff5eba5b1a09cf51f2041cae563658e2f24208415b422cf2558771deb2e569",
+    "original-boot/run22/host-reboot-events-qualified.json": "754049c93883c980fe3d0fc779055538e6710b31e93ccc1606dfbb5761879b52",
+    "original-boot/run22/postmortem-storage-and-journals.json": "3cad765392d78261762cbe2309881f7d7f771e188f51c9338c7e8c1cee2b71ef",
+    "slot-archives/v67-installed-crt-finite-cost-host-reboot-incomplete.json": "5f2ef411d5ce9d1b81fd334c0dcf319f7ffcb4dfa323b2cee1cec133f3b1669f"
+  }
+}

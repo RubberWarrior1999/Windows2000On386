@@ -1,0 +1,17 @@
+{
+  "unix": 1796886320.147053,
+  "status": "RUN20_COST_ACTIVE_COLD_CAPTURED_NATIVE_CHAIN_QUALIFIED",
+  "current_state_SHA256": "c26445489a2e4fc1e61f8fc52308a51970c6ccaeb464261abbdd3b6c03396dba",
+  "prior_archive_SHA256": "be0b466cad9c691d44eddd53dbcc5f3515579181d6c731ff1728f98a110d168f",
+  "sources": {
+    "slot-archives/v67-native-followup-confirmed-retained-math.json": "41552a4676c7be109e35a0c7b66070ef4113c054b534c751769267daa5a86569",
+    "original-boot/run19/native-after-math-analysis.json": "b27a0169671a2bef47faee7b9746af5bf720517f72c149c36cd2c5458078c626",
+    "original-boot/run19/native-contract-review.json": "63f0a57c09ed97fac57ee5b29fe7ca203094a543f9c93d9d9141eb3126af93cf",
+    "original-boot/run20/owner.json": "9a77daba7847b4b06f3284ea2ef1b9bef21837efb549a011ea2c03270d609733",
+    "original-boot/run20/build.json": "d318d7fe5c846ccbf06da5a6a3271093f8d7324cf64b6dc2690f64eb33e41308",
+    "original-boot/run20/checkpoint-1.json": "d20daec6f0598d0a91152e24d84607e87ece2ecd713ee2bff175b8bf7bb9d02f",
+    "original-boot/run20/checkpoint-2.json": "bccf3f2652eb64e25e16747dbece197934cbf5538152c37c9b21931fa1e881e6",
+    "math-timing/binary-timing-ordering.json": "560519319adcdade3a6bbdd908c9f6bb3a1c5fb57b32ad2899203ffed406660c"
+  },
+  "live_WORK_not_copied_or_hashed": true
+}

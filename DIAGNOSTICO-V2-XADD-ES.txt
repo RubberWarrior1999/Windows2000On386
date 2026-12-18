@@ -1,0 +1,81 @@
+Windows 2000 en Am386DX40 — diagnóstico de v2, 7 de octubre de 2026
+
+RESULTADO
+
+La v2 supera las dos comprobaciones explícitas de admisión de CPU que se han
+parcheado. Se conserva el tipo real de procesador 3. El siguiente fallo recuperado
+en RAM es una instrucción LOCK XADD del kernel durante la inicialización.
+La pantalla sigue mostrando "Setup is starting Windows 2000"; no se ha llegado
+al menú de instalación de texto ni a una instalación completa.
+
+PRIMER FALLO RECUPERADO
+
+ NTKRNLMP.EXE, VA 0x804DC69B / RVA y offset de archivo 0xDC69B:
+ F0 0F C1 01 = LOCK XADD DWORD PTR [ECX], EAX.
+
+La RAM conserva un EXCEPTION_RECORD en VA 0x80475994 / físico 0x475994:
+ código 0xC000001D, flags 0, registro anidado 0,
+ dirección de excepción 0x804DC69B, número de parámetros 0.
+Los cuatro bytes de XADD coinciden con el kernel v2 y con la captura de RAM
+durante carga, antes de que se corrompiera la pila en el fallo final.
+
+La inicialización entra en su manejador de excepción y llama a KeBugCheck(0x78).
+La pila conserva la llamada a KeBugCheckEx del wrapper en físico 0x475ECC:
+ retorno 0x8042BDF5, código 0x78 y cuatro parámetros cero.
+El retorno del wrapper es 0x805577E1, inmediatamente después del CALL de
+la secuencia PUSH 0x78 / CALL KeBugCheck en RVA 0x1577DA.
+El nombre del código 0x78 es PHASE0_EXCEPTION.
+
+POR QUÉ NO APARECE UNA PANTALLA DE ERROR
+
+KeBugCheckEx contiene otro LOCK XADD idéntico en VA 0x8042C57D,
+RVA/offset de archivo 0x2C57D. La RAM conserva un segundo EXCEPTION_RECORD
+en físico 0x475A80 con código 0xC000001D y dirección 0x8042C57D.
+También aparecen otras 16 copias de excepción en esa instrucción y llamadas
+anidadas de bugcheck 0x1E, seguidas por doble fallo y fallos de página.
+
+El estado final es EIP 0x23 y ESP 0x808591CA, ambos sin traducción válida en
+el directorio de páginas de este arranque. La vigilancia de 240 segundos tomó
+36.836 muestras con EIP 0x23 y capturó 488 muestras con aborto de página 14.
+La RAM completa de 32 MiB coincide en dos lecturas sucesivas:
+ 45d12edab9131ebcd2d69a57a24e9042730bb8af20c5a215171fe294ba686e4b.
+No es una espera normal de Setup. La interfaz de 86Box seguía emulando.
+
+VERIFICACIÓN DEL PARCHE
+
+La rama del kernel en RVA 0x15742E contiene EB 0F tanto durante la carga como
+al terminar. La estructura PRCB conserva CPU tipo 3 y las características de
+kernel son 0x200, asignadas por la rutina posterior a la comprobación de CPU.
+No aparece en estas capturas la llamada anterior con parámetros 0x5D / 0x386.
+El kernel v2 cargado procede del archivo con SHA256:
+ 57333f53e7afd5e3ad42d9318d5f4d57c05840b49571e6a8baef128a814731c4.
+
+ALCANCE Y LÍMITES
+
+Se examinó la instancia v2 que abrió el usuario, PID 30516. La configuración
+selecciona Am386DX40, 387, 32 MiB, recompilador desactivado y la ISO v2.
+Durante este diagnóstico no se reinició la VM, ni se escribió en su memoria,
+ni se aplicó un nuevo parche a la ISO. La captura de excepciones se reconstruye
+desde RAM y llamadas del código; no es una traza de todas las instrucciones.
+El muestreo continuo empezó después del fallo inicial, y conserva su estado final.
+
+SIGUIENTE ITERACIÓN
+
+Adaptar el soporte de instrucciones 386 aprendido en NT4 a los puntos y estructuras
+de este kernel. XADD debe conservar ambos resultados y los flags de la suma;
+omitir la instrucción con NOP no reproduce su comportamiento.
+Debe cubrirse también el camino de bugcheck para que los fallos posteriores se
+puedan observar. Mantener alcance de una CPU y tratamiento correcto de operandos
+paginados y fallos nativos. CMPXCHG, INVLPG, BSWAP y las diferencias de protección
+de memoria siguen siendo trabajo posterior; este hallazgo no acredita compatibilidad.
+
+EVIDENCIA
+
+ reports/iteration2-diagnosis.json: comprobaciones exactas y resultados.
+ reports/v2-live-30516/: RAM durante carga y 24 muestras de CPU.
+ reports/v2-transition-30516/: 36.836 muestras de solo lectura.
+ reports/v2-stop-30516/: RAM final, CPU, registros candidatos y llamadas recuperadas.
+ write_iteration2_diagnosis.py: revalida los registros y genera el informe.
+
+Referencia del nombre del código 0x78:
+https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x78--phase0-exception

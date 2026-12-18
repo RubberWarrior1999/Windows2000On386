@@ -1,0 +1,14 @@
+"""Reuse scoped evidence; no coverage or MM microtest closes global premises."""
+from v66_common import *
+
+def main():
+    old=read(V64/'domains/contracts.json');coverage=read(O/'Windows/COM-R3-complete/analysis.json');rows=[]
+    for variant in old['snapshots']:
+        path=Path(variant['path']);assert path.stat().st_size==variant['bytes'] and sha(path)==variant['sha256']
+        rows.append(dict(name=variant['name'],bytes=variant['bytes'],SHA256=variant['sha256'],potential_recovered_bytes=151-variant['bytes'],real_consumers_observed=coverage['observed_consumers'],real_fallback_calls_observed=coverage['fallback'],certified_reusable_bytes=0,integration='ORIGINAL_REFERENCE' if variant['bytes']==151 else 'BLOCKED',pending=[] if variant['bytes']==151 else ['Actual consumer stack observer/alias/escape/lifetime contract','All code entries/readers/copies and interior relocation closure','Concurrency and complete memory-order contract','Actual changed fallback stack operations: faults, COW, permissions, recovery','Whole-system integration, stability and per-CPU net profitability']))
+    rows[2]['pending']+=['Provider mapping/contents/permissions stability for every added or combined guard read','Contextual preconditions on all actual paths, not sampled snapshots']
+    mm=R/'reports/atomic-contracts-v61/DXTMSFT/windows-frequency';save('DXT/closure-ledger.json',dict(source_image=old['image'],variants=rows,coverage_evidence='Windows/COM-R3-complete/analysis.json',covered_domain='Directed lifecycle of original instrumented helper copies; recognized route392 times at49consumers',counterexamples_retained=dict(provider_snapshot_is_not_lifetime=old['snapshot_counterexample']['key'],normal_state_proof_is_not_exception_contract=True,zero_observed_fallback_is_not_dead_code=True),existing_MM_fixture=dict(executable=str(mm/'B43PROBE.EXE'),SHA256=sha(mm/'B43PROBE.EXE'),status='COMPILED_EXISTING_FIXTURE_PENDING_NATIVE_ATTEMPT',cases=dict(normal_and_repaired_faults=40,COW=8),limits=['Only one actual fallback mode with writable target','COW output case follows recognized path','Does not establish arbitrary stack remapping/observers or every exception context','Does not exercise128-byte body']),new_SMT_queries=0,global_reusable_bytes=0,reason='Existing conditional normal-state proofs and non-vacuity evidence retained; applicability must be independently closed. No circular certificate inference.'))
+    decision('DXT','partial',['DXT/closure-ledger.json','Windows/COM-R3-complete/analysis.json'],['142: stack observers and changed fallback exceptional/ordering contract','128: additionally provider lifetime and guard-read exception observations'],'Execute existing MM fixture; retain original helper for real consumers')
+    print('DXT variants151/142/128 retained; no uncertified bytes assigned',flush=True)
+
+if __name__=='__main__':main()

@@ -1,0 +1,444 @@
+{
+  "status": "INSTALLED_FULL_DWORD_RETURN_AND_CALLEE_SAVE_PROOF_PASS_NOT_A_REPLACEMENT",
+  "installed_image_SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+  "entry_RVA": 7956,
+  "analysis_source_SHA256": "27187f067f3da853039bba9fef233f409208e9452773666310955ab4bd0fe192",
+  "retained_private_contract_SHA256": "d8eec2505e750c292eaf89a9037f7c0f344e146d3421c61bd70dbba81b2ebed5",
+  "instructions": 60,
+  "source_instructions": [
+    {
+      "RVA": 7956,
+      "bytes": "53",
+      "text": "push ebx"
+    },
+    {
+      "RVA": 7957,
+      "bytes": "8b5c2408",
+      "text": "mov ebx, dword ptr [esp + 8]"
+    },
+    {
+      "RVA": 7961,
+      "bytes": "33c0",
+      "text": "xor eax, eax"
+    },
+    {
+      "RVA": 7963,
+      "bytes": "55",
+      "text": "push ebp"
+    },
+    {
+      "RVA": 7964,
+      "bytes": "f6c301",
+      "text": "test bl, 1"
+    },
+    {
+      "RVA": 7967,
+      "bytes": "57",
+      "text": "push edi"
+    },
+    {
+      "RVA": 7968,
+      "bytes": "7403",
+      "text": "je 0x1f25"
+    },
+    {
+      "RVA": 7970,
+      "bytes": "6a10",
+      "text": "push 0x10"
+    },
+    {
+      "RVA": 7972,
+      "bytes": "58",
+      "text": "pop eax"
+    },
+    {
+      "RVA": 7973,
+      "bytes": "f6c304",
+      "text": "test bl, 4"
+    },
+    {
+      "RVA": 7976,
+      "bytes": "7402",
+      "text": "je 0x1f2c"
+    },
+    {
+      "RVA": 7978,
+      "bytes": "0c08",
+      "text": "or al, 8"
+    },
+    {
+      "RVA": 7980,
+      "bytes": "f6c308",
+      "text": "test bl, 8"
+    },
+    {
+      "RVA": 7983,
+      "bytes": "7402",
+      "text": "je 0x1f33"
+    },
+    {
+      "RVA": 7985,
+      "bytes": "0c04",
+      "text": "or al, 4"
+    },
+    {
+      "RVA": 7987,
+      "bytes": "f6c310",
+      "text": "test bl, 0x10"
+    },
+    {
+      "RVA": 7990,
+      "bytes": "7402",
+      "text": "je 0x1f3a"
+    },
+    {
+      "RVA": 7992,
+      "bytes": "0c02",
+      "text": "or al, 2"
+    },
+    {
+      "RVA": 7994,
+      "bytes": "f6c320",
+      "text": "test bl, 0x20"
+    },
+    {
+      "RVA": 7997,
+      "bytes": "7402",
+      "text": "je 0x1f41"
+    },
+    {
+      "RVA": 7999,
+      "bytes": "0c01",
+      "text": "or al, 1"
+    },
+    {
+      "RVA": 8001,
+      "bytes": "f6c302",
+      "text": "test bl, 2"
+    },
+    {
+      "RVA": 8004,
+      "bytes": "7405",
+      "text": "je 0x1f4b"
+    },
+    {
+      "RVA": 8006,
+      "bytes": "0d00000800",
+      "text": "or eax, 0x80000"
+    },
+    {
+      "RVA": 8011,
+      "bytes": "0fb7cb",
+      "text": "movzx ecx, bx"
+    },
+    {
+      "RVA": 8014,
+      "bytes": "56",
+      "text": "push esi"
+    },
+    {
+      "RVA": 8015,
+      "bytes": "8bd1",
+      "text": "mov edx, ecx"
+    },
+    {
+      "RVA": 8017,
+      "bytes": "be000c0000",
+      "text": "mov esi, 0xc00"
+    },
+    {
+      "RVA": 8022,
+      "bytes": "bf00030000",
+      "text": "mov edi, 0x300"
+    },
+    {
+      "RVA": 8027,
+      "bytes": "23d6",
+      "text": "and edx, esi"
+    },
+    {
+      "RVA": 8029,
+      "bytes": "bd00020000",
+      "text": "mov ebp, 0x200"
+    },
+    {
+      "RVA": 8034,
+      "bytes": "0f854b010100",
+      "text": "jne 0x120b3"
+    },
+    {
+      "RVA": 8040,
+      "bytes": "23cf",
+      "text": "and ecx, edi"
+    },
+    {
+      "RVA": 8042,
+      "bytes": "5e",
+      "text": "pop esi"
+    },
+    {
+      "RVA": 8043,
+      "bytes": "0f8470010100",
+      "text": "je 0x120e1"
+    },
+    {
+      "RVA": 8049,
+      "bytes": "3bcd",
+      "text": "cmp ecx, ebp"
+    },
+    {
+      "RVA": 8051,
+      "bytes": "7505",
+      "text": "jne 0x1f7a"
+    },
+    {
+      "RVA": 8053,
+      "bytes": "0d00000100",
+      "text": "or eax, 0x10000"
+    },
+    {
+      "RVA": 8058,
+      "bytes": "5f",
+      "text": "pop edi"
+    },
+    {
+      "RVA": 8059,
+      "bytes": "5d",
+      "text": "pop ebp"
+    },
+    {
+      "RVA": 8060,
+      "bytes": "f6c710",
+      "text": "test bh, 0x10"
+    },
+    {
+      "RVA": 8063,
+      "bytes": "5b",
+      "text": "pop ebx"
+    },
+    {
+      "RVA": 8064,
+      "bytes": "0f8565010100",
+      "text": "jne 0x120eb"
+    },
+    {
+      "RVA": 8070,
+      "bytes": "c3",
+      "text": "ret "
+    },
+    {
+      "RVA": 73907,
+      "bytes": "81fa00040000",
+      "text": "cmp edx, 0x400"
+    },
+    {
+      "RVA": 73913,
+      "bytes": "741e",
+      "text": "je 0x120d9"
+    },
+    {
+      "RVA": 73915,
+      "bytes": "81fa00080000",
+      "text": "cmp edx, 0x800"
+    },
+    {
+      "RVA": 73921,
+      "bytes": "740f",
+      "text": "je 0x120d2"
+    },
+    {
+      "RVA": 73923,
+      "bytes": "3bd6",
+      "text": "cmp edx, esi"
+    },
+    {
+      "RVA": 73925,
+      "bytes": "0f859dfefeff",
+      "text": "jne 0x1f68"
+    },
+    {
+      "RVA": 73931,
+      "bytes": "0bc7",
+      "text": "or eax, edi"
+    },
+    {
+      "RVA": 73933,
+      "bytes": "e996fefeff",
+      "text": "jmp 0x1f68"
+    },
+    {
+      "RVA": 73938,
+      "bytes": "0bc5",
+      "text": "or eax, ebp"
+    },
+    {
+      "RVA": 73940,
+      "bytes": "e98ffefeff",
+      "text": "jmp 0x1f68"
+    },
+    {
+      "RVA": 73945,
+      "bytes": "80cc01",
+      "text": "or ah, 1"
+    },
+    {
+      "RVA": 73948,
+      "bytes": "e987fefeff",
+      "text": "jmp 0x1f68"
+    },
+    {
+      "RVA": 73953,
+      "bytes": "0d00000200",
+      "text": "or eax, 0x20000"
+    },
+    {
+      "RVA": 73958,
+      "bytes": "e98ffefeff",
+      "text": "jmp 0x1f7a"
+    },
+    {
+      "RVA": 73963,
+      "bytes": "0d00000400",
+      "text": "or eax, 0x40000"
+    },
+    {
+      "RVA": 73968,
+      "bytes": "e991fefeff",
+      "text": "jmp 0x1f86"
+    }
+  ],
+  "queries": [
+    {
+      "name": "domain",
+      "result": "sat",
+      "expected": "sat",
+      "SHA256": "78b50bbc67b6de2b5ff29ec650f8ab98362bf8c76ef0b03aeb0b9e115824ab74",
+      "model": "[]"
+    },
+    {
+      "name": "installed-all-paths-return",
+      "result": "unsat",
+      "expected": "unsat",
+      "SHA256": "676cacaf68eb4b65e12eb7219540ca409e484455fc51fcd3d24c76bdd2e560d5"
+    },
+    {
+      "name": "private-mapper-domain",
+      "result": "unsat",
+      "expected": "unsat",
+      "SHA256": "c0e110c93814e9296f083df5fef87164821d4f390cfa354618877c06c70b490e"
+    },
+    {
+      "name": "installed-full-DWORD-return-matches-private-low16",
+      "result": "unsat",
+      "expected": "unsat",
+      "SHA256": "f1c2adbbdcf000a7bf4cfa6cf50888664627a71406f9b45597dac8e27b2a205e"
+    },
+    {
+      "name": "installed-upper16-do-not-affect-return",
+      "result": "unsat",
+      "expected": "unsat",
+      "SHA256": "5c2ecf534c871c66b36f844f9fa8dcae0a4096549ba70fde8feeee6fc40a7542"
+    },
+    {
+      "name": "installed-nonvolatile-registers-and-SP",
+      "result": "unsat",
+      "expected": "unsat",
+      "SHA256": "bee5108563f6e9d1df8c4cc94653fcb5c6f5391af66f3bbef6649eead783b214"
+    },
+    {
+      "name": "negative-control-return-bit",
+      "result": "sat",
+      "expected": "sat",
+      "SHA256": "4346fc2cd3716da0052f7eed363a38a2c5aca1442aa06b0a7156f0c41e4edb90",
+      "model": "[INSTALLED_ARGUMENT_DWORD = 0]"
+    }
+  ],
+  "actual_original_stack_events": [
+    {
+      "RVA": 7956,
+      "kind": "private-stack-write",
+      "entry_SP_offset": -4,
+      "bytes": 4
+    },
+    {
+      "RVA": 7957,
+      "kind": "argument-read",
+      "entry_SP_offset": 4,
+      "bytes": 4
+    },
+    {
+      "RVA": 7963,
+      "kind": "private-stack-write",
+      "entry_SP_offset": -8,
+      "bytes": 4
+    },
+    {
+      "RVA": 7967,
+      "kind": "private-stack-write",
+      "entry_SP_offset": -12,
+      "bytes": 4
+    },
+    {
+      "RVA": 7970,
+      "kind": "private-stack-write",
+      "entry_SP_offset": -16,
+      "bytes": 4
+    },
+    {
+      "RVA": 7972,
+      "kind": "private-stack-read",
+      "entry_SP_offset": -16,
+      "bytes": 4
+    },
+    {
+      "RVA": 8014,
+      "kind": "private-stack-write",
+      "entry_SP_offset": -16,
+      "bytes": 4
+    },
+    {
+      "RVA": 8042,
+      "kind": "private-stack-read",
+      "entry_SP_offset": -16,
+      "bytes": 4
+    },
+    {
+      "RVA": 8058,
+      "kind": "private-stack-read",
+      "entry_SP_offset": -12,
+      "bytes": 4
+    },
+    {
+      "RVA": 8059,
+      "kind": "private-stack-read",
+      "entry_SP_offset": -8,
+      "bytes": 4
+    },
+    {
+      "RVA": 8063,
+      "kind": "private-stack-read",
+      "entry_SP_offset": -4,
+      "bytes": 4
+    },
+    {
+      "RVA": 8070,
+      "kind": "return-address-read",
+      "entry_SP_offset": 0,
+      "bytes": 4
+    }
+  ],
+  "argument_bits_unrestricted": 32,
+  "initial_GPR_bits_unrestricted": 256,
+  "original_frame_precondition": "Valid private four-byte stack cells at entrySP-16 through entrySP+7; argument and return address do not alias scratch saves.",
+  "caller_upper_word_need_not_be_initialized": true,
+  "not_proven": [
+    "Replacement memory/stack event equivalence",
+    "Full volatile registers/flags at actual installed callers",
+    "All entry/relocation and occupied-byte closure",
+    "New installed-source alternative, native costs and stability"
+  ],
+  "replacement_generated": false,
+  "old_private_offsets_or_costs_transferred": false,
+  "public_API_or_x87_hardware_execution_repeated": false,
+  "system_integration_admitted": false
+}

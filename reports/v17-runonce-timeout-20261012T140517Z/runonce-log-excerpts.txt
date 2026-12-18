@@ -1,0 +1,3 @@
+EXE name: D:\WINNT.1\system32\rundll32.exe
+Installing section InstallService from D:\WINNT.1\INF\wbemnt5.inf.
+Runonce appears to be taking a long time, we will wait for it no longer.

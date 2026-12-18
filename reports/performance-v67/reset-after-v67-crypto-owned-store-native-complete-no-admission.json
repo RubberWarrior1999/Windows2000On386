@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-crypto-owned-store-native-complete-no-admission",
+  "prior_SHA256": "5342f141e45afe70511b7fdfcb153c4eef182a779d4f6ac9a2c261165bcff286",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

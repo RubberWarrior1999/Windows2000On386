@@ -1,0 +1,20 @@
+{
+  "status": "BOUNDED_INSTALLED_MAPPER_ADAPTATION_FITS_NOT_YET_CERTIFIED",
+  "installed_image_SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+  "entry_RVA": 7956,
+  "capacity_bytes": 115,
+  "code_bytes": 101,
+  "code": "8b54240431c0f6c2017402b010f6c20474020c08f6c20874020c04f6c21074020c02f6c220740140f6c20274050d0000080089d181e1000c0000c1e90209c889d181e10003000075070d00000200eb0a80fd0275050d00000100f6c61074050d00000400c3",
+  "rationale": "Retain the same full-DWORD input and mapping; compute rounding bits as (CW & 0xC00)>>2 and use byte ORs for low masks. All logic stays in the original hot footprint. The first direct relocation attempt135bytes remains a negative.",
+  "previous_layout_attempt": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\installed-msvcrt-port-layout\\layout.json",
+  "previous_layout_attempt_SHA256": "d386b2f4eb49e2a652a4fddae385b5ee8f2ca91f54c1c759d389c9585dacfbbe",
+  "binary_or_DLL_modified": false,
+  "catalog_entries_added": 0,
+  "integration_admitted": false,
+  "required": [
+    "Exact all32-bit value/ABI/defined flags proof",
+    "Original private-stack and permission/recovery composition",
+    "All legitimate entries and installed callers",
+    "Actual installed public APIs/debug/concurrency and finite native costs"
+  ]
+}

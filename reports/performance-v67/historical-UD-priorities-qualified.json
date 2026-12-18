@@ -1,0 +1,267 @@
+{
+  "status": "HISTORICAL_PRIORITY_ONLY_NOT_V67_OPERATION_COUNTS",
+  "sources": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v63\\profile-workload\\all-target-counts.json",
+      "SHA256": "e630142c8d5d3cb0fd33ed003ace7eea68be7514d05fa863d8d43766ddad889f"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v63\\profile-workload\\attributed-opcode-rows.json",
+      "SHA256": "f149276d9b5847fafb81992ad9a79f65f1271535517cd8b236e15f67414066de"
+    }
+  ],
+  "rank": [
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 343501,
+      "PC": 2152021453,
+      "captured_UD_deliveries": 47184,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "kernel32.dll",
+      "RVA": 46558,
+      "PC": 2086122974,
+      "captured_UD_deliveries": 29961,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "kernel32.dll",
+      "RVA": 46538,
+      "PC": 2086122954,
+      "captured_UD_deliveries": 29024,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 222270,
+      "PC": 2151900222,
+      "captured_UD_deliveries": 14264,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 311299,
+      "PC": 2151989251,
+      "captured_UD_deliveries": 6557,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 222299,
+      "PC": 2151900251,
+      "captured_UD_deliveries": 4899,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 315625,
+      "PC": 2151993577,
+      "captured_UD_deliveries": 3385,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 315561,
+      "PC": 2151993513,
+      "captured_UD_deliveries": 3332,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "kernel32.dll",
+      "RVA": 46601,
+      "PC": 2086123017,
+      "captured_UD_deliveries": 3306,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "UNATTRIBUTED",
+      "RVA": null,
+      "PC": 4276345231,
+      "captured_UD_deliveries": 2458,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "UNATTRIBUTED",
+      "RVA": null,
+      "PC": 4276345276,
+      "captured_UD_deliveries": 2458,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 318495,
+      "PC": 2151996447,
+      "captured_UD_deliveries": 1852,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 320857,
+      "PC": 2151998809,
+      "captured_UD_deliveries": 1821,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 256958,
+      "PC": 2151934910,
+      "captured_UD_deliveries": 1654,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 262246,
+      "PC": 2151940198,
+      "captured_UD_deliveries": 1119,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "kernel32.dll",
+      "RVA": 46579,
+      "PC": 2086122995,
+      "captured_UD_deliveries": 922,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "win32k.sys",
+      "RVA": 81024,
+      "PC": 2684435584,
+      "captured_UD_deliveries": 800,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "win32k.sys",
+      "RVA": 221683,
+      "PC": 2684576243,
+      "captured_UD_deliveries": 690,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "win32k.sys",
+      "RVA": 221685,
+      "PC": 2684576245,
+      "captured_UD_deliveries": 690,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    },
+    {
+      "module": "ntdll.dll",
+      "RVA": 32774,
+      "PC": 2012774406,
+      "captured_UD_deliveries": 604,
+      "completed_operations": null,
+      "retries_separately_identified": false,
+      "new_v67_measurement": false
+    }
+  ],
+  "requested_sites": [
+    {
+      "module": "ntoskrnl.exe",
+      "RVA": 343501,
+      "captured_UD_deliveries": 47184,
+      "entry_or_branch_records": [
+        {
+          "id": 93,
+          "module": "ntoskrnl.exe",
+          "base": 2151677952,
+          "RVA": 343501,
+          "pc": 2152021453,
+          "kind": "selected_branch",
+          "bytes": "e93e3f280090",
+          "lifetime": "permanent",
+          "configured_hex_ID": 147,
+          "cr3_filter": 0,
+          "post_nonfault_dispatches": 10540,
+          "byte_matches": 10540,
+          "mismatch": 0,
+          "unreadable": 0,
+          "overflow": 0,
+          "scope": "Boot through frozen completion; includes other processes, not workload-only",
+          "full_helper_cost": null,
+          "complete_source_lifetime_certificate": false
+        },
+        {
+          "id": 94,
+          "module": "ntoskrnl.exe",
+          "base": 2151677952,
+          "RVA": 343501,
+          "pc": 2152021453,
+          "kind": "original_disk_encoding",
+          "bytes": "0fc101408bce",
+          "lifetime": "permanent",
+          "configured_hex_ID": 148,
+          "cr3_filter": 0,
+          "post_nonfault_dispatches": 10540,
+          "byte_matches": 0,
+          "mismatch": 10540,
+          "unreadable": 0,
+          "overflow": 0,
+          "scope": "Boot through frozen completion; includes other processes, not workload-only",
+          "full_helper_cost": null,
+          "complete_source_lifetime_certificate": false
+        }
+      ]
+    },
+    {
+      "module": "kernel32.dll",
+      "RVA": 46558,
+      "captured_UD_deliveries": 29961,
+      "entry_or_branch_records": []
+    },
+    {
+      "module": "kernel32.dll",
+      "RVA": 46538,
+      "captured_UD_deliveries": 29024,
+      "entry_or_branch_records": []
+    },
+    {
+      "module": "crypt32.dll",
+      "RVA": 54634,
+      "captured_UD_deliveries": 0,
+      "entry_or_branch_records": []
+    }
+  ],
+  "count_contract": "UD rows count captured invalid-opcode exception deliveries in the historical profiler. Helper/branch counters are different observables. Neither is assumed equal to completed logical operations; retry sequences were not individually recorded.",
+  "zero_at_crypto_d56a_is_not_absence_of_activity": "D56A contains LEA/PUSH/CALL, not the XADD delivery site; the old called KERNEL32 increment may deliver at B5CA.",
+  "v67_crypto_logical_operations": "Source-published successful duplicate/release and per-case state checks; run09 obtained zero timed samples.",
+  "new_global_UD_cost_inferred": false,
+  "catalog_expanded": false
+}

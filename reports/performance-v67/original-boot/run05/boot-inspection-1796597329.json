@@ -1,0 +1,151 @@
+{
+  "unix": 1796597329.354383,
+  "VM_pid": 32084,
+  "actual_CR3": "0x23b000",
+  "kernel_anchor_matches": true,
+  "kernel_anchor_actual": "558bec81ec74030000538b5d085681fbe500000057750de8da0600006a03ff15",
+  "kernel_anchor_expected": "558bec81ec74030000538b5d085681fbe500000057750de8da0600006a03ff15",
+  "bugcheck": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "timer_period": 200,
+  "processes": [
+    {
+      "name": "System",
+      "pid": 8,
+      "CR3": "0x30000"
+    },
+    {
+      "name": "smss.exe",
+      "pid": 124,
+      "CR3": "0x1f3e000"
+    },
+    {
+      "name": "csrss.exe",
+      "pid": 148,
+      "CR3": "0x1810000"
+    },
+    {
+      "name": "winlogon.exe",
+      "pid": 168,
+      "CR3": "0x995000"
+    },
+    {
+      "name": "services.exe",
+      "pid": 196,
+      "CR3": "0x1d3c000"
+    },
+    {
+      "name": "lsass.exe",
+      "pid": 208,
+      "CR3": "0x1e13000"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 396,
+      "CR3": "0x99d000"
+    },
+    {
+      "name": "spoolsv.exe",
+      "pid": 424,
+      "CR3": "0x13c2000"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 456,
+      "CR3": "0x14f0000"
+    },
+    {
+      "name": "regsvc.exe",
+      "pid": 492,
+      "CR3": "0x1889000"
+    },
+    {
+      "name": "MSTask.exe",
+      "pid": 532,
+      "CR3": "0xe91000"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 584,
+      "CR3": "0x20b000"
+    },
+    {
+      "name": "Explorer.EXE",
+      "pid": 636,
+      "CR3": "0x11cb000"
+    },
+    {
+      "name": "B43PROBE.EXE",
+      "pid": 756,
+      "CR3": "0x23b000"
+    }
+  ],
+  "consumer_progress": {
+    "scope": "Read-only unpaused mutable progress; not a coherent checkpoint or admission",
+    "pid": 756,
+    "shared_GetTickCount_ms": 698506,
+    "phase": [
+      1721815053,
+      1,
+      756,
+      752,
+      2147344384,
+      210786368,
+      31294936,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ready": [
+      1740701678,
+      1,
+      1,
+      0
+    ],
+    "stress_row0": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6880,
+      0,
+      112463718,
+      0,
+      1757184,
+      0,
+      0,
+      0,
+      0,
+      0,
+      429,
+      13728,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3713013109
+    ]
+  }
+}

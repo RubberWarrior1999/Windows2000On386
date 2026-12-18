@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d25e8e678c3769099bd662166e852c893bb6b1842f03164591fbcef3333076a3-ma0ed6~1.cab: XAudio2_0.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d25e8e678c3769099bd662166e852c893bb6b1842f03164591fbcef3333076a3-ma0ed6~1.cab: XAudio2_0_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d25e8e678c3769099bd662166e852c893bb6b1842f03164591fbcef3333076a3-ma0ed6~1.cab: XAudio2_0_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d25e8e678c3769099bd662166e852c893bb6b1842f03164591fbcef3333076a3-ma0ed6~1.cab: XAudio2_0_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d25e8e678c3769099bd662166e852c893bb6b1842f03164591fbcef3333076a3-ma0ed6~1.cab: Mar2008_XAudio_x86.inf
+
+5 total de archivos.

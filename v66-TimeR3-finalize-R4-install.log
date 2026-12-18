@@ -1,0 +1,11 @@
+[('/RTL66R3.TXT', False, {'NORMAL_CASES_PER_VARIANT': True, 'NORMAL_FAILURES_TOTAL': True, 'FAULT_CASES': True, 'COW_VARIANTS_COMPLETED': True, 'CONCURRENT_API_CALLS': True, 'FAILURES': False, 'binding': True, 'complete': False, 'fault_records': True, 'fault_contexts': True, 'steps': False, 'hardware_breakpoints': False, 'perf': False}, {'old_ms': [], 'new_ms': [], 'original_mean_ms': None, 'new_mean_ms': None, 'balanced_block_savings_ms': [], 'AA_drift_ms': None, 'positive_both_blocks': False, 'robust_Windows_speedup_established': False, 'small_sample_limitation': 'Only two balanced blocks; AA drift is a screening control, not a hardware/system performance certificate', 'GetTickCount_resolution_not_independently_calibrated': True, 'CPU_cycles_not_derived_from_Windows_ms': True})]
+Delta 268435456 bytes read; 1590 changed blocks
+Delta 536870912 bytes read; 1590 changed blocks
+Delta 805306368 bytes read; 1594 changed blocks
+Delta 1073741824 bytes read; 12928 changed blocks
+Delta 1342177280 bytes read; 15503 changed blocks
+Delta 1610612736 bytes read; 15503 changed blocks
+Delta 1879048192 bytes read; 15503 changed blocks
+Delta 2147483648 bytes read; 15503 changed blocks
+Delta verified 15503 18023348
+R4 installed in existing private slot

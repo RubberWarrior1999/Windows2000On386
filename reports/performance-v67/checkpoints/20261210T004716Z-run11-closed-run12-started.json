@@ -1,0 +1,36 @@
+{
+  "UTC": "20261210T004716Z",
+  "prior_CURRENT_STATE_SHA256": "ea4c534184f9168ef80175d160b3953051a152b5e724719f3d60d47beaa4c1f5",
+  "history_gzip": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\checkpoints\\20261210T004716Z-previous-current-state.md.gz",
+  "history_gzip_SHA256": "7fd1d66a60fe4e3ebf5696020b8aa80f9fb4eb782a72704e73b2205f3d239ce4",
+  "status": "RUN11_FINITE_NO_ADMISSION_RUN12_ORIGINAL_DIAGNOSTIC_ACTIVE",
+  "bindings": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run11\\result.json",
+      "SHA256": "6b45cbb30e0f112dd0e877eaffe4974e934f2214b6e11a79efb2fb056950f6bf"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run11\\public-api-analysis.json",
+      "SHA256": "b59f09f2d88bbced69fca60958076acab67bbe4a41e6efcc9051b330be804f71"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run11\\decision-provenance.json",
+      "SHA256": "2d57ac2cb8e695787cafc937c3201b0ce39bfc5f5d46d8f22eee4c70f64c4365"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\slot-archives\\v67-crypto-owned-store-native-complete-no-admission.json",
+      "SHA256": "e146d66e963739495c7ef7a4a3beeb6a1a495504107f44c1c5ae31c13028c835"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run12\\build.json",
+      "SHA256": "36bc5ebf97cdbdd53cbecbb48b9d05ca49966710fd4a8353c31bb45442cdb068"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run12\\owner.json",
+      "SHA256": "95c8981d6406329a9dc40cbeb93d741b921ae699ff1bc1ebbd700875e2700500"
+    }
+  ],
+  "active_VM_pid": 22412,
+  "active_RAW_not_hashed_or_copied": true,
+  "production_promoted": false
+}

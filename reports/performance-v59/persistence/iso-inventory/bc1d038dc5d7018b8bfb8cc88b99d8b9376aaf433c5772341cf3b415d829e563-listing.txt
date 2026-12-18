@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bc1d038dc5d7018b8bfb8cc88b99d8b9376aaf433c5772341cf3b415d829e563-nov200~2.cab: d3dx9_36_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bc1d038dc5d7018b8bfb8cc88b99d8b9376aaf433c5772341cf3b415d829e563-nov200~2.cab: d3dx9_36.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bc1d038dc5d7018b8bfb8cc88b99d8b9376aaf433c5772341cf3b415d829e563-nov200~2.cab: d3dx9_36_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bc1d038dc5d7018b8bfb8cc88b99d8b9376aaf433c5772341cf3b415d829e563-nov200~2.cab: d3dx9_36_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\bc1d038dc5d7018b8bfb8cc88b99d8b9376aaf433c5772341cf3b415d829e563-nov200~2.cab: nov2007_d3dx9_36_x86.inf
+
+5 total de archivos.

@@ -1,0 +1,11 @@
+LOADER-SAFE CONST mfc40u.dll 1 -> 1
+LOADER-SAFE CONST msexch40.dll 24 -> 24
+LOADER-SAFE CONST ntoskrnl.exe 1 -> 1
+LOADER-SAFE CONST ntkrnlmp.exe 1 -> 1
+LOADER-SAFE CONST imagehlp.dll 2 -> 2
+LOADER-SAFE CONST mfc40.dll 1 -> 1
+LOADER-SAFE CONST ntkrnlpa.exe 1 -> 1
+LOADER-SAFE CONST ntkrpamp.exe 1 -> 1
+LOADER-SAFE CONST setupapi.dll 2 -> 2
+LOADER-SAFE CONST streams.sys 1 -> 0
+CERTIFIED CONSTANT CORPUS COMPLETE 34

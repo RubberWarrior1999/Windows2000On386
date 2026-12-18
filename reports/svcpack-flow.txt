@@ -1,0 +1,483 @@
+671a1240: mov eax, dword ptr [esp + 4] 
+671a1244: dec eax 
+671a1245: je 0x671a1253 
+671a1247: sub eax, 3 
+671a124a: jne 0x671a1258 
+671a124c: call 0x671a14bf 
+671a1251: jmp 0x671a1258 
+671a1253: call 0x671a1279 
+671a1258: push 1 
+671a125a: pop eax 
+671a125b: ret 0x10 
+671a125e: mov eax, dword ptr [esp + 8] 
+671a1262: sub eax, 0 
+671a1265: je 0x671a1273 
+671a1267: dec eax 
+671a1268: jne 0x671a1273 
+671a126a: mov eax, dword ptr [esp + 4] 
+671a126e: mov dword ptr [0x671a2228], eax 
+671a1273: push 1 
+671a1275: pop eax 
+671a1276: ret 0xc 
+671a1279: push ebp 
+671a127a: mov ebp, esp 
+671a127c: sub esp, 0x224 
+671a1282: push ebx 
+671a1283: push edi 
+671a1284: xor edi, edi 
+671a1286: mov dword ptr [ebp - 8], 1 
+671a128d: push edi 
+671a128e: push 2 
+671a1290: push edi 
+671a1291: push 0x671a1124 
+671a1296: call dword ptr [0x671a104c] SetupOpenInfFileW
+671a129c: mov ebx, eax 
+671a129e: cmp ebx, -1 
+671a12a1: jne 0x671a12aa 
+671a12a3: xor eax, eax 
+671a12a5: jmp 0x671a1377 
+671a12aa: push esi 
+671a12ab: push ebx 
+671a12ac: call 0x671a16f0 
+671a12b1: test eax, eax 
+671a12b3: je 0x671a136c 
+671a12b9: push ebx 
+671a12ba: push 0x671a2020 
+671a12bf: call 0x671a140b 
+671a12c4: test eax, eax 
+671a12c6: jne 0x671a12d0 
+671a12c8: mov dword ptr [ebp - 8], edi 
+671a12cb: jmp 0x671a136c 
+671a12d0: lea eax, [ebp - 0x1c] 
+671a12d3: mov esi, 0x671a10f0 
+671a12d8: push eax 
+671a12d9: push edi 
+671a12da: push esi 
+671a12db: push ebx 
+671a12dc: call dword ptr [0x671a1060] SetupFindFirstLineW
+671a12e2: test eax, eax 
+671a12e4: je 0x671a136c 
+671a12ea: push esi 
+671a12eb: push ebx 
+671a12ec: call dword ptr [0x671a1064] SetupGetLineCountW
+671a12f2: cmp eax, edi 
+671a12f4: mov dword ptr [ebp - 0xc], eax 
+671a12f7: mov dword ptr [ebp - 4], edi 
+671a12fa: jbe 0x671a136c 
+671a12fc: jmp 0x671a1300 
+671a12fe: xor edi, edi 
+671a1300: lea eax, [ebp - 0x1c] 
+671a1303: push eax 
+671a1304: push dword ptr [ebp - 4] 
+671a1307: push esi 
+671a1308: push ebx 
+671a1309: call dword ptr [0x671a1068] SetupGetLineByIndexW
+671a130f: test eax, eax 
+671a1311: je 0x671a135e 
+671a1313: lea eax, [ebp - 0x1c] 
+671a1316: push 1 
+671a1318: push eax 
+671a1319: call 0x671a1916 
+671a131e: mov edi, eax 
+671a1320: lea eax, [ebp - 0x224] 
+671a1326: push 0x671a2020 
+671a132b: push eax 
+671a132c: call dword ptr [0x671a1044] wcscpy
+671a1332: pop ecx 
+671a1333: lea eax, [ebp - 0x224] 
+671a1339: pop ecx 
+671a133a: push eax 
+671a133b: lea eax, [ebp - 0x224] 
+671a1341: push edi 
+671a1342: push eax 
+671a1343: call 0x671a15a0 
+671a1348: lea eax, [ebp - 0x224] 
+671a134e: push edi 
+671a134f: push eax 
+671a1350: call 0x671a137b 
+671a1355: test eax, eax 
+671a1357: jne 0x671a1361 
+671a1359: and dword ptr [ebp - 8], eax 
+671a135c: jmp 0x671a1361 
+671a135e: mov dword ptr [ebp - 8], edi 
+671a1361: inc dword ptr [ebp - 4] 
+671a1364: mov eax, dword ptr [ebp - 4] 
+671a1367: cmp eax, dword ptr [ebp - 0xc] 
+671a136a: jb 0x671a12fe 
+671a136c: push ebx 
+671a136d: call dword ptr [0x671a1070] SetupCloseInfFile
+671a1373: mov eax, dword ptr [ebp - 8] 
+671a1376: pop esi 
+671a1377: pop edi 
+671a1378: pop ebx 
+671a1379: leave  
+671a137a: ret  
+671a137b: push ebp 
+671a137c: mov ebp, esp 
+671a137e: sub esp, 0x410 
+671a1384: push esi 
+671a1385: lea eax, [ebp - 0x410] 
+671a138b: push 0x104 
+671a1390: push eax 
+671a1391: xor esi, esi 
+671a1393: call dword ptr [0x671a100c] GetWindowsDirectoryW
+671a1399: test eax, eax 
+671a139b: je 0x671a1404 
+671a139d: lea eax, [ebp - 0x208] 
+671a13a3: push eax 
+671a13a4: push esi 
+671a13a5: lea eax, [ebp - 0x410] 
+671a13ab: push 0x671a113c 
+671a13b0: push eax 
+671a13b1: call dword ptr [0x671a1014] GetTempFileNameW
+671a13b7: test eax, eax 
+671a13b9: je 0x671a1404 
+671a13bb: lea eax, [ebp - 0x208] 
+671a13c1: push esi 
+671a13c2: push eax 
+671a13c3: push dword ptr [ebp + 8] 
+671a13c6: call dword ptr [0x671a1058] SetupDecompressOrCopyFileW
+671a13cc: test eax, eax 
+671a13ce: jne 0x671a13f7 
+671a13d0: lea eax, [ebp - 0x208] 
+671a13d6: push eax 
+671a13d7: call 0x671a1922 
+671a13dc: test eax, eax 
+671a13de: jne 0x671a13f7 
+671a13e0: push esi 
+671a13e1: lea eax, [ebp - 0x208] 
+671a13e7: push dword ptr [ebp + 0xc] 
+671a13ea: push eax 
+671a13eb: call 0x671a191c 
+671a13f0: test eax, eax 
+671a13f2: jne 0x671a13f7 
+671a13f4: push 1 
+671a13f6: pop esi 
+671a13f7: lea eax, [ebp - 0x208] 
+671a13fd: push eax 
+671a13fe: call dword ptr [0x671a1004] DeleteFileW
+671a1404: mov eax, esi 
+671a1406: pop esi 
+671a1407: leave  
+671a1408: ret 8 
+671a140b: push ebp 
+671a140c: mov ebp, esp 
+671a140e: sub esp, 0x420 
+671a1414: push esi 
+671a1415: push edi 
+671a1416: mov edi, dword ptr [ebp + 8] 
+671a1419: cmp word ptr [edi], 0 
+671a141d: jne 0x671a14b6 
+671a1423: mov esi, 0x104 
+671a1428: lea eax, [ebp - 0x218] 
+671a142e: push esi 
+671a142f: push eax 
+671a1430: call dword ptr [0x671a1020] GetSystemDirectoryW
+671a1436: lea eax, [ebp - 0x218] 
+671a143c: push eax 
+671a143d: lea eax, [ebp - 0x218] 
+671a1443: push 0x671a1198 
+671a1448: push eax 
+671a1449: call 0x671a15a0 
+671a144e: lea eax, [ebp - 0x218] 
+671a1454: push eax 
+671a1455: lea eax, [ebp - 0x420] 
+671a145b: push esi 
+671a145c: push eax 
+671a145d: push 0x671a1194 
+671a1462: push 0x671a1184 
+671a1467: push 0x671a1178 
+671a146c: call dword ptr [0x671a1010] GetPrivateProfileStringW
+671a1472: lea eax, [ebp - 0x420] 
+671a1478: push eax 
+671a1479: push edi 
+671a147a: call dword ptr [0x671a1044] wcscpy
+671a1480: cmp dword ptr [ebp + 0xc], 0 
+671a1484: pop ecx 
+671a1485: pop ecx 
+671a1486: je 0x671a14b6 
+671a1488: lea eax, [ebp - 0x10] 
+671a148b: push eax 
+671a148c: push 0x671a115c 
+671a1491: push 0x671a1148 
+671a1496: push dword ptr [ebp + 0xc] 
+671a1499: call dword ptr [0x671a1060] SetupFindFirstLineW
+671a149f: test eax, eax 
+671a14a1: je 0x671a14b6 
+671a14a3: lea eax, [ebp - 0x10] 
+671a14a6: push 1 
+671a14a8: push eax 
+671a14a9: call 0x671a1916 
+671a14ae: push edi 
+671a14af: push eax 
+671a14b0: push edi 
+671a14b1: call 0x671a15a0 
+671a14b6: push 1 
+671a14b8: pop eax 
+671a14b9: pop edi 
+671a14ba: pop esi 
+671a14bb: leave  
+671a14bc: ret 8 
+671a14bf: push esi 
+671a14c0: push edi 
+671a14c1: push 1 
+671a14c3: pop edi 
+671a14c4: push 0 
+671a14c6: push 2 
+671a14c8: push 0 
+671a14ca: push 0x671a1124 
+671a14cf: call dword ptr [0x671a104c] SetupOpenInfFileW
+671a14d5: mov esi, eax 
+671a14d7: test esi, esi 
+671a14d9: je 0x671a14fb 
+671a14db: cmp esi, -1 
+671a14de: je 0x671a14fb 
+671a14e0: push esi 
+671a14e1: call 0x671a16f0 
+671a14e6: test eax, eax 
+671a14e8: je 0x671a14f2 
+671a14ea: push esi 
+671a14eb: call 0x671a15fd 
+671a14f0: mov edi, eax 
+671a14f2: push esi 
+671a14f3: call dword ptr [0x671a1070] SetupCloseInfFile
+671a14f9: jmp 0x671a14fd 
+671a14fb: xor edi, edi 
+671a14fd: mov eax, edi 
+671a14ff: pop edi 
+671a1500: pop esi 
+671a1501: ret  
+671a1502: push ebp 
+671a1503: mov ebp, esp 
+671a1505: sub esp, 0x54 
+671a1508: push ebx 
+671a1509: push esi 
+671a150a: push edi 
+671a150b: push 0x104 
+671a1510: call dword ptr [0x671a1040] malloc
+671a1516: mov ebx, eax 
+671a1518: xor esi, esi 
+671a151a: cmp ebx, esi 
+671a151c: pop ecx 
+671a151d: je 0x671a155e 
+671a151f: push dword ptr [ebp + 8] 
+671a1522: push ebx 
+671a1523: call dword ptr [0x671a1044] wcscpy
+671a1529: pop ecx 
+671a152a: xor eax, eax 
+671a152c: pop ecx 
+671a152d: lea edi, [ebp - 0x54] 
+671a1530: push 0x11 
+671a1532: pop ecx 
+671a1533: rep stosd dword ptr es:[edi], eax 
+671a1535: lea eax, [ebp - 0x10] 
+671a1538: mov dword ptr [ebp - 0x54], 0x44 
+671a153f: push eax 
+671a1540: lea eax, [ebp - 0x54] 
+671a1543: push eax 
+671a1544: push esi 
+671a1545: push esi 
+671a1546: push esi 
+671a1547: push esi 
+671a1548: push esi 
+671a1549: push esi 
+671a154a: push ebx 
+671a154b: push esi 
+671a154c: call dword ptr [0x671a1008] CreateProcessW
+671a1552: cmp eax, esi 
+671a1554: jne 0x671a1562 
+671a1556: push ebx 
+671a1557: call dword ptr [0x671a1038] free
+671a155d: pop ecx 
+671a155e: xor eax, eax 
+671a1560: jmp 0x671a1599 
+671a1562: push -1 
+671a1564: push dword ptr [ebp - 0x10] 
+671a1567: call dword ptr [0x671a101c] WaitForSingleObject
+671a156d: cmp dword ptr [ebp + 0xc], esi 
+671a1570: je 0x671a157e 
+671a1572: push dword ptr [ebp + 0xc] 
+671a1575: push dword ptr [ebp - 0x10] 
+671a1578: call dword ptr [0x671a1018] GetExitCodeProcess
+671a157e: push dword ptr [ebp - 0x10] 
+671a1581: mov esi, dword ptr [0x671a1024] CloseHandle
+671a1587: call esi 
+671a1589: push dword ptr [ebp - 0xc] 
+671a158c: call esi 
+671a158e: push ebx 
+671a158f: call dword ptr [0x671a1038] free
+671a1595: pop ecx 
+671a1596: push 1 
+671a1598: pop eax 
+671a1599: pop edi 
+671a159a: pop esi 
+671a159b: pop ebx 
+671a159c: leave  
+671a159d: ret 8 
+671a15a0: push ebx 
+671a15a1: push esi 
+671a15a2: mov esi, dword ptr [esp + 0xc] 
+671a15a6: push edi 
+671a15a7: push esi 
+671a15a8: call dword ptr [0x671a103c] wcslen
+671a15ae: mov ebx, dword ptr [esp + 0x1c] 
+671a15b2: pop ecx 
+671a15b3: cmp esi, ebx 
+671a15b5: je 0x671a15ca 
+671a15b7: lea ecx, [eax + eax] 
+671a15ba: mov edi, ebx 
+671a15bc: mov edx, ecx 
+671a15be: shr ecx, 2 
+671a15c1: rep movsd dword ptr es:[edi], dword ptr [esi] 
+671a15c3: mov ecx, edx 
+671a15c5: and ecx, 3 
+671a15c8: rep movsb byte ptr es:[edi], byte ptr [esi] 
+671a15ca: test eax, eax 
+671a15cc: lea ecx, [ebx + eax*2] 
+671a15cf: jbe 0x671a15e8 
+671a15d1: mov ax, word ptr [ecx - 2] 
+671a15d5: cmp ax, 0x5c 
+671a15d9: je 0x671a15e8 
+671a15db: cmp ax, 0x2f 
+671a15df: je 0x671a15e8 
+671a15e1: mov word ptr [ecx], 0x5c 
+671a15e6: inc ecx 
+671a15e7: inc ecx 
+671a15e8: push dword ptr [esp + 0x14] 
+671a15ec: push ecx 
+671a15ed: call dword ptr [0x671a1044] wcscpy
+671a15f3: pop ecx 
+671a15f4: mov eax, ebx 
+671a15f6: pop ecx 
+671a15f7: pop edi 
+671a15f8: pop esi 
+671a15f9: pop ebx 
+671a15fa: ret 0xc 
+671a15fd: sub esp, 0x10 
+671a1600: push ebx 
+671a1601: mov ebx, dword ptr [0x671a1040] malloc
+671a1607: push ebp 
+671a1608: push esi 
+671a1609: mov esi, 0x104 
+671a160e: push edi 
+671a160f: push esi 
+671a1610: call ebx 
+671a1612: mov ebp, eax 
+671a1614: xor edi, edi 
+671a1616: cmp ebp, edi 
+671a1618: pop ecx 
+671a1619: je 0x671a1699 
+671a161b: push esi 
+671a161c: call ebx 
+671a161e: mov ebx, eax 
+671a1620: pop ecx 
+671a1621: cmp ebx, edi 
+671a1623: je 0x671a1691 
+671a1625: lea eax, [esp + 0x10] 
+671a1629: push eax 
+671a162a: push edi 
+671a162b: push 0x671a11b0 
+671a1630: push dword ptr [esp + 0x30] 
+671a1634: call dword ptr [0x671a1060] SetupFindFirstLineW
+671a163a: test eax, eax 
+671a163c: je 0x671a1658 
+671a163e: push edi 
+671a163f: push esi 
+671a1640: push ebp 
+671a1641: push edi 
+671a1642: push edi 
+671a1643: lea eax, [esp + 0x24] 
+671a1647: push edi 
+671a1648: push eax 
+671a1649: call dword ptr [0x671a1050] SetupGetLineTextW
+671a164f: test eax, eax 
+671a1651: je 0x671a1658 
+671a1653: push 1 
+671a1655: pop eax 
+671a1656: jmp 0x671a165a 
+671a1658: xor eax, eax 
+671a165a: cmp eax, edi 
+671a165c: je 0x671a1686 
+671a165e: push ebx 
+671a165f: push ebp 
+671a1660: push 0x671a2020 
+671a1665: mov word ptr [ebx], di 
+671a1668: call 0x671a15a0 
+671a166d: push edi 
+671a166e: push ebx 
+671a166f: call 0x671a1502 
+671a1674: lea eax, [esp + 0x10] 
+671a1678: push eax 
+671a1679: lea eax, [esp + 0x14] 
+671a167d: push eax 
+671a167e: call dword ptr [0x671a1054] SetupFindNextLine
+671a1684: jmp 0x671a163a 
+671a1686: push 1 
+671a1688: pop edi 
+671a1689: push ebx 
+671a168a: call dword ptr [0x671a1038] free
+671a1690: pop ecx 
+671a1691: push ebp 
+671a1692: call dword ptr [0x671a1038] free
+671a1698: pop ecx 
+671a1699: mov eax, edi 
+671a169b: pop edi 
+671a169c: pop esi 
+671a169d: pop ebp 
+671a169e: pop ebx 
+671a169f: add esp, 0x10 
+671a16a2: ret 4 
+671a16a5: push ebp 
+671a16a6: mov ebp, esp 
+671a16a8: sub esp, 0x208 
+671a16ae: push edi 
+671a16af: push 0 
+671a16b1: lea eax, [ebp - 0x208] 
+671a16b7: push 0x208 
+671a16bc: push eax 
+671a16bd: push dword ptr [ebp + 0x10] 
+671a16c0: push dword ptr [ebp + 0xc] 
+671a16c3: push dword ptr [ebp + 8] 
+671a16c6: push 0 
+671a16c8: call dword ptr [0x671a1050] SetupGetLineTextW
+671a16ce: mov edi, eax 
+671a16d0: push 0 
+671a16d2: lea eax, [ebp - 0x208] 
+671a16d8: push 0 
+671a16da: push eax 
+671a16db: call dword ptr [0x671a102c] wcstoul
+671a16e1: mov ecx, dword ptr [ebp + 0x14] 
+671a16e4: add esp, 0xc 
+671a16e7: mov dword ptr [ecx], eax 
+671a16e9: mov eax, edi 
+671a16eb: pop edi 
+671a16ec: leave  
+671a16ed: ret 0x10 
+671a16f0: push ebp 
+671a16f1: mov ebp, esp 
+671a16f3: sub esp, 0x128 
+671a16f9: lea eax, [ebp - 0xc] 
+671a16fc: push esi 
+671a16fd: push eax 
+671a16fe: mov esi, 0x671a1228 
+671a1703: push 0x671a1210 
+671a1708: push esi 
+671a1709: push dword ptr [ebp + 8] 
+671a170c: call 0x671a16a5 
+671a1711: test eax, eax 
+671a1713: je 0x671a1782 
+671a1715: lea eax, [ebp - 4] 
+671a1718: push eax 
+671a1719: push 0x671a11f4 
+671a171e: push esi 
+671a171f: push dword ptr [ebp + 8] 
+671a1722: call 0x671a16a5 
+671a1727: test eax, eax 
+671a1729: je 0x671a1782 
+671a172b: lea eax, [ebp - 8] 
+671a172e: push eax 
+671a172f: push 0x671a11d8 
+671a1734: push esi 
+671a1735: push dword ptr [ebp + 8] 
+671a1738: call 0x671a16a5 
+671a173d: test eax, eax 

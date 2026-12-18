@@ -1,0 +1,30 @@
+{
+  "project": "win2000-386-plan",
+  "policy_sha256": "8f201b13b4f36d48c37ce8e86a031a5019f8c0f34272dff29cf4ba7de214fe80",
+  "adapter_sha256": "10c402c9190d7582574ee6c04876ba04129d0d46fb4b1c7fd599a83e2f125212",
+  "entry_point": "C:\\Users\\user\\Downloads\\win2000-386-plan\\research\\contract-pareto-v47\\adapter.py",
+  "detected_engine_entries": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\finalize_constant_fold_v56.py",
+      "sha256": "7479c01ab381f9b11e2b7b4a90fc48ed0f655dc78bde65e60b7d3a75478298d4",
+      "function": "nondominated",
+      "parameters": [
+        "points",
+        "tolerance"
+      ]
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\portable_permutations_v57.py",
+      "sha256": "b5923c0b23c32cc3c3bb7181bcc581d8caea05311c62aa15ec53428669b4e81f",
+      "function": "pareto",
+      "parameters": [
+        "points",
+        "cost",
+        "tolerance"
+      ]
+    }
+  ],
+  "original_engines_unchanged": true,
+  "missing_contract_policy": "retain; no implied equivalence or cross-system evidence",
+  "automatically_promoted": false
+}

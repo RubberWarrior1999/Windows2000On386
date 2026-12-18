@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-remainder-consumer-exit-before-checkpoint",
+  "prior_SHA256": "8904eaf36bb76f094bd9de5f761b3ce8244b19f42ada38bc563387c37acecd02",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

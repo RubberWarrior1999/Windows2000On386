@@ -1,0 +1,9 @@
+Real guest #UD entry 0x80466480
+{
+  "status": "PASS",
+  "kernel_sha256": "9b7c75b093e83391610b4a1743659d7ca9d8da6eed746fcebf6af015ec92614e",
+  "native_trap_entry": "0x80466480",
+  "cases": 2280,
+  "instruction_sites": 285,
+  "limits": "Real W2K exception entry and IRETD, supplied hardware frame and modeled PTE admission; no live VM mutation or complete MM test."
+}

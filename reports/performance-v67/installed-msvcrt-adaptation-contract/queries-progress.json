@@ -1,0 +1,71 @@
+[
+  {
+    "name": "domain",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "78b50bbc67b6de2b5ff29ec650f8ab98362bf8c76ef0b03aeb0b9e115824ab74",
+    "model": "[]"
+  },
+  {
+    "name": "installed-all-paths-return",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "676cacaf68eb4b65e12eb7219540ca409e484455fc51fcd3d24c76bdd2e560d5"
+  },
+  {
+    "name": "private-mapper-domain",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "c0e110c93814e9296f083df5fef87164821d4f390cfa354618877c06c70b490e"
+  },
+  {
+    "name": "installed-full-DWORD-return-matches-private-low16",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "f1c2adbbdcf000a7bf4cfa6cf50888664627a71406f9b45597dac8e27b2a205e"
+  },
+  {
+    "name": "installed-upper16-do-not-affect-return",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "5c2ecf534c871c66b36f844f9fa8dcae0a4096549ba70fde8feeee6fc40a7542"
+  },
+  {
+    "name": "installed-nonvolatile-registers-and-SP",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "bee5108563f6e9d1df8c4cc94653fcb5c6f5391af66f3bbef6649eead783b214"
+  },
+  {
+    "name": "negative-control-return-bit",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "4346fc2cd3716da0052f7eed363a38a2c5aca1442aa06b0a7156f0c41e4edb90",
+    "model": "[INSTALLED_ARGUMENT_DWORD = 0]"
+  },
+  {
+    "name": "adaptation-all-paths-return",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "870246a1e30406daf15ab8379e297b6e6b0d642183a0c896b34909d5e2bcf3f2"
+  },
+  {
+    "name": "adaptation-full-256-GPR-bits",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "211a0c1f6ebb9604583e7b56cd3380335ddf15217e83c704565e2d95c4b2e29e"
+  },
+  {
+    "name": "adaptation-five-defined-arithmetic-flags",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "11385b83f4a5c1266ed1a618aaf39ceb16e13e5986ece057968f1002bc25e45e"
+  },
+  {
+    "name": "adaptation-negative-control-EAX-bit",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "c6379966dbcaf02192680dc0fed8dfa95c83dbb8a7ca5438895534ea20b919de",
+    "model": "[INSTALLED_ARGUMENT_DWORD = 0]"
+  }
+]

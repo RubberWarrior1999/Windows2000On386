@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-prefetch-two-seven-native-complete",
+  "prior_SHA256": "0ae28a5f81941a81ef4801f6bb9b9e9dfa760d2e706f9b3c54c0a26f575acf69",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

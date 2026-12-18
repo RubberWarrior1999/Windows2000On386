@@ -1,0 +1,92 @@
+{
+  "status": "OFFLINE_TESTED",
+  "kernels": [
+    {
+      "name": "ntoskrnl.exe",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v36\\ntoskrnl.exe",
+      "sha256": "e62cce1e797a392f8a19419b60a290371f7fc9d2956e93ccfdfacc0b006e701a",
+      "parent_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v34\\ntoskrnl.exe",
+      "parent_sha256": "021a58282c2c0a7a805bf55c83e46716118e1c3cd97e0faae49e4b5ae23481f8",
+      "dispatch_branch_rva": 1633353,
+      "old_root_rva": 1694944,
+      "shortcut_rva": 3484448,
+      "shortcut_bytes": "3d08b6577c0f847fb3e7ff3d09b6577c0f84a5f4e8ffe9a5b1e4ff",
+      "sites": [
+        {
+          "eip": 2086123016,
+          "handler_rva": 1892010
+        },
+        {
+          "eip": 2086123017,
+          "handler_rva": 1974235
+        }
+      ],
+      "allowed_delta_file_ranges": [
+        [
+          1633353,
+          1633358
+        ],
+        [
+          3484448,
+          3484475
+        ],
+        [
+          288,
+          292
+        ]
+      ],
+      "all_existing_handler_and_selector_bytes_unchanged": true,
+      "general_user_dispatch_miss_overhead_instructions": 5,
+      "scope": "Exact preferred-base KERNEL32 CAS sites only; retains #UD and all existing guards"
+    },
+    {
+      "name": "ntkrnlmp.exe",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v36\\ntkrnlmp.exe",
+      "sha256": "383ba47cfa250486d978104c9336a663869e7a0df18659e53fbbec88dff66af7",
+      "parent_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v34\\ntkrnlmp.exe",
+      "parent_sha256": "4876152b7ae5b0ddc34ae230e1f1e88c9f49c97eaf3c7ff088150e6a087e9a18",
+      "dispatch_branch_rva": 1655497,
+      "old_root_rva": 1714140,
+      "shortcut_rva": 3208528,
+      "shortcut_bytes": "3d08b6577c0f84c2ccebff3d09b6577c0f84042aedffe97132e9ff",
+      "sites": [
+        {
+          "eip": 2086123016,
+          "handler_rva": 1884701
+        },
+        {
+          "eip": 2086123017,
+          "handler_rva": 1974122
+        }
+      ],
+      "allowed_delta_file_ranges": [
+        [
+          1655497,
+          1655502
+        ],
+        [
+          3208528,
+          3208555
+        ],
+        [
+          296,
+          300
+        ]
+      ],
+      "all_existing_handler_and_selector_bytes_unchanged": true,
+      "general_user_dispatch_miss_overhead_instructions": 5,
+      "scope": "Exact preferred-base KERNEL32 CAS sites only; retains #UD and all existing guards"
+    }
+  ],
+  "dlls_changed": false,
+  "drivers_changed": false,
+  "cpu_selection_changed": false,
+  "vm_modified": false,
+  "rejected": [
+    "Blind XCHG for conditional CAS",
+    "Ring-3 CLI/STI or a private spinlock",
+    "Unfenced load-only failed-CAS shortcut",
+    "Unproved loop algebra with observable return/scratch values"
+  ],
+  "tests": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\iteration36-compareexchange-tests.json"
+}

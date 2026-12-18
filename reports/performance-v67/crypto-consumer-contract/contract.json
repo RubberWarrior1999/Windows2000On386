@@ -1,0 +1,122 @@
+{
+  "status": "CONDITIONAL_PUBLIC_CONSUMER_COMPOSITION_PASS",
+  "source_SHA256": "a2c3201f1d6a04ef3e7ad39935c236d84fdd0e27b3aa71fa68224efdd6e1c6e8",
+  "public_entry_RVA": 65300,
+  "internal_entry_RVA": 54620,
+  "window_RVA": 54634,
+  "queries": [
+    {
+      "name": "owned-public-domain",
+      "result": "sat",
+      "expected": "sat",
+      "solver_seconds": 0.34780480002518743,
+      "SMT_SHA256": "13125d77acb432d7d80669792ce17e49a643e8fdced5c4eeeede63d5a849ce88",
+      "archive_SHA256": "a9c6f20cd33a6de09bd0f8c1144264ffe1a75e2d284d2ded41e8ab2a3b722b5b",
+      "model": "[public_context = 4294967292, child_pointer = 4294967292]"
+    },
+    {
+      "name": "normal-memory-and-public-return",
+      "result": "unsat",
+      "expected": "unsat",
+      "solver_seconds": 0.0004908000119030476,
+      "SMT_SHA256": "ba7fc26b1b2803b5fb2a11631c9579eddc39b8640ea3981ae4660ad4e03e179d",
+      "archive_SHA256": "81dadfd35c91401795817a410c0bd8c5ef7e3739b43cbcd2cd7b883bdda128eb"
+    },
+    {
+      "name": "defined-return-carry",
+      "result": "unsat",
+      "expected": "unsat",
+      "solver_seconds": 0.0769700999953784,
+      "SMT_SHA256": "0dc870955d9c89339c8848077df46999ea4ca779816ed457b865330dd7fce9d6",
+      "archive_SHA256": "94479c9c6c09c07683ffee8461425b141842da6d6a2b953bcbe2544b83169542"
+    },
+    {
+      "name": "primary-readonly-primary-exactly-once",
+      "result": "unsat",
+      "expected": "unsat",
+      "solver_seconds": 0.0008354000165127218,
+      "SMT_SHA256": "202b09eb382018410ebf85ad99387c20d2e22a66f2b094a03c79a0e43494ff4c",
+      "archive_SHA256": "1945b64b633c1f1314e3e035b3e41c4fb6154ed73e724bca90d319d836089976"
+    },
+    {
+      "name": "primary-noaccess-primary-exactly-once",
+      "result": "unsat",
+      "expected": "unsat",
+      "solver_seconds": 0.0005056000081822276,
+      "SMT_SHA256": "202b09eb382018410ebf85ad99387c20d2e22a66f2b094a03c79a0e43494ff4c",
+      "archive_SHA256": "1945b64b633c1f1314e3e035b3e41c4fb6154ed73e724bca90d319d836089976"
+    },
+    {
+      "name": "child-readonly-primary-exactly-once",
+      "result": "unsat",
+      "expected": "unsat",
+      "solver_seconds": 0.15730949997669086,
+      "SMT_SHA256": "202b09eb382018410ebf85ad99387c20d2e22a66f2b094a03c79a0e43494ff4c",
+      "archive_SHA256": "1945b64b633c1f1314e3e035b3e41c4fb6154ed73e724bca90d319d836089976"
+    },
+    {
+      "name": "child-noaccess-primary-exactly-once",
+      "result": "unsat",
+      "expected": "unsat",
+      "solver_seconds": 0.0041179999825544655,
+      "SMT_SHA256": "202b09eb382018410ebf85ad99387c20d2e22a66f2b094a03c79a0e43494ff4c",
+      "archive_SHA256": "1945b64b633c1f1314e3e035b3e41c4fb6154ed73e724bca90d319d836089976"
+    },
+    {
+      "name": "negative-global-fault-register-equivalence",
+      "result": "sat",
+      "expected": "sat",
+      "solver_seconds": 0.012242699973285198,
+      "SMT_SHA256": "098cd6828f1d66d100663f6d30a8007bb025eda27cd4320cebd6f5b8c63decc7",
+      "archive_SHA256": "945af6a1f036d7b739c0cfa36fc5cffb73113024860de8367082db18c1b9f63c",
+      "model": "[primary = 4294967295,\n child_pointer = 4294967292,\n public_context = 4294967292,\n entry_eax = 1]"
+    },
+    {
+      "name": "negative-global-fault-carry-equivalence",
+      "result": "sat",
+      "expected": "sat",
+      "solver_seconds": 0.14545329997781664,
+      "SMT_SHA256": "bb64e5becc7e8693e811b9085ba6e11101a0fcfc745a27b8fc538ebc9d263d7f",
+      "archive_SHA256": "a4cb55ee770fb6effcc9f3cfd45d3225f4a4c2ed5aaa5c3e1a8d7f390b0acb9b",
+      "model": "[public_context = 4290772988,\n child_pointer = 4294967292,\n primary = 0,\n entry_CF = True]"
+    },
+    {
+      "name": "negative-child-retry-from-function-entry",
+      "result": "sat",
+      "expected": "sat",
+      "solver_seconds": 0.08329140004934743,
+      "SMT_SHA256": "3e699db02bb31a9a306f535e434eeb3df5d5d7e749f7668b601404bd30508011",
+      "archive_SHA256": "5a239b6468dedfc362a0b1fcf0fa6ee96b4a3769a96865315f8648e15c0ef8ee",
+      "model": "[public_context = 4294967292, child_pointer = 4294967292]"
+    }
+  ],
+  "abstraction": "SMT over the primary/optional-child atomic increment summaries and actual unchanged MOV EAX,[ESI+14], then public MOV EAX,ESI. This is a composition lemma, not fresh instruction decoding, an OS MM model, or a concurrency implementation certificate.",
+  "preconditions": [
+    "Exact pinned installed CRYPT32 image and legitimate public certificate API entry",
+    "Held API-owned aligned cached private heap contexts; stable child flag and pointers",
+    "Committed consumer stack and resident accessible needed code pages",
+    "Each increment retains its atomic linearization point and primary-before-child order",
+    "Fault recovery restores only the armed owned page and retries the actual faulting instruction; it does not branch back to function entry or interpret transient EAX/CF"
+  ],
+  "proven_in_this_model": [
+    "Primary/conditional child counter post-state",
+    "Internal and public return convergence",
+    "Defined return carry convergence",
+    "Primary increment not repeated by instruction retry at child fault"
+  ],
+  "not_proven": [
+    "Global arbitrary exception-context observers",
+    "Arbitrary certificate providers and near-overflow stacks",
+    "Code-fetch permissions without the residency precondition",
+    "Windows MM/COW and actual atomicity implementations; real runtime tests required",
+    "Quantified system-wide performance or integration"
+  ],
+  "runtime_gates_open": [
+    "Owned retry cases in Windows",
+    "Parent/store/context lifetime",
+    "Real concurrency",
+    "Real public API paired timings and AA gate",
+    "Native reboot, shutdown and post-close integrity"
+  ],
+  "production_promoted": false
+}

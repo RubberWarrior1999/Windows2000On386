@@ -1,0 +1,252 @@
+0033a620 6a00                 push 0
+0033a622 6a00                 push 0
+0033a624 9c                   pushfd 
+0033a625 fa                   cli 
+0033a626 60                   pushal 
+0033a627 89e5                 mov ebp, esp
+0033a629 83ec60               sub esp, 0x60
+0033a62c e800000000           call 0x33a631
+0033a631 5b                   pop ebx
+0033a632 81eb31a63300         sub ebx, 0x33a631
+0033a638 f7452000010000       test dword ptr [ebp + 0x20], 0x100
+0033a63f 0f85b0030000         jne 0x33a9f5
+0033a645 fc                   cld 
+0033a646 89ee                 mov esi, ebp
+0033a648 8d7ddc               lea edi, [ebp - 0x24]
+0033a64b b909000000           mov ecx, 9
+0033a650 f3a5                 rep movsd dword ptr es:[edi], dword ptr [esi]
+0033a652 8345e80c             add dword ptr [ebp - 0x18], 0xc
+0033a656 c745c000000000       mov dword ptr [ebp - 0x40], 0
+0033a65d bf00000000           mov edi, 0
+0033a662 8b45f4               mov eax, dword ptr [ebp - 0xc]
+0033a665 01c7                 add edi, eax
+0033a667 81ff00000100         cmp edi, 0x10000
+0033a66d 0f8282030000         jb 0x33a9f5
+0033a673 81ff0000ff7f         cmp edi, 0x7fff0000
+0033a679 720c                 jb 0x33a687
+0033a67b 81ff00000080         cmp edi, 0x80000000
+0033a681 0f826e030000         jb 0x33a9f5
+0033a687 8d45a0               lea eax, [ebp - 0x60]
+0033a68a 8d5704               lea edx, [edi + 4]
+0033a68d 39c2                 cmp edx, eax
+0033a68f 760b                 jbe 0x33a69c
+0033a691 8d452c               lea eax, [ebp + 0x2c]
+0033a694 39c7                 cmp edi, eax
+0033a696 0f8259030000         jb 0x33a9f5
+0033a69c 89fa                 mov edx, edi
+0033a69e 81e2ff0f0000         and edx, 0xfff
+0033a6a4 81fafc0f0000         cmp edx, 0xffc
+0033a6aa 0f8745030000         ja 0x33a9f5
+0033a6b0 89fa                 mov edx, edi
+0033a6b2 c1ea16               shr edx, 0x16
+0033a6b5 8b0495000030c0       mov eax, dword ptr [edx*4 - 0x3fd00000]
+0033a6bc a901000000           test eax, 1
+0033a6c1 0f842e030000         je 0x33a9f5
+0033a6c7 a998000000           test eax, 0x98
+0033a6cc 0f8523030000         jne 0x33a9f5
+0033a6d2 a902000000           test eax, 2
+0033a6d7 0f8418030000         je 0x33a9f5
+0033a6dd 81ff00000080         cmp edi, 0x80000000
+0033a6e3 730b                 jae 0x33a6f0
+0033a6e5 a904000000           test eax, 4
+0033a6ea 0f8405030000         je 0x33a9f5
+0033a6f0 89fa                 mov edx, edi
+0033a6f2 c1ea0a               shr edx, 0xa
+0033a6f5 81e2fcff3f00         and edx, 0x3ffffc
+0033a6fb 8b82000000c0         mov eax, dword ptr [edx - 0x40000000]
+0033a701 a901000000           test eax, 1
+0033a706 0f84e9020000         je 0x33a9f5
+0033a70c a918000000           test eax, 0x18
+0033a711 0f85de020000         jne 0x33a9f5
+0033a717 89c2                 mov edx, eax
+0033a719 81e203060000         and edx, 0x603
+0033a71f 83fa03               cmp edx, 3
+0033a722 0f85cd020000         jne 0x33a9f5
+0033a728 81ff00000080         cmp edi, 0x80000000
+0033a72e 730b                 jae 0x33a73b
+0033a730 a904000000           test eax, 4
+0033a735 0f84ba020000         je 0x33a9f5
+0033a73b 2500f0ffff           and eax, 0xfffff000
+0033a740 3d00000002           cmp eax, 0x2000000
+0033a745 0f83aa020000         jae 0x33a9f5
+0033a74b 3d00000a00           cmp eax, 0xa0000
+0033a750 720b                 jb 0x33a75d
+0033a752 3d00001000           cmp eax, 0x100000
+0033a757 0f8298020000         jb 0x33a9f5
+0033a75d 897dc4               mov dword ptr [ebp - 0x3c], edi
+0033a760 bf00000000           mov edi, 0
+0033a765 8b45f4               mov eax, dword ptr [ebp - 0xc]
+0033a768 01c7                 add edi, eax
+0033a76a 81ff00000100         cmp edi, 0x10000
+0033a770 0f827f020000         jb 0x33a9f5
+0033a776 81ff0000ff7f         cmp edi, 0x7fff0000
+0033a77c 720c                 jb 0x33a78a
+0033a77e 81ff00000080         cmp edi, 0x80000000
+0033a784 0f826b020000         jb 0x33a9f5
+0033a78a 8d45a0               lea eax, [ebp - 0x60]
+0033a78d 8d5704               lea edx, [edi + 4]
+0033a790 39c2                 cmp edx, eax
+0033a792 760b                 jbe 0x33a79f
+0033a794 8d452c               lea eax, [ebp + 0x2c]
+0033a797 39c7                 cmp edi, eax
+0033a799 0f8256020000         jb 0x33a9f5
+0033a79f 89fa                 mov edx, edi
+0033a7a1 81e2ff0f0000         and edx, 0xfff
+0033a7a7 81fafc0f0000         cmp edx, 0xffc
+0033a7ad 0f8742020000         ja 0x33a9f5
+0033a7b3 89fa                 mov edx, edi
+0033a7b5 c1ea16               shr edx, 0x16
+0033a7b8 8b0495000030c0       mov eax, dword ptr [edx*4 - 0x3fd00000]
+0033a7bf a901000000           test eax, 1
+0033a7c4 0f842b020000         je 0x33a9f5
+0033a7ca a998000000           test eax, 0x98
+0033a7cf 0f8520020000         jne 0x33a9f5
+0033a7d5 81ff00000080         cmp edi, 0x80000000
+0033a7db 730b                 jae 0x33a7e8
+0033a7dd a904000000           test eax, 4
+0033a7e2 0f840d020000         je 0x33a9f5
+0033a7e8 89fa                 mov edx, edi
+0033a7ea c1ea0a               shr edx, 0xa
+0033a7ed 81e2fcff3f00         and edx, 0x3ffffc
+0033a7f3 8b82000000c0         mov eax, dword ptr [edx - 0x40000000]
+0033a7f9 a901000000           test eax, 1
+0033a7fe 0f84f1010000         je 0x33a9f5
+0033a804 a918000000           test eax, 0x18
+0033a809 0f85e6010000         jne 0x33a9f5
+0033a80f 81ff00000080         cmp edi, 0x80000000
+0033a815 730b                 jae 0x33a822
+0033a817 a904000000           test eax, 4
+0033a81c 0f84d3010000         je 0x33a9f5
+0033a822 2500f0ffff           and eax, 0xfffff000
+0033a827 3d00000002           cmp eax, 0x2000000
+0033a82c 0f83c3010000         jae 0x33a9f5
+0033a832 3d00000a00           cmp eax, 0xa0000
+0033a837 720b                 jb 0x33a844
+0033a839 3d00001000           cmp eax, 0x100000
+0033a83e 0f82b1010000         jb 0x33a9f5
+0033a844 8b07                 mov eax, dword ptr [edi]
+0033a846 8945cc               mov dword ptr [ebp - 0x34], eax
+0033a849 8b45f8               mov eax, dword ptr [ebp - 8]
+0033a84c 8b55cc               mov edx, dword ptr [ebp - 0x34]
+0033a84f 39d0                 cmp eax, edx
+0033a851 9c                   pushfd 
+0033a852 8f45d8               pop dword ptr [ebp - 0x28]
+0033a855 7505                 jne 0x33a85c
+0033a857 8b45f0               mov eax, dword ptr [ebp - 0x10]
+0033a85a eb06                 jmp 0x33a862
+0033a85c 8b45cc               mov eax, dword ptr [ebp - 0x34]
+0033a85f 8945f8               mov dword ptr [ebp - 8], eax
+0033a862 8945c8               mov dword ptr [ebp - 0x38], eax
+0033a865 c745c001000000       mov dword ptr [ebp - 0x40], 1
+0033a86c 8b45d8               mov eax, dword ptr [ebp - 0x28]
+0033a86f 25d5080000           and eax, 0x8d5
+0033a874 8165fc2af7ffff       and dword ptr [ebp - 4], 0xfffff72a
+0033a87b 0945fc               or dword ptr [ebp - 4], eax
+0033a87e bffcffffff           mov edi, 0xfffffffc
+0033a883 8b45e4               mov eax, dword ptr [ebp - 0x1c]
+0033a886 01c7                 add edi, eax
+0033a888 81ff00000100         cmp edi, 0x10000
+0033a88e 0f8261010000         jb 0x33a9f5
+0033a894 81ff0000ff7f         cmp edi, 0x7fff0000
+0033a89a 720c                 jb 0x33a8a8
+0033a89c 81ff00000080         cmp edi, 0x80000000
+0033a8a2 0f824d010000         jb 0x33a9f5
+0033a8a8 8d45a0               lea eax, [ebp - 0x60]
+0033a8ab 8d5704               lea edx, [edi + 4]
+0033a8ae 39c2                 cmp edx, eax
+0033a8b0 760b                 jbe 0x33a8bd
+0033a8b2 8d452c               lea eax, [ebp + 0x2c]
+0033a8b5 39c7                 cmp edi, eax
+0033a8b7 0f8238010000         jb 0x33a9f5
+0033a8bd 89fa                 mov edx, edi
+0033a8bf 81e2ff0f0000         and edx, 0xfff
+0033a8c5 81fafc0f0000         cmp edx, 0xffc
+0033a8cb 0f8724010000         ja 0x33a9f5
+0033a8d1 89fa                 mov edx, edi
+0033a8d3 c1ea16               shr edx, 0x16
+0033a8d6 8b0495000030c0       mov eax, dword ptr [edx*4 - 0x3fd00000]
+0033a8dd a901000000           test eax, 1
+0033a8e2 0f840d010000         je 0x33a9f5
+0033a8e8 a998000000           test eax, 0x98
+0033a8ed 0f8502010000         jne 0x33a9f5
+0033a8f3 81ff00000080         cmp edi, 0x80000000
+0033a8f9 730b                 jae 0x33a906
+0033a8fb a904000000           test eax, 4
+0033a900 0f84ef000000         je 0x33a9f5
+0033a906 89fa                 mov edx, edi
+0033a908 c1ea0a               shr edx, 0xa
+0033a90b 81e2fcff3f00         and edx, 0x3ffffc
+0033a911 8b82000000c0         mov eax, dword ptr [edx - 0x40000000]
+0033a917 a901000000           test eax, 1
+0033a91c 0f84d3000000         je 0x33a9f5
+0033a922 a918000000           test eax, 0x18
+0033a927 0f85c8000000         jne 0x33a9f5
+0033a92d 81ff00000080         cmp edi, 0x80000000
+0033a933 730b                 jae 0x33a940
+0033a935 a904000000           test eax, 4
+0033a93a 0f84b5000000         je 0x33a9f5
+0033a940 2500f0ffff           and eax, 0xfffff000
+0033a945 3d00000002           cmp eax, 0x2000000
+0033a94a 0f83a5000000         jae 0x33a9f5
+0033a950 3d00000a00           cmp eax, 0xa0000
+0033a955 720b                 jb 0x33a962
+0033a957 3d00001000           cmp eax, 0x100000
+0033a95c 0f8293000000         jb 0x33a9f5
+0033a962 837dc000             cmp dword ptr [ebp - 0x40], 0
+0033a966 7411                 je 0x33a979
+0033a968 8b45c4               mov eax, dword ptr [ebp - 0x3c]
+0033a96b 8d5704               lea edx, [edi + 4]
+0033a96e 39c2                 cmp edx, eax
+0033a970 7607                 jbe 0x33a979
+0033a972 83c004               add eax, 4
+0033a975 39c7                 cmp edi, eax
+0033a977 727c                 jb 0x33a9f5
+0033a979 8b07                 mov eax, dword ptr [edi]
+0033a97b 8b4df8               mov ecx, dword ptr [ebp - 8]
+0033a97e ff75fc               push dword ptr [ebp - 4]
+0033a981 812424fffcffff       and dword ptr [esp], 0xfffffcff
+0033a988 9d                   popfd 
+0033a989 39c8                 cmp eax, ecx
+0033a98b 9c                   pushfd 
+0033a98c 8f45d8               pop dword ptr [ebp - 0x28]
+0033a98f 8b45d8               mov eax, dword ptr [ebp - 0x28]
+0033a992 25d5080000           and eax, 0x8d5
+0033a997 8165fc2af7ffff       and dword ptr [ebp - 4], 0xfffff72a
+0033a99e 0945fc               or dword ptr [ebp - 4], eax
+0033a9a1 eb00                 jmp 0x33a9a3
+0033a9a3 837dc000             cmp dword ptr [ebp - 0x40], 0
+0033a9a7 7408                 je 0x33a9b1
+0033a9a9 8b7dc4               mov edi, dword ptr [ebp - 0x3c]
+0033a9ac 8b45c8               mov eax, dword ptr [ebp - 0x38]
+0033a9af 8907                 mov dword ptr [edi], eax
+0033a9b1 8b45dc               mov eax, dword ptr [ebp - 0x24]
+0033a9b4 894500               mov dword ptr [ebp], eax
+0033a9b7 8b45e0               mov eax, dword ptr [ebp - 0x20]
+0033a9ba 894504               mov dword ptr [ebp + 4], eax
+0033a9bd 8b45e4               mov eax, dword ptr [ebp - 0x1c]
+0033a9c0 894508               mov dword ptr [ebp + 8], eax
+0033a9c3 8b45ec               mov eax, dword ptr [ebp - 0x14]
+0033a9c6 894510               mov dword ptr [ebp + 0x10], eax
+0033a9c9 8b45f0               mov eax, dword ptr [ebp - 0x10]
+0033a9cc 894514               mov dword ptr [ebp + 0x14], eax
+0033a9cf 8b45f4               mov eax, dword ptr [ebp - 0xc]
+0033a9d2 894518               mov dword ptr [ebp + 0x18], eax
+0033a9d5 8b45f8               mov eax, dword ptr [ebp - 8]
+0033a9d8 89451c               mov dword ptr [ebp + 0x1c], eax
+0033a9db 8b45fc               mov eax, dword ptr [ebp - 4]
+0033a9de 894520               mov dword ptr [ebp + 0x20], eax
+0033a9e1 8b45e8               mov eax, dword ptr [ebp - 0x18]
+0033a9e4 894528               mov dword ptr [ebp + 0x28], eax
+0033a9e7 89ec                 mov esp, ebp
+0033a9e9 61                   popal 
+0033a9ea 9d                   popfd 
+0033a9eb 8d642404             lea esp, [esp + 4]
+0033a9ef 5c                   pop esp
+0033a9f0 e91136daff           jmp 0xde006
+0033a9f5 c78300e00d000fb11139 mov dword ptr [ebx + 0xde000], 0x3911b10f
+0033a9ff 66c78304e00d0045fc   mov word ptr [ebx + 0xde004], 0xfc45
+0033aa08 89ec                 mov esp, ebp
+0033aa0a 61                   popal 
+0033aa0b 9d                   popfd 
+0033aa0c 8d642408             lea esp, [esp + 8]
+0033aa10 e9eb35daff           jmp 0xde000

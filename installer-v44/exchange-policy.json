@@ -1,0 +1,212 @@
+{
+  "iteration": 44,
+  "status": "OFFLINE_TESTED",
+  "modules": [
+    {
+      "module": "kernel32.dll",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\kernel32.dll",
+      "original_sha256": "52a28a95bf1db9a9cd5638dac050d59dd47ab22d305b7b3d9e742a1f6a227975",
+      "sha256": "ee9b89d9f016ca548d5d2a0565d75512b1b2a7ee52e0f9ca936d8bcf5505a14c",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v44\\user\\8f36bcf59286c8e3-kernel32.dll",
+      "original_base": 2086076416,
+      "original_entry_rva": 31296,
+      "resume_entry_rva": 31296,
+      "entry_rva": 31296,
+      "state_rva": 737552,
+      "status_rva": 737556,
+      "flags_rva": 737560,
+      "ntprotect_iat": 4720,
+      "selected": [
+        {
+          "rva": 46568,
+          "window_bytes": "8b4c24048b5424088b01f00fb11175fac20800",
+          "window_size": 19,
+          "original_base": 2086076416,
+          "relocations": [],
+          "extra_guards": [],
+          "kind": "exchange_function",
+          "replacement_bytes": "8b4c24048b54240889d0f087410039c0c20800",
+          "return_contract": "EAX=old word; EDX=desired; ECX=target; all other GPRs unchanged; flags match the successful CMPXCHG comparison; RET 8",
+          "memory_contract": "One atomic implicit-LOCK XCHG, no read of target after the exchange, full barrier; LockPrefixTable slot preserved for UP loader patching",
+          "fault_contract": "Access fault propagates at the same target without an atomic write; internal PCs and scratch EAX in a write fault are not a bit-identical debug context",
+          "alternative_window_bytes": "8b4c24048b5424088b01900fb11175fac20800",
+          "patches": [
+            {
+              "rva": 46576,
+              "before": "8b01",
+              "after": "89d0"
+            },
+            {
+              "rva": 46579,
+              "before": "0fb11175fa",
+              "after": "87410039c0"
+            }
+          ]
+        }
+      ],
+      "image_size": 741376,
+      "checksum": 741808,
+      "hook_rva": null,
+      "original_prefix": "",
+      "probe_after_popfd_rva": null,
+      "ntprotect_rva": 34780,
+      "mode_rva": null,
+      "source_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\user\\0a364d7b6b034594-kernel32.dll",
+      "source_sha256": "8f36bcf59286c8e38ef98d6e86ebde4b66c49c8af3fc8f528030ae2a2d2e962b",
+      "selector_size": 529,
+      "updates": [
+        {
+          "rva": 46568,
+          "kind": "XCHG_zero_disp8_absorbs_tail_NOP",
+          "old_native_bytes": "8b4c24048b54240889d0f0870139c090c20800",
+          "new_native_bytes": "8b4c24048b54240889d0f087410039c0c20800",
+          "original_bytes": "8b4c24048b5424088b01f00fb11175fac20800",
+          "bytes_reused": 1,
+          "NOPs_eliminated": 1,
+          "lock_prefix_retained": true,
+          "effective_segment": "Existing ECX operand and LockPrefixTable slot preserved"
+        }
+      ],
+      "old_selector_entry": 737568,
+      "old_selector_retained_unreached": false,
+      "bytes_reused_in_existing_selector": 529,
+      "bytes_smaller_than_v42": 1024,
+      "old_selector_reservation": 529,
+      "unexecuted_tail_not_reused": 0,
+      "file_size_before": 713728,
+      "file_size_after": 713728,
+      "selector_RVA_unchanged": true,
+      "no_new_selector_or_state_allocation": true,
+      "allowed_delta_file_ranges": [
+        [
+          240,
+          244
+        ],
+        [
+          288,
+          292
+        ],
+        [
+          712976,
+          712980
+        ]
+      ],
+      "old_selector_reconstructed_exactly": true,
+      "disabled_selector_rva": 737568,
+      "disabled_selector_state": 1,
+      "native_XCHG_replacement_enabled": false,
+      "old_helpers_retained_byte_identical": true,
+      "original_route": "Original InterlockedExchange CAS loop. 386 uses the existing exact-site compatibility handler; native capable CPUs retain their original instruction path.",
+      "requires_no_new_per_operation_CPU_selector": true
+    },
+    {
+      "module": "kernel32.dll",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\uniproc\\kernel32.dll",
+      "original_sha256": "6b05b0749b5dd86da94cc4acd062ca05472509f70216b56cd4a5b9809c602e73",
+      "sha256": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v44\\user\\eedd747a70c0a509-kernel32.dll",
+      "original_base": 2086076416,
+      "original_entry_rva": 31296,
+      "resume_entry_rva": 31296,
+      "entry_rva": 31296,
+      "state_rva": 737552,
+      "status_rva": 737556,
+      "flags_rva": 737560,
+      "ntprotect_iat": 4720,
+      "selected": [
+        {
+          "rva": 46568,
+          "window_bytes": "8b4c24048b5424088b01900fb11175fac20800",
+          "window_size": 19,
+          "original_base": 2086076416,
+          "relocations": [],
+          "extra_guards": [],
+          "kind": "exchange_function",
+          "replacement_bytes": "8b4c24048b54240889d09087410039c0c20800",
+          "return_contract": "EAX=old word; EDX=desired; ECX=target; all other GPRs unchanged; flags match the successful CMPXCHG comparison; RET 8",
+          "memory_contract": "One atomic implicit-LOCK XCHG, no read of target after the exchange, full barrier; LockPrefixTable slot preserved for UP loader patching",
+          "fault_contract": "Access fault propagates at the same target without an atomic write; internal PCs and scratch EAX in a write fault are not a bit-identical debug context",
+          "alternative_window_bytes": "8b4c24048b5424088b01f00fb11175fac20800",
+          "patches": [
+            {
+              "rva": 46576,
+              "before": "8b01",
+              "after": "89d0"
+            },
+            {
+              "rva": 46579,
+              "before": "0fb11175fa",
+              "after": "87410039c0"
+            }
+          ]
+        }
+      ],
+      "image_size": 741376,
+      "checksum": 757903,
+      "hook_rva": null,
+      "original_prefix": "",
+      "probe_after_popfd_rva": null,
+      "ntprotect_rva": 34780,
+      "mode_rva": null,
+      "source_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\user\\a63690598e56407b-kernel32.dll",
+      "source_sha256": "eedd747a70c0a5096583e78b02a73581b545a8a86e7e57b171f9411ece30b140",
+      "selector_size": 529,
+      "updates": [
+        {
+          "rva": 46568,
+          "kind": "XCHG_zero_disp8_absorbs_tail_NOP",
+          "old_native_bytes": "8b4c24048b54240889d090870139c090c20800",
+          "new_native_bytes": "8b4c24048b54240889d09087410039c0c20800",
+          "original_bytes": "8b4c24048b5424088b01900fb11175fac20800",
+          "bytes_reused": 1,
+          "NOPs_eliminated": 1,
+          "lock_prefix_retained": true,
+          "effective_segment": "Existing ECX operand and LockPrefixTable slot preserved"
+        }
+      ],
+      "old_selector_entry": 737568,
+      "old_selector_retained_unreached": false,
+      "bytes_reused_in_existing_selector": 529,
+      "bytes_smaller_than_v42": 1024,
+      "old_selector_reservation": 529,
+      "unexecuted_tail_not_reused": 0,
+      "file_size_before": 713728,
+      "file_size_after": 713728,
+      "selector_RVA_unchanged": true,
+      "no_new_selector_or_state_allocation": true,
+      "allowed_delta_file_ranges": [
+        [
+          240,
+          244
+        ],
+        [
+          288,
+          292
+        ],
+        [
+          712976,
+          712980
+        ]
+      ],
+      "old_selector_reconstructed_exactly": true,
+      "disabled_selector_rva": 737568,
+      "disabled_selector_state": 1,
+      "native_XCHG_replacement_enabled": false,
+      "old_helpers_retained_byte_identical": true,
+      "original_route": "Original InterlockedExchange CAS loop. 386 uses the existing exact-site compatibility handler; native capable CPUs retain their original instruction path.",
+      "requires_no_new_per_operation_CPU_selector": true
+    }
+  ],
+  "selector_compaction_source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\encodings.json",
+  "generic_native_XCHG_approved": false,
+  "no_safe_profitable_generic_register_preparation_demonstrated": true,
+  "fallback_requested_by_user_applied": true,
+  "UP_and_MP_original_prefix_variants_preserved": true,
+  "all_previous_versions_unchanged": true,
+  "auxiliary_code_removed": 0,
+  "new_hot_path_checks": 0,
+  "physical_growth": 0,
+  "promotion_status": "BLOCKED_UNTIL_RETROSPECTIVE_AND_GUEST_VALIDATION_COMPLETE",
+  "VM_modified": false,
+  "regression": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\exchange-v44\\regression.json"
+}

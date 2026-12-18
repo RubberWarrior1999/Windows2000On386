@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\compare_installed_msvcrt_mapping_v67.py", line 72, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\compare_installed_msvcrt_mapping_v67.py", line 27, in main
+    contexts=[];registers=[x.UC_X86_REG_EAX,x.UC_X86_REG_EBX,x.UC_X86_REG_ECX,x.UC_X86_REG_EDX,
+                           ^^^^^^^^^^^^^^^^
+AttributeError: module 'unicorn' has no attribute 'UC_X86_REG_EAX'

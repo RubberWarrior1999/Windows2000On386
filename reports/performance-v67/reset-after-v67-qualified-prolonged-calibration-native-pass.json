@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-qualified-prolonged-calibration-native-pass",
+  "prior_SHA256": "03228fff8debc794459fcd0a05adb9c6ab8fdba2c6e9cbcd1f60f37862e3b1f7",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

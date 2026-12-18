@@ -1,0 +1,28 @@
+V67_HISTORICAL_VM_STARTED 11344
+V67_RUNNING 2 checkpoints [] owner None free_GB 335.18
+V67_RUNNING 63 checkpoints [] owner None free_GB 335.18
+V67_RUNNING 124 checkpoints [] owner None free_GB 335.2
+V67_RUNNING 184 checkpoints [] owner None free_GB 335.2
+V67_RUNNING 244 checkpoints [] owner None free_GB 335.19
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_RUNNING 304 checkpoints [] owner 732 free_GB 335.19
+V67_MSVCRT_CHECKPOINT 1 phase 1 failures 0
+V67_RUNNING 365 checkpoints [1] owner 732 free_GB 335.15
+V67_RUNNING 425 checkpoints [1] owner 732 free_GB 335.15
+V67_MSVCRT_CHECKPOINT 2 phase 3 failures 0
+V67_RUNNING 489 checkpoints [1, 2] owner 732 free_GB 335.12
+V67_RUNNING 549 checkpoints [1, 2] owner 732 free_GB 335.11
+{"status": "INCOMPLETE", "checkpoints": [1, 2], "native_shutdown": false, "forced_owned_close": false, "coverage_misses": [], "consumer_failures": 0, "error": "KeyError('device')", "diagnostic_host_close": {"request": "WM_CLOSE on exact owned hidden desktop windows", "windows": [{"handle": 11799042, "title": "vm - 86Box 5.2 [build 8000]"}], "process_exited": true, "exit_code": 0, "forced": false, "Windows_clean_shutdown": false}, "elapsed_host_seconds": 602.3171362000285}
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import run_msvcrt_v67 as r; r.main(18,build_file='reports/performance-v67/native-after-math/active-build.json')
+                                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 212, in main
+    native.ROOT=OUT/'original-boot';native.HistoricalReader=CampaignReader;native.main(number,R/'reports/performance-v66/original-boot/run06/watch-1796571681.VRAM.gz',allow_workload_errors=build.get('diagnostic_continue_on_error',False));complete=next_expected==len(build['expected_phases']) and not coverage_misses and not result.get('consumer_failures');result.update(status='COMPLETED_NATIVE_SHUTDOWN' if complete else 'DIAGNOSTIC_FAILURE_NATIVE_SHUTDOWN',native_shutdown=True,all_expected_phases_observed=next_expected==len(build['expected_phases']) and not coverage_misses);break
+                                                                           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\qualify_safe_native_stop_v66.py", line 28, in main
+    r=HistoricalReader();layout=bind(r,case);ex,anchor,expected=kernel_binding();device=json.loads(sorted(case.glob('video-*.json'))[-1].read_text())['device'];k=C.WinDLL('kernel32',use_last_error=True);u=C.WinDLL('user32',use_last_error=True);k.OpenProcess.argtypes=[W.DWORD,W.BOOL,W.DWORD];k.OpenProcess.restype=W.HANDLE;k.CloseHandle.argtypes=[W.HANDLE];k.WaitForSingleObject.argtypes=[W.HANDLE,W.DWORD];u.OpenDesktopW.argtypes=[W.LPCWSTR,W.DWORD,W.BOOL,W.DWORD];u.OpenDesktopW.restype=W.HANDLE;u.CloseDesktop.argtypes=[W.HANDLE];h=k.OpenProcess(0x100c10,False,owner['pid']);assert h;paused=False;rows=[]
+                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'device'

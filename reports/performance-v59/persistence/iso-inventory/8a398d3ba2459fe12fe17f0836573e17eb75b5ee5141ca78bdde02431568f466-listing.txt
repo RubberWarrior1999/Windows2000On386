@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\8a398d3ba2459fe12fe17f0836573e17eb75b5ee5141ca78bdde02431568f466-ap451a~1.cab: xact2_1_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\8a398d3ba2459fe12fe17f0836573e17eb75b5ee5141ca78bdde02431568f466-ap451a~1.cab: x3daudio1_0.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\8a398d3ba2459fe12fe17f0836573e17eb75b5ee5141ca78bdde02431568f466-ap451a~1.cab: xactengine2_1.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\8a398d3ba2459fe12fe17f0836573e17eb75b5ee5141ca78bdde02431568f466-ap451a~1.cab: apr2006_xact_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\8a398d3ba2459fe12fe17f0836573e17eb75b5ee5141ca78bdde02431568f466-ap451a~1.cab: xact2_1_x86.inf
+
+5 total de archivos.

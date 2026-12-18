@@ -1,0 +1,786 @@
+{
+  "pid": 16080,
+  "run": 1,
+  "observation_unix": 1796554186.0368521,
+  "guest_written": false,
+  "guest_suspended": false,
+  "full_RAM_capture": false,
+  "active_guest_CR3": 196608,
+  "CPU_prefix_diagnostic": {
+    "pc": 4236316958,
+    "oldpc": 4236316956,
+    "registers": [
+      2152161538,
+      64,
+      4236377627,
+      45,
+      4236377540,
+      4236377676,
+      4277183517,
+      276
+    ],
+    "abrt": 0,
+    "layout_scope": "Offsets before any conditional FPU layout, derived from local64-bit cpu_state_t prefix; diagnostic only"
+  },
+  "kernel_tick_count": [
+    59582,
+    0,
+    0
+  ],
+  "current_PC_module": {
+    "name": "BOOTVID.dll",
+    "base": 4236312576,
+    "size": 12288
+  },
+  "loaded_modules_diagnostic": [
+    {
+      "name": "ntoskrnl.exe",
+      "base": 2151677952,
+      "size": 3858688
+    },
+    {
+      "name": "hal.dll",
+      "base": 2147885056,
+      "size": 95456
+    },
+    {
+      "name": "BOOTVID.dll",
+      "base": 4236312576,
+      "size": 12288
+    },
+    {
+      "name": "pci.sys",
+      "base": 4232052736,
+      "size": 61440
+    },
+    {
+      "name": "isapnp.sys",
+      "base": 4232118272,
+      "size": 49152
+    },
+    {
+      "name": "pciide.sys",
+      "base": 4238114816,
+      "size": 4096
+    },
+    {
+      "name": "PCIIDEX.SYS",
+      "base": 4234674176,
+      "size": 24576
+    },
+    {
+      "name": "intelide.sys",
+      "base": 4237295616,
+      "size": 8192
+    },
+    {
+      "name": "MountMgr.sys",
+      "base": 4234706944,
+      "size": 32768
+    },
+    {
+      "name": "ftdisk.sys",
+      "base": 4278013952,
+      "size": 118784
+    },
+    {
+      "name": "Diskperf.sys",
+      "base": 4237303808,
+      "size": 8192
+    },
+    {
+      "name": "WMILIB.SYS",
+      "base": 4238118912,
+      "size": 4096
+    },
+    {
+      "name": "dmload.sys",
+      "base": 4237312000,
+      "size": 8192
+    },
+    {
+      "name": "dmio.sys",
+      "base": 4277874688,
+      "size": 139264
+    },
+    {
+      "name": "PartMgr.sys",
+      "base": 4236328960,
+      "size": 12288
+    },
+    {
+      "name": "atapi.sys",
+      "base": 4277784576,
+      "size": 90112
+    },
+    {
+      "name": "disk.sys",
+      "base": 4234739712,
+      "size": 32768
+    },
+    {
+      "name": "CLASSPNP.SYS",
+      "base": 4232183808,
+      "size": 36864
+    },
+    {
+      "name": "Fastfat.sys",
+      "base": 4277641216,
+      "size": 143360
+    },
+    {
+      "name": "KSecDD.sys",
+      "base": 4277567488,
+      "size": 73728
+    },
+    {
+      "name": "NDIS.sys",
+      "base": 4277399552,
+      "size": 167936
+    },
+    {
+      "name": "Mup.sys",
+      "base": 4277305344,
+      "size": 94208
+    },
+    {
+      "name": "agp440.sys",
+      "base": 4234772480,
+      "size": 24576
+    }
+  ],
+  "current_PC_bytes": "750942b180895508802200ff4dec75c28b45186a018d480858d3e00c025068c4",
+  "stack_diagnostic": {
+    "ESP": 4236377540,
+    "words": [
+      320,
+      2152161440,
+      4236378064,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2152105891,
+      5,
+      252,
+      1,
+      47,
+      1,
+      71,
+      0,
+      2,
+      2152161884,
+      4236377552,
+      4236377712,
+      4236318412,
+      4236377591,
+      2152162043,
+      388,
+      318,
+      2,
+      63,
+      320,
+      4236377744,
+      2151795938,
+      2152161564,
+      2,
+      114,
+      388,
+      6,
+      320,
+      4236378036,
+      2151796677,
+      2152161564,
+      2,
+      114,
+      388,
+      6,
+      320,
+      0,
+      4236377824,
+      2151880815,
+      2152161120,
+      0,
+      344355520,
+      2,
+      61,
+      2152161368,
+      4236378064,
+      2152161120,
+      2151796554,
+      0,
+      4236317101,
+      974,
+      64520,
+      320,
+      2152161440,
+      4292866048,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      514,
+      514,
+      514,
+      2152106251,
+      57646,
+      2152105891,
+      2152105898,
+      2,
+      48,
+      2152105898,
+      2,
+      48,
+      252,
+      2147918490,
+      58390,
+      2152105891,
+      2152105898,
+      514,
+      48,
+      18298,
+      2152105891,
+      2152105898,
+      2152206082,
+      0,
+      2152205664,
+      2152161368,
+      53948640,
+      4294967295,
+      4294967295,
+      10,
+      4294967295,
+      344355520,
+      2,
+      4236378064,
+      1,
+      37951180,
+      4236378080,
+      2151880576,
+      4294467296,
+      2152161344,
+      4292866048,
+      344355520,
+      2,
+      4236378064,
+      4236378064,
+      61,
+      38207496,
+      4292868096,
+      2152088808,
+      2152206432,
+      0,
+      59580,
+      0,
+      2152107754,
+      4236360192
+    ],
+    "module_address_hints": [
+      {
+        "offset": 4,
+        "value": 2152161440,
+        "module": "ntoskrnl.exe",
+        "RVA": 483488
+      },
+      {
+        "offset": 92,
+        "value": 2152105891,
+        "module": "ntoskrnl.exe",
+        "RVA": 427939
+      },
+      {
+        "offset": 128,
+        "value": 2152161884,
+        "module": "ntoskrnl.exe",
+        "RVA": 483932
+      },
+      {
+        "offset": 140,
+        "value": 4236318412,
+        "module": "BOOTVID.dll",
+        "RVA": 5836
+      },
+      {
+        "offset": 148,
+        "value": 2152162043,
+        "module": "ntoskrnl.exe",
+        "RVA": 484091
+      },
+      {
+        "offset": 176,
+        "value": 2151795938,
+        "module": "ntoskrnl.exe",
+        "RVA": 117986
+      },
+      {
+        "offset": 180,
+        "value": 2152161564,
+        "module": "ntoskrnl.exe",
+        "RVA": 483612
+      },
+      {
+        "offset": 208,
+        "value": 2151796677,
+        "module": "ntoskrnl.exe",
+        "RVA": 118725
+      },
+      {
+        "offset": 212,
+        "value": 2152161564,
+        "module": "ntoskrnl.exe",
+        "RVA": 483612
+      },
+      {
+        "offset": 244,
+        "value": 2151880815,
+        "module": "ntoskrnl.exe",
+        "RVA": 202863
+      },
+      {
+        "offset": 248,
+        "value": 2152161120,
+        "module": "ntoskrnl.exe",
+        "RVA": 483168
+      },
+      {
+        "offset": 268,
+        "value": 2152161368,
+        "module": "ntoskrnl.exe",
+        "RVA": 483416
+      },
+      {
+        "offset": 276,
+        "value": 2152161120,
+        "module": "ntoskrnl.exe",
+        "RVA": 483168
+      },
+      {
+        "offset": 280,
+        "value": 2151796554,
+        "module": "ntoskrnl.exe",
+        "RVA": 118602
+      },
+      {
+        "offset": 288,
+        "value": 4236317101,
+        "module": "BOOTVID.dll",
+        "RVA": 4525
+      },
+      {
+        "offset": 304,
+        "value": 2152161440,
+        "module": "ntoskrnl.exe",
+        "RVA": 483488
+      },
+      {
+        "offset": 364,
+        "value": 2152106251,
+        "module": "ntoskrnl.exe",
+        "RVA": 428299
+      },
+      {
+        "offset": 372,
+        "value": 2152105891,
+        "module": "ntoskrnl.exe",
+        "RVA": 427939
+      },
+      {
+        "offset": 376,
+        "value": 2152105898,
+        "module": "ntoskrnl.exe",
+        "RVA": 427946
+      },
+      {
+        "offset": 388,
+        "value": 2152105898,
+        "module": "ntoskrnl.exe",
+        "RVA": 427946
+      },
+      {
+        "offset": 404,
+        "value": 2147918490,
+        "module": "hal.dll",
+        "RVA": 33434
+      },
+      {
+        "offset": 412,
+        "value": 2152105891,
+        "module": "ntoskrnl.exe",
+        "RVA": 427939
+      },
+      {
+        "offset": 416,
+        "value": 2152105898,
+        "module": "ntoskrnl.exe",
+        "RVA": 427946
+      },
+      {
+        "offset": 432,
+        "value": 2152105891,
+        "module": "ntoskrnl.exe",
+        "RVA": 427939
+      },
+      {
+        "offset": 436,
+        "value": 2152105898,
+        "module": "ntoskrnl.exe",
+        "RVA": 427946
+      },
+      {
+        "offset": 440,
+        "value": 2152206082,
+        "module": "ntoskrnl.exe",
+        "RVA": 528130
+      },
+      {
+        "offset": 448,
+        "value": 2152205664,
+        "module": "ntoskrnl.exe",
+        "RVA": 527712
+      },
+      {
+        "offset": 452,
+        "value": 2152161368,
+        "module": "ntoskrnl.exe",
+        "RVA": 483416
+      },
+      {
+        "offset": 500,
+        "value": 2151880576,
+        "module": "ntoskrnl.exe",
+        "RVA": 202624
+      },
+      {
+        "offset": 508,
+        "value": 2152161344,
+        "module": "ntoskrnl.exe",
+        "RVA": 483392
+      },
+      {
+        "offset": 544,
+        "value": 2152088808,
+        "module": "ntoskrnl.exe",
+        "RVA": 410856
+      },
+      {
+        "offset": 548,
+        "value": 2152206432,
+        "module": "ntoskrnl.exe",
+        "RVA": 528480
+      },
+      {
+        "offset": 564,
+        "value": 2152107754,
+        "module": "ntoskrnl.exe",
+        "RVA": 429802
+      }
+    ],
+    "scope": "Unwound raw stack hints only; not a certified call stack"
+  },
+  "System_threads_structural_diagnostic": [
+    {
+      "thread": 4279123360,
+      "state_byte": 2,
+      "stack_top": 4236361728,
+      "kernel_stack": 4236361172,
+      "module_address_hints": [
+        {
+          "offset": 0,
+          "value": 2151703976,
+          "module": "ntoskrnl.exe",
+          "RVA": 26024
+        },
+        {
+          "offset": 12,
+          "value": 2152108770,
+          "module": "ntoskrnl.exe",
+          "RVA": 430818
+        },
+        {
+          "offset": 16,
+          "value": 2153022670,
+          "module": "ntoskrnl.exe",
+          "RVA": 1344718
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236359312,
+          "value": 2147892178,
+          "module": "hal.dll",
+          "RVA": 7122
+        },
+        {
+          "VA": 4236359328,
+          "value": 2147892071,
+          "module": "hal.dll",
+          "RVA": 7015
+        },
+        {
+          "VA": 4236359332,
+          "value": 2152096896,
+          "module": "ntoskrnl.exe",
+          "RVA": 418944
+        },
+        {
+          "VA": 4236359396,
+          "value": 2147891938,
+          "module": "hal.dll",
+          "RVA": 6882
+        },
+        {
+          "VA": 4236359484,
+          "value": 2152096896,
+          "module": "ntoskrnl.exe",
+          "RVA": 418944
+        },
+        {
+          "VA": 4236359860,
+          "value": 2151993535,
+          "module": "ntoskrnl.exe",
+          "RVA": 315583
+        },
+        {
+          "VA": 4236359880,
+          "value": 2152121528,
+          "module": "ntoskrnl.exe",
+          "RVA": 443576
+        },
+        {
+          "VA": 4236359892,
+          "value": 2152121536,
+          "module": "ntoskrnl.exe",
+          "RVA": 443584
+        },
+        {
+          "VA": 4236359896,
+          "value": 2151906680,
+          "module": "ntoskrnl.exe",
+          "RVA": 228728
+        },
+        {
+          "VA": 4236359952,
+          "value": 2151880388,
+          "module": "ntoskrnl.exe",
+          "RVA": 202436
+        },
+        {
+          "VA": 4236359976,
+          "value": 2152106251,
+          "module": "ntoskrnl.exe",
+          "RVA": 428299
+        },
+        {
+          "VA": 4236359984,
+          "value": 2152105891,
+          "module": "ntoskrnl.exe",
+          "RVA": 427939
+        },
+        {
+          "VA": 4236359988,
+          "value": 2152105898,
+          "module": "ntoskrnl.exe",
+          "RVA": 427946
+        },
+        {
+          "VA": 4236359992,
+          "value": 2152105730,
+          "module": "ntoskrnl.exe",
+          "RVA": 427778
+        },
+        {
+          "VA": 4236360004,
+          "value": 2152106251,
+          "module": "ntoskrnl.exe",
+          "RVA": 428299
+        },
+        {
+          "VA": 4236360012,
+          "value": 2152105891,
+          "module": "ntoskrnl.exe",
+          "RVA": 427939
+        },
+        {
+          "VA": 4236360016,
+          "value": 2152105898,
+          "module": "ntoskrnl.exe",
+          "RVA": 427946
+        },
+        {
+          "VA": 4236360020,
+          "value": 2152105730,
+          "module": "ntoskrnl.exe",
+          "RVA": 427778
+        },
+        {
+          "VA": 4236360024,
+          "value": 2147918490,
+          "module": "hal.dll",
+          "RVA": 33434
+        },
+        {
+          "VA": 4236360032,
+          "value": 2152105891,
+          "module": "ntoskrnl.exe",
+          "RVA": 427939
+        },
+        {
+          "VA": 4236360036,
+          "value": 2152105898,
+          "module": "ntoskrnl.exe",
+          "RVA": 427946
+        },
+        {
+          "VA": 4236360040,
+          "value": 2152105728,
+          "module": "ntoskrnl.exe",
+          "RVA": 427776
+        },
+        {
+          "VA": 4236360056,
+          "value": 2152105898,
+          "module": "ntoskrnl.exe",
+          "RVA": 427946
+        },
+        {
+          "VA": 4236360104,
+          "value": 4236315762,
+          "module": "BOOTVID.dll",
+          "RVA": 3186
+        },
+        {
+          "VA": 4236360140,
+          "value": 2151881120,
+          "module": "ntoskrnl.exe",
+          "RVA": 203168
+        },
+        {
+          "VA": 4236360160,
+          "value": 2152161344,
+          "module": "ntoskrnl.exe",
+          "RVA": 483392
+        },
+        {
+          "VA": 4236360180,
+          "value": 2151880990,
+          "module": "ntoskrnl.exe",
+          "RVA": 203038
+        },
+        {
+          "VA": 4236360200,
+          "value": 2147915627,
+          "module": "hal.dll",
+          "RVA": 30571
+        },
+        {
+          "VA": 4236360212,
+          "value": 2147915279,
+          "module": "hal.dll",
+          "RVA": 30223
+        },
+        {
+          "VA": 4236360220,
+          "value": 2151855427,
+          "module": "ntoskrnl.exe",
+          "RVA": 177475
+        },
+        {
+          "VA": 4236360224,
+          "value": 2152161120,
+          "module": "ntoskrnl.exe",
+          "RVA": 483168
+        },
+        {
+          "VA": 4236360228,
+          "value": 2152161344,
+          "module": "ntoskrnl.exe",
+          "RVA": 483392
+        },
+        {
+          "VA": 4236360244,
+          "value": 2151797220,
+          "module": "ntoskrnl.exe",
+          "RVA": 119268
+        },
+        {
+          "VA": 4236360248,
+          "value": 2152161280,
+          "module": "ntoskrnl.exe",
+          "RVA": 483328
+        },
+        {
+          "VA": 4236360264,
+          "value": 2152161120,
+          "module": "ntoskrnl.exe",
+          "RVA": 483168
+        },
+        {
+          "VA": 4236360284,
+          "value": 2153022880,
+          "module": "ntoskrnl.exe",
+          "RVA": 1344928
+        },
+        {
+          "VA": 4236361132,
+          "value": 2152024786,
+          "module": "ntoskrnl.exe",
+          "RVA": 346834
+        },
+        {
+          "VA": 4236361168,
+          "value": 2152070304,
+          "module": "ntoskrnl.exe",
+          "RVA": 392352
+        },
+        {
+          "VA": 4236361172,
+          "value": 2151703976,
+          "module": "ntoskrnl.exe",
+          "RVA": 26024
+        },
+        {
+          "VA": 4236361184,
+          "value": 2152108770,
+          "module": "ntoskrnl.exe",
+          "RVA": 430818
+        },
+        {
+          "VA": 4236361188,
+          "value": 2153022670,
+          "module": "ntoskrnl.exe",
+          "RVA": 1344718
+        }
+      ]
+    }
+  ],
+  "bugcheck": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "kernel_present": true
+}

@@ -1,0 +1,17 @@
+{
+  "request": "WM_CLOSE on exact owned hidden desktop windows",
+  "windows": [
+    {
+      "handle": 1226441576,
+      "title": "vm - 86Box 5.2 [build 8000]"
+    }
+  ],
+  "process_exited": true,
+  "exit_code": 0,
+  "forced": false,
+  "Windows_clean_shutdown": false,
+  "reason": "Consumer exited96 at four-thread wait; no timed stage completed. Preserve evidence; bounded diagnostic stop, not native shutdown.",
+  "unix": 1796585870.78651,
+  "Windows_failure_claimed": false,
+  "native_clean_shutdown_certified": false
+}

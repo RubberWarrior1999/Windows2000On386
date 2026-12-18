@@ -1,0 +1,15 @@
+{
+  "exe_SHA256": "3ad763a69d9bd190266c3c9cc33e67e7e0683dafb4f19a32fb30fce466b9c1f9",
+  "gate_RVA": 884138,
+  "gate_bytes": "488b059ff5b6038b0085c07519",
+  "pointer_slot_RVA": 63206224,
+  "global_RVA": 68799980,
+  "width": 4,
+  "call_block_RVA": 884176,
+  "call_block_bytes": "c7442438010000004531c94189f0ba02000000c744243000000000b906000000c744242800000000c744242000000000e85b620300",
+  "prefetch_run_RVA": 1106016,
+  "source_macro_SHA256": "ec14f2eaaa6d4d7b6b1c4d7f4ecc33c8b731a9d830b30de9cbb7865cba4385c5",
+  "source_control_read_SHA256": "d48eb2673ae81af3d48504444ff031092bd864f5665b5bc36fc078be49470673",
+  "binding": "MOV-from-CR3 interpreter handler, six-cycle/two-byte PREFETCH_RUN with ea32=1; validated gate load/test and full call block",
+  "scope": "Interpreter model parameter, not retired/emulated cycles or physical clock certification"
+}

@@ -1,0 +1,37 @@
+Windows 2000 SP4 en Am386DX40: iteración 5
+
+La partición del segundo disco tiene 2048 MiB exactos (2.147.483.648 bytes).
+La v4 llegó a Setup, pero el intento de formato mostró que no podía formatear.
+La primera excepción no admitida fue #UD de usuario en 0100961D, CS 1B,
+ECX 0105EBF8, EDX 1, EAX 0. La dirección y los registros coinciden con el
+LOCK CMPXCHG [ECX],EDX de AUTOFMT.EXE, RVA 961D, de esta ISO original.
+El proceso ya había terminado cuando se capturó RAM; su código no permanecía
+en las páginas residentes. Se comprueba esta explicación con una nueva VM.
+
+V5 añade los 25 sitios XADD/CMPXCHG del formateador a los sitios exactos de v4.
+También se auditaron UNTFS, UFAT, ULIB y FMIFS: ninguno contiene esos opcodes.
+Se conservan los límites de una CPU familia 3, operaciones de 32 bits, RAM
+en una página, comprobaciones de bytes/permisos y #UD/#PF nativos en errores.
+No se ha añadido AUTOCHK: comparte la base preferida 01000000 con AUTOFMT;
+su soporte requiere distinguir los módulos antes de ampliar los sitios.
+
+Pasaron 11.662 casos diferenciales y de error: MP 5.223, UP 6.439.
+La ISO v5 pasó verificación ISO9660/Joliet, CAB, kernel y catálogo de arranque.
+SHA256 ISO: 5a71278112e60342b68405360f205179c2bfa1b64fd62720fdc6cedf5e71c81a
+
+ISO: ../Windows 2000 - 386 installer v5 experimental.iso
+VM: vm/windows2000-386-v5
+Disco: windows2000-v5-2gb.img
+Acceso directo: ../Windows 2000 - 386 v5.lnk
+Se conservan ISO, disco, configuración y captura de error de la v4.
+
+Estado inicial de la prueba: VM v5 abierta, Setup cargando archivos.
+Formato, instalación y arranque instalado todavía pendientes de verificar.
+El estado más reciente se registra en reports/iteration5-vm.json.
+
+Resultado real: Setup terminó el formato de 2048 MiB y pasó a crear la lista
+de archivos. VBR MSDOS5.0/FAT16, MBR tipo 0E, 4194304 sectores y clusters
+de 128 sectores. La siguiente excepción fue 0100790A, que coincide con
+LOCK CMPXCHG [ECX],EDX de AUTOCHK.EXE. V6 agrega sus 26 sitios; se comprobó
+que sus direcciones de instrucciones no coinciden con las de AUTOFMT.
+El disco formateado v5 se conserva como evidencia y base de la próxima VM.

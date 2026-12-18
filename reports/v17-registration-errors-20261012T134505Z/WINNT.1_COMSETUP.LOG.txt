@@ -1,0 +1,505 @@
+COM+[6:13:5]: ********************************************************************************
+COM+[6:13:5]: Setup started - [DATE:10,06,2026 TIME: 06:13 pm]
+COM+[6:13:5]: ********************************************************************************
+COM+[6:13:5]: Start OC_INIT_COMPONENT Component = com
+COM+[6:13:5]: INF VERSION (com) = 1999,9,3422,5
+COM+[6:13:5]: Instantiating CMasterNT5Wks
+COM+[6:13:5]: Memory usage for setup process...
+COM+[6:13:5]: PeakWorkingSetSize: 21368 Kb, WorkingSetSize: 16036 Kb
+COM+[6:13:5]: QuotaPeakPagedPoolUsage: 38 Kb, QuotaPagedPoolUsage: 38 Kb
+COM+[6:13:5]: PeakPagefileUsage: 24452 Kb, PagefileUsage: 19116 Kb
+COM+[6:13:5]: MTSS: Answer File = D:\WINNT.1\system32\$winnt$.inf
+COM+[6:13:5]: Answer File Handle is valid!
+COM+[6:13:5]: DRID-39104  -> Path: D:\WINNT.1\Java\Trustlib\
+COM+[6:13:5]: Installed COM product version = 0.0.0.0
+COM+[6:13:5]: SETUP VERSION = 3.0.0.3421
+COM+[6:13:5]:  Installation Mode = FRESH
+COM+[6:13:5]:  Setup Mode = CUSTOM
+COM+[6:13:5]: DRID-39103  -> Path: D:\Program Files\Common Files\ODBC\Data Sources\
+COM+[6:13:5]: End OC_INIT_COMPONENT Return Value = 0
+COM+[6:13:6]: Start OC_INIT_COMPONENT Component = dtc
+COM+[6:13:6]: INF VERSION (dtc) = 1999,9,3421,0
+COM+[6:13:6]: Installed DTC product version = 0.0.0.0
+COM+[6:13:6]: DTC Installation Mode = FRESH
+COM+[6:13:6]: DTC Setup Mode = CUSTOM
+COM+[6:13:6]: End OC_INIT_COMPONENT Return Value = 0
+COM+[6:13:32]: Start OC_QUERY_STATEComponent = dtc Subcomponent = dtc
+COM+[6:13:32]: Subcomponent dtc state: O-,C-,R-
+COM+[6:13:32]: End OC_QUERY_STATE Return Value = 0
+COM+[6:13:32]: Start OC_QUERY_STATEComponent = com Subcomponent = com
+COM+[6:13:32]: Subcomponent com state: O-,C-,R-
+COM+[6:13:32]: End OC_QUERY_STATE Return Value = 0
+COM+[6:44:24]: Start OC_QUERY_STATEComponent = com Subcomponent = com
+COM+[6:44:24]: End OC_QUERY_STATE Return Value = 1
+COM+[6:44:25]: Start OC_QUERY_CHANGE_SEL_STATE Component = dtc Subcomponent = dtc
+COM+[6:44:25]: Subcomponent dtc state: O-,C-,R-
+COM+[6:44:25]: End OC_QUERY_CHANGE_SEL_STATE Return Value = 1
+COM+[6:44:31]: Start OC_CALC_DISK_SPACE Component = dtc Subcomponent = dtc
+COM+[6:44:31]: End OC_CALC_DISK_SPACE Return Value = 0
+COM+[6:44:32]: Start OC_CALC_DISK_SPACE Component = com Subcomponent = com
+COM+[6:44:32]: End OC_CALC_DISK_SPACE Return Value = 0
+COM+[3:28:15]: ********************************************************************************
+COM+[3:28:15]: Setup started - [DATE:10,07,2026 TIME: 03:28 pm]
+COM+[3:28:15]: ********************************************************************************
+COM+[3:28:15]: Start OC_INIT_COMPONENT Component = com
+COM+[3:28:15]: INF VERSION (com) = 1999,9,3422,5
+COM+[3:28:15]: Instantiating CMasterNT5Wks
+COM+[3:28:15]: Memory usage for setup process...
+COM+[3:28:15]: PeakWorkingSetSize: 19820 Kb, WorkingSetSize: 14972 Kb
+COM+[3:28:15]: QuotaPeakPagedPoolUsage: 39 Kb, QuotaPagedPoolUsage: 39 Kb
+COM+[3:28:15]: PeakPagefileUsage: 36380 Kb, PagefileUsage: 17296 Kb
+COM+[3:28:15]: MTSS: Answer File = D:\WINNT.1\system32\$winnt$.inf
+COM+[3:28:15]: Answer File Handle is valid!
+COM+[3:28:15]: DRID-39104  -> Path: D:\WINNT.1\Java\Trustlib\
+COM+[3:28:15]: Installed COM product version = 0.0.0.0
+COM+[3:28:15]: SETUP VERSION = 3.0.0.3421
+COM+[3:28:15]:  Installation Mode = FRESH
+COM+[3:28:15]:  Setup Mode = CUSTOM
+COM+[3:28:15]: DRID-39103  -> Path: D:\Program Files\Common Files\ODBC\Data Sources\
+COM+[3:28:15]: End OC_INIT_COMPONENT Return Value = 0
+COM+[3:28:17]: Start OC_INIT_COMPONENT Component = dtc
+COM+[3:28:17]: INF VERSION (dtc) = 1999,9,3421,0
+COM+[3:28:17]: Installed DTC product version = 0.0.0.0
+COM+[3:28:17]: DTC Installation Mode = FRESH
+COM+[3:28:17]: DTC Setup Mode = CUSTOM
+COM+[3:28:17]: End OC_INIT_COMPONENT Return Value = 0
+COM+[3:28:43]: Start OC_QUERY_STATEComponent = dtc Subcomponent = dtc
+COM+[3:28:43]: Subcomponent dtc state: O-,C-,R-
+COM+[3:28:43]: End OC_QUERY_STATE Return Value = 0
+COM+[3:28:43]: Start OC_QUERY_STATEComponent = com Subcomponent = com
+COM+[3:28:43]: Subcomponent com state: O-,C-,R-
+COM+[3:28:43]: End OC_QUERY_STATE Return Value = 0
+COM+[3:56:17]: Start OC_QUERY_STATEComponent = com Subcomponent = com
+COM+[3:56:17]: End OC_QUERY_STATE Return Value = 1
+COM+[3:56:18]: Start OC_QUERY_CHANGE_SEL_STATE Component = dtc Subcomponent = dtc
+COM+[3:56:18]: Subcomponent dtc state: O-,C-,R-
+COM+[3:56:18]: End OC_QUERY_CHANGE_SEL_STATE Return Value = 1
+COM+[3:56:24]: Start OC_CALC_DISK_SPACE Component = dtc Subcomponent = dtc
+COM+[3:56:24]: End OC_CALC_DISK_SPACE Return Value = 0
+COM+[3:56:25]: Start OC_CALC_DISK_SPACE Component = com Subcomponent = com
+COM+[3:56:26]: End OC_CALC_DISK_SPACE Return Value = 0
+COM+[8:58:43]: ********************************************************************************
+COM+[8:58:43]: Setup started - [DATE:01,01,1992 TIME: 08:58 am]
+COM+[8:58:43]: ********************************************************************************
+COM+[8:58:43]: Start OC_INIT_COMPONENT Component = com
+COM+[8:58:43]: INF VERSION (com) = 1999,9,3422,5
+COM+[8:58:43]: Instantiating CMasterNT5Wks
+COM+[8:58:43]: Memory usage for setup process...
+COM+[8:58:43]: PeakWorkingSetSize: 16832 Kb, WorkingSetSize: 15612 Kb
+COM+[8:58:43]: QuotaPeakPagedPoolUsage: 39 Kb, QuotaPagedPoolUsage: 39 Kb
+COM+[8:58:43]: PeakPagefileUsage: 17864 Kb, PagefileUsage: 17052 Kb
+COM+[8:58:43]: MTSS: Answer File = D:\WINNT.1\system32\$winnt$.inf
+COM+[8:58:43]: Answer File Handle is valid!
+COM+[8:58:43]: DRID-39104  -> Path: D:\WINNT.1\Java\Trustlib\
+COM+[8:58:43]: Installed COM product version = 0.0.0.0
+COM+[8:58:43]: SETUP VERSION = 3.0.0.3421
+COM+[8:58:43]:  Installation Mode = FRESH
+COM+[8:58:43]:  Setup Mode = CUSTOM
+COM+[8:58:43]: DRID-39103  -> Path: D:\Program Files\Common Files\ODBC\Data Sources\
+COM+[8:58:43]: End OC_INIT_COMPONENT Return Value = 0
+COM+[8:58:47]: Start OC_INIT_COMPONENT Component = dtc
+COM+[8:58:47]: INF VERSION (dtc) = 1999,9,3421,0
+COM+[8:58:47]: Installed DTC product version = 0.0.0.0
+COM+[8:58:47]: DTC Installation Mode = FRESH
+COM+[8:58:47]: DTC Setup Mode = CUSTOM
+COM+[8:58:47]: End OC_INIT_COMPONENT Return Value = 0
+COM+[9:0:7]: Start OC_QUERY_STATEComponent = dtc Subcomponent = dtc
+COM+[9:0:7]: Subcomponent dtc state: O-,C-,R-
+COM+[9:0:7]: End OC_QUERY_STATE Return Value = 0
+COM+[9:0:8]: Start OC_QUERY_STATEComponent = com Subcomponent = com
+COM+[9:0:8]: Subcomponent com state: O-,C-,R-
+COM+[9:0:8]: End OC_QUERY_STATE Return Value = 0
+COM+[9:53:31]: Start OC_QUERY_STATEComponent = com Subcomponent = com
+COM+[9:53:31]: End OC_QUERY_STATE Return Value = 1
+COM+[9:53:32]: Start OC_QUERY_CHANGE_SEL_STATE Component = dtc Subcomponent = dtc
+COM+[9:53:32]: Subcomponent dtc state: O-,C-,R-
+COM+[9:53:32]: End OC_QUERY_CHANGE_SEL_STATE Return Value = 1
+COM+[9:53:45]: Start OC_CALC_DISK_SPACE Component = dtc Subcomponent = dtc
+COM+[9:53:46]: End OC_CALC_DISK_SPACE Return Value = 0
+COM+[9:53:46]: Start OC_CALC_DISK_SPACE Component = com Subcomponent = com
+COM+[9:53:48]: End OC_CALC_DISK_SPACE Return Value = 0
+COM+[10:42:27]: Start OC_QUEUE_FILE_OPS Component = com Subcomponent = 
+COM+[10:42:27]: End OC_QUEUE_FILE_OPS Return Value = 0
+COM+[10:42:29]: Start OC_QUEUE_FILE_OPS Component = com Subcomponent = com
+COM+[10:42:29]: Subcomponent com state: O-,C+,R-
+COM+[10:42:29]: Reading persistent registry values
+COM+[10:42:29]: Finished reading persistent registry values, retval = 0x0
+COM+[10:42:29]: Queuing file ops for component com, Section Name: com_install
+COM+[10:42:29]: The following files will be copied:
+COM+[10:42:29]: D:\WINNT.1\system32\clbcatq.dll
+COM+[10:42:29]: D:\WINNT.1\system32\comsnap.dll
+COM+[10:42:29]: D:\WINNT.1\system32\comuid.dll
+COM+[10:42:29]: D:\WINNT.1\system32\comsvcs.dll
+COM+[10:42:29]: D:\WINNT.1\system32\txflog.dll
+COM+[10:42:29]: D:\WINNT.1\system32\catsrv.dll
+COM+[10:42:29]: D:\WINNT.1\system32\catsrvut.dll
+COM+[10:42:29]: D:\WINNT.1\system32\clbcatex.dll
+COM+[10:42:29]: D:\WINNT.1\system32\catsrvps.dll
+COM+[10:42:29]: D:\WINNT.1\system32\stclient.dll
+COM+[10:42:29]: D:\WINNT.1\system32\comrepl.dll
+COM+[10:42:29]: D:\WINNT.1\system32\comaddin.dll
+COM+[10:42:29]: D:\WINNT.1\system32\DComExt.dll
+COM+[10:42:29]: D:\WINNT.1\system32\Com\comadmin.dll
+COM+[10:42:29]: D:\WINNT.1\system32\mtxdm.dll
+COM+[10:42:29]: D:\WINNT.1\system32\mtxex.dll
+COM+[10:42:30]: D:\WINNT.1\system32\mtxlegih.dll
+COM+[10:42:30]: D:\WINNT.1\system32\comclust.exe
+COM+[10:42:30]: D:\WINNT.1\system32\colbact.dll
+COM+[10:42:30]: D:\WINNT.1\system32\Com\comexp.msc
+COM+[10:42:30]: D:\WINNT.1\system32\Com\comrepl.exe
+COM+[10:42:30]: D:\WINNT.1\system32\Com\comempty.dat
+COM+[10:42:30]: D:\WINNT.1\system32\Com\comrereg.exe
+COM+[10:42:30]: D:\WINNT.1\system32\Com\migregdb.exe
+COM+[10:42:30]: D:\WINNT.1\system32\Com\mtsadmin.tlb
+COM+[10:42:30]: The following files will be deleted:
+COM+[10:42:30]: D:\WINNT.1\system32\QCMk.dll
+COM+[10:42:30]: D:\WINNT.1\system32\MTxMQRec.dll
+COM+[10:42:30]: D:\WINNT.1\system32\QCRecPS.dll
+COM+[10:42:30]: D:\WINNT.1\system32\MtxMQply.dll
+COM+[10:42:30]: D:\WINNT.1\system32\QCPlyPS.dll
+COM+[10:42:30]: D:\WINNT.1\system32\QCListPS.dll
+COM+[10:42:30]: D:\WINNT.1\system32\MTxQListener.Dll
+COM+[10:42:30]: D:\WINNT.1\system32\QMover.Dll
+COM+[10:42:30]: D:\WINNT.1\system32\DtcCrm.dll
+COM+[10:42:30]: D:\WINNT.1\system32\ComQC.dll
+COM+[10:42:30]: D:\WINNT.1\system32\com\QCApp.exe
+COM+[10:42:30]: D:\WINNT.1\system32\com\QCListen.exe
+COM+[10:42:30]: D:\WINNT.1\system32\com\QComp.exe
+COM+[10:42:31]: D:\WINNT.1\system32\comexpd.dll
+COM+[10:42:31]: D:\WINNT.1\system32\esshared.dll
+COM+[10:42:31]: D:\WINNT.1\system32\esenu.dll
+COM+[10:42:31]: D:\WINNT.1\system32\mtxjava.dll
+COM+[10:42:31]: D:\WINNT.1\system32\com\comempty_1776.dat
+COM+[10:42:31]: D:\WINNT.1\system32\com\QCApp.vbs
+COM+[10:42:31]: D:\WINNT.1\system32\com\QCListen.vbs
+COM+[10:42:31]: D:\WINNT.1\system32\com\QComp.vbs
+COM+[10:42:31]: D:\WINNT.1\system32\comlbsvc.exe
+COM+[10:42:31]: D:\WINNT.1\system32\imdbsrv.exe
+COM+[10:42:31]: D:\WINNT.1\system32\pcnfgmax.ini
+COM+[10:42:31]: D:\WINNT.1\system32\pcnfgmax.h
+COM+[10:42:31]: D:\WINNT.1\system32\pcnfgmin.ini
+COM+[10:42:31]: D:\WINNT.1\system32\pcnfgmin.h
+COM+[10:42:31]: D:\WINNT.1\system32\comexps.dll
+COM+[10:42:31]: D:\WINNT.1\system32\estier2.dll
+COM+[10:42:31]: D:\WINNT.1\system32\corteng.dll
+COM+[10:42:31]: D:\WINNT.1\system32\colbcfw.dll
+COM+[10:42:31]: D:\WINNT.1\system32\msimdbmg.dll
+COM+[10:42:31]: D:\WINNT.1\system32\msimdbpc.dll
+COM+[10:42:31]: D:\WINNT.1\system32\msimdbcr.dll
+COM+[10:42:31]: D:\WINNT.1\system32\msimdbpr.dll
+COM+[10:42:38]: Nuke registry key: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\COM3\Setup.
+COM+[10:42:38]: DRID-39105  -> Path: D:\Documents and Settings\All Users.WINNT.1\Start Menu\Programs\
+COM+[10:42:38]: End OC_QUEUE_FILE_OPS Return Value = 0
+COM+[10:42:39]: Start OC_QUEUE_FILE_OPS Component = dtc Subcomponent = 
+COM+[10:42:39]: End OC_QUEUE_FILE_OPS Return Value = 0
+COM+[10:42:40]: Start OC_QUEUE_FILE_OPS Component = dtc Subcomponent = dtc
+COM+[10:42:40]: Subcomponent dtc state: O-,C+,R-
+COM+[10:42:41]: Reading persistent registry values
+COM+[10:42:41]: Finished reading persistent registry values, retval = 0x0
+COM+[10:42:41]: Queuing file ops for component dtc, Section Name: dtc_install
+COM+[10:42:41]: The following files will be copied:
+COM+[10:42:41]: D:\WINNT.1\system32\dtcsetup.exe
+COM+[10:42:41]: D:\WINNT.1\system32\msdtc.exe
+COM+[10:42:41]: D:\WINNT.1\system32\msdtclog.dll
+COM+[10:42:41]: D:\WINNT.1\system32\msdtcprf.h
+COM+[10:42:41]: D:\WINNT.1\system32\msdtcprf.ini
+COM+[10:42:41]: D:\WINNT.1\system32\txfaux.dll
+COM+[10:42:41]: D:\WINNT.1\system32\xolehlp.dll
+COM+[10:42:41]: D:\WINNT.1\system32\msdtcui.dll
+COM+[10:42:41]: D:\WINNT.1\system32\msdtctm.dll
+COM+[10:42:41]: D:\WINNT.1\system32\msdtcprx.dll
+COM+[10:42:41]: D:\WINNT.1\system32\mtxoci.dll
+COM+[10:42:41]: The following files will be deleted:
+COM+[10:42:41]: D:\WINNT.1\system32\msdtcmgr.exe
+COM+[10:42:41]: D:\WINNT.1\system32\comasc.dll
+COM+[10:42:41]: D:\WINNT.1\system32\daccom.dll
+COM+[10:42:41]: D:\WINNT.1\system32\dtcadmc.dll
+COM+[10:42:41]: D:\WINNT.1\system32\dtccfg.cpl
+COM+[10:42:41]: D:\WINNT.1\system32\dtcmgwtx.dll
+COM+[10:42:41]: D:\WINNT.1\system32\dtcmtx.dll
+COM+[10:42:41]: D:\WINNT.1\system32\dtcpsym.h
+COM+[10:42:41]: D:\WINNT.1\system32\dtctcpcm.dll
+COM+[10:42:41]: D:\WINNT.1\system32\dtctipcm.dll
+COM+[10:42:41]: D:\WINNT.1\system32\dtctipin.dll
+COM+[10:42:41]: D:\WINNT.1\system32\dtctipsm.dll
+COM+[10:42:41]: D:\WINNT.1\system32\dtcuis.dll
+COM+[10:42:42]: D:\WINNT.1\system32\dtcxatm.dll
+COM+[10:42:42]: D:\WINNT.1\system32\komdll.dll
+COM+[10:42:42]: D:\WINNT.1\system32\msdtc.dll
+COM+[10:42:42]: D:\WINNT.1\system32\msdtcw.exe
+COM+[10:42:42]: D:\WINNT.1\system32\svcsrvl.dll
+COM+[10:42:42]: D:\WINNT.1\system32\dac.exe
+COM+[10:42:45]: Nuke registry key: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\MSDTC\Setup.
+COM+[10:42:45]: DRID-39105  -> Path: D:\Documents and Settings\All Users.WINNT.1\Start Menu\Programs\
+COM+[10:42:45]: End OC_QUEUE_FILE_OPS Return Value = 0
+COM+[10:43:57]: Start OC_QUERY_STEP_COUNT Component = com Subcomponent = 
+COM+[10:43:57]: End OC_QUERY_STEP_COUNT Return Value = 0
+COM+[10:43:58]: Start OC_QUERY_STEP_COUNT Component = com Subcomponent = com
+COM+[10:43:58]: End OC_QUERY_STEP_COUNT Return Value = 52
+COM+[10:43:58]: Start OC_QUERY_STEP_COUNT Component = dtc Subcomponent = 
+COM+[10:43:58]: End OC_QUERY_STEP_COUNT Return Value = 0
+COM+[10:43:59]: Start OC_QUERY_STEP_COUNT Component = dtc Subcomponent = dtc
+COM+[10:43:59]: End OC_QUERY_STEP_COUNT Return Value = 15
+COM+[10:44:10]: Start OC_ABOUT_TO_COMMIT_QUEUE Component = com Subcomponent = 
+COM+[10:44:10]: PendingFileRenameOperations...
+COM+[10:44:10]: D:\WINNT.1\fonts\SET6EC.tmp -> D:\WINNT.1\fonts\vgasys.fon
+COM+[10:44:10]: End OC_ABOUT_TO_COMMIT_QUEUE Return Value = 0
+COM+[10:44:11]: Start OC_ABOUT_TO_COMMIT_QUEUE Component = dtc Subcomponent = 
+COM+[10:44:11]: PendingFileRenameOperations...
+COM+[10:44:11]: D:\WINNT.1\fonts\SET6EC.tmp -> D:\WINNT.1\fonts\vgasys.fon
+COM+[10:44:11]: End OC_ABOUT_TO_COMMIT_QUEUE Return Value = 0
+COM+[10:44:25]: Start OC_ABOUT_TO_COMMIT_QUEUE Component = com Subcomponent = com
+COM+[10:44:25]: Subcomponent com state: O-,C+,R-
+COM+[10:44:27]: Stopping service ComLB...
+COM+[10:44:28]: Stopping service EventSystem...
+COM+[10:44:28]: Stopping service SENS...
+COM+[10:44:29]: Stopping service ImdbServer...
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\QCMk.dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\QCMk.dll
+COM+[10:44:31]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\MTxMQRec.dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\MTxMQRec.dll
+COM+[10:44:31]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\QCRecPS.dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\QCRecPS.dll
+COM+[10:44:31]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\MtxMQply.dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\MtxMQply.dll
+COM+[10:44:31]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\QCPlyPS.dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\QCPlyPS.dll
+COM+[10:44:31]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\QCListPS.dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\QCListPS.dll
+COM+[10:44:31]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\MTxQListener.Dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\MTxQListener.Dll
+COM+[10:44:31]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\QMover.Dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\QMover.Dll
+COM+[10:44:31]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:31]: Unregistering D:\WINNT.1\system32\DtcCrm.dll.
+COM+[10:44:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\DtcCrm.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\ComQC.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\ComQC.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\comexps.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\comexps.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\estier2.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\estier2.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\corteng.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\corteng.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\colbcfw.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\colbcfw.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\msimdbmg.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\msimdbmg.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\msimdbpc.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\msimdbpc.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\msimdbcr.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\msimdbcr.dll
+COM+[10:44:32]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:32]: Unregistering D:\WINNT.1\system32\msimdbpr.dll.
+COM+[10:44:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\msimdbpr.dll
+COM+[10:44:33]: Setup Warning: ..\csetuputil.cpp 3500 0x8007007e.
+COM+[10:44:33]: End OC_ABOUT_TO_COMMIT_QUEUE Return Value = 0
+COM+[10:44:33]: Start OC_ABOUT_TO_COMMIT_QUEUE Component = dtc Subcomponent = dtc
+COM+[10:44:33]: Subcomponent dtc state: O-,C+,R-
+COM+[10:44:34]: Stopping MSDTC...
+COM+[10:44:34]: End OC_ABOUT_TO_COMMIT_QUEUE Return Value = 0
+COM+[11:21:56]: Start OC_COMPLETE_INSTALLATION Component = com Subcomponent = 
+COM+[11:21:56]: PendingFileRenameOperations...
+COM+[11:21:56]: D:\WINNT.1\fonts\SET6EC.tmp -> D:\WINNT.1\fonts\vgasys.fon
+COM+[11:21:56]: End OC_COMPLETE_INSTALLATION Return Value = 0
+COM+[11:21:57]: Start OC_COMPLETE_INSTALLATION Component = dtc Subcomponent = 
+COM+[11:21:57]: PendingFileRenameOperations...
+COM+[11:21:57]: D:\WINNT.1\fonts\SET6EC.tmp -> D:\WINNT.1\fonts\vgasys.fon
+COM+[11:21:57]: End OC_COMPLETE_INSTALLATION Return Value = 0
+COM+[11:22:15]: Start OC_COMPLETE_INSTALLATION Component = dtc Subcomponent = dtc
+COM+[11:22:15]: Subcomponent dtc state: O-,C+,R+
+COM+[11:22:15]: Queuing reg ops for component dtc, Section Name: dtc_install
+COM+[11:22:16]: Registering D:\WINNT.1\system32\msdtcui.dll.
+COM+[11:22:16]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\msdtcui.dll
+COM+[11:22:17]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\msdtcui.dll
+COM+[11:22:17]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\msdtcui.dll
+COM+[11:22:17]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\msdtcui.dll
+COM+[11:22:18]: Registering D:\WINNT.1\system32\msdtctm.dll.
+COM+[11:22:18]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\msdtctm.dll
+COM+[11:22:20]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\msdtctm.dll
+COM+[11:22:20]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\msdtctm.dll
+COM+[11:22:22]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\msdtctm.dll
+COM+[11:22:23]: Registering D:\WINNT.1\system32\msdtcprx.dll.
+COM+[11:22:23]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\msdtcprx.dll
+COM+[11:22:23]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\msdtcprx.dll
+COM+[11:22:23]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\msdtcprx.dll
+COM+[11:22:24]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\msdtcprx.dll
+COM+[11:22:25]: Registering D:\WINNT.1\system32\mtxoci.dll.
+COM+[11:22:25]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\mtxoci.dll
+COM+[11:22:26]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\mtxoci.dll
+COM+[11:22:26]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\mtxoci.dll
+COM+[11:22:26]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\mtxoci.dll
+COM+[11:22:26]: Running command: unlodctr "MSDTC"
+COM+[11:22:28]: Running command: lodctr "D:\WINNT.1\system32\msdtcprf.ini"
+COM+[11:22:41]: Running command: "D:\WINNT.1\system32\msdtc" -install  -d "D:\WINNT.1\system32" -l "D:\WINNT.1\system32\DTCLog" -silentinstall
+COM+[11:57:24]: ERROR: Throwing Exception - FILE: ..\cdtccore.cpp, LINE: 611
+	The DTC service could not be installed.
+	Error Code = 0xc000001e(-1073741794)
+COM+[11:57:24]: RaiseException: Error Code: 0xc000001e
+COM+[11:57:25]: Sub-component Distributed Transaction Coordinator raised an exception while processing the OC_COMPLETE_INSTALLATION setup message. 
+..\cdtccore.cpp (line 611) 
+Error Code = 0xc000001e 
+
+
+The DTC service could not be installed.
+COM+[11:57:25]: End OC_COMPLETE_INSTALLATION Return Value = -1073741794
+COM+[11:57:26]: Start OC_QUERY_STATEComponent = dtc Subcomponent = dtc
+COM+[11:57:26]: Subcomponent dtc state: O-,C+,R+
+COM+[11:57:26]: End OC_QUERY_STATE Return Value = 2
+COM+[11:59:35]: Start OC_COMPLETE_INSTALLATION Component = com Subcomponent = com
+COM+[11:59:35]: Subcomponent com state: O-,C+,R+
+COM+[11:59:35]: Queuing reg ops for component com, Section Name: com_install
+COM+[11:59:36]: Registering D:\WINNT.1\system32\es.dll.
+COM+[11:59:36]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\es.dll
+COM+[11:59:36]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\es.dll
+COM+[11:59:36]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\es.dll
+COM+[11:59:39]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\es.dll
+COM+[11:59:40]: Registering TypeLib: D:\WINNT.1\system32\Com\mtsadmin.tlb
+COM+[11:59:41]: Creating menu item for Component Services.
+COM+[11:59:47]: Nuke registry key: HKEY_CLASSES_ROOT\AppID\{182C40F0-32E4-11D0-818B-00A0C9231C29}.
+COM+[11:59:47]: Schema version is 0; schema is incompatible
+COM+[11:59:47]: Nuke registry key: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\COM3.
+COM+[11:59:47]: Nuke directory: D:\WINNT.1\registration
+COM+[11:59:47]: Deleting file: D:\WINNT.1\registration\mscreate.dir.
+COM+[11:59:47]: The D:\WINNT.1\registration directory was nuked because of an incompatible schema
+COM+[11:59:47]: Registering D:\WINNT.1\system32\clbcatq.dll.
+COM+[11:59:47]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\clbcatq.dll
+COM+[11:59:48]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\clbcatq.dll
+COM+[11:59:48]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\clbcatq.dll
+COM+[11:59:48]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\clbcatq.dll
+COM+[11:59:49]: Registering D:\WINNT.1\system32\comsnap.dll.
+COM+[11:59:49]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\comsnap.dll
+COM+[11:59:50]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\comsnap.dll
+COM+[11:59:50]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\comsnap.dll
+COM+[11:59:51]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\comsnap.dll
+COM+[11:59:52]: Registering D:\WINNT.1\system32\comuid.dll.
+COM+[11:59:52]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\comuid.dll
+COM+[11:59:53]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\comuid.dll
+COM+[11:59:53]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\comuid.dll
+COM+[11:59:53]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\comuid.dll
+COM+[11:59:54]: Registering D:\WINNT.1\system32\comsvcs.dll.
+COM+[11:59:54]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\comsvcs.dll
+COM+[11:59:55]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\comsvcs.dll
+COM+[11:59:55]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\comsvcs.dll
+COM+[12:0:12]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\comsvcs.dll
+COM+[12:0:13]: Registering D:\WINNT.1\system32\txflog.dll.
+COM+[12:0:13]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\txflog.dll
+COM+[12:0:13]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\txflog.dll
+COM+[12:0:13]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\txflog.dll
+COM+[12:0:14]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\txflog.dll
+COM+[12:0:15]: Registering D:\WINNT.1\system32\catsrv.dll.
+COM+[12:0:15]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\catsrv.dll
+COM+[12:0:16]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\catsrv.dll
+COM+[12:0:16]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\catsrv.dll
+COM+[12:0:17]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\catsrv.dll
+COM+[12:0:18]: Registering D:\WINNT.1\system32\catsrvut.dll.
+COM+[12:0:18]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\catsrvut.dll
+COM+[12:0:19]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\catsrvut.dll
+COM+[12:0:19]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\catsrvut.dll
+COM+[12:0:24]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\catsrvut.dll
+COM+[12:0:26]: Registering D:\WINNT.1\system32\clbcatex.dll.
+COM+[12:0:26]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\clbcatex.dll
+COM+[12:0:26]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\clbcatex.dll
+COM+[12:0:26]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\clbcatex.dll
+COM+[12:0:26]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\clbcatex.dll
+COM+[12:0:27]: Registering D:\WINNT.1\system32\catsrvps.dll.
+COM+[12:0:27]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\catsrvps.dll
+COM+[12:0:27]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\catsrvps.dll
+COM+[12:0:27]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\catsrvps.dll
+COM+[12:0:28]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\catsrvps.dll
+COM+[12:0:29]: Registering D:\WINNT.1\system32\stclient.dll.
+COM+[12:0:29]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\stclient.dll
+COM+[12:0:29]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\stclient.dll
+COM+[12:0:29]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\stclient.dll
+COM+[12:0:30]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\stclient.dll
+COM+[12:0:31]: Registering D:\WINNT.1\system32\comrepl.dll.
+COM+[12:0:31]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\comrepl.dll
+COM+[12:0:31]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\comrepl.dll
+COM+[12:0:31]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\comrepl.dll
+COM+[12:0:31]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\comrepl.dll
+COM+[12:0:32]: Registering D:\WINNT.1\system32\comaddin.dll.
+COM+[12:0:32]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\comaddin.dll
+COM+[12:0:32]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\comaddin.dll
+COM+[12:0:32]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\comaddin.dll
+COM+[12:0:33]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\comaddin.dll
+COM+[12:0:34]: Registering D:\WINNT.1\system32\DComExt.dll.
+COM+[12:0:34]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\DComExt.dll
+COM+[12:0:35]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\DComExt.dll
+COM+[12:0:35]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\DComExt.dll
+COM+[12:0:36]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\DComExt.dll
+COM+[12:0:38]: Registering D:\WINNT.1\system32\Com\comadmin.dll.
+COM+[12:0:38]: Before call to LoadLibraryEx - Module: D:\WINNT.1\system32\Com\comadmin.dll
+COM+[12:0:38]: After call to LoadLibraryEx - Module: D:\WINNT.1\system32\Com\comadmin.dll
+COM+[12:0:38]: Before call to DllRegisterServer - Module: D:\WINNT.1\system32\Com\comadmin.dll
+COM+[12:0:38]: After call to DllRegisterServer - Module: D:\WINNT.1\system32\Com\comadmin.dll
+COM+[12:0:40]: Before RegisterComEventClasses
+COM+[12:0:53]: AFter RegisterComEventClasses
+COM+[12:0:54]: Memory usage for setup process...
+COM+[12:0:54]: PeakWorkingSetSize: 26532 Kb, WorkingSetSize: 12340 Kb
+COM+[12:0:54]: QuotaPeakPagedPoolUsage: 60 Kb, QuotaPagedPoolUsage: 55 Kb
+COM+[12:0:54]: PeakPagefileUsage: 27092 Kb, PagefileUsage: 18876 Kb
+COM+[12:0:54]: COM+ Successfully Activated
+COM+[12:0:56]: Calling ConfigureSystemApp...
+COM+[12:0:57]: Dispenser created OK
+COM+[12:0:58]: Getting the machine settings table OK
+COM+[12:0:58]: Populating the machine settings table OK
+COM+[12:0:58]: Adding a new row machine settings table OK
+COM+[12:0:58]: Set row on machine settings table OK
+COM+[12:0:58]: Saving the machine settings table OK
+COM+[12:0:59]: Getting the application table OK
+COM+[12:0:59]: Populating the application table OK
+COM+[12:0:59]: Before SetRow on the application table OK
+COM+[12:1:0]: Saving the application table OK
+COM+[12:1:0]: Creating the component registrar OK
+COM+[12:2:16]: Registering the module OK
+COM+[12:2:16]: Getting the classes internal table OK
+COM+[12:2:16]: Catalog server row found
+COM+[12:2:16]: Setting the properties OK
+COM+[12:2:16]: RegDBCompensator row found
+COM+[12:2:16]: Compensator class deleted OK
+COM+[12:2:17]: After ConfigureSystemApp
+COM+[12:2:18]: Create 'My Computer' in 'LocalComputer' collection.
+COM+[12:3:14]: ERROR: Throwing Exception - FILE: ..\csetuputil.cpp, LINE: 5468
+	Setup was unable to populate the 'LocalComputer' collection.
+	Error Code = 0x80080005(-2146959355)
+COM+[12:3:14]: RaiseException: Error Code: 0x80080005
+COM+[12:3:33]: COM+ Successfully Deactivated
+COM+[12:3:33]: Memory usage for setup process...
+COM+[12:3:33]: PeakWorkingSetSize: 26532 Kb, WorkingSetSize: 7656 Kb
+COM+[12:3:33]: QuotaPeakPagedPoolUsage: 62 Kb, QuotaPagedPoolUsage: 60 Kb
+COM+[12:3:33]: PeakPagefileUsage: 27092 Kb, PagefileUsage: 19372 Kb
+COM+[12:3:33]: Sub-component COM+ raised an exception while processing the OC_COMPLETE_INSTALLATION setup message. 
+..\csetuputil.cpp (line 5468) 
+Error Code = 0x80080005 
+
+Server execution failed
+
+Setup was unable to populate the 'LocalComputer' collection.
+COM+[12:3:33]: End OC_COMPLETE_INSTALLATION Return Value = -2146959355
+COM+[12:3:34]: Start OC_QUERY_STATEComponent = com Subcomponent = com
+COM+[12:3:34]: Subcomponent com state: O-,C+,R+
+COM+[12:3:34]: End OC_QUERY_STATE Return Value = 2
+COM+[12:6:40]: Start OC_CLEANUP Component = com
+COM+[12:6:40]: COM+ was installed. Terminating dllhost processes and setting SENS registry value
+COM+[12:6:41]: Memory usage for setup process...
+COM+[12:6:41]: PeakWorkingSetSize: 26532 Kb, WorkingSetSize: 11364 Kb
+COM+[12:6:41]: QuotaPeakPagedPoolUsage: 62 Kb, QuotaPagedPoolUsage: 57 Kb
+COM+[12:6:41]: PeakPagefileUsage: 27092 Kb, PagefileUsage: 17660 Kb
+COM+[12:6:41]: End OC_CLEANUP Return Value = 0
+COM+[12:6:42]: Start OC_CLEANUP Component = dtc
+COM+[12:6:42]: End OC_CLEANUP Return Value = 0

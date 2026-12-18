@@ -1,0 +1,183 @@
+Quiero ampliar la línea experimental de máximo rendimiento hacia la superoptimización de cadenas aritméticas completas, aprovechando Z3, el catálogo experimental de costes por procesador y los mapas de ocupación de los binarios.
+
+En Windows XP para el 486 ya se comprobó que una fusión de tres instrucciones LEA ahorra ciclos en los cuatro modelos de CPU probados, mientras que otra sustitución más corta resulta más lenta.
+
+**1. Ampliación de las ventanas de búsqueda**
+
+Investiga secuencias de:
+
+- 3 instrucciones consecutivas.
+- 4 instrucciones.
+- 5 instrucciones.
+- Entre 6 y 8 instrucciones.
+- Entre 9 y 16 instrucciones.
+- Bloques básicos completos cuando la complejidad sea manejable.
+
+Comienza por las ventanas pequeñas y amplía progresivamente la búsqueda según los resultados obtenidos.
+
+Incluye combinaciones de LEA, MOV, MOVZX, MOVSX, ADD, SUB, INC, DEC, NEG, IMUL, MUL, SHL, SHR, SAR, SHLD, SHRD, ROL, ROR, AND, OR, XOR y NOT.
+
+No limites la búsqueda a secuencias que contengan LEA.
+
+**2. Reconstrucción simbólica de expresiones**
+
+Representa cada secuencia mediante expresiones simbólicas de vectores de bits y una representación intermedia SSA.
+
+Reconstruye:
+
+- Expresiones aritméticas completas.
+- Coeficientes de multiplicación.
+- Desplazamientos constantes.
+- Sumas y restas acumuladas.
+- Operaciones booleanas.
+- Truncamientos y extensiones.
+- Dependencias entre registros.
+- Banderas producidas y utilizadas.
+- Valores intermedios que puedan eliminarse.
+
+Utiliza propagación de constantes, análisis de rangos, bits conocidos y correlaciones entre registros.
+
+**3. Generación automática de alternativas**
+
+Investiga diferentes formas de calcular la expresión original mediante:
+
+- Cadenas de adición y sustracción.
+- Factorización aritmética.
+- Aritmética modular.
+- Descomposiciones binarias con signo.
+- Combinaciones de LEA y escalas SIB de 1, 2, 4 y 8.
+- Combinación de desplazamientos y sumas.
+- Eliminación de cálculos repetidos.
+- Eliminación de instrucciones muertas.
+- Reutilización de resultados intermedios.
+- Simplificaciones mediante identidades booleanas.
+- Eliminación de prefijos 0x66 y 0x67.
+- Codificaciones alternativas ModR/M y SIB.
+
+Utiliza búsqueda enumerativa, programación dinámica o búsqueda por haz para explorar alternativas de coste reducido.
+
+No dependas exclusivamente de patrones escritos manualmente ni de las simplificaciones automáticas de Z3. Utiliza Z3 principalmente como verificador de equivalencia y, cuando resulte viable, como herramienta de síntesis.
+
+**4. Verificación formal**
+
+Formula consultas SMT para buscar contraejemplos entre la secuencia original y cada alternativa.
+
+Comprueba:
+
+- Registros completos y parciales.
+- Resultados de 8, 16, 32 y 64 bits.
+- Banderas utilizadas posteriormente.
+- Desbordamientos y truncamientos.
+- Precondiciones válidas en todos los caminos alcanzables.
+- Convenciones de llamada.
+- Integridad de la pila.
+- Accesos a memoria.
+- Contextos arquitectónicos relevantes ante excepciones.
+- Atomicidad y concurrencia cuando corresponda.
+
+Verifica que las precondiciones sean satisfacibles y estén justificadas por el código real.
+
+No consideres UNKNOWN ni un timeout como una demostración satisfactoria.
+
+Convierte los contraejemplos en pruebas permanentes de regresión.
+
+**5. Criterio de máximo rendimiento**
+
+Aplica el nuevo criterio experimental:
+
+- Permite reducir el número de instrucciones.
+- Permite modificar fronteras internas y direcciones de instrucciones.
+- Permite eliminar puntos de depuración intermedios.
+- Permite reorganizar bloques.
+- Permite cambiar valores intermedios que no tengan efectos funcionales observables.
+
+Mantén los bloqueos por diferencias funcionales, excepciones incorrectas, accesos adicionales a memoria no justificados, fallos de pila, concurrencia, atomicidad y precondiciones sin demostrar.
+
+Comprueba que los mecanismos de depuración sigan funcionando correctamente sobre el código nuevo, aunque sus puntos de parada sean diferentes.
+
+**6. Modelo de costes y selección automática**
+
+Utiliza el catálogo experimental de costes para seleccionar independientemente las mejores secuencias para:
+
+- AMD Am386 DX-40.
+- Intel 486DX2-66.
+- Intel DX4-100.
+- AMD Am5x86-133 y 160 MHz, cuando corresponda.
+
+Considera el coste total de:
+
+- Instrucciones ejecutadas.
+- Prefijos.
+- Codificaciones ModR/M y SIB.
+- Dependencias entre registros.
+- Registros auxiliares.
+- Accesos a memoria.
+- NOP ejecutados.
+- Saltos y trampolines.
+- Selectores de CPU.
+- Tamaño final y localidad del código.
+
+Construye un frente de Pareto de alternativas según ciclos y bytes. Conserva tanto la alternativa más rápida como la más compacta cuando sean diferentes.
+
+No presupongas que los costes individuales se suman exactamente. Mide las secuencias completas mediante las ROM privadas y el PIT antes de seleccionar una variante definitiva.
+
+**7. Control de la complejidad**
+
+Establece presupuestos de búsqueda por ventana, familia de instrucciones y módulo.
+
+Reutiliza las demostraciones de secuencias simbólicamente equivalentes, incluyendo sus precondiciones.
+
+Evita explorar repetidamente expresiones equivalentes mediante normalización y caché.
+
+Comienza por ventanas de 3 a 5 instrucciones. Amplía a 6–8 y posteriormente a 9–16 cuando el ahorro potencial justifique el coste de investigación.
+
+Prioriza las ventanas frecuentes, las que contienen IMUL y las que podrían liberar espacio suficiente para eliminar trampolines.
+
+**8. Reutilización del espacio**
+
+Aprovecha los bytes recuperados para:
+
+- Reintegrar BSWAP, XADD y CMPXCHG.
+- Eliminar trampolines.
+- Compactar inicializadores.
+- Reutilizar selectores anteriores.
+- Reducir reservas de memoria.
+- Evitar NOP ejecutados.
+- Mejorar la localidad del código.
+
+Investiga CX8 e INVLPG cuando exista espacio suficiente y un beneficio demostrable.
+
+No reutilices regiones cuya disponibilidad no esté certificada.
+
+**9. Aplicación a los binarios reales**
+
+Prioriza WIN32K, GDI32, VGA.DLL, VGA.DRV, DIBENG, NTDLL, MSVCRT, VIDEOPRT y las rutinas de ejecución frecuente.
+
+Comprueba que las secuencias correspondan a código ejecutable real y no a datos incrustados o tablas de saltos.
+
+Verifica entradas directas e indirectas, referencias compartidas y reubicaciones.
+
+Amplía posteriormente la investigación al resto de los binarios.
+
+**10. Documentación y validación**
+
+Genera un catálogo reutilizable en JSON, CSV y Markdown con:
+
+- Secuencia original.
+- Expresión simbólica reconstruida.
+- Alternativas generadas.
+- Demostraciones Z3.
+- Precondiciones.
+- Contraejemplos.
+- Codificaciones hexadecimales.
+- Tamaños originales y nuevos.
+- Ciclos medidos por procesador.
+- Bytes recuperados.
+- Trampolines eliminados.
+- Motivos de rechazo.
+
+Mantén independientes la referencia estricta y la línea experimental de máximo rendimiento.
+
+Conserva las ISO anteriores intactas, realiza todas las pruebas sin ventanas visibles y valida los componentes, instalación, arranque, escritorio, estabilidad y rendimiento antes de promover una revisión.
+
+Separa los resultados del modelo de 86Box de los tiempos del hardware físico y del rendimiento global dentro de Windows.

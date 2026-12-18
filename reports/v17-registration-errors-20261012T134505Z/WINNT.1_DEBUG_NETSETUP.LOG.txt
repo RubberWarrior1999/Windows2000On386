@@ -1,0 +1,76 @@
+10/06 18:45:23 -----------------------------------------------------------------
+10/06 18:45:23 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+10/06 18:45:23 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+10/06 18:45:23 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+10/06 18:45:23 NetpValidateName: name 'WORKGROUP' is valid for type 2
+10/06 18:45:23 -----------------------------------------------------------------
+10/06 18:45:23 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+10/06 18:45:23 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+10/06 18:45:23 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+10/06 18:45:23 NetpValidateName: name 'WORKGROUP' is valid for type 2
+10/06 18:45:23 -----------------------------------------------------------------
+10/06 18:45:23 NetpDoDomainJoin
+10/06 18:45:23 NetpMachineValidToJoin: 'WIN2000'
+10/06 18:45:23 NetpGetLsaPrimaryDomain: status: 0x0
+10/06 18:45:23 NetpMachineValidToJoin: status: 0x0
+10/06 18:45:23 NetpJoinWorkgroup: joining computer 'WIN2000' to workgroup 'WORKGROUP'
+10/06 18:45:23 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+10/06 18:45:23 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+10/06 18:45:23 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+10/06 18:45:23 NetpValidateName: name 'WORKGROUP' is valid for type 2
+10/06 18:45:24 NetpSetLsaPrimaryDomain: for 'WORKGROUP' status: 0x0
+10/06 18:45:24 NetpControlServices: open service 'NETLOGON' failed: 0x424
+10/06 18:45:24 NetpJoinWorkgroup: status:  0x0
+10/06 18:45:24 NetpDoDomainJoin: status: 0x0
+10/07 15:57:16 -----------------------------------------------------------------
+10/07 15:57:16 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+10/07 15:57:16 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+10/07 15:57:16 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+10/07 15:57:16 NetpValidateName: name 'WORKGROUP' is valid for type 2
+10/07 15:57:16 -----------------------------------------------------------------
+10/07 15:57:16 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+10/07 15:57:16 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+10/07 15:57:16 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+10/07 15:57:16 NetpValidateName: name 'WORKGROUP' is valid for type 2
+10/07 15:57:16 -----------------------------------------------------------------
+10/07 15:57:16 NetpDoDomainJoin
+10/07 15:57:16 NetpMachineValidToJoin: 'WIN2000'
+10/07 15:57:16 NetpGetLsaPrimaryDomain: status: 0x0
+10/07 15:57:16 NetpMachineValidToJoin: status: 0x0
+10/07 15:57:16 NetpJoinWorkgroup: joining computer 'WIN2000' to workgroup 'WORKGROUP'
+10/07 15:57:16 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+10/07 15:57:16 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+10/07 15:57:16 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+10/07 15:57:16 NetpValidateName: name 'WORKGROUP' is valid for type 2
+10/07 15:57:17 NetpSetLsaPrimaryDomain: for 'WORKGROUP' status: 0x0
+10/07 15:57:17 NetpControlServices: open service 'NETLOGON' failed: 0x424
+10/07 15:57:17 NetpJoinWorkgroup: status:  0x0
+10/07 15:57:17 NetpDoDomainJoin: status: 0x0
+01/01 09:55:46 -----------------------------------------------------------------
+01/01 09:55:46 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+01/01 09:55:46 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+01/01 09:55:46 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+01/01 09:55:46 NetpValidateName: name 'WORKGROUP' is valid for type 2
+01/01 09:55:46 -----------------------------------------------------------------
+01/01 09:55:46 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+01/01 09:55:46 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+01/01 09:55:46 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+01/01 09:55:46 NetpValidateName: name 'WORKGROUP' is valid for type 2
+01/01 09:55:47 -----------------------------------------------------------------
+01/01 09:55:47 NetpDoDomainJoin
+01/01 09:55:47 NetpMachineValidToJoin: 'WIN2000'
+01/01 09:55:47 NetpGetLsaPrimaryDomain: status: 0x0
+01/01 09:55:47 NetpMachineValidToJoin: status: 0x0
+01/01 09:55:47 NetpJoinWorkgroup: joining computer 'WIN2000' to workgroup 'WORKGROUP'
+01/01 09:55:47 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name
+01/01 09:55:47 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858
+01/01 09:55:47 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858
+01/01 09:55:47 NetpValidateName: name 'WORKGROUP' is valid for type 2
+01/01 09:55:48 NetpSetLsaPrimaryDomain: for 'WORKGROUP' status: 0x0
+01/01 09:55:48 NetpControlServices: open service 'NETLOGON' failed: 0x424
+01/01 09:55:48 NetpJoinWorkgroup: status:  0x0
+01/01 09:55:48 NetpDoDomainJoin: status: 0x0
+01/01 10:42:00 -----------------------------------------------------------------
+01/01 10:42:00 NetpValidateName: checking to see if 'WIN2000' is valid as type 1 name
+01/01 10:42:00 NetpCheckNetBiosNameNotInUse for 'WIN2000' [MACHINE] returned 0x0
+01/01 10:42:00 NetpValidateName: name 'WIN2000' is valid for type 1

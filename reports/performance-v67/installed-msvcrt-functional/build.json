@@ -1,0 +1,173 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_installed_msvcrt_functional_v67.c",
+  "source_sha256": "7015f48297c89f1e73dfdde383871e16a5b4ab07a90c8a6ead29307b663072c3",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\installed-msvcrt-functional\\probe.exe",
+  "exe_sha256": "a8b0c2fa8c5c02a93974d5e3883417cb723fcacd5ab7cf8a4c1df316e4946808",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\installed-msvcrt-functional\\probe.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_installed_msvcrt_functional_v67.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-Xlinker",
+    "--stack",
+    "-Xlinker",
+    "2097152,65536"
+  ],
+  "family": "public-api-diagnostic",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "phase_VA": 4220960,
+  "ready_VA": 4220928,
+  "rows_VA": 4214784,
+  "extra_files": [],
+  "source_headers": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installed_msvcrt_bytes_v67.h",
+      "SHA256": "1bd39f4aae1e6c4e591c472af929936cb8b53c620fc418734267db1087b5b7d6"
+    }
+  ],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    2,
+    4,
+    3
+  ],
+  "power_transition_phases": [
+    3
+  ],
+  "has_timed_work": false,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 2400,
+  "kernel_live_windows": [
+    {
+      "name": "rooted-boot-timer-call",
+      "RVA": 119263,
+      "bytes": "e83cd30400"
+    },
+    {
+      "name": "timer-period-tailcall",
+      "RVA": 435488,
+      "bytes": "c7442410c8000000e9650ffcff"
+    }
+  ],
+  "expected_timer_period": 200,
+  "additional_live_windows": [
+    {
+      "name": "installed CRT mapper hot",
+      "VA": 2013273876,
+      "phase_bytes": {
+        "2": "538b5c240833c055f6c3015774036a1058f6c30474020c08f6c30874020c04f6c31074020c02f6c32074020c01f6c30274050d000008000fb7cb568bd1be000c0000bf0003000023d6bd000200000f854b01010023cf5e0f84700101003bcd75050d000001005f5df6c7105b0f8565010100c3",
+        "4": "8b54240489d083e001c1e004f6c20474020c08f6c20874020c04f6c21074020c02f6c220740140f6c20274050d0000080089d181e1000c0000c1e90209c889d181e10003000075070d00000200eb0a80fd0275050d00000100f6c610750981e2000c0000a800c381e2000c00000d00000400c3",
+        "3": "538b5c240833c055f6c3015774036a1058f6c30474020c08f6c30874020c04f6c31074020c02f6c32074020c01f6c30274050d000008000fb7cb568bd1be000c0000bf0003000023d6bd000200000f854b01010023cf5e0f84700101003bcd75050d000001005f5df6c7105b0f8565010100c3"
+      }
+    },
+    {
+      "name": "installed CRT retained cold",
+      "VA": 2013339827,
+      "phase_bytes": {
+        "2": "81fa00040000741e81fa00080000740f3bd60f859dfefeff0bc7e996fefeff0bc5e98ffefeff80cc01e987fefeff0d00000200e98ffefeff0d00000400e991fefeff",
+        "4": "81fa00040000741e81fa00080000740f3bd60f859dfefeff0bc7e996fefeff0bc5e98ffefeff80cc01e987fefeff0d00000200e98ffefeff0d00000400e991fefeff",
+        "3": "81fa00040000741e81fa00080000740f3bd60f859dfefeff0bc7e996fefeff0bc5e98ffefeff80cc01e987fefeff0d00000200e98ffefeff0d00000400e991fefeff"
+      }
+    },
+    {
+      "name": "installed API wrappers",
+      "VA": 2013273801,
+      "phase_bytes": {
+        "2": "8b44240825fffff7ff50ff742408e8030000005959c3558bec51569bd97dfcff75fce8240000008bf08b450cf7d023f08b450823450c0bf056e8800000005989450c59d96d0c8bc65ec9c3",
+        "4": "8b44240825fffff7ff50ff742408e8030000005959c3558bec51569bd97dfcff75fce8240000008bf08b450cf7d023f08b450823450c0bf056e8800000005989450c59d96d0c8bc65ec9c3",
+        "3": "8b44240825fffff7ff50ff742408e8030000005959c3558bec51569bd97dfcff75fce8240000008bf08b450cf7d023f08b450823450c0bf056e8800000005989450c59d96d0c8bc65ec9c3"
+      }
+    },
+    {
+      "name": "installed reverse mapper retained hot",
+      "VA": 2013273991,
+      "phase_bytes": {
+        "2": "538b5c240833c056f6c310740140f6c30874020c04f6c30474020c08f6c30274020c10f6c30174020c20f7c30000080074020c028bcbba0003000023cabe000200000f85260101008bcb81e1000003000f844401010081f90000010075020bc65ef7c3000004005b0f8533010100c36a04ff3510a90378e827",
+        "4": "538b5c240833c056f6c310740140f6c30874020c04f6c30474020c08f6c30274020c10f6c30174020c20f7c30000080074020c028bcbba0003000023cabe000200000f85260101008bcb81e1000003000f844401010081f90000010075020bc65ef7c3000004005b0f8533010100c36a04ff3510a90378e827",
+        "3": "538b5c240833c056f6c310740140f6c30874020c04f6c30474020c08f6c30274020c10f6c30174020c20f7c30000080074020c028bcbba0003000023cabe000200000f85260101008bcb81e1000003000f844401010081f90000010075020bc65ef7c3000004005b0f8533010100c36a04ff3510a90378e827"
+      }
+    }
+  ],
+  "source_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "prepared_only": true,
+  "system_DLLs_modified": false,
+  "code_alternatives_applied_only_in_owned_process": true,
+  "timing_measurements": false,
+  "global_optimization_admitted": false,
+  "durable_journal": "/B67ICF21.BIN",
+  "journal_record_bytes": 128,
+  "journal_max_records": 32,
+  "variants": [
+    0,
+    1
+  ],
+  "direct_cases_per_variant": 516,
+  "public_API_cases_per_variant": 32,
+  "concurrent_threads_per_variant": 4,
+  "calls_per_thread": 1024,
+  "repair_cases_per_variant": 2,
+  "installed_source_SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+  "candidate_SHA256": "f50dcb64226ea8c14f6e6abf4f589967f748d021a5b66b1532ecb41325cb1af7",
+  "prerequisite_proofs": {
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\installed-msvcrt-adaptation-contract\\contract.json": "71a64b29e0cc87608bb0b06acfe95951642db5a1baa599f6506184ba8d6887fa",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\installed-msvcrt-entry-audit\\audit.json": "51f4f28f628a20efb0d3b9d0731108dca86cafbf879f2a407cc3ca63d4beb43f",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\installed-msvcrt-memory-composition\\composition.json": "c01de5d633acb30e4c566b335783e31bf9650a6427104c59007327d0dc513f78"
+  },
+  "coverage_scope": "One cold process. Only committed private consumer stacks and legitimate API/helper entries. Code-fetch AV repair, first instruction TF and thread-local x87 tests. Not all guard/data faults, arbitrary indirect entries, external PDB, system integration or profitability.",
+  "decision": "Finite functional diagnostic; retain negatives. No timing or admission if ownership/recovery/debug checks fail.",
+  "measurement_profile_intent": "Run16-qualified private waitstate1 configuration; protected baseline unchanged",
+  "wrapper_check": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\installed-msvcrt-functional\\wrapper-independent-check.json",
+  "wrapper_check_SHA256": "b64e6b3bfd97c121cfc78f13356dd4e112aa721259b938c5f2d01e3b65181742",
+  "working_reference_descriptor": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\qualified-working-reference.json",
+  "working_reference_disk_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "storage_correction_separate_from_code_optimization": true
+}

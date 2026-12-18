@@ -1,0 +1,261 @@
+{
+  "events": {
+    "APPEVENT.EVT": [
+      {
+        "number": 1,
+        "generated_unix": 694341327,
+        "event_full_ID": 1073742825,
+        "event_ID": 1001,
+        "event_type": 4,
+        "source": "Winlogon",
+        "strings": [
+          "Checking file system on \\Device\\Harddisk1\\Partition1\r\nThe type of the file system is FAT.\r\n\r\nVolume Serial Number is 98CA-B3D0\r\nWindows has made corrections to the file system.\r\n\r\n   2147287040 bytes total disk space.\r\n       196608 bytes in 4 hidden files.\r\n      8388608 bytes in 128 folders.\r\n    439091200 bytes in 2856 files.\r\n   1699610624 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n        25934 allocation units available on disk.\r\nChecking file system on D:\r\nThe type of the file system is FAT.\r\n\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\nWindows has checked the file system and found no problem.\r\n\r\n   2147287040 bytes total disk space.\r\n     95027200 bytes in 13 hidden files.\r\n     12845056 bytes in 196 folders.\r\n    895352832 bytes in 5881 files.\r\n   1144061952 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n        17457 allocation units available on disk.\r\nChecking file system on D:\r\nThe type of the file system is FAT.\r\n\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\n\\WINNT.1\\SET4B.tmp  first allocation unit is not valid. The entry will be truncated.\r\nWindows has made corrections to the file system.\r\n\r\n   2147287040 bytes total disk space.\r\n     95354880 bytes in 13 hidden files.\r\n     12845056 bytes in 196 folders.\r\n    896335872 bytes in 5886 files.\r\n   1142751232 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n        17437 allocation units available on disk.\r\nChecking file system on D:\r\nThe type of the file system is FAT.\r\n\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\nWindows has checked the file system and found no problem.\r\n\r\n   2147287040 bytes total disk space.\r\n     95027200 bytes in 13 hidden files.\r\n     12845056 bytes in 196 folders.\r\n    898498560 bytes in 5888 files.\r\n   1140916224 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n        17409 allocation units available on disk.\r\nChecking file system on D:\r\nThe type of the file system is FAT.\r\n\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\nThe size of the \\WINNT.1\\system32\\config\\software entry is not valid.\r\nWindows has made corrections to the file system.\r\n\r\n   2147287040 bytes total disk space.\r\n     96731136 bytes in 38 hidden files.\r\n     14876672 bytes in 227 folders.\r\n    964755456 bytes in 6551 files.\r\n   1070923776 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n        16341 allocation units available on disk.\r\nChecking file system on D:\r\nThe type of the file system is FAT.\r\n\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\n\\Documents and Settings\\All Users.WINNT.1\\Application Data\\Microsoft\\Network\\Connections\\Pbk\\sharedaccess.ini  first allocation unit is not valid. The entry will be truncated.\r\nThe size of the \\WINNT.1\\system32\\config\\software entry is not valid.\r\nConvert lost chains to files (Y/N)? Yes\r\n65536 bytes in 1 recovered files.\r\nWindows has made corrections to the file system.\r\n\r\n   2147287040 bytes total disk space.\r\n     96731136 bytes in 38 hidden files.\r\n     15007744 bytes in 229 folders.\r\n    967573504 bytes in 6556 files.\r\n   1067974656 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n        16296 allocation units available on disk.\r\n"
+        ],
+        "file_offset": 48
+      },
+      {
+        "number": 2,
+        "generated_unix": 757400498,
+        "event_full_ID": 11707,
+        "event_ID": 11707,
+        "event_type": 4,
+        "source": "MsiInstaller",
+        "strings": [
+          "Product: Software Update for Web Folders -- Installation operation completed successfully.",
+          "(NULL)",
+          "(NULL)",
+          "(NULL)"
+        ],
+        "file_offset": 9112
+      },
+      {
+        "number": 3,
+        "generated_unix": 315552083,
+        "event_full_ID": 1073742825,
+        "event_ID": 1001,
+        "event_type": 4,
+        "source": "Winlogon",
+        "strings": [
+          "Checking file system on D:\r\nThe type of the file system is FAT.\r\n\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\nWindows has made corrections to the file system.\r\n\r\n   2147287040 bytes total disk space.\r\n     60293120 bytes in 146 hidden files.\r\n     25100288 bytes in 383 folders.\r\n   1415708672 bytes in 9218 files.\r\n    646184960 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n         9860 allocation units available on disk.\r\n"
+        ],
+        "file_offset": 9508
+      },
+      {
+        "number": 4,
+        "generated_unix": 315552136,
+        "event_full_ID": 1073742825,
+        "event_ID": 1001,
+        "event_type": 4,
+        "source": "Winlogon",
+        "strings": [
+          "Checking file system on D:\r\nThe type of the file system is FAT.\r\n\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\nWindows has made corrections to the file system.\r\n\r\n   2147287040 bytes total disk space.\r\n     60293120 bytes in 146 hidden files.\r\n     25100288 bytes in 383 folders.\r\n   1415708672 bytes in 9218 files.\r\n    646184960 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n         9860 allocation units available on disk.\r\nChecking file system on D:\r\nThe type of the file system is FAT.\r\n\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\nWindows has checked the file system and found no problem.\r\n\r\n   2147287040 bytes total disk space.\r\n     60293120 bytes in 146 hidden files.\r\n     25100288 bytes in 383 folders.\r\n   1415774208 bytes in 9219 files.\r\n    646119424 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n         9859 allocation units available on disk.\r\n"
+        ],
+        "file_offset": 10996
+      },
+      {
+        "number": 5,
+        "generated_unix": 315552186,
+        "event_full_ID": 1073742825,
+        "event_ID": 1001,
+        "event_type": 4,
+        "source": "Winlogon",
+        "strings": [
+          ""
+        ],
+        "file_offset": 13888
+      },
+      {
+        "number": 6,
+        "generated_unix": 315552239,
+        "event_full_ID": 1073742825,
+        "event_ID": 1001,
+        "event_type": 4,
+        "source": "Winlogon",
+        "strings": [
+          ""
+        ],
+        "file_offset": 13988
+      },
+      {
+        "number": 7,
+        "generated_unix": 1796569340,
+        "event_full_ID": 1073742825,
+        "event_ID": 1001,
+        "event_type": 4,
+        "source": "Winlogon",
+        "strings": [
+          "Checking file system on D:\r\nThe type of the file system is FAT.\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\nConvert lost chains to files (Y/N)? Yes\r\n196608 bytes in 3 recovered files.\r\nWindows has made corrections to the file system.\r\n\r\n   2147287040 bytes total disk space.\r\n     60686336 bytes in 151 hidden files.\r\n     25755648 bytes in 393 folders.\r\n   1440022528 bytes in 9302 files.\r\n    620822528 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n         9473 allocation units available on disk.\r\n"
+        ],
+        "file_offset": 14088
+      },
+      {
+        "number": 8,
+        "generated_unix": 1796627101,
+        "event_full_ID": 1073742825,
+        "event_ID": 1001,
+        "event_type": 4,
+        "source": "Winlogon",
+        "strings": [
+          "Checking file system on D:\r\nThe type of the file system is FAT.\r\n\r\nOne of your disks needs to be checked for consistency. You\r\nmay cancel the disk check, but it is strongly recommended\r\nthat you continue.\r\nWindows will now check the disk.                         \r\nVolume Serial Number is 98CA-B3D0\r\nWindows has made corrections to the file system.\r\n\r\n   2147287040 bytes total disk space.\r\n     60686336 bytes in 151 hidden files.\r\n     25755648 bytes in 393 folders.\r\n   1440612352 bytes in 9311 files.\r\n    620232704 bytes available on disk.\r\n\r\n        65536 bytes in each allocation unit.\r\n        32765 total allocation units on disk.\r\n         9464 allocation units available on disk.\r\n"
+        ],
+        "file_offset": 15724
+      }
+    ],
+    "SYSEVENT.EVT": [
+      {
+        "number": 68,
+        "generated_unix": 1796598976,
+        "event_full_ID": 2147489657,
+        "event_ID": 6009,
+        "event_type": 4,
+        "source": "EventLog",
+        "strings": [
+          "5.0",
+          "2195",
+          "Service Pack 4",
+          "Uniprocessor Free"
+        ],
+        "file_offset": 9168
+      },
+      {
+        "number": 69,
+        "generated_unix": 1796598976,
+        "event_full_ID": 2147489653,
+        "event_ID": 6005,
+        "event_type": 4,
+        "source": "EventLog",
+        "strings": [],
+        "file_offset": 9348
+      },
+      {
+        "number": 70,
+        "generated_unix": 1796599945,
+        "event_full_ID": 2147489654,
+        "event_ID": 6006,
+        "event_type": 4,
+        "source": "EventLog",
+        "strings": [],
+        "file_offset": 9444
+      },
+      {
+        "number": 71,
+        "generated_unix": 1796600177,
+        "event_full_ID": 2147489657,
+        "event_ID": 6009,
+        "event_type": 4,
+        "source": "EventLog",
+        "strings": [
+          "5.0",
+          "2195",
+          "Service Pack 4",
+          "Uniprocessor Free"
+        ],
+        "file_offset": 9544
+      },
+      {
+        "number": 72,
+        "generated_unix": 1796600177,
+        "event_full_ID": 2147489653,
+        "event_ID": 6005,
+        "event_type": 4,
+        "source": "EventLog",
+        "strings": [],
+        "file_offset": 9724
+      },
+      {
+        "number": 73,
+        "generated_unix": 1796627075,
+        "event_full_ID": 2147489657,
+        "event_ID": 6009,
+        "event_type": 4,
+        "source": "EventLog",
+        "strings": [
+          "5.0",
+          "2195",
+          "Service Pack 4",
+          "Uniprocessor Free"
+        ],
+        "file_offset": 9820
+      },
+      {
+        "number": 74,
+        "generated_unix": 1796627075,
+        "event_full_ID": 2147489653,
+        "event_ID": 6005,
+        "event_type": 4,
+        "source": "EventLog",
+        "strings": [],
+        "file_offset": 10000
+      },
+      {
+        "number": 75,
+        "generated_unix": 1796627458,
+        "event_full_ID": 2147489654,
+        "event_ID": 6006,
+        "event_type": 4,
+        "source": "EventLog",
+        "strings": [],
+        "file_offset": 10096
+      }
+    ]
+  },
+  "crash_artifact_paths": [
+    {
+      "path": "/WINNT.0/SYSTEM32/DRWATSON.EXE",
+      "bytes": 28304
+    },
+    {
+      "path": "/WINNT.0/SYSTEM32/DRWTSN32.EXE",
+      "bytes": 72464
+    },
+    {
+      "path": "/WINNT.0/HELP/DRWTSN32.CHM",
+      "bytes": 20780
+    },
+    {
+      "path": "/WINNT.0/HELP/DRWTSN32.HLP",
+      "bytes": 14069
+    },
+    {
+      "path": "/WINNT.1/SYSTEM32/DLLCACHE/DRWATSON.EXE",
+      "bytes": 28304
+    },
+    {
+      "path": "/WINNT.1/SYSTEM32/DLLCACHE/DRWTSN32.EXE",
+      "bytes": 72464
+    },
+    {
+      "path": "/WINNT.1/SYSTEM32/DRWATSON.EXE",
+      "bytes": 28304
+    },
+    {
+      "path": "/WINNT.1/SYSTEM32/DRWTSN32.EXE",
+      "bytes": 72464
+    },
+    {
+      "path": "/WINNT.1/HELP/DRWTSN32.CHM",
+      "bytes": 20780
+    },
+    {
+      "path": "/WINNT.1/HELP/DRWTSN32.HLP",
+      "bytes": 14069
+    },
+    {
+      "path": "/WINNT.1/MINIDUMP/MINI10~1.DMP",
+      "bytes": 65536
+    },
+    {
+      "path": "/WINNT.1/MINIDUMP/MINI12~1.DMP",
+      "bytes": 65536
+    },
+    {
+      "path": "/DOCUME~1/ALLUSE~1.1/DOCUME~1/DRWATSON/DRWTSN32.LOG",
+      "bytes": 69392
+    },
+    {
+      "path": "/DOCUME~1/ALLUSE~1.1/DOCUME~1/DRWATSON/USER.DMP",
+      "bytes": 15429330
+    }
+  ],
+  "offline_stopped_VM": true
+}

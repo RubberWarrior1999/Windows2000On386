@@ -1,0 +1,7 @@
+{
+  "unix": 1796881544.6870568,
+  "status": "CONSOLIDATED_STATE_RUN16_PASS_RUN17_PREPARING",
+  "prior_archive": "reports\\performance-v67\\checkpoints\\20261210-054544-before-consolidated-state.md.gz",
+  "prior_archive_SHA256": "012fc5f989b4ac6bf13ca59c6b098290ef6a7d69857cb81fb9c837a7c6c85005",
+  "current_state_SHA256": "11ae0519565bf3049a114e8c1449e9e9973d3dca281104bdb37671c0deb90e4c"
+}

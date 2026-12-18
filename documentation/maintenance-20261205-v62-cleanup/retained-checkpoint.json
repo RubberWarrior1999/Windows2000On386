@@ -1,0 +1,14 @@
+{
+  "status": "USER_SELECTED_SINGLE_RETAINED_RAW_CHECKPOINT",
+  "disk": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\disk.img",
+  "disk_SHA256": "71bd4ea06c53a3ea1a15dc2a3d25f5565853a21fe7e484c7ee5938adee266ba3",
+  "disk_read_only": true,
+  "ISO": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso",
+  "ISO_SHA256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+  "functional_certificate": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v62\\experimental-functional-checkpoint.json",
+  "CAS_manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v62-native-resume-disk-CAS.json",
+  "recovery_guide": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261205-v62-cleanup\\REGENERACION-Y-LIMPIEZA.md",
+  "Strict_replaced": false,
+  "full_stability_certified": false,
+  "production_promoted": false
+}

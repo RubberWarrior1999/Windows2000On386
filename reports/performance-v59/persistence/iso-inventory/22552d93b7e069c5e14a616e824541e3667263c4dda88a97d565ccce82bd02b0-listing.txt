@@ -1,0 +1,28 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwos3780.dsp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: init0437.dsp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: meix0437.dsp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: pld0437.bin
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: en4236sp.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwbi0917.dsp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: en4236sp.txt
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: modem.ico
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwrcov16.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwwdmhlp.stb
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: qtestm32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: xilinxit.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwave.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwavesrv.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mei32api.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: meiw0439.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwwdmhlp.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: qtest32.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwcpyrt.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwremind.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwssw32.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwsvcw98.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\22552d93b7e069c5e14a616e824541e3667263c4dda88a97d565ccce82bd02b0-manager.cab: mwmdmsvc.exe
+
+23 total de archivos.

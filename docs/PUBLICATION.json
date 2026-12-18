@@ -1,0 +1,17 @@
+{
+  "published_source_files": 69679,
+  "storage": {
+    "file": 5946,
+    "gzip": 64,
+    "zip": 63669
+  },
+  "bundle_count": 64,
+  "source_bytes": 1704380779,
+  "omitted_candidates": 88,
+  "redactions": 0,
+  "historical_syntax_issues": [],
+  "portable_arithmetic_checks": 37,
+  "portable_arithmetic_status": "PASS",
+  "public_visibility_authorized": true,
+  "global_license_assigned": false
+}

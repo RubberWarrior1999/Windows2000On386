@@ -1,0 +1,866 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v40 experimental.iso",
+  "source_sha256": "619fd51c8d78ccc30b56c078aaa754b3a4a8076674c026d79b1afdbaf4b1d909",
+  "main": [
+    {
+      "iso_path": "/I386/VIDEOPRT.SY_",
+      "name": "videoprt.sys",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file000\\VIDEOPRT.SY_",
+      "expanded": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file000\\videoprt.sys",
+      "expanded_sha256": "e2e1cfe1006fb450e52d188f371ca34b52ac14f10c7b6617e4d4c2b515498b54",
+      "compressed": true
+    },
+    {
+      "iso_path": "/I386/VGA.DL_",
+      "name": "vga.dll",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file001\\VGA.DL_",
+      "expanded": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file001\\vga.dll",
+      "expanded_sha256": "2fd5a5f43f67ea8b194433fa1e5c31eec0e786e90e325e9002de6c53ab0bfe2f",
+      "compressed": true
+    },
+    {
+      "iso_path": "/I386/NTOSKRNL.EX_",
+      "name": "ntoskrnl.exe",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file002\\NTOSKRNL.EX_",
+      "expanded": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file002\\ntoskrnl.exe",
+      "expanded_sha256": "021a58282c2c0a7a805bf55c83e46716118e1c3cd97e0faae49e4b5ae23481f8",
+      "compressed": true
+    },
+    {
+      "iso_path": "/I386/NTKRNLMP.EX_",
+      "name": "ntkrnlmp.exe",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file003\\NTKRNLMP.EX_",
+      "expanded": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file003\\ntkrnlmp.exe",
+      "expanded_sha256": "4876152b7ae5b0ddc34ae230e1f1e88c9f49c97eaf3c7ff088150e6a087e9a18",
+      "compressed": true
+    },
+    {
+      "iso_path": "/I386/FLTMGR.SY_",
+      "name": "fltmgr.sys",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file004\\FLTMGR.SY_",
+      "expanded": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file004\\fltmgr.sys",
+      "expanded_sha256": "e83391c705dc2195d970118336806a0163d04669807e26e9feb041af38bb4e46",
+      "compressed": true
+    },
+    {
+      "iso_path": "/I386/UNIPROC/WIN32K.SY_",
+      "name": "win32k.sys",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file005\\WIN32K.SY_",
+      "expanded": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file005\\win32k.sys",
+      "expanded_sha256": "4153f8d6a709491533dfecdf15f4f586a1cdd799f11398768cf6f7d1699c5bb1",
+      "compressed": true
+    }
+  ],
+  "cabinets": [
+    {
+      "iso_path": "/I386/SP4.CAB",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\cabinets\\cab00\\SP4.CAB",
+      "folder": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\cabinets\\cab00",
+      "members": [
+        {
+          "name": "1394bus.sys",
+          "size": 99584
+        },
+        {
+          "name": "4mmdat.sys",
+          "size": 10928
+        },
+        {
+          "name": "acpi.sys",
+          "size": 167072
+        },
+        {
+          "name": "acpiec.sys",
+          "size": 11536
+        },
+        {
+          "name": "adicsc.sys",
+          "size": 9904
+        },
+        {
+          "name": "adicvls.sys",
+          "size": 9968
+        },
+        {
+          "name": "adpu160m.sys",
+          "size": 64432
+        },
+        {
+          "name": "agp440.sys",
+          "size": 21008
+        },
+        {
+          "name": "agpcpq.sys",
+          "size": 24176
+        },
+        {
+          "name": "altnd5.sys",
+          "size": 597776
+        },
+        {
+          "name": "atapi.sys",
+          "size": 88048
+        },
+        {
+          "name": "atlmc.sys",
+          "size": 9424
+        },
+        {
+          "name": "battc.sys",
+          "size": 7184
+        },
+        {
+          "name": "binlsvc.dll",
+          "size": 97552
+        },
+        {
+          "name": "breecemc.sys",
+          "size": 9392
+        },
+        {
+          "name": "brother.dll",
+          "size": 15120
+        },
+        {
+          "name": "brothui.dll",
+          "size": 8464
+        },
+        {
+          "name": "cdrom.sys",
+          "size": 27984
+        },
+        {
+          "name": "cmbatt.sys",
+          "size": 9904
+        },
+        {
+          "name": "compbatt.sys",
+          "size": 9264
+        },
+        {
+          "name": "cpqarray.sys",
+          "size": 10992
+        },
+        {
+          "name": "ddsmc.sys",
+          "size": 9680
+        },
+        {
+          "name": "dhcpsnap.dll",
+          "size": 933648
+        },
+        {
+          "name": "dhcpssvc.dll",
+          "size": 235280
+        },
+        {
+          "name": "discmc.sys",
+          "size": 10448
+        },
+        {
+          "name": "disk.sys",
+          "size": 30864
+        },
+        {
+          "name": "dlttape.sys",
+          "size": 6608
+        },
+        {
+          "name": "dot4.sys",
+          "size": 44208
+        },
+        {
+          "name": "dot4prt.sys",
+          "size": 12688
+        },
+        {
+          "name": "e100bnt5.sys",
+          "size": 85776
+        },
+        {
+          "name": "elmsmc.sys",
+          "size": 9776
+        },
+        {
+          "name": "examc.sys",
+          "size": 11856
+        },
+        {
+          "name": "faxdrv.dll",
+          "size": 15120
+        },
+        {
+          "name": "faxui.dll",
+          "size": 138000
+        },
+        {
+          "name": "fdc.sys",
+          "size": 26320
+        },
+        {
+          "name": "flpydisk.sys",
+          "size": 19312
+        },
+        {
+          "name": "ftdisk.sys",
+          "size": 116400
+        },
+        {
+          "name": "fudl2400.gpd",
+          "size": 29624
+        },
+        {
+          "name": "fudl2600.gpd",
+          "size": 29512
+        },
+        {
+          "name": "fudl3300.gpd",
+          "size": 14882
+        },
+        {
+          "name": "fudl3400.gpd",
+          "size": 25294
+        },
+        {
+          "name": "fudl5600.gpd",
+          "size": 29288
+        },
+        {
+          "name": "gameenum.sys",
+          "size": 9808
+        },
+        {
+          "name": "hal.dll",
+          "size": 95456
+        },
+        {
+          "name": "halaacpi.dll",
+          "size": 84192
+        },
+        {
+          "name": "halacpi.dll",
+          "size": 68736
+        },
+        {
+          "name": "halapic.dll",
+          "size": 93536
+        },
+        {
+          "name": "halborg.dll",
+          "size": 148960
+        },
+        {
+          "name": "halmacpi.dll",
+          "size": 85888
+        },
+        {
+          "name": "halmps.dll",
+          "size": 95008
+        },
+        {
+          "name": "halsp.dll",
+          "size": 69088
+        },
+        {
+          "name": "hccoin.dll",
+          "size": 6416
+        },
+        {
+          "name": "hid.dll",
+          "size": 18192
+        },
+        {
+          "name": "hidbatt.sys",
+          "size": 18928
+        },
+        {
+          "name": "HIDCLASS.SYS",
+          "size": 24752
+        },
+        {
+          "name": "hidparse.sys",
+          "size": 23056
+        },
+        {
+          "name": "hidserv.exe",
+          "size": 19728
+        },
+        {
+          "name": "hpmc.sys",
+          "size": 12912
+        },
+        {
+          "name": "hptxnt5.sys",
+          "size": 85776
+        },
+        {
+          "name": "i8042prt.sys",
+          "size": 48848
+        },
+        {
+          "name": "i81xdnt5.dll",
+          "size": 489712
+        },
+        {
+          "name": "i81xnt5.sys",
+          "size": 68336
+        },
+        {
+          "name": "ibmfent5.sys",
+          "size": 85776
+        },
+        {
+          "name": "ibmtrp.sys",
+          "size": 104720
+        },
+        {
+          "name": "icam3.sys",
+          "size": 140016
+        },
+        {
+          "name": "intelide.sys",
+          "size": 4624
+        },
+        {
+          "name": "irda.sys",
+          "size": 57296
+        },
+        {
+          "name": "irenum.sys",
+          "size": 10288
+        },
+        {
+          "name": "isapnp.sys",
+          "size": 46992
+        },
+        {
+          "name": "jvcmc.sys",
+          "size": 9968
+        },
+        {
+          "name": "kbdclass.sys",
+          "size": 23568
+        },
+        {
+          "name": "kernel32.dll",
+          "size": 713728
+        },
+        {
+          "name": "kmixer.sys",
+          "size": 149840
+        },
+        {
+          "name": "ks.sys",
+          "size": 113744
+        },
+        {
+          "name": "locale.gpd",
+          "size": 14088
+        },
+        {
+          "name": "lp6nds35.sys",
+          "size": 33328
+        },
+        {
+          "name": "mf.sys",
+          "size": 57264
+        },
+        {
+          "name": "mouclass.sys",
+          "size": 21776
+        },
+        {
+          "name": "mouhid.sys",
+          "size": 11632
+        },
+        {
+          "name": "msdv.sys",
+          "size": 59424
+        },
+        {
+          "name": "msircomm.sys",
+          "size": 22496
+        },
+        {
+          "name": "mstee.sys",
+          "size": 5168
+        },
+        {
+          "name": "nsmmc.sys",
+          "size": 10256
+        },
+        {
+          "name": "ntdll.dll",
+          "size": 487424
+        },
+        {
+          "name": "ntkrnlmp.exe",
+          "size": 3804480
+        },
+        {
+          "name": "ntkrnlpa.exe",
+          "size": 1714368
+        },
+        {
+          "name": "ntkrpamp.exe",
+          "size": 1736576
+        },
+        {
+          "name": "ntoskrnl.exe",
+          "size": 3858688
+        },
+        {
+          "name": "ohci1394.sys",
+          "size": 49152
+        },
+        {
+          "name": "openhci.sys",
+          "size": 25072
+        },
+        {
+          "name": "p6disp.gpd",
+          "size": 25489
+        },
+        {
+          "name": "p6font.gpd",
+          "size": 3293
+        },
+        {
+          "name": "parallel.sys",
+          "size": 60208
+        },
+        {
+          "name": "parport.sys",
+          "size": 25104
+        },
+        {
+          "name": "pci.sys",
+          "size": 59088
+        },
+        {
+          "name": "pciide.sys",
+          "size": 3088
+        },
+        {
+          "name": "pciidex.sys",
+          "size": 22064
+        },
+        {
+          "name": "pclxl.dll",
+          "size": 169472
+        },
+        {
+          "name": "pclxl.gpd",
+          "size": 10375
+        },
+        {
+          "name": "pcmcia.sys",
+          "size": 109936
+        },
+        {
+          "name": "pjl.gpd",
+          "size": 1156
+        },
+        {
+          "name": "plasmc.sys",
+          "size": 11120
+        },
+        {
+          "name": "pnrmc.sys",
+          "size": 9808
+        },
+        {
+          "name": "portcls.sys",
+          "size": 145552
+        },
+        {
+          "name": "PPA.SYS",
+          "size": 17520
+        },
+        {
+          "name": "ppa3.sys",
+          "size": 16048
+        },
+        {
+          "name": "ps5ui.dll",
+          "size": 130048
+        },
+        {
+          "name": "pscript.hlp",
+          "size": 26038
+        },
+        {
+          "name": "pscript.ntf",
+          "size": 792644
+        },
+        {
+          "name": "pscript5.dll",
+          "size": 455168
+        },
+        {
+          "name": "pscrptfe.ntf",
+          "size": 969400
+        },
+        {
+          "name": "qlstrmc.sys",
+          "size": 10768
+        },
+        {
+          "name": "qntmmc.sys",
+          "size": 8848
+        },
+        {
+          "name": "redbook.sys",
+          "size": 35344
+        },
+        {
+          "name": "sbp2port.sys",
+          "size": 73696
+        },
+        {
+          "name": "scsiprnt.sys",
+          "size": 11632
+        },
+        {
+          "name": "seaddsmc.sys",
+          "size": 9392
+        },
+        {
+          "name": "serenum.sys",
+          "size": 14160
+        },
+        {
+          "name": "serial.sys",
+          "size": 60880
+        },
+        {
+          "name": "sfloppy.sys",
+          "size": 10384
+        },
+        {
+          "name": "skfpwin.sys",
+          "size": 104656
+        },
+        {
+          "name": "smbbatt.sys",
+          "size": 27376
+        },
+        {
+          "name": "snyaitmc.sys",
+          "size": 9776
+        },
+        {
+          "name": "sonydcam.sys",
+          "size": 25344
+        },
+        {
+          "name": "sonymc.sys",
+          "size": 12432
+        },
+        {
+          "name": "spctramc.sys",
+          "size": 10160
+        },
+        {
+          "name": "stdnames.gpd",
+          "size": 14362
+        },
+        {
+          "name": "stkmc.sys",
+          "size": 10288
+        },
+        {
+          "name": "storprop.dll",
+          "size": 35600
+        },
+        {
+          "name": "stream.sys",
+          "size": 42000
+        },
+        {
+          "name": "swmidi.sys",
+          "size": 53552
+        },
+        {
+          "name": "symc8xx.sys",
+          "size": 27120
+        },
+        {
+          "name": "sysaudio.sys",
+          "size": 46000
+        },
+        {
+          "name": "ttfsub.gpd",
+          "size": 698
+        },
+        {
+          "name": "tty.dll",
+          "size": 8464
+        },
+        {
+          "name": "ttyres.dll",
+          "size": 39424
+        },
+        {
+          "name": "ttyui.dll",
+          "size": 16144
+        },
+        {
+          "name": "uhcd.sys",
+          "size": 32944
+        },
+        {
+          "name": "unidrv.dll",
+          "size": 239104
+        },
+        {
+          "name": "unidrv.hlp",
+          "size": 21225
+        },
+        {
+          "name": "unidrvui.dll",
+          "size": 197120
+        },
+        {
+          "name": "unires.dll",
+          "size": 619520
+        },
+        {
+          "name": "usbd.sys",
+          "size": 20752
+        },
+        {
+          "name": "usbehci.sys",
+          "size": 19792
+        },
+        {
+          "name": "usbhub.sys",
+          "size": 40560
+        },
+        {
+          "name": "usbhub20.sys",
+          "size": 50032
+        },
+        {
+          "name": "usbport.sys",
+          "size": 139088
+        },
+        {
+          "name": "usbprint.sys",
+          "size": 22832
+        },
+        {
+          "name": "usbscan.sys",
+          "size": 12592
+        },
+        {
+          "name": "usbser.sys",
+          "size": 22768
+        },
+        {
+          "name": "usbstor.sys",
+          "size": 23536
+        },
+        {
+          "name": "vfwwdm32.dll",
+          "size": 51472
+        },
+        {
+          "name": "viaagp.sys",
+          "size": 22416
+        },
+        {
+          "name": "wdmaud.drv",
+          "size": 21264
+        },
+        {
+          "name": "wdmaud.sys",
+          "size": 72752
+        },
+        {
+          "name": "win32k.sys",
+          "size": 1668960
+        },
+        {
+          "name": "winsrv.dll",
+          "size": 246784
+        },
+        {
+          "name": "xrxnui.dll",
+          "size": 230160
+        }
+      ],
+      "hashes": {
+        "1394bus.sys": "205f580bf6a3ee3903679fb0ea1329aec61437950ceaa6eaf2a9390a782edf12",
+        "4mmdat.sys": "75341aa7ef95b05b0ad6b133d3e5b502b462be2695f60c73c89019e7c459415c",
+        "acpi.sys": "1953910b789b995b36d800bbe4d767df1cedef887206dcc775ce0f6b5451a20d",
+        "acpiec.sys": "21db99a428d73efea1d83f68c9c6eebaf583b8d3445b955eda3f254c2a32776b",
+        "adicsc.sys": "f5eb77357c94c27b9dc3bdfc7e78b023ccaae7f167fe048fb6c812b568ebed9b",
+        "adicvls.sys": "890b9fe4b3bd389488a4b053fa4f1c43e300447ac560b54c4d32226cac5490c3",
+        "adpu160m.sys": "941a4acf3e71e1b987c0891cb3d5c0aac57b7c5833d0f3734496e5e3cfbfc1d0",
+        "agp440.sys": "3dda409dbba6a25b328470193d380a5879348bab8d3a441dd6c9b6202f2aeb7c",
+        "agpcpq.sys": "9d4469a770939f2f3db40dfdaa041bc87d28a001288d00c7abbf2e50f10dca7e",
+        "altnd5.sys": "d6aec963366c30d355e27de6138ebf0f3a2c72ab501c7a426ff8e3d0f7aea9ec",
+        "atapi.sys": "faf9639ac8d14e9c72a4a2d7b8d3a6ceb9965f8bbc79c77d89a45733d745c675",
+        "atlmc.sys": "c2c4394d8a34fa73eb7a5044dd485fd81515c51881f7bca31ec4fd3c8ec8fea5",
+        "battc.sys": "91ba073e2d059f858ab468f74db3ef6bcd0467b048b58198e6b8cdee49b083c5",
+        "binlsvc.dll": "9ca815e3927f8a5f110f2b519a2771be3ca60daf151f65ac6e759dee7e004b11",
+        "breecemc.sys": "564335a009093be7938e6593cfd439182e22826a8d5fe91d476d91c0e0e6eaa2",
+        "brother.dll": "7a5301af2f7a547542813a26427e6bb722ef44414e73c7defd38a78d56823be7",
+        "brothui.dll": "ccd332e82c665db21907b578a77885ea2d12a2cf5aa5bd5512dfd7776442e24e",
+        "cdrom.sys": "4e11b2135f465c8aa763d74a29fbc160df492384897eb6e5076315f4aeb2ba28",
+        "cmbatt.sys": "f9dccdaed2d2e042956678ce338da3d2277d45a905dce55695436c313097dbcc",
+        "compbatt.sys": "9dbd14993293a62951d8d50a6db7dc93c68b050cb3440cdd539065a3bd261fb3",
+        "cpqarray.sys": "51b00b16f7607609cb0ef75533afef2250bf7e67b7e8fd33203a73f0af81a01b",
+        "ddsmc.sys": "85f628560f17e3c1ee6fa975616ef090250b7cad8f55442ade120804478f34d0",
+        "dhcpsnap.dll": "7a219eeee8ae0403dc3343f186470c11933d5f39afabe9b3cb5a452656190edd",
+        "dhcpssvc.dll": "36d5d217d136f950519cbaa00994cb93aa258ffb0639edf75332e9282cc76840",
+        "discmc.sys": "5dde27704a85fe1042cc5a115c2dbe2f7333a06fef445d4538279b36e7baca9f",
+        "disk.sys": "b6ec5ca7a48911df7b3a8fbf685a5e50a7f4da0f2ef45cd625f22bb1e017f4d4",
+        "dlttape.sys": "48757fb1ac96e5c1d6d8d3e3743b5d6f8b70a1c8d7f321f7533ef3516629fb38",
+        "dot4.sys": "41cf26cfc65bf18209ada10b5350e2c83f5324e2eccc5442cfcff34481b87f24",
+        "dot4prt.sys": "853229bdd4a99185e47b6e9aa8eacd7da427a51fcfa270e550202f9791b2c451",
+        "e100bnt5.sys": "a9f6979cad67e31c6cced213e52ed5287a56416690aeff3077d3ebaa263cfe25",
+        "elmsmc.sys": "c5a86f5a19a07b81ad63768971f0390f328fe37aa2bba33b68c13aa6dd7a1f7e",
+        "examc.sys": "3a0802fb917926c55ab430941d9534c9df1604a730994c80a72c0a918d0c9b68",
+        "faxdrv.dll": "f782d3557a7e3d3471245fc31443b81cbcacb30fe235465c1008a04cd9c4141a",
+        "faxui.dll": "c80fd8b2072bbfcc2ef4bf39de073ef49309b50f606769b8be2a0a9a4b304f26",
+        "fdc.sys": "cd6b1ea3663df8d1b783bef461a9998913c01e2a46023a4b63831edcbc154545",
+        "flpydisk.sys": "9c4c3035ee31f0b47eb75b9fee488a997cd45f9166bf94af909f8464c45c444a",
+        "ftdisk.sys": "e361ea8e3a75237ef0bebc4a39b13aa4dc2fab6de15f1a3dc156c3d8fd2dd2c1",
+        "fudl2400.gpd": "2f44f4165b1107795c2eeed894ca1d64c4337cb9b2cbd2055f5fc9b6d7ce9c07",
+        "fudl2600.gpd": "40f886a327c23c8f3b6ab68971e45fdb0e141da89d043f62b01e8e8decce9500",
+        "fudl3300.gpd": "49f21351daa6f22ed94e7c3d3d459dbed44a84799a5d5adf18963727a94cf503",
+        "fudl3400.gpd": "2c3f38587151a57801a9a72f63bb6c1932814124cb1cb79f3dc31daea933b150",
+        "fudl5600.gpd": "617cef4772bbe10d2c96f3071726aed6f875bb2d71c70ad42ee405236b790a9e",
+        "gameenum.sys": "f1ed994a08e6939909c845a85f037fe79f36936554bdc3473ff43e8020985a95",
+        "hal.dll": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+        "halaacpi.dll": "da353ad2d473ce20c080994731f5464b89a505e33d0c9e6f3a2c153110d97faa",
+        "halacpi.dll": "e76266a5a6f5667af5df91d9bb8792dafebb2ee51fa82c0aca51f8c11589dcdb",
+        "halapic.dll": "f46175c62987b045fb795520adb16bc9b11127f4d5a9c2c35fb168ff1a0127f0",
+        "halborg.dll": "213b3d97696203788328a0e0374e7978d4bcac6ed02ed309c113177e7318b524",
+        "halmacpi.dll": "7dd2d13795c8930c5fe5d1fe046023a0c0175ee90131b2f175d0d145427d1bb3",
+        "halmps.dll": "14cdc69f33f5eed6371fb0eba85b1cc109aa8d6de7774527deaf1d2ccb9c8aea",
+        "halsp.dll": "553c2f6f9833aaf565a81bea0e70f7381d5dbb9eae71c7e32b9f0b11e27840d9",
+        "hccoin.dll": "2dd4259c8431e877389a873471e3208fc6a356bc45a163709cb689af7ac954aa",
+        "hid.dll": "272e2bea32a13887c6a03faf9deb2f3db3aa79682b33bd358d6d32a98e6a3428",
+        "hidbatt.sys": "f3366c631129bd77388d4493ba0375adf60a38d6e6809695aab0fdc5251df700",
+        "HIDCLASS.SYS": "acf30fc3eaf169cd678c1eb69e38436d19416b3b750c485f56f329a62d0cbfcf",
+        "hidparse.sys": "d97375b4471ea53590429336b983ae07d67ffaafab823691ec12823437fe8807",
+        "hidserv.exe": "031a1fb5ca4194284d6ecfbfe8afe63589700c1376873267f131ead06946dc6a",
+        "hpmc.sys": "0608336caae214968461f385b46aa82721cb83c0f01d2d666d95bce9f49a6aa7",
+        "hptxnt5.sys": "7f3f488eab71034ad1e5da4f41a0e1c97234b065a37212ea999c7c698e6e0d4f",
+        "i8042prt.sys": "fdc3ed0962c834717652ae5f1c670a04e334dc35192256b0c792f52f38efbae6",
+        "i81xdnt5.dll": "af222b5e7eb4270d7c6c6513a02ba36040aff30cb702e41a889c6ddfbe8c0d0d",
+        "i81xnt5.sys": "3b531d316c0c91707ca44c5965604a5b3a707a691040ff8145669f76fbbd3930",
+        "ibmfent5.sys": "ad6f05e1a65337fd263dcfa968a70c679e97901a945150e29cb489021e915a3f",
+        "ibmtrp.sys": "d0ae156342fc1c58336b92e4f2a1635b6734c7fa26161a62d7f9cb7942fdfecf",
+        "icam3.sys": "223c97b420d9c7c4a9588f212f61921ec125a9405ae03a0479ead146eebbabc2",
+        "intelide.sys": "ae178efd4d389c662b80593f1ebd18efd04685149aa7ffc3a6f2b97245287325",
+        "irda.sys": "8492b66f59c39641bec03f439b8e0e232327564dcc079c0254d1b8a2eabbeb44",
+        "irenum.sys": "57b745d5989acb5e97ada4d4af89fa77e2b1de4201d2c7f46d50828d1404b354",
+        "isapnp.sys": "e83a9b777c1ad8f888730f451ce2388a8d38bbb22ff237b6ab6c81e10e9158b6",
+        "jvcmc.sys": "ce2f8fca6c9b27e479c95adbff1da941f192c386b16ecafba9ecc7f1bf51c6cc",
+        "kbdclass.sys": "477d54c98c12e53ab0b43ede5cf3e8699f35efe256af3f1e825ed9439abaeb14",
+        "kernel32.dll": "0a364d7b6b034594b009fdd5149a6a3c082aff08f93e6568b18382dfe7a42e4a",
+        "kmixer.sys": "4dcf35f6fb43b6a4a1764d94c1fe8cc1dcc44b13c47a5a3cdd53b5007c898c71",
+        "ks.sys": "e795aaffd93295f3bd348b3b9b6d582d7c9e89cf232e4231aec5fa99fcd095a3",
+        "locale.gpd": "f32112dd4e2e414d0fe3307d60e5fd396fc89708d702283ad2a85234759c7cf9",
+        "lp6nds35.sys": "b4804965f345e55b07a897d4870191673258c75fa0900f2e4e21bd7555a1b3f6",
+        "mf.sys": "54796a9f54e15d14bab642433411eb3bf63ce40240944ee2065d34afeb9a082c",
+        "mouclass.sys": "9c7917f95e1ddc615a4bd3781a65dcec94b65f729a7d882c15040d9ca92ec404",
+        "mouhid.sys": "d363482d1a3e310d44f288da2e7e5be66496469ed631e2ad052cf8c883becb0d",
+        "msdv.sys": "0427307c617288dfa5e958f66d54ad6c45bd69f649082dc95728bebacc897fea",
+        "msircomm.sys": "691ad095856e606e6cb8b81a2083ab9cec208bd267739eb12abe0f4f83e6ee28",
+        "mstee.sys": "7d1968ba4a2994c5b8d2a01b90196e14db7043ba577b630750320c70694931a2",
+        "nsmmc.sys": "142412aac60ba893694c12ba44d3878486936567df9431160d4c301be028dc59",
+        "ntdll.dll": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+        "ntkrnlmp.exe": "4876152b7ae5b0ddc34ae230e1f1e88c9f49c97eaf3c7ff088150e6a087e9a18",
+        "ntkrnlpa.exe": "8f3dce216ae1d605a4cec17dcfa2df6f6501756d2576a5a1a1a94e352443a1c4",
+        "ntkrpamp.exe": "b1b68385ee20c7b3a4869da8c9acb0f83d7aa7aa5ae2dfa673cab716bfebb561",
+        "ntoskrnl.exe": "021a58282c2c0a7a805bf55c83e46716118e1c3cd97e0faae49e4b5ae23481f8",
+        "ohci1394.sys": "7df4c8d1aa4f264332333b4ed0763a8e339b2a34199890de30d95741e5484402",
+        "openhci.sys": "0bf1da69b371402b10cda2c1be53d1152f2589373fa8a494ad046bf26e283470",
+        "p6disp.gpd": "b932dabd050c01c662342dfb5988c48a86528090278b203b2df8e9674a84d431",
+        "p6font.gpd": "e3c3532526c672cb1b56a204eaabde529601546586ec4f8d2ebe3423dc3e015d",
+        "parallel.sys": "91535d1e9d451445ad4898cf373ce18f3bd84e7a1f07df48e305aa71faf0a8bf",
+        "parport.sys": "1c5ad4ae9fb7d9fd058e51dfdcf6741e539d1d46403c4ab0925e3e17d862ef44",
+        "pci.sys": "4cc4e7720ade57c336c050eed1dd67db9f9e0c57329ad6dc809d476b6d948dc8",
+        "pciide.sys": "e75c617b7e4104cbb8e36b67a533e7d08b844b8fe393d63f6b1d48a3aa5c49f0",
+        "pciidex.sys": "3f5749e0d1b0b482ee5f3dece1c9d67fcd96ffd51147ebcc9cfea44f9914d617",
+        "pclxl.dll": "935d65a2553f8a95b67b46497336fa6c853786f4c2e50d956d57ebe939f55f78",
+        "pclxl.gpd": "4e6d649770c1d602ac3ccd1465ca891674ab6a0e843acae91dc222a38bed6577",
+        "pcmcia.sys": "60a16c9637fbe0423e62a6c28d7521b7a2b380865c43c212c311c1f0f70cc9eb",
+        "pjl.gpd": "8877fe10e73e3faccc265328664a1116884232dfbf4347eccb5b0132956c02db",
+        "plasmc.sys": "45cf4ac1168a9aaf90cc87042a8ea7940120bc2789eeadb02cb7874cdb64a7ee",
+        "pnrmc.sys": "66164867b85fffb8bfc869500a2cfc7fba941656d19bf0868ce5bbc43fc2df18",
+        "portcls.sys": "ce6d3487151a5588b9f627688c68c2b041480ea8ae26efdfb1af786de99a7d45",
+        "PPA.SYS": "b2be773f013faa1f178371c8912762d5d95a4949c9f193e88c5e93eb54b30f72",
+        "ppa3.sys": "e221b7bdb1abb323ceea0a64d21de1bc46eb8d0f57ee0438297a70c606db136f",
+        "ps5ui.dll": "bb579cc0fddb6b1f4e8e2e58269698ee26ce099ca355f207616f428a7c5f012b",
+        "pscript.hlp": "6faef4c998e810fff139958f28722c79879ec2fd66c97c7e3e2c5040fd5550d9",
+        "pscript.ntf": "598eb471f698fee212ef6dcb42a7b0c5de0df54ec1063975bc5edd70edc16a51",
+        "pscript5.dll": "42ed35fec2e11fadf2fa56209542decdc5e8c5e74ecd2255138f2f0f23eeaa15",
+        "pscrptfe.ntf": "5fd382830270c770406b154788d34520e94be7c8fc00ca9d039b1cd56458e354",
+        "qlstrmc.sys": "56e24c9dab55d2d3189017b4e4a9a0bc4a7abdc63f11d971962677843e94dba5",
+        "qntmmc.sys": "b9dd620f546b2c6de9770bb9bb1d8b6b5065ea67dc9818f806ef5ae3d34ec3c4",
+        "redbook.sys": "55ef23c35b9b3989d6b6408f02c5387be92736af9a8bf391cb68b389cbb67a43",
+        "sbp2port.sys": "668c895dc75bad2d660f29f620c594982d91f8945e63e3f1dfd4da3f378a5da5",
+        "scsiprnt.sys": "6060284da9298eec1794e02a7e98cc96efe49465a39e926ecb4ee68829611d1e",
+        "seaddsmc.sys": "d009f3f954dd5d53fcdabf44d1d27f3d0fbf9a9459f40a12aff9158558b4af43",
+        "serenum.sys": "8885797bb6f400714c9ac6893c4b48927f81aaf2053b8837de4c4954e7143595",
+        "serial.sys": "e9f6bb5a294857e225288eadff7fe75ce34573627df6ea8c780cf3b1e89bbc9f",
+        "sfloppy.sys": "99eee2234d2158e2a29887cb6a72b3665f9e7aaad2cc50c370433f0b345d94fe",
+        "skfpwin.sys": "2f0c52b8597f4ff22602bbae9ba30e1a3886ee5529e6c19d7d9a740747ec9662",
+        "smbbatt.sys": "a587d2290779beeb8e9c93114b763540da9a76805e7622ec5130f350a4e8d132",
+        "snyaitmc.sys": "3680e0d7ca29ae6d1ed7bb6ac24454582bce7c140770475e2c64791564ca39bb",
+        "sonydcam.sys": "82b23d8ae6ba157ea8a143a093d0e351de48bcd2a5effa4cfda0cb3223ba1354",
+        "sonymc.sys": "f232d9c8dac2feec9fc14998ecab27585d43b1aed6aff78d8257957d1c165355",
+        "spctramc.sys": "bb61931dbc6b7cf1ed73050ed8c26e4ca3a92d554d869b460d6134c8c0688e41",
+        "stdnames.gpd": "b5e8e0c7339ef73f4dd20e2570ee2c79f06ca983f74d175dbe90c0319c70ce3a",
+        "stkmc.sys": "70f5062a4d4463f52b9d2f5f48ed1d2c653a63d3bc2d7858f80fee4f9321a605",
+        "storprop.dll": "129828485edf0dd8e863557777c6c06e15f1be0fbe4d5a42ab0f02ff9788e0d0",
+        "stream.sys": "0f5a669469a5c61d28a599d74457ccd69ac911aa7ff09c53dbde0c4c89a1fdac",
+        "swmidi.sys": "1d1ebda10f3688fbb1af951fc064f5912f8269327dddf73b16632fba27bc2023",
+        "symc8xx.sys": "1bb933f49a42f2f054bf53420cd57164f91cf54686bd84b389da36ecb2a90a91",
+        "sysaudio.sys": "4c0e4a03b66fbda66aaaa777a8077c780b806e885aea62c7e4b1a9935ac12a9c",
+        "ttfsub.gpd": "21e931a8cafa74d97694c82ddd2a11184d971f85594372ae6740e33326aab075",
+        "tty.dll": "4dd1d688640cd1ff319772b92f9097b35805bb96643a2a381ef4b6a87936afb2",
+        "ttyres.dll": "ce368e1efab763057e522a7e8e98838eb40e10d6b4a14da00509ee116532308b",
+        "ttyui.dll": "f64dad14a6fe0d9dc4441335a0f14a94622e849d23b2f2a6c81b72565d51dfc2",
+        "uhcd.sys": "a2b0eb3be23b6bbd80486be01abb24676867e2212e46ed510d4927c14f756a2d",
+        "unidrv.dll": "ba8257960d1d19c8f3a4ac31b187177d28bc377dcf02c039c0e664bfc0ae58e0",
+        "unidrv.hlp": "0c02b226be4e7397f8c98799e58b0a512515e462ccdaac04edc10e3e1091c011",
+        "unidrvui.dll": "746519325950d94b885fff807787f26b0106740bd46bc40d8eb41ed33c0b59e7",
+        "unires.dll": "ac1d093979be96327816aa50957e75a4378e3126f51e801bfa52add92e70ad87",
+        "usbd.sys": "47790a63a25fb6c74855ec711488c8cf43e58f6195438fdc04184d02c75f9ac7",
+        "usbehci.sys": "e25024b003328562f89d45d96a40e3750418331358b17882eb793d5857507750",
+        "usbhub.sys": "26442db6430c391a17b6fcf60d663b4e2410f0df257cdb7bc5a72a1905b37f10",
+        "usbhub20.sys": "fe9de344ed8718671cce2cf719c9123c64d4d8376a5f7eb335f83bbf5b82e0d5",
+        "usbport.sys": "5ca1c0a59bd6d61e4693ff4f595c6c497f7bba7d6e8336fcaa00283612ef5665",
+        "usbprint.sys": "a22cbbcbb517d44bd8f51eb31c0fbfdfd154a17f11c3ed3644bbca26ea04f6e0",
+        "usbscan.sys": "f1e9d7bc054c729d2f18d30aeaeba4a17853c5dca760733d654b0cb43053fd4c",
+        "usbser.sys": "006c653c0128114eb9e89f66d48b379903b55bb534100627f9abe5bc40c507de",
+        "usbstor.sys": "32b576c0d9f5c1e1df4658f7be72332dc4787688428c4f1abdd358554f105d56",
+        "vfwwdm32.dll": "a0420bc0297e080d4d1d70680ff05aa260ffd08ca9fe1597f5a9015f5531af2c",
+        "viaagp.sys": "bd8d8b044a2575576c140756990f9cd44b7c6cb122fa9c1104286c842ab6f135",
+        "wdmaud.drv": "e8c7cd34beca2807bb08d358440ed45cde3d7f9276fa00f1fd4f12f3c9cd006c",
+        "wdmaud.sys": "baded704fd89d810282e611644a7130db4cfe88842703ba3a5b487527d8df55c",
+        "win32k.sys": "4153f8d6a709491533dfecdf15f4f586a1cdd799f11398768cf6f7d1699c5bb1",
+        "winsrv.dll": "abc817ac618c7e7965b5b49b67fe94c4c159f88302eba2ef8ed6fb932bdbb145",
+        "xrxnui.dll": "0cd165e1a53da9d3f00144d29f3878b3f37915c4628a4e95bd63305dcf99edad"
+      },
+      "source_sha256": "1ce01fa632d34788c6e5c32ea250e573be5cbde8a61325d3790585c27a6bf076"
+    }
+  ],
+  "retained_archives": [
+    {
+      "path": "/I386/XMLDSO.CAB",
+      "reason": "Non-flat/unsupported archive retained unchanged: 'com\\\\ms\\\\xml\\\\dso\\\\SchemaNode.class'"
+    },
+    {
+      "path": "/I386/DAJAVA.CAB",
+      "reason": "Non-flat/unsupported archive retained unchanged: 'com\\\\ms\\\\dxmedia\\\\AppTriggeredEvent.class'"
+    }
+  ]
+}

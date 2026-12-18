@@ -1,0 +1,35 @@
+{
+  "pid": 30168,
+  "run": 1,
+  "observation_unix": 1796559332.4788823,
+  "guest_written": false,
+  "guest_suspended": false,
+  "full_RAM_capture": false,
+  "active_guest_CR3": 196608,
+  "CPU_prefix_diagnostic": {
+    "pc": 59742,
+    "oldpc": 59746,
+    "registers": [
+      8240,
+      1,
+      502,
+      327680,
+      360364,
+      360380,
+      335286,
+      4
+    ],
+    "abrt": 0,
+    "layout_scope": "Offsets before any conditional FPU layout, derived from local64-bit cpu_state_t prefix; diagnostic only"
+  },
+  "CPU_segment_diagnostic": {
+    "CS_base": 983040,
+    "CS_selector": 61440,
+    "CR0": 16,
+    "paging_enabled": false,
+    "linear_PC": 1042782,
+    "binding": "Exact loadcs and loadcscall functions: selector store10E,real-mode base=selector<<4 store104,CR0PE test194"
+  },
+  "physical_boot_PC_bytes": "e461a81075fa4975ee58c3000000000000000000000000000000000000000000",
+  "observation_incomplete": "ValueError('Paging disabled: stale kernel structures are not an active Windows observation')"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "EXACT_NEGATIVE_DISK_ARCHIVED",
+  "SHA256": "f80169d4feef000954a25b4e3b36481181d3da934e2d621f402ca5091c66f6cc",
+  "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v66-io-run02-disk-CAS.json",
+  "manifest_SHA256": "1e48eb3dde2b23e43f105d928fee696cc9381b82c1553fe63c0f2fb92f2dc31e",
+  "roundtrip_verified": true,
+  "new_compressed_bytes": 33286294,
+  "same_RAW_reusable_without_loss_of_evidence": true,
+  "Windows_clean_shutdown": false,
+  "host_close": "WM_CLOSE timed out; driver finally used its owned-process stop path. Not clean Windows shutdown.",
+  "all_files_exact": false,
+  "seconds": 96.89051120000659
+}

@@ -1,0 +1,1272 @@
+{
+  "iteration": 47,
+  "status": "BUILT_PENDING_SELECTOR_AND_WINDOWS_TESTS",
+  "module": "msvcrt.dll",
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\exhaustive\\binaries\\10b7483ac554b79c81c1039332a846bbd3e2ecac742b4de41e1dee56db900ffc.bin",
+  "original_sha256": "10b7483ac554b79c81c1039332a846bbd3e2ecac742b4de41e1dee56db900ffc",
+  "original_base": 2006908928,
+  "source_sha256": "10b7483ac554b79c81c1039332a846bbd3e2ecac742b4de41e1dee56db900ffc",
+  "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v47\\msvcrt.dll",
+  "sha256": "77198dd6c72a566c498b87f8070ff00ee8cc4061e936826d5711033fd85f8113",
+  "original_entry_rva": 5706,
+  "resume_entry_rva": 5706,
+  "entry_rva": 285072,
+  "state_rva": 284944,
+  "status_rva": 284948,
+  "flags_rva": 284952,
+  "ntprotect_iat": 285000,
+  "selected": [
+    {
+      "rva": 16663,
+      "window_bytes": "33c9668bca81e1000c000081f900040000",
+      "window_size": 17,
+      "original_base": 2006908928,
+      "relocations": [],
+      "extra_guards": [
+        {
+          "rva": 16604,
+          "window_bytes": "668b542404",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16609,
+          "window_bytes": "33c0",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16611,
+          "window_bytes": "f6c201",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16614,
+          "window_bytes": "7405",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16616,
+          "window_bytes": "b810000000",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16621,
+          "window_bytes": "f6c204",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16624,
+          "window_bytes": "7403",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16626,
+          "window_bytes": "83c808",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16629,
+          "window_bytes": "f6c208",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16632,
+          "window_bytes": "7403",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16634,
+          "window_bytes": "83c804",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16637,
+          "window_bytes": "f6c210",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16640,
+          "window_bytes": "7403",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16642,
+          "window_bytes": "83c802",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16645,
+          "window_bytes": "f6c220",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16648,
+          "window_bytes": "7403",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16650,
+          "window_bytes": "83c801",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16653,
+          "window_bytes": "f6c202",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16656,
+          "window_bytes": "7405",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16658,
+          "window_bytes": "0d00000800",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16680,
+          "window_bytes": "0f8468430000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16686,
+          "window_bytes": "81f900080000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16692,
+          "window_bytes": "0f8466430000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16698,
+          "window_bytes": "81f9000c0000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16704,
+          "window_bytes": "0f8464430000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16710,
+          "window_bytes": "33c9",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16712,
+          "window_bytes": "668bca",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16715,
+          "window_bytes": "81e100030000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16721,
+          "window_bytes": "0f845d430000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16727,
+          "window_bytes": "81f900020000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16733,
+          "window_bytes": "7505",
+          "window_size": 2,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16735,
+          "window_bytes": "0d00000100",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16740,
+          "window_bytes": "f6c610",
+          "window_size": 3,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16743,
+          "window_bytes": "0f8551430000",
+          "window_size": 6,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16749,
+          "window_bytes": "c3",
+          "window_size": 1,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33982,
+          "window_bytes": "0d00000400",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33987,
+          "window_bytes": "e9a5bcffff",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33972,
+          "window_bytes": "0d00000200",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33977,
+          "window_bytes": "e9a6bcffff",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33962,
+          "window_bytes": "0d00030000",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33967,
+          "window_bytes": "e992bcffff",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33952,
+          "window_bytes": "0d00020000",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33957,
+          "window_bytes": "e99cbcffff",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33942,
+          "window_bytes": "0d00010000",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 33947,
+          "window_bytes": "e9a6bcffff",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        },
+        {
+          "rva": 16788,
+          "window_bytes": "e843ffffff",
+          "window_size": 5,
+          "original_base": 2006908928,
+          "relocations": [],
+          "extra_guards": []
+        }
+      ],
+      "kind": "BOUNDARY_PRESERVING_MOVZX",
+      "replacement_bytes": "33c90fb7ca81e1000c000081f900040000",
+      "patches": [
+        {
+          "rva": 16665,
+          "before": "668b",
+          "after": "0fb7"
+        }
+      ]
+    }
+  ],
+  "image_size": 286720,
+  "checksum": 274935,
+  "ntdll_selection": {
+    "module": "ntdll.dll",
+    "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\ntdll.dll",
+    "original_sha256": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+    "sha256": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+    "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v34\\user\\ntdll.dll",
+    "original_base": 2012741632,
+    "original_entry_rva": 0,
+    "resume_entry_rva": 0,
+    "entry_rva": 509776,
+    "state_rva": 509752,
+    "status_rva": 509760,
+    "flags_rva": 509764,
+    "ntprotect_iat": null,
+    "selected": [
+      {
+        "rva": 132627,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 132617,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132622,
+            "window_bytes": "b95809fd77",
+            "relocations": [
+              132623
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132632,
+            "window_bytes": "84db",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132634,
+            "window_bytes": "741c",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132636,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132664,
+            "window_bytes": "b8bc0cfa77",
+            "relocations": [
+              132665
+            ],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            132636,
+            132664
+          ],
+          "instructions": [
+            {
+              "rva": 132632,
+              "bytes": "84db",
+              "asm": "test bl, bl"
+            },
+            {
+              "rva": 132634,
+              "bytes": "741c",
+              "asm": "je 0x20638"
+            },
+            {
+              "rva": 132636,
+              "bytes": "b801000000",
+              "asm": "mov eax, 1"
+            },
+            {
+              "rva": 132664,
+              "bytes": "b8bc0cfa77",
+              "asm": "mov eax, 0x77fa0cbc"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 132628,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 132631,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 132701,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 132691,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132696,
+            "window_bytes": "b95809fd77",
+            "relocations": [
+              132697
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132706,
+            "window_bytes": "84db",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132708,
+            "window_bytes": "740f",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132710,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132725,
+            "window_bytes": "8bc2",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            132710,
+            132725
+          ],
+          "instructions": [
+            {
+              "rva": 132706,
+              "bytes": "84db",
+              "asm": "test bl, bl"
+            },
+            {
+              "rva": 132708,
+              "bytes": "740f",
+              "asm": "je 0x20675"
+            },
+            {
+              "rva": 132710,
+              "bytes": "b8ffffffff",
+              "asm": "mov eax, 0xffffffff"
+            },
+            {
+              "rva": 132725,
+              "bytes": "8bc2",
+              "asm": "mov eax, edx"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 132702,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 132705,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 132720,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 132710,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132715,
+            "window_bytes": "b9d408fd77",
+            "relocations": [
+              132716
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132725,
+            "window_bytes": "8bc2",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            132725
+          ],
+          "instructions": [
+            {
+              "rva": 132725,
+              "bytes": "8bc2",
+              "asm": "mov eax, edx"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 132721,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 132724,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 133561,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 133551,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133556,
+            "window_bytes": "b97c09fd77",
+            "relocations": [
+              133557
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133437,
+            "window_bytes": "8bc3",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133566,
+            "window_bytes": "e97affffff",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            133437
+          ],
+          "instructions": [
+            {
+              "rva": 133437,
+              "bytes": "8bc3",
+              "asm": "mov eax, ebx"
+            },
+            {
+              "rva": 133566,
+              "bytes": "e97affffff",
+              "asm": "jmp 0x2093d"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 133562,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 133565,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 133931,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 133921,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133926,
+            "window_bytes": "b91809fd77",
+            "relocations": [
+              133927
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133936,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            133936
+          ],
+          "instructions": [
+            {
+              "rva": 133936,
+              "bytes": "b801000000",
+              "asm": "mov eax, 1"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 133932,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 133935,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 134295,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 134285,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 134290,
+            "window_bytes": "b95809fd77",
+            "relocations": [
+              134291
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 134300,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            134300
+          ],
+          "instructions": [
+            {
+              "rva": 134300,
+              "bytes": "b8ffffffff",
+              "asm": "mov eax, 0xffffffff"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 134296,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 134299,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 188617,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 188609,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 188614,
+            "window_bytes": "8b4df4",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 188622,
+            "window_bytes": "8bc7",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            188622
+          ],
+          "instructions": [
+            {
+              "rva": 188622,
+              "bytes": "8bc7",
+              "asm": "mov eax, edi"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 188618,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 188621,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 190270,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 190262,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 190267,
+            "window_bytes": "8b4db4",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 190275,
+            "window_bytes": "8bc7",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            190275
+          ],
+          "instructions": [
+            {
+              "rva": 190275,
+              "bytes": "8bc7",
+              "asm": "mov eax, edi"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 190271,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 190274,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 208461,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 208451,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 208456,
+            "window_bytes": "b99c01fd77",
+            "relocations": [
+              208457
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 208466,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            208466
+          ],
+          "instructions": [
+            {
+              "rva": 208466,
+              "bytes": "b801000000",
+              "asm": "mov eax, 1"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 208462,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 208465,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 209195,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 209187,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 209192,
+            "window_bytes": "8b4dd4",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 209200,
+            "window_bytes": "8d849eb4000000",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            209200
+          ],
+          "instructions": [
+            {
+              "rva": 209200,
+              "bytes": "8d849eb4000000",
+              "asm": "lea eax, [esi + ebx*4 + 0xb4]"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 209196,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 209199,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 241136,
+        "size": 5,
+        "bytes": "8bc10fc8c3",
+        "window_bytes": "8bc10fc8c3",
+        "window_size": 5,
+        "op": "bswap",
+        "function_template": "RtlUlongByteSwap",
+        "thunk_rva": 509712,
+        "thunk_bytes": "89c89c86e0c1c01086e09dc3",
+        "optimized_instruction_rvas": [
+          241138
+        ],
+        "calling_convention": "Exact original register ABI / near RET",
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [],
+        "kind": "bswap_function",
+        "replacement_bytes": "e91b190400",
+        "patches": [
+          {
+            "rva": 241136,
+            "before": "8bc10fc8c3",
+            "after": "e91b190400"
+          }
+        ]
+      },
+      {
+        "rva": 241152,
+        "size": 9,
+        "bytes": "8bd08bc10fca0fc8c3",
+        "window_bytes": "8bd08bc10fca0fc8c3",
+        "window_size": 9,
+        "op": "bswap",
+        "function_template": "RtlUlonglongByteSwap",
+        "thunk_rva": 509728,
+        "thunk_bytes": "89c289c89c86f2c1c21086f286e0c1c01086e09dc3",
+        "optimized_instruction_rvas": [
+          241156,
+          241158
+        ],
+        "calling_convention": "Exact original register ABI / near RET",
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [],
+        "kind": "bswap_function",
+        "replacement_bytes": "e91b19040090909090",
+        "patches": [
+          {
+            "rva": 241152,
+            "before": "8bd08bc10fca0fc8c3",
+            "after": "e91b19040090909090"
+          }
+        ]
+      }
+    ],
+    "image_size": 516096,
+    "checksum": 527294,
+    "hook_rva": 32840,
+    "original_prefix": "8d44241089442404",
+    "probe_after_popfd_rva": 509831,
+    "ntprotect_rva": 34780,
+    "mode_rva": 509756,
+    "selector_rva": 509776
+  },
+  "hook_rva": null,
+  "helpers": [],
+  "selection": "Existing exact NTDLL process mode equals 3 and PEB processor count equals one; one-time DLL initialization. Native code unchanged for every other mode.",
+  "hot_path_CPU_checks": 0,
+  "all_original_code_bytes_preserved_on_disk": true,
+  "original_section_RVAs_preserved": true,
+  "original_export_RVAs_preserved": true,
+  "added_file_bytes": 1776,
+  "original_ISO_path": "/I386/WIN9XUPG/MSVCRT.DLL"
+}

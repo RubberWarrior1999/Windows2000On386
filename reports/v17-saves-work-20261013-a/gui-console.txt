@@ -1,0 +1,325 @@
+LOGS {
+  "/WINNT.1/REPAIR/SETUP.LOG": {
+    "size": 149245,
+    "sha256": "006d79339cd027fd295e2d2612b65a19c9d55af8765f97c64809bfa214f56280",
+    "tail": [
+      "\"\\WINNT.1\\help\\connect.hlp\"=\"connect.hlp\",\"16b08\"",
+      "\"\\WINNT.1\\help\\connect.cnt\"=\"connect.cnt\",\"9e7b\"",
+      "\"\\WINNT.1\\help\\icwdial.chm\"=\"icwdial.chm\",\"10d25\"",
+      "\"\\WINNT.1\\system32\\WBEM\\provthrd.dll\"=\"provthrd.dll\",\"16871\"",
+      "\"\\WINNT.1\\system32\\WBEM\\viewprov.dll\"=\"viewprov.dll\",\"2fd82\"",
+      "\"\\WINNT.1\\system32\\WBEM\\dsprov.dll\"=\"dsprov.dll\",\"356db\"",
+      "\"\\WINNT.1\\system32\\WBEM\\dsprov.mof\"=\"dsprov.mof\",\"b866\"",
+      "\"\\WINNT.1\\system32\\WBEM\\msiprov.dll\"=\"msiprov.dll\",\"7333e\"",
+      "\"\\WINNT.1\\system32\\mstinit.exe\"=\"mstinit.exe\",\"d09c\"",
+      "\"\\WINNT.1\\Tasks\\desktop.ini\"=\"mstask.ini\",\"9c28\"",
+      "\"\\WINNT.1\\help\\mstask.hlp\"=\"mstask.hlp\",\"d1ef\"",
+      "\"\\WINNT.1\\system32\\msconf.dll\"=\"msconf.dll\",\"17452\"",
+      "\"\\WINNT.1\\system32\\msg723.acm\"=\"msg723.acm\",\"25f71\"",
+      "\"\\WINNT.1\\system32\\mnmsrvc.exe\"=\"mnmsrvc.exe\",\"110ba\"",
+      "\"\\WINNT.1\\system32\\nmmkcert.dll\"=\"nmmkcert.dll\",\"10dcb\"",
+      "\"\\WINNT.1\\system32\\msh261.drv\"=\"msh261.drv\",\"3067c\"",
+      "\"\\WINNT.1\\system32\\mnmdd.dll\"=\"mnmdd.dll\",\"883d\"",
+      "\"\\WINNT.1\\system32\\nmevtmsg.dll\"=\"nmevtmsg.dll\",\"b51f\"",
+      "\"\\WINNT.1\\system32\\lhacm.acm\"=\"lhacm.acm\",\"13906\"",
+      "\"\\WINNT.1\\system32\\ils.dll\"=\"ils.dll\",\"1788f\"",
+      "\"\\WINNT.1\\help\\conf.hlp\"=\"conf.hlp\",\"a5b8\"",
+      "\"\\WINNT.1\\help\\conf.cnt\"=\"conf.cnt\",\"816d\"",
+      "\"\\WINNT.1\\help\\conf.chm\"=\"conf.chm\",\"1caa3\"",
+      "\"\\WINNT.1\\help\\nmchat.chm\"=\"nmchat.chm\",\"6ebe\"",
+      "\"\\WINNT.1\\help\\nmwhiteb.chm\"=\"nmwhiteb.chm\",\"f16f\""
+    ]
+  },
+  "/WINNT.1/SECURITY/LOGS/SCESETUP.LOG": {
+    "size": 114184,
+    "sha256": "a7464ecde01d80a94949846b3315f236b732d3b57052b3b158cd7922cc9e9ebf",
+    "tail": [
+      "\tRegistry values configuration completed successfully.",
+      "",
+      "",
+      "----Configure available attachment engines...",
+      "",
+      "\tAttachment engines configuration completed successfully.",
+      "",
+      "",
+      "----Un-initialize configuration engine...",
+      "-------------------------------------------",
+      "01/01/1992 15:28:57",
+      "\tAdministrative privileged user logged on.",
+      "\tParsing template D:\\WINNT.1\\inf\\syscomp.inf.",
+      "----Configuration engine is initialized successfully.----",
+      "",
+      "----Reading Configuration template info...",
+      "",
+      "",
+      "----Configure File Security...",
+      "\tNo acl support on volume D:\\.",
+      "",
+      "\tFile security configuration completed successfully.",
+      "",
+      "",
+      "----Un-initialize configuration engine..."
+    ]
+  },
+  "/WINNT.1/DEBUG/USERMODE/USERENV.LOG": {
+    "size": 292,
+    "sha256": "c3bedf9b6e79d083af2d8b5eae41f85d3a13cdfa046f9784b52551a6eacc869d",
+    "tail": [
+      "U\u0000S\u0000E\u0000R\u0000E\u0000N\u0000V\u0000(\u0000b\u00000\u0000.\u00001\u00002\u00008\u0000)\u0000 \u00000\u00009\u0000:\u00005\u00006\u0000:\u00002\u00000\u0000:\u00003\u00003\u00005\u0000 \u0000U\u0000n\u0000l\u0000o\u0000a\u0000d\u0000U\u0000s\u0000e\u0000r\u0000P\u0000r\u0000o\u0000f\u0000i\u0000l\u0000e\u0000:\u0000 \u0000r\u0000e\u0000c\u0000e\u0000i\u0000v\u0000e\u0000d\u0000 \u0000a\u0000 \u0000N\u0000U\u0000L\u0000L\u0000 \u0000h\u0000P\u0000r\u0000o\u0000f\u0000i\u0000l\u0000e\u0000.\u0000",
+      "\u0000",
+      "\u0000U\u0000S\u0000E\u0000R\u0000E\u0000N\u0000V\u0000(\u00001\u00005\u00000\u0000.\u00002\u00006\u00000\u0000)\u0000 \u00001\u00003\u0000:\u00000\u00006\u0000:\u00003\u00001\u0000:\u00002\u00007\u00008\u0000 \u0000G\u0000e\u0000t\u0000P\u0000r\u0000o\u0000f\u0000i\u0000l\u0000e\u0000T\u0000y\u0000p\u0000e\u0000:\u0000 \u0000 \u0000P\u0000r\u0000o\u0000f\u0000i\u0000l\u0000e\u0000 \u0000i\u0000s\u0000 \u0000n\u0000o\u0000t\u0000 \u0000l\u0000o\u0000a\u0000d\u0000e\u0000d\u0000.\u0000",
+      "\u0000",
+      "\u0000"
+    ]
+  },
+  "/WINNT.1/DEBUG/PASSWD.LOG": {
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tail": []
+  },
+  "/WINNT.1/DEBUG/NETSETUP.LOG": {
+    "size": 5648,
+    "sha256": "eabd83fc6cb32fec0e8f4a36e0f4e170d0e3ce7a53faad4443c3564854e89ea1",
+    "tail": [
+      "01/01 09:55:46 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858",
+      "01/01 09:55:46 NetpValidateName: name 'WORKGROUP' is valid for type 2",
+      "01/01 09:55:46 -----------------------------------------------------------------",
+      "01/01 09:55:46 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name",
+      "01/01 09:55:46 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858",
+      "01/01 09:55:46 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858",
+      "01/01 09:55:46 NetpValidateName: name 'WORKGROUP' is valid for type 2",
+      "01/01 09:55:47 -----------------------------------------------------------------",
+      "01/01 09:55:47 NetpDoDomainJoin",
+      "01/01 09:55:47 NetpMachineValidToJoin: 'WIN2000'",
+      "01/01 09:55:47 NetpGetLsaPrimaryDomain: status: 0x0",
+      "01/01 09:55:47 NetpMachineValidToJoin: status: 0x0",
+      "01/01 09:55:47 NetpJoinWorkgroup: joining computer 'WIN2000' to workgroup 'WORKGROUP'",
+      "01/01 09:55:47 NetpValidateName: checking to see if 'WORKGROUP' is valid as type 2 name",
+      "01/01 09:55:47 NetpCheckNetBiosNameNotInUse: for 'WORKGROUP' returned: 0x858",
+      "01/01 09:55:47 NetpCheckNetBiosNameNotInUse for 'WORKGROUP' [ Workgroup as MACHINE]  returned 0x858",
+      "01/01 09:55:47 NetpValidateName: name 'WORKGROUP' is valid for type 2",
+      "01/01 09:55:48 NetpSetLsaPrimaryDomain: for 'WORKGROUP' status: 0x0",
+      "01/01 09:55:48 NetpControlServices: open service 'NETLOGON' failed: 0x424",
+      "01/01 09:55:48 NetpJoinWorkgroup: status:  0x0",
+      "01/01 09:55:48 NetpDoDomainJoin: status: 0x0",
+      "01/01 10:42:00 -----------------------------------------------------------------",
+      "01/01 10:42:00 NetpValidateName: checking to see if 'WIN2000' is valid as type 1 name",
+      "01/01 10:42:00 NetpCheckNetBiosNameNotInUse for 'WIN2000' [MACHINE] returned 0x0",
+      "01/01 10:42:00 NetpValidateName: name 'WIN2000' is valid for type 1"
+    ]
+  },
+  "/WINNT.1/SETUPACT.LOG": {
+    "size": 110190,
+    "sha256": "447aaeae042080cdf9dacdc8a69a62a1cf8517dc3648750aecc09e29412eb170",
+    "tail": [
+      "E:\\i386\\npwmsdrm.dl_ was copied to D:\\Program Files\\Windows Media Player\\npwmsdrm.dll.",
+      "E:\\i386\\vgx.dl_ was copied to D:\\Program Files\\Common Files\\Microsoft Shared\\VGX\\vgx.dll.",
+      "Setup could not register the OLE Control D:\\WINNT.1\\system32\\ir41_32.ax because of the following error:",
+      "DllRegisterServer returned error 2147942414 (8007000e).",
+      "",
+      "The external program RUNONCE -r returned exit code 1.",
+      "SetUpVirtualMemory: ENTER",
+      "BuildVolumeFreeSpaceList: C:\\, spc=2, bps=512, freeclus=9523, totalclus=10315",
+      "BuildVolumeFreeSpaceList: C:\\, FreeSpace = 09751552",
+      "BuildVolumeFreeSpaceList: Free space on C:\\ is 9 MB",
+      "BuildVolumeFreeSpaceList: D:\\, spc=128, bps=512, freeclus=14050, totalclus=32765",
+      "BuildVolumeFreeSpaceList: D:\\, FreeSpace = 0920780800",
+      "BuildVolumeFreeSpaceList: D:\\ had 94371840 byte pagefile, new FreeSpace = 01015152640",
+      "BuildVolumeFreeSpaceList: Free space on D:\\ is 968 MB",
+      "SetUpVirtualMemory: loc 1",
+      "Setup configured the system to place a 48 MB pagefile on drive D:.",
+      "Crashdump was enabled.",
+      "SetUpVirtualMemory: EXIT (1)",
+      "The external program rundll32 advpack.dll,LaunchINFSection nLite.inf,U returned exit code 0.",
+      "Setup invoked the external program shmgrate.exe Fix-HTML-Help.",
+      "Setup detected that the system file named [d:\\winnt.1\\system32\\lsasrv.dll] is not signed properly",
+      "by Microsoft.  This file could not be restored to the correct Microsoft version.",
+      "Use the SFC utility to verify the integrity of the file.",
+      "Setup detected that the system file named [d:\\winnt.1\\system32\\ntoskrnl.exe] is not signed properly",
+      "by Microsoft.  This file has been restored to the correct Microsoft version to maintain system stability."
+    ]
+  },
+  "/WINNT.1/SETUPERR.LOG": {
+    "size": 2780,
+    "sha256": "889305349d8b7c193b8afd1e1b5d3805580960f516e2c829d2d0d83ceb2cc691",
+    "tail": [
+      "",
+      "Setup was unable to populate the 'LocalComputer' collection.",
+      "",
+      "***",
+      "",
+      "Error:",
+      "Setup could not register the OLE Control D:\\WINNT.1\\system32\\ir41_32.ax because of the following error:",
+      "DllRegisterServer returned error 2147942414 (8007000e).",
+      "",
+      "",
+      "***",
+      "",
+      "Error:",
+      "Setup detected that the system file named [d:\\winnt.1\\system32\\lsasrv.dll] is not signed properly",
+      "by Microsoft.  This file could not be restored to the correct Microsoft version.",
+      "Use the SFC utility to verify the integrity of the file.",
+      "",
+      "***",
+      "",
+      "Error:",
+      "Setup detected that the system file named [d:\\winnt.1\\system32\\ntoskrnl.exe] is not signed properly",
+      "by Microsoft.  This file has been restored to the correct Microsoft version to maintain system stability.",
+      "",
+      "***",
+      ""
+    ]
+  },
+  "/WINNT.1/COMSETUP.LOG": {
+    "size": 32384,
+    "sha256": "6001e7843a175a17ebcbc536716dbc1a26c2eab02ac91e519e5cd43ce447f028",
+    "tail": [
+      "COM+[12:3:33]: Sub-component COM+ raised an exception while processing the OC_COMPLETE_INSTALLATION setup message. ",
+      "",
+      "..\\csetuputil.cpp (line 5468) ",
+      "",
+      "Error Code = 0x80080005 ",
+      "",
+      "",
+      "",
+      "Server execution failed",
+      "",
+      "",
+      "Setup was unable to populate the 'LocalComputer' collection.",
+      "COM+[12:3:33]: End OC_COMPLETE_INSTALLATION Return Value = -2146959355",
+      "COM+[12:3:34]: Start OC_QUERY_STATEComponent = com Subcomponent = com",
+      "COM+[12:3:34]: Subcomponent com state: O-,C+,R+",
+      "COM+[12:3:34]: End OC_QUERY_STATE Return Value = 2",
+      "COM+[12:6:40]: Start OC_CLEANUP Component = com",
+      "COM+[12:6:40]: COM+ was installed. Terminating dllhost processes and setting SENS registry value",
+      "COM+[12:6:41]: Memory usage for setup process...",
+      "COM+[12:6:41]: PeakWorkingSetSize: 26532 Kb, WorkingSetSize: 11364 Kb",
+      "COM+[12:6:41]: QuotaPeakPagedPoolUsage: 62 Kb, QuotaPagedPoolUsage: 57 Kb",
+      "COM+[12:6:41]: PeakPagefileUsage: 27092 Kb, PagefileUsage: 17660 Kb",
+      "COM+[12:6:41]: End OC_CLEANUP Return Value = 0",
+      "COM+[12:6:42]: Start OC_CLEANUP Component = dtc",
+      "COM+[12:6:42]: End OC_CLEANUP Return Value = 0"
+    ]
+  },
+  "/WINNT.1/SETUPAPI.LOG": {
+    "size": 191848,
+    "sha256": "d8fb5964ac6ca04be1b9517936fad71decd9116d60d0718c99175a9d38fb9003",
+    "tail": [
+      "Doing copy-only install of SW\\{C68127B1-9BEA-11D0-8FA5-00C04FC324C1}\\{085AFF00-62CE-11CF-A5D6-28DB04C10000}.",
+      "Device install function: DIF_REGISTER_COINSTALLERS.",
+      "Co-Installers Registered.",
+      "Device install function: DIF_INSTALLINTERFACES.",
+      "Installing section RCA.NT.Interfaces from d:\\winnt.1\\inf\\ksfilter.inf.",
+      "Interfaces installed.",
+      "Device install function: DIF_INSTALLDEVICE.",
+      "Doing full install of SW\\{C68127B1-9BEA-11D0-8FA5-00C04FC324C1}\\{085AFF00-62CE-11CF-A5D6-28DB04C10000}.",
+      "Device install finished successfully (SW\\{C68127B1-9BEA-11D0-8FA5-00C04FC324C1}\\{085AFF00-62CE-11CF-A5D6-28DB04C10000}).",
+      "[1992/01/01 17:52:06 336.3669]",
+      "Copying file d:\\winnt.1\\system32\\dllcache\\SETA9C.tmp to d:\\winnt.1\\system32\\dllcache\\fp4amsft.dll.",
+      "No signature was present in the subject.",
+      "Install failed, attempting to restore original files.",
+      "[1992/01/01 18:04:29 336.3723]",
+      "Copying file d:\\winnt.1\\system32\\dllcache\\SETAAE.tmp to d:\\winnt.1\\system32\\dllcache\\fp4awel.dll.",
+      "No signature was present in the subject.",
+      "Install failed, attempting to restore original files.",
+      "[1992/01/01 18:16:04 336.3773]",
+      "Copying file d:\\winnt.1\\system32\\dllcache\\SETABD.tmp to d:\\winnt.1\\system32\\dllcache\\fpmmc.dll.",
+      "No signature was present in the subject.",
+      "Install failed, attempting to restore original files.",
+      "[1992/01/01 21:44:02 336.4839]",
+      "Copying file E:\\i386\\lsasrv.dl_ to d:\\winnt.1\\system32\\lsasrv.dll.",
+      "No signature was present in the subject.",
+      "Install failed, attempting to restore original files."
+    ]
+  },
+  "/WINNT.1/SETUPUSP.LOG": {
+    "size": 451,
+    "sha256": "daf6533f7a2e80447a8e9ce1e33a6b1ec1ceb52090eb9f8d431bf5ce33d83327",
+    "tail": [
+      "[setupusp.log]",
+      "3.928: ================================================================================",
+      "3.943: 1992/01/01 14:30:51.693 (local)",
+      "4.018: d:\\1046426704dc2e86f3\\update\\update.exe (version 5.5.31.0)",
+      "4.528: Service Pack started with following command line: /q /n /z /o",
+      "4.708: SYSTEM\\Setup\\SystemSetupInProgress is Equal To Specified Value ",
+      "4.708: Condition succeeded for section PreReq.SingleOp.InSystemSetup in Line 1 of PreRequisite "
+    ]
+  }
+}
+PC OWNERS (preferred bases) {
+  "0x7694ef1a": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x77f9d48f": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77f9d4be": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77f9d4d8": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77f9d4ea": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77f9d506": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77f9d554": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcad07": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcadcd": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcae4c": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcae61": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcae6b": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcaf23": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcaf6f": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcb04e": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcb05a": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcb0ca": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x7c57917b": [
+    "/WINNT.1/SYSTEM32/KERNEL32.DLL"
+  ],
+  "0x7c5791d1": [
+    "/WINNT.1/SYSTEM32/KERNEL32.DLL"
+  ],
+  "0x7c5ae571": [
+    "/WINNT.1/SYSTEM32/KERNEL32.DLL"
+  ],
+  "0x7c5af8c6": [
+    "/WINNT.1/SYSTEM32/KERNEL32.DLL"
+  ],
+  "0x7c5babcf": [
+    "/WINNT.1/SYSTEM32/KERNEL32.DLL"
+  ],
+  "0x804452e8": [],
+  "0xfeb6ca25": []
+}
+PAGE DIRECTORIES ['0x7ec000', '0xa08000', '0xbd2000', '0x15dd000', '0x1ad1000', '0x1c96000']
+Unstable address space 0x7ec000 
+Unstable address space 0xa08000 
+Unstable address space 0xbd2000 
+Unstable address space 0x15dd000 
+Unstable address space 0x1ad1000 
+Unstable address space 0x1c96000 

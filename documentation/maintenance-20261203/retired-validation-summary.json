@@ -1,0 +1,40 @@
+{
+  "whole_function": {
+    "status": "PASS",
+    "completed_cases": 12,
+    "benchmark_marker": "0x24b0d00d",
+    "original_report": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\whole-function\\result.json",
+    "original_report_sha256": "b5ef4f68cfe534595f521babdede649eb853eb1fcf53ab3e0206efeafa015442",
+    "raw_artifacts_retired_by_user": true,
+    "historical_result_not_rerun": true
+  },
+  "RF": {
+    "status": "PASS",
+    "completed_cases": 15,
+    "benchmark_marker": "0x24b0d00d",
+    "original_report": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\RF\\result.json",
+    "original_report_sha256": "cab3c90f219ce4af71c3b3414f0496f7255df23fc6e81e2c7e987cf37af71a51",
+    "raw_artifacts_retired_by_user": true,
+    "historical_result_not_rerun": true
+  },
+  "windows": {
+    "status": "TIMEOUT",
+    "source_clone_unchanged": true,
+    "original_report": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-pentium\\result.json",
+    "original_report_sha256": "a7a7c42d445b994db58fd1a5e55586cb39480904386a6aae7995eb3329899689",
+    "raw_artifacts_retired_by_user": true,
+    "historical_result_not_rerun": true
+  },
+  "baseline_control": {
+    "status": "BASELINE_SYSTEM_HIVE_LOAD_FAILURE",
+    "exact_original_hive_and_Winlogon_restored": true,
+    "source_clone_unchanged": true,
+    "original_report": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-native-control\\result.json",
+    "original_report_sha256": "3c4e483ae67efd2fec627d5ec7894d002eeadf1680633f0473823af3930e7c1b",
+    "raw_artifacts_retired_by_user": true,
+    "historical_result_not_rerun": true
+  },
+  "scope": "Historical findings only: QEMU runners, disk and raw artifacts are removed at user request; no executable QEMU content is retained in this summary.",
+  "Windows_validation_passed": false,
+  "production_promoted": false
+}

@@ -1,0 +1,20 @@
+V67_EXISTING_VM_ATTACHED 13648
+V67_RUNNING 5 checkpoints [] owner 736 free_GB 186.48
+V67_RUNNING 65 checkpoints [] owner 736 free_GB 186.44
+V67_RUNNING 125 checkpoints [] owner 736 free_GB 186.42
+V67_RUNNING 185 checkpoints [] owner 736 free_GB 186.4
+V67_RUNNING 246 checkpoints [] owner 736 free_GB 186.39
+V67_RUNNING 307 checkpoints [] owner 736 free_GB 186.37
+V67_RUNNING 367 checkpoints [] owner 736 free_GB 186.36
+V67_RUNNING 427 checkpoints [] owner 736 free_GB 186.34
+V67_RUNNING 488 checkpoints [] owner 736 free_GB 186.33
+V67_MSVCRT_CHECKPOINT 1 phase 6 failures 0
+{"status": "INCOMPLETE", "checkpoints": [], "native_shutdown": false, "forced_owned_close": false, "error": "AssertionError()", "diagnostic_host_close": {"request": "WM_CLOSE on exact owned hidden desktop windows", "windows": [{"handle": 1261896666, "title": "vm - 86Box 5.2 [build 8000]"}], "process_exited": true, "exit_code": 0, "forced": false, "Windows_clean_shutdown": false}, "elapsed_host_seconds": 515.7686982000014}
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 158, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]) if len(sys.argv)>1 else 1,'--attach' in sys.argv)
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 133, in main
+    phase=ready[2];quiet.write_text(json.dumps(dict(quiet=phase in [2,6],phase=phase,unix=time.time())));receipt=capture(pi.hProcess,reader,base,owner,build,case,len(result['checkpoints'])+1);assert phase==build['expected_phases'][len(result['checkpoints'])];seen.add(key);result['checkpoints'].append(receipt['number']);assert receipt['phase']['values'][7]==0,'Actual consumer failure recorded'
+                                                                                                                                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

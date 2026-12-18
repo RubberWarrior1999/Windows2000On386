@@ -1,0 +1,8 @@
+{
+  "status": "FIRMWARE_BLOCK_BEFORE_WINDOWS_NO_TIMER50_DECISION",
+  "disk_unchanged": true,
+  "archive_disk_SHA256": "3b2cf56dd3ba02a174deac36cf191e6328fb6b01eb1be4f7dcf5360428ae57bd",
+  "all_four_static_CMOS_checksums_valid": true,
+  "only_clock_bytes_changed_on_normal_close": true,
+  "other_CPU_profiles_not_repeated_blindly": true
+}

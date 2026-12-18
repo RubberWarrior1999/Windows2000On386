@@ -1,0 +1,298 @@
+{
+  "status": "THREAD_LOCAL_AND_TRANSPARENT_RESUME_COMPOSITION_PASS_CONDITIONAL",
+  "retained_contract_SHA256": "f5854291d2db835773adacfc0699558d255e9d4782f4da156ec94c76dde6b244",
+  "source_image_SHA256": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+  "analysis_source_SHA256": "296294bbed39efbd3ce777fe639ddaeebbeb1c91aa5a16895e1c4402e4a6f1c0",
+  "rows": [
+    {
+      "divisor": 10,
+      "source_RVA": 317730,
+      "queries": [
+        {
+          "name": "div10-two-thread-domain",
+          "result": "sat",
+          "expected": "sat",
+          "SHA256": "0ee0353c955b9035b77d783e443f5c23ff2129428c9f71bbc6c922ae098c4b0d",
+          "model": "[thread_regs_edx = K(BitVec(32), 0),\n thread_regs_eax = K(BitVec(32), 0),\n thread_regs_ebx = K(BitVec(32), 0)]"
+        },
+        {
+          "name": "div10-thread-local-commutation",
+          "result": "unsat",
+          "expected": "unsat",
+          "SHA256": "f1b399b8223b280773a8c2957d38e6b6f5599332e131bfb58f9272a0c6e22c5e"
+        }
+      ],
+      "transparent_resume_cuts": [
+        {
+          "version": 0,
+          "cut_bytes": 0,
+          "query": {
+            "name": "div10-v0-transparent-resume-cut0",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "4c605ca4389b47a0bda02adb0c3d237d9bbbff69433df72d537e5373b53dba5e"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 2,
+          "query": {
+            "name": "div10-v0-transparent-resume-cut2",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "8c4ed07a01a20a3858bf88cc6e4ab1c3b97ef52b4e3c80c2ae3e0103377c671a"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 5,
+          "query": {
+            "name": "div10-v0-transparent-resume-cut5",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "8c4ed07a01a20a3858bf88cc6e4ab1c3b97ef52b4e3c80c2ae3e0103377c671a"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 7,
+          "query": {
+            "name": "div10-v0-transparent-resume-cut7",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "8c4ed07a01a20a3858bf88cc6e4ab1c3b97ef52b4e3c80c2ae3e0103377c671a"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 8,
+          "query": {
+            "name": "div10-v0-transparent-resume-cut8",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "8c4ed07a01a20a3858bf88cc6e4ab1c3b97ef52b4e3c80c2ae3e0103377c671a"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 11,
+          "query": {
+            "name": "div10-v0-transparent-resume-cut11",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "8c4ed07a01a20a3858bf88cc6e4ab1c3b97ef52b4e3c80c2ae3e0103377c671a"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 0,
+          "query": {
+            "name": "div10-v1-transparent-resume-cut0",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "703671378923fdc89f58def5ab49d1b79f7c2ecb8e067697e9856f87287dc9b0"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 2,
+          "query": {
+            "name": "div10-v1-transparent-resume-cut2",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "238090de0b24442737b8c91f9b52e738b665957c197600c7fdf616a1fac2ec6e"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 5,
+          "query": {
+            "name": "div10-v1-transparent-resume-cut5",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "238090de0b24442737b8c91f9b52e738b665957c197600c7fdf616a1fac2ec6e"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 8,
+          "query": {
+            "name": "div10-v1-transparent-resume-cut8",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "238090de0b24442737b8c91f9b52e738b665957c197600c7fdf616a1fac2ec6e"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 11,
+          "query": {
+            "name": "div10-v1-transparent-resume-cut11",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "238090de0b24442737b8c91f9b52e738b665957c197600c7fdf616a1fac2ec6e"
+          }
+        }
+      ],
+      "negative_control": {
+        "name": "div10-corrupt-recovery-negative-control",
+        "result": "sat",
+        "expected": "sat",
+        "SHA256": "d800a2bdf9d180f213b7a9eb499d9ff21ad829439d49b7f61312c9f4a85242f1",
+        "model": "[esi = 0, edx = 0, eax = 0, ebx = 0]"
+      },
+      "shared_data_memory_events": 0,
+      "thread_ids_distinct": true,
+      "every_thread_register_and_six_arithmetic_flags_observed": true,
+      "no_live_fault_or_concurrency_test_performed": true,
+      "arithmetic_equivalence_reused_from_verified_v66_certificates": true,
+      "commutation_query_abstracts_equal_per_thread_postvalues": true
+    },
+    {
+      "divisor": 100,
+      "source_RVA": 317606,
+      "queries": [
+        {
+          "name": "div100-two-thread-domain",
+          "result": "sat",
+          "expected": "sat",
+          "SHA256": "c96a704bcbaed2bb0dbf91a78b775bee5b0d2231b95975096561b3520cfd476a",
+          "model": "[thread_regs_edx = K(BitVec(32), 0),\n thread_regs_eax = K(BitVec(32), 0),\n thread_regs_ebx = K(BitVec(32), 0)]"
+        },
+        {
+          "name": "div100-thread-local-commutation",
+          "result": "unsat",
+          "expected": "unsat",
+          "SHA256": "8f82a52d7837c3f19a0ed2829a1f7c42c327a882ae9feee7c7931d317c3c4262"
+        }
+      ],
+      "transparent_resume_cuts": [
+        {
+          "version": 0,
+          "cut_bytes": 0,
+          "query": {
+            "name": "div100-v0-transparent-resume-cut0",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "4d95ef3d7e28cbf09fcf1963433a5b08956804e3d983aa7b7becdc74acd4ba59"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 2,
+          "query": {
+            "name": "div100-v0-transparent-resume-cut2",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "dc09d1e82bef6ca8bda3303d1ecd28e8b287864f24f1a4decf3cc96a2f7fc1a0"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 5,
+          "query": {
+            "name": "div100-v0-transparent-resume-cut5",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "dc09d1e82bef6ca8bda3303d1ecd28e8b287864f24f1a4decf3cc96a2f7fc1a0"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 7,
+          "query": {
+            "name": "div100-v0-transparent-resume-cut7",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "dc09d1e82bef6ca8bda3303d1ecd28e8b287864f24f1a4decf3cc96a2f7fc1a0"
+          }
+        },
+        {
+          "version": 0,
+          "cut_bytes": 10,
+          "query": {
+            "name": "div100-v0-transparent-resume-cut10",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "dc09d1e82bef6ca8bda3303d1ecd28e8b287864f24f1a4decf3cc96a2f7fc1a0"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 0,
+          "query": {
+            "name": "div100-v1-transparent-resume-cut0",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "6f7aea8bae38f1766b2621ba58b06d44acaa114a939e5af3bac616be2815c95d"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 2,
+          "query": {
+            "name": "div100-v1-transparent-resume-cut2",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "6f7aea8bae38f1766b2621ba58b06d44acaa114a939e5af3bac616be2815c95d"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 4,
+          "query": {
+            "name": "div100-v1-transparent-resume-cut4",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "6f7aea8bae38f1766b2621ba58b06d44acaa114a939e5af3bac616be2815c95d"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 7,
+          "query": {
+            "name": "div100-v1-transparent-resume-cut7",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "6f7aea8bae38f1766b2621ba58b06d44acaa114a939e5af3bac616be2815c95d"
+          }
+        },
+        {
+          "version": 1,
+          "cut_bytes": 10,
+          "query": {
+            "name": "div100-v1-transparent-resume-cut10",
+            "result": "unsat",
+            "expected": "unsat",
+            "SHA256": "6f7aea8bae38f1766b2621ba58b06d44acaa114a939e5af3bac616be2815c95d"
+          }
+        }
+      ],
+      "negative_control": {
+        "name": "div100-corrupt-recovery-negative-control",
+        "result": "sat",
+        "expected": "sat",
+        "SHA256": "c9ff3c39371ca9b94d309a4262955bc4bfe7819e9144080e5cd52689b35ec3a3",
+        "model": "[esi = 0, edx = 0, eax = 0, ebx = 0]"
+      },
+      "shared_data_memory_events": 0,
+      "thread_ids_distinct": true,
+      "every_thread_register_and_six_arithmetic_flags_observed": true,
+      "no_live_fault_or_concurrency_test_performed": true,
+      "arithmetic_equivalence_reused_from_verified_v66_certificates": true,
+      "commutation_query_abstracts_equal_per_thread_postvalues": true
+    }
+  ],
+  "assumptions": [
+    "Private per-thread registers, distinct thread identities, no observer of changed intermediate debug boundaries",
+    "Transparent fault/interrupt handler preserves the complete interrupted state and resumes the same modified instruction",
+    "Existing source, entry, page and domain contracts remain valid"
+  ],
+  "not_proven": [
+    "Actual Windows fault-handler transparency under injected faults",
+    "Real API concurrent workload, matched costs or integrated system stability"
+  ],
+  "memory_fault_rejections_recovered": false,
+  "Windows_admission": false,
+  "production_promoted": false
+}

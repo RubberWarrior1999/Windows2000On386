@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-native-followup-confirmed-retained-math",
+  "prior_SHA256": "20d1a138fa548ea1ca09c50bc310a1cddd0f88ae9497cbb33b115bce6eef6098",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

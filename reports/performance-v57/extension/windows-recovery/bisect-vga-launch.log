@@ -1,0 +1,93 @@
+Private invisible 86Box process 19488
+Invisible checkpoint recovery-winchip2a 30 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 60 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 90 seconds; ['System', 'smss.exe', 'csrss.exe'] bugcheck ['0xb4', '0x0', '0x0', '0x0', '0x50000']
+{
+  "bugcheck": [
+    "0xb4",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x50000"
+  ],
+  "processes": [
+    {
+      "name": "System",
+      "pid": 8,
+      "eprocess": "0xfcd42ce0"
+    },
+    {
+      "name": "smss.exe",
+      "pid": 132,
+      "eprocess": "0xfccc9400"
+    },
+    {
+      "name": "csrss.exe",
+      "pid": 160,
+      "eprocess": "0xfcca4c20"
+    }
+  ],
+  "kernel_present": true,
+  "CR3": "0x30000",
+  "kernel_base": "0x80400000",
+  "screen_text": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "emulator_CPU": {
+    "pc": "0x80066b8d",
+    "oldpc": "0x80066b8d",
+    "cs_base": "0x0",
+    "cr0": "0x80010031",
+    "abrt": 0,
+    "pc_bytes": "",
+    "BIOS_ticks": 1449997,
+    "registers": {
+      "eax": "0xffffffff",
+      "ecx": "0x0",
+      "edx": "0x0",
+      "ebx": "0xf71af984",
+      "esp": "0xf71af96c",
+      "ebp": "0xf71af994",
+      "esi": "0x0",
+      "edi": "0x80405528"
+    }
+  },
+  "VGA_device_text": [],
+  "engine": "86Box 5.2",
+  "cpu": "recovery-winchip2a",
+  "invisible": true,
+  "private_desktop_never_activated": true,
+  "gui_input_used": false,
+  "host_screenshots_used": false,
+  "stopped_snapshot": false,
+  "pid": 19488,
+  "elapsed_seconds": 90,
+  "logon_subsystem_started_at_seconds": null,
+  "first_capture_not_before_seconds": 0,
+  "logon_subsystem_observed_seconds": 0
+}
+BISECTION vga-only STOP_B4_REPRODUCED

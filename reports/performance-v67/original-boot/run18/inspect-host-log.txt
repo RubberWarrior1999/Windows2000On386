@@ -1,0 +1,75 @@
+{
+  "scan_coherent_paused": true,
+  "scan_pause_seconds": 0.03931200003717095,
+  "scan_source_SHA256": "86958f3529503f9cefd79d0ef9f5a7fe3ecc70e72db32baac524590db5959933",
+  "owner": {
+    "pid": 11344,
+    "desktop": "W2KV67MSVCRT19ebcdb17f29462dbdece7e80297b85d",
+    "executable": "C:\\Users\\user\\Downloads\\nt4-386-audit\\emulator52\\86Box.exe",
+    "slot": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm"
+  },
+  "exe_SHA256": "3ad763a69d9bd190266c3c9cc33e67e7e0683dafb4f19a32fb30fce466b9c1f9",
+  "video_SHA256": "de0ce87cd0c4fa7ae0e7974a17692a5da4f7e4eee1d49cba0c8f32b6d720938a",
+  "VRAM_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run18\\video-1796883065.VRAM.gz",
+  "device": {
+    "object": 1941963200720,
+    "vram": 1942027715920,
+    "max": 262144,
+    "mask": 262143,
+    "backpointer_offsets": [
+      104
+    ],
+    "callbacks": [
+      [
+        40,
+        140695887854704
+      ],
+      [
+        64,
+        140695887863776
+      ]
+    ],
+    "field_offsets": {
+      "max": 392,
+      "mask": 396,
+      "vram": 4784
+    }
+  },
+  "planes": [
+    {
+      "stride": 8,
+      "start": 0,
+      "lines": [
+        "",
+        "ROM BIOS (C)1990 American Megatrends Inc.,",
+        "",
+        "",
+        "000128 KB OK",
+        "",
+        "Hit <DEL>, If you want to run SETUP",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "(C) American Megatrends Inc.,",
+        "30-0105-001292-00101111-050591-SISDFC-386-F",
+        "",
+        ""
+      ]
+    }
+  ],
+  "CPU_prefix": "3333ff7f2b70c3a5080000000080acc5f60000000100000044020000aa1f00000000000000000000d4d13354f67f000044020000020000000000000055550000555500001baa00001baa000000000000000000000703070000000000d0ffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f00ffff00009b00300000000000ffff0000000000000004000000fc0000930018000000000000fc00000000000000000200ffff00009300400000000000ffff00000000000000030000000100009300280000000000000100000000000000000000ffff00008210000000000000ffff00000000000000000000ffff00008210000000000000ffff000000000000f1ffff7f4600000000000300000000000000000000000000000000000000000000000000",
+  "guest_memory_written": false,
+  "GUI_activated": false,
+  "layout_scope": "Runtime structural qualification; geometry and palette remain diagnostic pending exact binary derivation"
+}

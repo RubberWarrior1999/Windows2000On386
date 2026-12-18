@@ -1,0 +1,35 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_coflat.htm1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_cohhc.hhc1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_cohhk.hhk1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_cont.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_contalph.asp1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_contents.asp1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_contents.htm1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_default.asp1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_default.htm1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_iisrch.htm1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_iisrch.idq1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_index.asp1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_index.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_index.htm1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_inflat.htm1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_ismhd.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_main.htm1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_ms_logo.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_navbar.asp1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_navbar.htm1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_navpad.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_nocont.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_noindex.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_nosearch.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_print.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_query.asp1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_search.asp1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_search.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_synch.gif1
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f380676d91b5277e7eeba074a035985afd173fd3d987ec83972d3e0809a1f1b5-iis5_02.cab: IIS_white.gif1
+
+30 total de archivos.

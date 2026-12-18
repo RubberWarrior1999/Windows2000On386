@@ -1,0 +1,68 @@
+{
+  "source_exe": "C:\\Users\\user\\Downloads\\nt4-386-audit\\emulator52\\86Box.exe",
+  "SHA256": "3ad763a69d9bd190266c3c9cc33e67e7e0683dafb4f19a32fb30fce466b9c1f9",
+  "image_base": 5368709120,
+  "sections": [
+    {
+      "name": ".text",
+      "bytes": 37900800
+    },
+    {
+      "name": ".data",
+      "bytes": 404480
+    },
+    {
+      "name": ".rodata",
+      "bytes": 192512
+    },
+    {
+      "name": ".rdata",
+      "bytes": 27656192
+    },
+    {
+      "name": "/4",
+      "bytes": 512
+    },
+    {
+      "name": "/16",
+      "bytes": 241664
+    },
+    {
+      "name": ".pdata",
+      "bytes": 1102848
+    },
+    {
+      "name": ".xdata",
+      "bytes": 1265152
+    },
+    {
+      "name": ".bss",
+      "bytes": 0
+    },
+    {
+      "name": ".edata",
+      "bytes": 16384
+    },
+    {
+      "name": ".idata",
+      "bytes": 42496
+    },
+    {
+      "name": ".tls",
+      "bytes": 512
+    },
+    {
+      "name": ".rsrc",
+      "bytes": 150016
+    },
+    {
+      "name": ".reloc",
+      "bytes": 479232
+    }
+  ],
+  "COFF_symbols": 0,
+  "nm_returncode": 0,
+  "nm_stderr": "i686-w64-mingw32-nm: C:\\Users\\user\\Downloads\\nt4-386-audit\\emulator52\\86Box.exe: no symbols\n",
+  "clock_related_symbols": [],
+  "guest_or_host_memory_accessed": false
+}

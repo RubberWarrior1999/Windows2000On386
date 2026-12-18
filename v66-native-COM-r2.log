@@ -1,0 +1,128 @@
+Private invisible 86Box process 5472
+Invisible checkpoint am386-dx40 30 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 60 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 90 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 120 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 150 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 180 seconds; ['System', 'smss.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 210 seconds; ['System', 'smss.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 240 seconds; ['System', 'smss.exe', 'csrss.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 270 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 300 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 330 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 360 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 390 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 420 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 450 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 480 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 510 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 540 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 570 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 600 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 630 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 660 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 690 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 720 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 750 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 780 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe', 'B66COM.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 810 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe', 'B66COM.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 840 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe', 'B66COM.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 870 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe', 'B66COM.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 900 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe', 'B66COM.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 930 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe', 'B66COM.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 960 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe', 'B66COM.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 990 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'rundll32.exe', 'B66COM.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1020 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1050 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1080 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1110 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1140 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1170 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1200 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1230 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1260 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1290 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1320 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1350 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1380 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1410 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1440 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1470 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE', 'B66COM.EXE', 'rundll32.exe', 'runonce.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1500 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1530 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint am386-dx40 1560 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1590 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1620 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1650 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1680 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1710 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1740 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1770 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1800 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1830 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1860 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1890 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1920 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1950 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 1980 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2010 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2040 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2070 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2100 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2130 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2160 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2190 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2220 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2250 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2280 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2310 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2340 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2370 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2400 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2430 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2460 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2490 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2520 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2550 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2580 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2610 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2640 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2670 seconds; [] bugcheck ['0x0']
+Invisible checkpoint am386-dx40 2700 seconds; [] bugcheck ['0x0']
+{
+  "bugcheck": [
+    "0x0"
+  ],
+  "processes": [],
+  "kernel_present": false,
+  "native_lifecycle": {
+    "phase": 1,
+    "controller_log_sha256": "5c09ea1143aa05849c1a73ca96e1a71515eb407a1619a2560619c1952d89f3fd",
+    "controller_log": "BOOT_PHASE 0x00000000 PID 0x0000025c TICKS 0x00048f39\r\nEXECUTING_EXISTING_R3\r\nCHILD_EXIT 0x00000000\r\nCOM_LOG_STRUCTURE_PASS_PENDING_FUNCTIONAL_REVIEW\r\nNATIVE_REBOOT_REQUEST\r\n",
+    "latest6005": 39,
+    "latest6006": 40,
+    "event_records_complete": true,
+    "FAT_entry1": 32767,
+    "boot_dirty_flags": 1,
+    "hive_sequence": [
+      260,
+      260
+    ],
+    "FAT_copies_equal": true,
+    "native_shutdown_evidence_ready": false
+  },
+  "stable_native_shutdown_samples": 0,
+  "operator_stop_requested": true,
+  "engine": "86Box 5.2",
+  "cpu": "am386-dx40",
+  "invisible": true,
+  "private_desktop_never_activated": true,
+  "gui_input_used": false,
+  "host_screenshots_used": false,
+  "stopped_snapshot": true,
+  "pid": 5472,
+  "elapsed_seconds": 2700,
+  "logon_subsystem_started_at_seconds": 270,
+  "first_capture_not_before_seconds": 0,
+  "logon_subsystem_observed_seconds": 2430
+}

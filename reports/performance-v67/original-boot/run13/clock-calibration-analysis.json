@@ -1,0 +1,241 @@
+{
+  "status": "TWO_BOOT_CALIBRATION_DATA_PASS",
+  "stages": [
+    {
+      "checkpoint": 1,
+      "SHA256": "9bf6ad20636057f91d9268ba9e072b81b0551e9151b02946d3408860474f259a",
+      "creation": [
+        2296141824,
+        31295563
+      ],
+      "source_bound": true,
+      "record_checksums": true
+    },
+    {
+      "checkpoint": 2,
+      "SHA256": "67b44a9b3c1ced8538e8e9d6b40dd67c1b025b155f0594e11ddcd8e253d3a5cb",
+      "creation": [
+        2296141824,
+        31295563
+      ],
+      "source_bound": true,
+      "record_checksums": true
+    },
+    {
+      "checkpoint": 3,
+      "SHA256": "0204caddacf6f6ed73d0c940509f8df69c55d15fe71796dbb7eb5f61d47d6eaf",
+      "creation": [
+        1800374848,
+        31295566
+      ],
+      "source_bound": true,
+      "record_checksums": true
+    },
+    {
+      "checkpoint": 4,
+      "SHA256": "e5d4b0c55e64cd536a69f1f6ea5dd047a66eea293152685435d66a131c3aa654",
+      "creation": [
+        1800374848,
+        31295566
+      ],
+      "source_bound": true,
+      "record_checksums": true
+    }
+  ],
+  "boots": [
+    {
+      "creation": [
+        2296141824,
+        31295563
+      ],
+      "controlled_measurement_pass": true,
+      "QPC_frequency": 1193182,
+      "registry_MHz": null,
+      "registry_query_status": 2,
+      "rows": [
+        {
+          "iterations": 262144,
+          "repeat": 0,
+          "passed": true,
+          "checksum": 3111108899,
+          "QPC_ticks": 323171,
+          "QPC_seconds": 0.27084803491839465,
+          "GetTickCount_ms": 270,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 2699136,
+          "process_CPU_seconds": 0.2699136
+        },
+        {
+          "iterations": 262144,
+          "repeat": 1,
+          "passed": true,
+          "checksum": 3111108899,
+          "QPC_ticks": 319984,
+          "QPC_seconds": 0.2681770258015961,
+          "GetTickCount_ms": 270,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 2699136,
+          "process_CPU_seconds": 0.2699136
+        },
+        {
+          "iterations": 1048576,
+          "repeat": 0,
+          "passed": true,
+          "checksum": 2931540259,
+          "QPC_ticks": 1298502,
+          "QPC_seconds": 1.0882681770258016,
+          "GetTickCount_ms": 1080,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 10796544,
+          "process_CPU_seconds": 1.0796544
+        },
+        {
+          "iterations": 1048576,
+          "repeat": 1,
+          "passed": true,
+          "checksum": 2931540259,
+          "QPC_ticks": 1294302,
+          "QPC_seconds": 1.0847481775621826,
+          "GetTickCount_ms": 1094,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 10946496,
+          "process_CPU_seconds": 1.0946496
+        },
+        {
+          "iterations": 4194304,
+          "repeat": 0,
+          "passed": true,
+          "checksum": 2213265699,
+          "QPC_ticks": 5326650,
+          "QPC_seconds": 4.464239319734961,
+          "GetTickCount_ms": 4454,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 43636032,
+          "process_CPU_seconds": 4.3636032
+        },
+        {
+          "iterations": 4194304,
+          "repeat": 1,
+          "passed": true,
+          "checksum": 2213265699,
+          "QPC_ticks": 5330068,
+          "QPC_seconds": 4.467103928822258,
+          "GetTickCount_ms": 4468,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 43935936,
+          "process_CPU_seconds": 4.3935936
+        }
+      ]
+    },
+    {
+      "creation": [
+        1800374848,
+        31295566
+      ],
+      "controlled_measurement_pass": true,
+      "QPC_frequency": 1193182,
+      "registry_MHz": null,
+      "registry_query_status": 2,
+      "rows": [
+        {
+          "iterations": 262144,
+          "repeat": 0,
+          "passed": true,
+          "checksum": 3111108899,
+          "QPC_ticks": 484171,
+          "QPC_seconds": 0.4057813476904613,
+          "GetTickCount_ms": 405,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 4048704,
+          "process_CPU_seconds": 0.4048704
+        },
+        {
+          "iterations": 262144,
+          "repeat": 1,
+          "passed": true,
+          "checksum": 3111108899,
+          "QPC_ticks": 474875,
+          "QPC_seconds": 0.39799041554431763,
+          "GetTickCount_ms": 404,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 4048704,
+          "process_CPU_seconds": 0.4048704
+        },
+        {
+          "iterations": 1048576,
+          "repeat": 0,
+          "passed": true,
+          "checksum": 2931540259,
+          "QPC_ticks": 1919810,
+          "QPC_seconds": 1.6089833738692,
+          "GetTickCount_ms": 1605,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 16044864,
+          "process_CPU_seconds": 1.6044864
+        },
+        {
+          "iterations": 1048576,
+          "repeat": 1,
+          "passed": true,
+          "checksum": 2931540259,
+          "QPC_ticks": 1906117,
+          "QPC_seconds": 1.5975073375226914,
+          "GetTickCount_ms": 1604,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 16044864,
+          "process_CPU_seconds": 1.6044864
+        },
+        {
+          "iterations": 4194304,
+          "repeat": 0,
+          "passed": true,
+          "checksum": 2213265699,
+          "QPC_ticks": 8018454,
+          "QPC_seconds": 6.72022709025111,
+          "GetTickCount_ms": 6718,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 65079168,
+          "process_CPU_seconds": 6.5079168
+        },
+        {
+          "iterations": 4194304,
+          "repeat": 1,
+          "passed": true,
+          "checksum": 2213265699,
+          "QPC_ticks": 7866261,
+          "QPC_seconds": 6.592674881116209,
+          "GetTickCount_ms": 6598,
+          "process_kernel_100ns": 0,
+          "process_user_100ns": 65229120,
+          "process_CPU_seconds": 6.522912
+        }
+      ]
+    }
+  ],
+  "repeated_snapshots_consistent": true,
+  "warm_over_cold": [
+    {
+      "iterations": 262144,
+      "QPC_seconds_warm_over_cold": 1.4911584299274672,
+      "GetTickCount_ms_warm_over_cold": 1.4981481481481482,
+      "process_CPU_seconds_warm_over_cold": 1.5000000000000002
+    },
+    {
+      "iterations": 1048576,
+      "QPC_seconds_warm_over_cold": 1.4755943758186116,
+      "GetTickCount_ms_warm_over_cold": 1.4760809567617295,
+      "process_CPU_seconds_warm_over_cold": 1.4758620689655175
+    },
+    {
+      "iterations": 4194304,
+      "QPC_seconds_warm_over_cold": 1.4905822787090734,
+      "GetTickCount_ms_warm_over_cold": 1.4924904729881192,
+      "process_CPU_seconds_warm_over_cold": 1.488013698630137
+    }
+  ],
+  "exclusive_emulated_cycles": null,
+  "hardware_clock_or_global_timer_changed": false,
+  "optimization_admitted": false,
+  "causal_emulator_regression_proven": false,
+  "scope": "The fixed register loop includes ordinary interrupts. Process CPU time brackets include API overhead and have tick granularity. Registry MHz is an observation, not hardware certification."
+}

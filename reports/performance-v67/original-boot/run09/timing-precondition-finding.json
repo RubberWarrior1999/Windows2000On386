@@ -1,0 +1,84 @@
+{
+  "status": "NO_ADMISSION_TIMING_PRECONDITION_REJECTED",
+  "source_exe_SHA256": "8cc45b8d0128fe4e95035f71eebc84e7d7e178d4304458eda58c724686b7540c",
+  "stages": [
+    {
+      "checkpoint": 2,
+      "SHA256": "b98b3a9c46bcb5454bafb1519f97a70c378ea5cc0a43587d6c37b7be7d38bcb2",
+      "phase": 6,
+      "failure_count": 1,
+      "functional_failure_rows": [],
+      "owned_retries_pass": true,
+      "historical_retries_pass": true,
+      "debug_cases_pass": true,
+      "timing_preconditions": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "timing_matrix_not_run": true,
+      "source_bound": true
+    },
+    {
+      "checkpoint": 3,
+      "SHA256": "186524294aa24aa993e497df1f1924934d50e57757c0237cff1e07c2d4eaf08c",
+      "phase": 4,
+      "failure_count": 1,
+      "functional_failure_rows": [],
+      "owned_retries_pass": true,
+      "historical_retries_pass": true,
+      "debug_cases_pass": true,
+      "timing_preconditions": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "timing_matrix_not_run": true,
+      "source_bound": true
+    },
+    {
+      "checkpoint": 5,
+      "SHA256": "2df1ed917075b48729c700ba8babedc82630d739079b149956c74afbeedffa40",
+      "phase": 6,
+      "failure_count": 1,
+      "functional_failure_rows": [],
+      "owned_retries_pass": true,
+      "historical_retries_pass": true,
+      "debug_cases_pass": true,
+      "timing_preconditions": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "timing_matrix_not_run": true,
+      "source_bound": true
+    },
+    {
+      "checkpoint": 6,
+      "SHA256": "6e70b003a94beef8c24f8e1b85f4c8d9d9a3d88245b31b4dcf5b4d24c594f980",
+      "phase": 3,
+      "failure_count": 1,
+      "functional_failure_rows": [],
+      "owned_retries_pass": true,
+      "historical_retries_pass": true,
+      "debug_cases_pass": true,
+      "timing_preconditions": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "timing_matrix_not_run": true,
+      "source_bound": true
+    }
+  ],
+  "failed_predicate": "clock[13]: aligned child with committed MEM_PRIVATE cached writable region spanning0x44 bytes",
+  "reason_for_predicate_failure_not_yet_observed": "Alignment, mapping type, protection, or range: original probe did not record VirtualQuery details",
+  "not_evidence_of_kernel_or_cryptography_failure": true,
+  "post_close_storage": "PASS_REFERENCE_GATES",
+  "timing_samples_obtained": 0,
+  "repeat_only_after_concrete_harness_or_input_fix": true
+}

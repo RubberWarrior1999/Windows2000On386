@@ -1,0 +1,83 @@
+{
+  "replacements": {
+    "/I386/VIDEOPRT.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file000\\new-VIDEOPRT.SY_",
+    "/I386/VGA.DL_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file001\\new-VGA.DL_",
+    "/I386/NTOSKRNL.EX_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file002\\new-NTOSKRNL.EX_",
+    "/I386/NTKRNLMP.EX_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file003\\new-NTKRNLMP.EX_",
+    "/I386/FLTMGR.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file004\\new-FLTMGR.SY_",
+    "/I386/UNIPROC/WIN32K.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\main\\file005\\new-WIN32K.SY_",
+    "/I386/SP4.CAB": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media\\cabinets\\cab00\\updated.cab"
+  },
+  "replacement_sha256": {
+    "/I386/VIDEOPRT.SY_": "846a19da7d9d03a8f203cecb3dec5b753aeb04d96e3db1d0aaf913f030f00ba3",
+    "/I386/VGA.DL_": "dd65140e5623388162b6679f844710689e7319b95d735d3b99d78e5eca539775",
+    "/I386/NTOSKRNL.EX_": "82ef2cbedafacd32ff48cdb92f8bcb990858a05718ee151c75ad44047c45e49f",
+    "/I386/NTKRNLMP.EX_": "f8a9ff5afc2101f5fce19e40d71eeb8e42a6cbc2a592cc77a134a73c3fd371b6",
+    "/I386/FLTMGR.SY_": "b79b7b516cc85e164629d5fe14622bf2451cabfd965d5afcfe77896ea331ae59",
+    "/I386/UNIPROC/WIN32K.SY_": "680c2a96fd0489828f522d704c84b8693f4324a3fa240ef73cee13cdbc4ce65a",
+    "/I386/SP4.CAB": "6b4d86d09a0d4dc78c57c3ba419c21f0ebb5bcadf25dddf83df9bbe41858dc2c"
+  },
+  "changes": [
+    {
+      "path": "/I386/VIDEOPRT.SY_",
+      "before_sha256": "e2e1cfe1006fb450e52d188f371ca34b52ac14f10c7b6617e4d4c2b515498b54",
+      "after_sha256": "200fa3a46e96b59378f18850681a9f1d4ce9c778493ccc0288c41654d656e41a"
+    },
+    {
+      "path": "/I386/VGA.DL_",
+      "before_sha256": "2fd5a5f43f67ea8b194433fa1e5c31eec0e786e90e325e9002de6c53ab0bfe2f",
+      "after_sha256": "3f3b1459168f3212525210a33659f03ea5787903eb9a8b7db1eefb9a38683667"
+    },
+    {
+      "path": "/I386/NTOSKRNL.EX_",
+      "before_sha256": "021a58282c2c0a7a805bf55c83e46716118e1c3cd97e0faae49e4b5ae23481f8",
+      "after_sha256": "9ed5a4527806344f1d878a5beec7a9deef1262bdc213fcc2e0a1929b4ccab7aa"
+    },
+    {
+      "path": "/I386/NTKRNLMP.EX_",
+      "before_sha256": "4876152b7ae5b0ddc34ae230e1f1e88c9f49c97eaf3c7ff088150e6a087e9a18",
+      "after_sha256": "b7e0eba4f527a33de2c6825ceaaacba60168ecd0e26788755ff7e641a3c73446"
+    },
+    {
+      "path": "/I386/FLTMGR.SY_",
+      "before_sha256": "e83391c705dc2195d970118336806a0163d04669807e26e9feb041af38bb4e46",
+      "after_sha256": "0a61a0df5ca9d754b31ea2435a5cfb98a8ab19dc7a9793224405c38e69c13d78"
+    },
+    {
+      "path": "/I386/UNIPROC/WIN32K.SY_",
+      "before_sha256": "4153f8d6a709491533dfecdf15f4f586a1cdd799f11398768cf6f7d1699c5bb1",
+      "after_sha256": "46127c801f4a48c6ada3f56ef7f1d1beb65779abba78f063bf7c948fdc8a92a3"
+    },
+    {
+      "path": "/I386/SP4.CAB",
+      "members_replaced": [
+        {
+          "name": "ntkrnlmp.exe",
+          "before_sha256": "4876152b7ae5b0ddc34ae230e1f1e88c9f49c97eaf3c7ff088150e6a087e9a18",
+          "after_sha256": "b7e0eba4f527a33de2c6825ceaaacba60168ecd0e26788755ff7e641a3c73446"
+        },
+        {
+          "name": "ntoskrnl.exe",
+          "before_sha256": "021a58282c2c0a7a805bf55c83e46716118e1c3cd97e0faae49e4b5ae23481f8",
+          "after_sha256": "9ed5a4527806344f1d878a5beec7a9deef1262bdc213fcc2e0a1929b4ccab7aa"
+        },
+        {
+          "name": "win32k.sys",
+          "before_sha256": "4153f8d6a709491533dfecdf15f4f586a1cdd799f11398768cf6f7d1699c5bb1",
+          "after_sha256": "46127c801f4a48c6ada3f56ef7f1d1beb65779abba78f063bf7c948fdc8a92a3"
+        }
+      ],
+      "members_roundtrip_verified": 158,
+      "after_sha256": "6b4d86d09a0d4dc78c57c3ba419c21f0ebb5bcadf25dddf83df9bbe41858dc2c"
+    }
+  ],
+  "unknown": [],
+  "binary_sha256": {
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media-payloads\\ntkrnlmp.exe": "b7e0eba4f527a33de2c6825ceaaacba60168ecd0e26788755ff7e641a3c73446",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media-payloads\\win32k.sys": "46127c801f4a48c6ada3f56ef7f1d1beb65779abba78f063bf7c948fdc8a92a3",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media-payloads\\fltmgr.sys": "0a61a0df5ca9d754b31ea2435a5cfb98a8ab19dc7a9793224405c38e69c13d78",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media-payloads\\ntoskrnl.exe": "9ed5a4527806344f1d878a5beec7a9deef1262bdc213fcc2e0a1929b4ccab7aa",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media-payloads\\vga.dll": "3f3b1459168f3212525210a33659f03ea5787903eb9a8b7db1eefb9a38683667",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v41\\media-payloads\\videoprt.sys": "200fa3a46e96b59378f18850681a9f1d4ce9c778493ccc0288c41654d656e41a"
+  }
+}

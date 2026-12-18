@@ -1,0 +1,20 @@
+[
+  {
+    "source": "C:\\Users\\user\\.codex\\attachments\\eab8b083-850f-40f8-9855-6b8e5a2bbd75\\Texto pegado.txt",
+    "copy": "investigacion-prefijos-inicial.txt",
+    "sha256": "53dd76963f184d256e0086bf7716e6af239dc10928b30c3402d9b43724ba1d75",
+    "bytes": 5205
+  },
+  {
+    "source": "C:\\Users\\user\\.codex\\attachments\\53d656d9-3e64-492d-9e19-ff14b4a1fc12\\Texto pegado.txt",
+    "copy": "auditoria-prefijos-especifica.txt",
+    "sha256": "474a5e7c0f914619dca415dece9388079fb373b4eb7f7c360e1967cbcedef7e4",
+    "bytes": 5239
+  },
+  {
+    "source": "C:\\Users\\user\\.codex\\attachments\\4d89fc71-638e-4094-9bd2-6db5df5b9d25\\Texto pegado.txt",
+    "copy": "superoptimizacion-v55-vigente.txt",
+    "sha256": "2cb639233c37019e278b30e59748f3f91166947cc2c32a7881ca6bf1a468ace4",
+    "bytes": 7216
+  }
+]

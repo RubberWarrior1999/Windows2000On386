@@ -1,0 +1,10 @@
+{
+  "registry": "C:\\Users\\user\\Downloads\\x86-instrumentation-limitations\\registry.json",
+  "issue": "IDIV-USE32-INT64MIN-MINUS1-20261203",
+  "immutable_entry": {
+    "path": "C:\\Users\\user\\Downloads\\x86-instrumentation-limitations\\immutable\\objects\\6c\\6caffc76cb6c159723333675077e7f34b6215a638ba7ba6049232c27607feac8",
+    "sha256": "6caffc76cb6c159723333675077e7f34b6215a638ba7ba6049232c27607feac8"
+  },
+  "methodology": "C:\\Users\\user\\Downloads\\win2000-386-plan\\tooling-limitations\\IDIV-USE32-INT64MIN-MINUS1-20261203\\methodology-6caffc76cb6c.md",
+  "media_or_optimizer_code_changed": false
+}

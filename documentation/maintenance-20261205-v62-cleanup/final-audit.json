@@ -1,0 +1,12 @@
+{
+  "removed_disks": 20,
+  "remaining_RAWs": 1,
+  "remaining_Windows2000_ISOs": 1,
+  "removed_allocated_GiB": 14.018333435058594,
+  "removed_logical_GiB": 42.20123291015625,
+  "CAS_manifests_retained_and_unchanged": true,
+  "all_removal_receipts_match_plan": true,
+  "checkpoint_read_only": true,
+  "ISO_and_checkpoint_hashes_verified_after_removal": true,
+  "report": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261205-v62-cleanup\\result.json"
+}

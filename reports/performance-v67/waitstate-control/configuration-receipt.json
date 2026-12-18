@@ -1,0 +1,26 @@
+{
+  "before_text_SHA256": "eee42ec307aad8f45d97cdaa8919e0193bbb09332b91e40c97562655f99f7aac",
+  "after_file_SHA256": "bdb692a0ac924c8e274f864832c4eb41ae7a47e4e7fd9046543d1d731e475422",
+  "changed_keys": [
+    "Machine.cpu_waitstates"
+  ],
+  "before_default": 0,
+  "after": 1,
+  "disk_SHA256_unchanged": "a37320df19c54dbef5c7341e0f51efca6216ddd6ff1d8fd4073f579aae4c3d93",
+  "emulator_SHA256": "3ad763a69d9bd190266c3c9cc33e67e7e0683dafb4f19a32fb30fce466b9c1f9",
+  "emulator_binary_modified": false,
+  "kernel_and_HAL_modified": false,
+  "performance_profile_host_gate": {
+    "selected": "86box52-precomputed",
+    "experimental_components_allowed": true,
+    "reason": "Exact local86Box5.2 interpreter and CPU configuration match the completed tests",
+    "diagnostic_exception_allowed": true,
+    "Windows_D1_identification_used_as_evidence": false,
+    "physical_hardware_qualified": false,
+    "integration_permission_transferred_to_other_projects": false,
+    "scope": "Component selection plan only; no ISO, disk, installation or production promotion is performed"
+  },
+  "profile_gate_is_not_a_new_kernel_selection": true,
+  "intended_prediction": "Prefetch2 at all four checkpoints; reduced warm/cold calibration difference",
+  "global_optimization_admitted": false
+}

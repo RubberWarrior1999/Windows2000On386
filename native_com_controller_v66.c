@@ -1,0 +1,20 @@
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+static HANDLE logh;
+static void text(const char *s){DWORD n=0,w;while(s[n])n++;if(logh!=INVALID_HANDLE_VALUE){WriteFile(logh,s,n,&w,0);FlushFileBuffers(logh);}}
+static void hex(DWORD n){char b[11];unsigned i;b[0]='0';b[1]='x';for(i=0;i<8;i++)b[i+2]="0123456789abcdef"[(n>>(28-4*i))&15];b[10]=0;text(b);}
+static int contains(const char *p,const char *s){unsigned i,j;for(i=0;p[i];i++){for(j=0;s[j]&&p[i+j]==s[j];j++);if(!s[j])return 1;}return 0;}
+static void rootpath(char *p,const char *name){char w[MAX_PATH];GetWindowsDirectoryA(w,MAX_PATH);p[0]=w[0];p[1]=':';p[2]='\\';p[3]=0;lstrcatA(p,name);}
+static int phasewrite(const char *p,DWORD phase){HANDLE h;DWORD n=0;h=CreateFileA(p,GENERIC_WRITE,FILE_SHARE_READ,0,CREATE_ALWAYS,FILE_ATTRIBUTE_NORMAL,0);if(h==INVALID_HANDLE_VALUE)return 0;WriteFile(h,&phase,4,&n,0);FlushFileBuffers(h);CloseHandle(h);return n==4;}
+static int shutdown_request(UINT flags){HANDLE token;TOKEN_PRIVILEGES t;DWORD e;if(!OpenProcessToken(GetCurrentProcess(),TOKEN_ADJUST_PRIVILEGES|TOKEN_QUERY,&token))return 0;t.PrivilegeCount=1;if(!LookupPrivilegeValueA(0,SE_SHUTDOWN_NAME,&t.Privileges[0].Luid)){CloseHandle(token);return 0;}t.Privileges[0].Attributes=SE_PRIVILEGE_ENABLED;SetLastError(0);if(!AdjustTokenPrivileges(token,FALSE,&t,0,0,0)){CloseHandle(token);return 0;}e=GetLastError();CloseHandle(token);if(e!=ERROR_SUCCESS){SetLastError(e);return 0;}return ExitWindowsEx(flags,0);}
+void WINAPI start(void){char phasepath[MAX_PATH],logpath[MAX_PATH],sourcepath[MAX_PATH],copy[MAX_PATH],worker[MAX_PATH];DWORD phase=0,n=0,exitcode=0,size,i;HANDLE h;STARTUPINFOA s;PROCESS_INFORMATION p;char *bytes;int structure=0;
+rootpath(phasepath,"DX66.PHS");rootpath(logpath,"DX66CTL.TXT");logh=CreateFileA(logpath,GENERIC_WRITE,FILE_SHARE_READ,0,OPEN_ALWAYS,FILE_ATTRIBUTE_NORMAL,0);if(logh==INVALID_HANDLE_VALUE)ExitProcess(2);SetFilePointer(logh,0,0,FILE_END);
+h=CreateFileA(phasepath,GENERIC_READ,FILE_SHARE_READ,0,OPEN_EXISTING,0,0);if(h!=INVALID_HANDLE_VALUE){ReadFile(h,&phase,4,&n,0);CloseHandle(h);if(n!=4)phase=100;}
+text("BOOT_PHASE ");hex(phase);text(" PID ");hex(GetCurrentProcessId());text(" TICKS ");hex(GetTickCount());text("\r\n");
+if(phase==1){text("REBOOT_REACHED_STARTUP\r\n");if(!phasewrite(phasepath,2))goto failed;text("NATIVE_SHUTDOWN_REQUEST\r\n");if(!shutdown_request(EWX_SHUTDOWN))goto failed;CloseHandle(logh);ExitProcess(0);}
+if(phase!=0){text("NO_REEXECUTION\r\n");CloseHandle(logh);ExitProcess(0);}
+GetWindowsDirectoryA(worker,MAX_PATH);lstrcatA(worker,"\\SYSTEM32\\B66COM.EXE");for(i=0;i<sizeof(s);i++)((BYTE*)&s)[i]=0;for(i=0;i<sizeof(p);i++)((BYTE*)&p)[i]=0;s.cb=sizeof(s);s.dwFlags=STARTF_USESHOWWINDOW;s.wShowWindow=SW_HIDE;
+text("EXECUTING_EXISTING_R3\r\n");if(!CreateProcessA(worker,0,0,0,FALSE,CREATE_NO_WINDOW,0,0,&s,&p))goto failed;CloseHandle(p.hThread);WaitForSingleObject(p.hProcess,INFINITE);GetExitCodeProcess(p.hProcess,&exitcode);CloseHandle(p.hProcess);text("CHILD_EXIT ");hex(exitcode);text("\r\n");
+rootpath(sourcepath,"DXT65.TXT");rootpath(copy,"DX66COM1.TXT");if(!CopyFileA(sourcepath,copy,FALSE))goto failed;h=CreateFileA(copy,GENERIC_READ,FILE_SHARE_READ,0,OPEN_EXISTING,0,0);if(h==INVALID_HANDLE_VALUE)goto failed;size=GetFileSize(h,0);if(size==0||size>1048576){CloseHandle(h);goto failed;}bytes=(char*)HeapAlloc(GetProcessHeap(),0,size+1);if(!bytes){CloseHandle(h);goto failed;}ReadFile(h,bytes,size,&n,0);CloseHandle(h);bytes[n]=0;structure=n==size&&contains(bytes,"BINDING_PASS\r\n")&&contains(bytes,"\r\nCOMPLETE\r\n");for(i=0;i<n;i++)if(bytes[i]!=13&&bytes[i]!=10&&bytes[i]!=9&&(bytes[i]<32||bytes[i]>126))structure=0;HeapFree(GetProcessHeap(),0,bytes);
+text(structure?"COM_LOG_STRUCTURE_PASS_PENDING_FUNCTIONAL_REVIEW\r\n":"COM_LOG_STRUCTURE_REJECTED\r\n");if(exitcode||!structure)goto failed;if(!phasewrite(phasepath,1))goto failed;text("NATIVE_REBOOT_REQUEST\r\n");if(!shutdown_request(EWX_REBOOT))goto failed;CloseHandle(logh);ExitProcess(0);
+failed:text("CONTROLLER_BLOCKED ERROR ");hex(GetLastError());text("\r\n");CloseHandle(logh);ExitProcess(3);}

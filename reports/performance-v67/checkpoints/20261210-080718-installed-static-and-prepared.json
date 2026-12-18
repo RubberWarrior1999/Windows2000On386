@@ -1,0 +1,14 @@
+{
+  "unix": 1796890038.8657343,
+  "status": "INSTALLED_CRT_STATIC_CONDITIONAL_PROOFS_AND_FUNCTIONAL_PREPARATION_NO_VM",
+  "current_state_SHA256": "60b24f554821d30f3343d1237b9ed73903c457ae49059d0e68d2505d50e073ca",
+  "prior_archive_SHA256": "26e14b9a6539f79f9d334d9ba3217fe6cb8977dc5eb155b6881699253b392f01",
+  "sources": {
+    "installed-msvcrt-entry-audit/audit.json": "51f4f28f628a20efb0d3b9d0731108dca86cafbf879f2a407cc3ca63d4beb43f",
+    "installed-msvcrt-memory-composition/composition.json": "c01de5d633acb30e4c566b335783e31bf9650a6427104c59007327d0dc513f78",
+    "installed-msvcrt-functional/build.json": "90bb99b57d549263aaa988bbd283678ee1317d94973f3e7b77d3be60b14b394e",
+    "installed-msvcrt-functional/wrapper-independent-check.json": "b64e6b3bfd97c121cfc78f13356dd4e112aa721259b938c5f2d01e3b65181742"
+  },
+  "protected_reference_unchanged": true,
+  "no_system_integration": true
+}

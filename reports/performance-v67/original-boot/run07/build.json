@@ -1,0 +1,125 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_native_confirmation_v67.c",
+  "source_sha256": "9b6b83217b9cfb28bb39fe964b658e08d7a9ff3cd3c0aa462e0e46432b71149a",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\native-confirmation\\probe-short-native-r1.exe",
+  "exe_sha256": "6102b1fcfeb7cac1e45e60e6408b89c76bd4a35ab3fe0d16470b2c52968a0bcc",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\native-confirmation\\probe-short-native-r1.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_native_confirmation_v67.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-lgdi32"
+  ],
+  "family": "reference-stress",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "phase_VA": 4231648,
+  "ready_VA": 4225280,
+  "rows_VA": 4225504,
+  "baseline_VA": 4225312,
+  "maintenance_VA": 4225440,
+  "diagnostic_VA": 4225024,
+  "stress_rows_VA": 4218880,
+  "extra_files": [],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    1,
+    3
+  ],
+  "has_timed_work": false,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 3600,
+  "checkpoint_guest_ms": 90000,
+  "stability_guest_ms_per_boot": 10000,
+  "source_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "system_DLLs_modified": false,
+  "private_CRTs_loaded": false,
+  "thread_diagnostic": "WaitAll return and immediate GetLastError; individual waits and exit codes; worker counters and hashes",
+  "errors_trigger_native_shutdown": true,
+  "source_headers": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\stability_native_confirmation_v67.h",
+      "SHA256": "d1259cb9c2d4e18e5dd98913a77ac4ca4c12f2dfbb09cec58089f25c0962fd03"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reference_threads_v67_r4.h",
+      "SHA256": "656660bf2a26e69b2c506d2b0b13ba1e5463ff34f212404349cc4e6179900145"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_storage_integrity_v66.c",
+      "SHA256": "6bd05fe5e7d2b0aad84dceee36d5dd2ef112d99e94464deb1ed4f4d3d5d21a41"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\native_boot_check_v66.h",
+      "SHA256": "5c07b7b3fcc1a826ed0e871b213cd0f68ea6d7f768c61493d90772d9eeb8ef14"
+    }
+  ],
+  "snapshot_pages_pinned": true,
+  "original_prepared_not_executed": true,
+  "early_thread_diagnostics": true,
+  "errors_trigger_native_shutdown_before_prolonged_load": true,
+  "wait_all_success_predicate": "unsigned(status - WAIT_OBJECT_0) < nCount",
+  "power_transition_phases": [
+    3
+  ],
+  "parent_case": "original-boot/run05",
+  "allow_native_autochk_dirty_input": true,
+  "expected_persistent_file_receipts": {
+    "/B67R002.BIN": "2877a706ddfd4c114da2a8c04b8f6452408f33616447840d66c548ede17ed561",
+    "/B67R003.BIN": "b9db106b7f5f2eb6148750ccbd8ef3fc3ef73f83af9761090195426b1e005107",
+    "/B67SIO.BIN": "3f9df8c3c784ac7330ba7d0e999a337dbe94afdeb4f0cc91961d708e143426b7"
+  },
+  "scope": "Short native Autochk/desktop/shutdown confirmation over the archived disk after both prolonged workloads; original four checkpoints and interrupted host result are preserved",
+  "preserved_parent_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\slot-archives\\v67-native-confirmation-win32k-length-recurrence.json",
+  "startup": "/DOCUME~1/ALLUSE~1.1/STARTM~1/PROGRAMS/STARTUP/B43PROBE.EXE",
+  "expected_disk_SHA256": "4ab1c32958cffdcf253bcc607dffdc347ba6537a18eedd7e8d15b432311880db",
+  "allocation_repair_journal": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run06\\WIN32K-overlong-chain-repair.json"
+}

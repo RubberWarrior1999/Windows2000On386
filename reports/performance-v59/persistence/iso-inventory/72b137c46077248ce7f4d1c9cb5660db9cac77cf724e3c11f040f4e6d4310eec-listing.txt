@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\72b137c46077248ce7f4d1c9cb5660db9cac77cf724e3c11f040f4e6d4310eec-au7879~1.cab: d3dcsx_42.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\72b137c46077248ce7f4d1c9cb5660db9cac77cf724e3c11f040f4e6d4310eec-au7879~1.cab: d3dcsx_42_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\72b137c46077248ce7f4d1c9cb5660db9cac77cf724e3c11f040f4e6d4310eec-au7879~1.cab: d3dcsx_42_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\72b137c46077248ce7f4d1c9cb5660db9cac77cf724e3c11f040f4e6d4310eec-au7879~1.cab: d3dcsx_42_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\72b137c46077248ce7f4d1c9cb5660db9cac77cf724e3c11f040f4e6d4310eec-au7879~1.cab: AUG2009_d3dcsx_42_x86.inf
+
+5 total de archivos.

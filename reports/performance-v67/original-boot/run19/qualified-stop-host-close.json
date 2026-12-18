@@ -1,0 +1,13 @@
+{
+  "request": "WM_CLOSE on exact owned hidden desktop windows",
+  "windows": [
+    {
+      "handle": 3868948,
+      "title": "vm - 86Box 5.2 [build 8000]"
+    }
+  ],
+  "process_exited": true,
+  "exit_code": 0,
+  "forced": false,
+  "Windows_clean_shutdown": false
+}

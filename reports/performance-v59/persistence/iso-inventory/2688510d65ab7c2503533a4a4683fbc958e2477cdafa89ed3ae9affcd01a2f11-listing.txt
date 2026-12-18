@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\2688510d65ab7c2503533a4a4683fbc958e2477cdafa89ed3ae9affcd01a2f11-jucbb1~1.cab: xactengine3_1.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\2688510d65ab7c2503533a4a4683fbc958e2477cdafa89ed3ae9affcd01a2f11-jucbb1~1.cab: XACT3_1_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\2688510d65ab7c2503533a4a4683fbc958e2477cdafa89ed3ae9affcd01a2f11-jucbb1~1.cab: XACT3_1_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\2688510d65ab7c2503533a4a4683fbc958e2477cdafa89ed3ae9affcd01a2f11-jucbb1~1.cab: XACT3_1_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\2688510d65ab7c2503533a4a4683fbc958e2477cdafa89ed3ae9affcd01a2f11-jucbb1~1.cab: Jun2008_XACT_x86.inf
+
+5 total de archivos.

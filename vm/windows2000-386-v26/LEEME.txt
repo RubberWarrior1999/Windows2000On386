@@ -1,0 +1,18 @@
+Instalación actual de Windows 2000, consolidada como v26 el 14 de octubre de 2026.
+
+Acceso directo: C:\Users\user\Downloads\Windows 2000 - 386 v26.lnk
+ISO: C:\Users\user\Downloads\Windows 2000 - 386 installer v26 experimental.iso
+Disco: windows2000-v26-2gb.img
+
+86box.cfg conserva los últimos ajustes de hardware del usuario, incluido WinChip2A/m5ata y MicroTouch TouchPen. Solo se actualizaron las rutas del disco y la ISO; no se arrancó la VM durante la limpieza.
+
+86box-Samuel-InPort-verified.cfg conserva como alternativa la configuración Supermicro 370SLM/Samuel/Microsoft InPort comprobada anteriormente. Ambos perfiles usan el mismo disco: no abrirlos simultáneamente.
+
+La imagen de disco conserva exactamente los mismos bytes que antes del traslado.
+SHA256 al consolidar: aff2f97f7317c39ae4da33ea4f544916ae8333ba0b3d91f3411bd4ec5b41cd4a
+El hash cambiará cuando Windows vuelva a escribir en el disco.
+
+Documentación bilingüe: ..\..\documentation\history-v1-v26\index.html
+Registro de limpieza: ..\..\reports\cleanup-old-versions-20261014\result.json
+
+La numeración v26 identifica los medios actuales; no convierte la instalación experimental en una validación completa de todas las placas o componentes.

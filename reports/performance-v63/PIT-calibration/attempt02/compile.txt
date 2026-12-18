@@ -1,0 +1,6 @@
+In file included from C:/Users/user/Downloads/StreetChaves_1.5A/reconstruccion_cpp/herramientas/w64devkit/include/ddk/ntddk.h:38,
+                 from C:\Users\user\Downloads\win2000-386-plan\clock_pit_driver_v63.c:1:
+C:\Users\user\Downloads\StreetChaves_1.5A\reconstruccion_cpp\herramientas\w64devkit\include\ddk/wdm.h:6633:9: error: unknown type name 'SYSTEM_POWER_STATE_CONTEXT'; did you mean 'SYSTEM_POWER_STATE'?
+ 6633 |         SYSTEM_POWER_STATE_CONTEXT SystemPowerStateContext;
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~
+      |         SYSTEM_POWER_STATE

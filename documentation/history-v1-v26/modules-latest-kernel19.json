@@ -1,0 +1,943 @@
+[
+  {
+    "module": "1394bus.sys",
+    "source_sha256": "49be92cb77bef5a0db44e76d94b968ae63c6269f21a0aa43a5dc1b461bba5720",
+    "domain": "driver",
+    "sites": 134,
+    "operations": {
+      "bswap": 134
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "a1base.sys",
+    "source_sha256": "218252d8081a8a265d791a6b38f023ac68a513fadf6a46987f4b89f8e4c4cc03",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "acpi.sys",
+    "source_sha256": "ab3e720cc7dc1f15bc01dbb42d751f21b6e1562cf8262e6b64dece62f7336c58",
+    "domain": "driver",
+    "sites": 4,
+    "operations": {
+      "cmpxchg": 4
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "afd.sys",
+    "source_sha256": "5c43ba799e6e07d46a195241bdd27d0b35290b0d493047632fa3207e9b566560",
+    "domain": "driver",
+    "sites": 276,
+    "operations": {
+      "cmpxchg": 27,
+      "xadd": 249
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "b1cbase.sys",
+    "source_sha256": "fac19fc18500a50cb4e8809f1f1946f50d031504acc887cca4ae8479c3820372",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "banshee.dll",
+    "source_sha256": "f7a3da67f6fc22fb6c407a4a36af2dcefafbd98d5b4346f4223b8d195f6d2610",
+    "domain": "driver",
+    "sites": 4,
+    "operations": {
+      "bswap": 4
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "dxapi.sys",
+    "source_sha256": "943e53683ce11630f3dd4954208c1f1e16c2b59efd4f4f4b977c794a4aa1abb7",
+    "domain": "driver",
+    "sites": 1,
+    "operations": {
+      "xadd": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "fbase.sys",
+    "source_sha256": "2c2a16c9012dbf5f697863b8a3021d853d3ceb10ad28a93e37fa735a7cf47a4d",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "fips.sys",
+    "source_sha256": "90528f7f8315d46ed554592531a05f54d6cf44f4e1b7838d9a2e62d40f0fa6e4",
+    "domain": "driver",
+    "sites": 3,
+    "operations": {
+      "cmpxchg": 2,
+      "xadd": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "fpcibase.sys",
+    "source_sha256": "9127a06f0256e608f35f3989cfda7fa555f6837cf6d5e57a2d28add4f98bbeff",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "fpcmbase.sys",
+    "source_sha256": "53d73c0b0dd6968481e9216ec303f3a397489e4c408ba2f2dbdcd00e95a85a71",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "fpnpbase.sys",
+    "source_sha256": "bf1ebd31214755345329770185f99a73f971d5bd5bb618ac05aa667cdcbb0e60",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "fusbbase.sys",
+    "source_sha256": "288d0a926a2cc1d98901c29bd27d57370dc4a678544837dbf48310371bc5d66e",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "fxusbase.sys",
+    "source_sha256": "75aa18685056cf44d1e608a37ec200a886d3408e5a330f9f66d90b7071fa9315",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "ipfltdrv.sys",
+    "source_sha256": "f5e1c78f96a7c1e94a2a6927b28a3be3cc047a5e791345f395c887831a534503",
+    "domain": "driver",
+    "sites": 74,
+    "operations": {
+      "xadd": 74
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "ipsec.sys",
+    "source_sha256": "f620cd500dda650d7fb945b205aa9d68cd42038b07eb064d9ed1c557df88a98a",
+    "domain": "driver",
+    "sites": 153,
+    "operations": {
+      "xadd": 151,
+      "cmpxchg": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "ksecdd.sys",
+    "source_sha256": "4038e2e1a1a52edd0c2fcfc72ffaaf2639ed4468bd63ea4c797dbd2ce3d46772",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "cmpxchg": 1,
+      "xadd": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "lvcodek.sys",
+    "source_sha256": "cdb704a9096ddab76ae12207f36cb5f66eb5678c8384f2613185cefb9dba5cc6",
+    "domain": "driver",
+    "sites": 18,
+    "operations": {
+      "bswap": 18
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "msdv.sys",
+    "source_sha256": "0c7fb8c17f5ea058cd65ce8f5e6fe47b76b99fad4a59667974c2989c99468078",
+    "domain": "driver",
+    "sites": 7,
+    "operations": {
+      "bswap": 7
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "msircomm.sys",
+    "source_sha256": "db6653d618b90b52388d6513f1f56ce5827079b528f371f9a4d83ae755a4e14b",
+    "domain": "driver",
+    "sites": 2,
+    "operations": {
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "netbt.sys",
+    "source_sha256": "b2ea2c3586427b7d575cc2877812c617632fd529994814827598b023d5d8830d",
+    "domain": "driver",
+    "sites": 98,
+    "operations": {
+      "xadd": 98
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "ntfs.sys",
+    "source_sha256": "1b9d38390fb3111eeebdf9f9a496a202525f118b4e77abfe9f4420a607c5ba60",
+    "domain": "driver",
+    "sites": 105,
+    "operations": {
+      "xadd": 103,
+      "cmpxchg": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "ntfs40.sys",
+    "source_sha256": "6e1c4c10c3df3712cfed9a531395e8d570f1631d42144d0e16788d9baf8d37a2",
+    "domain": "driver",
+    "sites": 62,
+    "operations": {
+      "xadd": 62
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "nwlnkflt.sys",
+    "source_sha256": "f0f67ef092e4f09f409a5bdc54ec70ff1ef750d18531c7928465d7b35c9a7310",
+    "domain": "driver",
+    "sites": 5,
+    "operations": {
+      "xadd": 5
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "nwlnkfwd.sys",
+    "source_sha256": "6431a2a1e62bff5b94d78b191225cc8c8265d61fb081e611a3aaf3423c3508d0",
+    "domain": "driver",
+    "sites": 249,
+    "operations": {
+      "xadd": 244,
+      "cmpxchg": 5
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "nwlnkipx.sys",
+    "source_sha256": "25760421ad97b628d5550f86e0bb88006689c48cfe43d051cbb993bebea140d3",
+    "domain": "driver",
+    "sites": 358,
+    "operations": {
+      "xadd": 358
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "nwlnknb.sys",
+    "source_sha256": "206f7cb7911f1e118741e20c1a768a579a03ba04b73d6b57ff2c103ac6e35e8d",
+    "domain": "driver",
+    "sites": 65,
+    "operations": {
+      "xadd": 65
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "nwlnkspx.sys",
+    "source_sha256": "a5add971dc05bcc0db81d397ecf3bd225f009f54d93f9d602c821372c0693f4f",
+    "domain": "driver",
+    "sites": 68,
+    "operations": {
+      "xadd": 68
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "nwsap.sys",
+    "source_sha256": "b3b322f90674b3e6684db87b821eba7224bf63849cccf3d934e29ff39a40f5b8",
+    "domain": "driver",
+    "sites": 5,
+    "operations": {
+      "xadd": 5
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "nwsipx32.sys",
+    "source_sha256": "ef2c61d115da0eeb472b76ed2437c124dd0451a71220081e975a2024bbcf2a66",
+    "domain": "driver",
+    "sites": 38,
+    "operations": {
+      "cmpxchg": 38
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "ohci1394.sys",
+    "source_sha256": "2706bc430dd38042db0ae8c4a30de96802f627047f527c48d6b460430b86b507",
+    "domain": "driver",
+    "sites": 24,
+    "operations": {
+      "bswap": 24
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "pca200e.sys",
+    "source_sha256": "dd043ea312677de335a6fd84d93607a077a6b700caed03a438d2d40e8fe1839a",
+    "domain": "driver",
+    "sites": 11,
+    "operations": {
+      "bswap": 11
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "perm2dll.dll",
+    "source_sha256": "fa6d595c2caa48fb972872df9e06780e1b1bb9082f1ec178f9758642062106ea",
+    "domain": "driver",
+    "sites": 9,
+    "operations": {
+      "bswap": 9
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "psched.sys",
+    "source_sha256": "c204cd6953da16fc999c46ee2a195b564de9e36ebec15ce064e0d58db5bb1cc3",
+    "domain": "driver",
+    "sites": 89,
+    "operations": {
+      "xadd": 89
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "sbp2port.sys",
+    "source_sha256": "23eb29817a56adaf29461af9f707f22de25cf138cc0fd0f53bcd39b43ff3a85d",
+    "domain": "driver",
+    "sites": 85,
+    "operations": {
+      "bswap": 85
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "sonydcam.sys",
+    "source_sha256": "1bcf1ff11688570103152d33185c55bdcdbc9084124cf4f10b66033d025479af",
+    "domain": "driver",
+    "sites": 9,
+    "operations": {
+      "bswap": 9
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "spud.sys",
+    "source_sha256": "06525155107d75f41c1e2477453cda56645b139cbc75559a74b55cc7c58a8efe",
+    "domain": "driver",
+    "sites": 14,
+    "operations": {
+      "cmpxchg": 2,
+      "xadd": 12
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "srv.sys",
+    "source_sha256": "52ce28bde2dbef839ece0f894f1e7927c53a993697c8c265f9d359441f9c7359",
+    "domain": "driver",
+    "sites": 3,
+    "operations": {
+      "cmpxchg": 2,
+      "xadd": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "tcpip.sys",
+    "source_sha256": "80af01f8079a33934d674ca71fd4b90256119cf720a476996b31d055253a74fc",
+    "domain": "driver",
+    "sites": 262,
+    "operations": {
+      "xadd": 245,
+      "bswap": 15,
+      "cmpxchg": 1,
+      "cmpxchg8b": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "vga.dll",
+    "source_sha256": "900d42f45391225b227cdfc4337b180542b46d0856d65ac11bee6526b89faee6",
+    "domain": "driver",
+    "sites": 13,
+    "operations": {
+      "bswap": 13
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "videoprt.sys",
+    "source_sha256": "40cd79d6c94bdffdcc6e384255b2eb4e7d3860a5dea95ca2368fd4e41db1fa5b",
+    "domain": "driver",
+    "sites": 5,
+    "operations": {
+      "xadd": 5
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "voodoo3.dll",
+    "source_sha256": "df62058d6470b91596140ac531fd1cfd28e2309158579715b2fb1787ff164e65",
+    "domain": "driver",
+    "sites": 4,
+    "operations": {
+      "bswap": 4
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "win32k.sys",
+    "source_sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+    "domain": "driver",
+    "sites": 48,
+    "operations": {
+      "xadd": 43,
+      "bswap": 3,
+      "cmpxchg": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "ntkrnlmp.exe",
+    "source_sha256": "0475b4d13494a377af1cbcc6b3a9f20074460424a97c260766b1c8e1effc2c81",
+    "domain": "kernel",
+    "sites": 390,
+    "operations": {
+      "xadd": 356,
+      "cmpxchg": 27,
+      "invlpg": 4,
+      "bswap": 3
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe"
+    ]
+  },
+  {
+    "module": "ntoskrnl.exe",
+    "source_sha256": "84172dbd7e148dcf6e87c2e75e0c8716b3afcb6041b39802f63fd7fb67d7a152",
+    "domain": "kernel",
+    "sites": 542,
+    "operations": {
+      "xadd": 369,
+      "cmpxchg": 126,
+      "invlpg": 44,
+      "bswap": 3
+    },
+    "handler_kernels": [
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "amstream.dll",
+    "source_sha256": "b7038cd1cb7f17de9e8a978f1b4014fb8d60ff4260fda4b8fbafa1bde816827e",
+    "domain": "user",
+    "sites": 1,
+    "operations": {
+      "bswap": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "autochk.exe",
+    "source_sha256": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+    "domain": "user",
+    "sites": 25,
+    "operations": {
+      "cmpxchg": 10,
+      "xadd": 15
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "autoconv.exe",
+    "source_sha256": "e78375e6c40ee2911b70cfb8f4f337ce4b36ac303b63679a19c1e9fd0b18f737",
+    "domain": "user",
+    "sites": 25,
+    "operations": {
+      "cmpxchg": 10,
+      "xadd": 15
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "autofmt.exe",
+    "source_sha256": "1f090cc904215030e76142e1b39918d2fbc60604acb9b0f0b242b8ece8888f29",
+    "domain": "user",
+    "sites": 25,
+    "operations": {
+      "cmpxchg": 10,
+      "xadd": 15
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "cdosys.dll",
+    "source_sha256": "d4d49052b4693ab9f251c61500b0c2753eb4b9b96d224709a5618fddc7c890ec",
+    "domain": "user",
+    "sites": 1,
+    "operations": {
+      "bswap": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "csrsrv.dll",
+    "source_sha256": "5d44ce825884db2caac5a2c122c41d459abd982b366ade58c90df52d2c78083d",
+    "domain": "user",
+    "sites": 11,
+    "operations": {
+      "xadd": 11
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "dxtmsft3.dll",
+    "source_sha256": "1b73b28a2c190adcfefce9b5cbc40eec8f9a3a97575459fc1806c5d360da453f",
+    "domain": "user",
+    "sites": 2,
+    "operations": {
+      "bswap": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "esent.dll",
+    "source_sha256": "c7394e9a1c7d1edabf4992c2efa596a1cd142048e8608dae2c401f33d76a6f38",
+    "domain": "user",
+    "sites": 797,
+    "operations": {
+      "cmpxchg": 665,
+      "xadd": 132
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "imm32.dll",
+    "source_sha256": "6f13b5022e20705417ab5d5c0890ef19d68cdc467c5238158ff3f637213e1200",
+    "domain": "user",
+    "sites": 5,
+    "operations": {
+      "xadd": 5
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "kernel32.dll",
+    "source_sha256": "52a28a95bf1db9a9cd5638dac050d59dd47ab22d305b7b3d9e742a1f6a227975",
+    "domain": "user",
+    "sites": 5,
+    "operations": {
+      "xadd": 3,
+      "cmpxchg": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "kernel32.dll",
+    "source_sha256": "6b05b0749b5dd86da94cc4acd062ca05472509f70216b56cd4a5b9809c602e73",
+    "domain": "user",
+    "sites": 5,
+    "operations": {
+      "xadd": 3,
+      "cmpxchg": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "msdart32.dll",
+    "source_sha256": "309e19b7165cca0803211f4c1f546a789fb844199ae07f0493bb05bb2d99cebc",
+    "domain": "user",
+    "sites": 2,
+    "operations": {
+      "cmpxchg": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "msxml.dll",
+    "source_sha256": "4df536f5d50527a1c58175b3c7337d1103381f2d8b2b6a367b3fb0ec7b4ef687",
+    "domain": "user",
+    "sites": 2,
+    "operations": {
+      "cmpxchg": 1,
+      "xadd": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "ntdll.dll",
+    "source_sha256": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+    "domain": "user",
+    "sites": 99,
+    "operations": {
+      "cmpxchg": 11,
+      "xadd": 82,
+      "bswap": 3,
+      "cmpxchg8b": 3
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "odbc32.dll",
+    "source_sha256": "fa533bc8bd75f486d7a5a0fb2b1c7e00404b2cb2e482d97b2b52ffb661b69d99",
+    "domain": "user",
+    "sites": 14,
+    "operations": {
+      "cmpxchg": 14
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "qdv.dll",
+    "source_sha256": "fb617fe26787e47b415811053c53b4c6ae0bec80873cf7811339acde77191ca0",
+    "domain": "user",
+    "sites": 20,
+    "operations": {
+      "bswap": 20
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "qdvd.dll",
+    "source_sha256": "0d2b0650dcb4c0c0c70d359fb9e367ebce996e2eacf033b41563f5b398b3fcf9",
+    "domain": "user",
+    "sites": 2,
+    "operations": {
+      "bswap": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "quartz.dll",
+    "source_sha256": "07b4c1c3fd39fa5ca86e443db9ddcb22c1ec36d4da28d06df78ca64fb5917222",
+    "domain": "user",
+    "sites": 8,
+    "operations": {
+      "bswap": 8
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "shlwapi.dll",
+    "source_sha256": "33cadda2019384cfdf94e2fd0342b88105cdcb63f7a6e588860c8d89629d7d46",
+    "domain": "user",
+    "sites": 1,
+    "operations": {
+      "cmpxchg": 1
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "txfaux.dll",
+    "source_sha256": "2d17a1984c2ee23d52ffeb2a405d7eb65984230befa09562d0d2324dc48ecee4",
+    "domain": "user",
+    "sites": 159,
+    "operations": {
+      "cmpxchg": 25,
+      "xadd": 134
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "update.exe",
+    "source_sha256": "1093c3ae9be9197fd49c0773888ecbe6e6985eada9df01af46c52a9c305a50b2",
+    "domain": "user",
+    "sites": 2,
+    "operations": {
+      "cmpxchg": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "update.exe",
+    "source_sha256": "480bbbbd89d8275bacdd5cfce22d845785de61a1fbee787ebd2f67c54eaf3e21",
+    "domain": "user",
+    "sites": 6,
+    "operations": {
+      "cmpxchg": 6
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "update.exe",
+    "source_sha256": "fadc30d8a636762c424ff4f49d528f22d59c46c20c24c5c4b73badb4deb5e8a1",
+    "domain": "user",
+    "sites": 5,
+    "operations": {
+      "cmpxchg": 5
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "user32.dll",
+    "source_sha256": "291210cf381dc269f8847a86e59a7cf775e5dd4086f94ff1266714f34ff55063",
+    "domain": "user",
+    "sites": 8,
+    "operations": {
+      "cmpxchg": 6,
+      "xadd": 2
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  },
+  {
+    "module": "winhttp.dll",
+    "source_sha256": "a4317d61d62a9564836aeb25887cc727468e26c174d64da54ed54e3ab9f11b84",
+    "domain": "user",
+    "sites": 128,
+    "operations": {
+      "bswap": 1,
+      "xadd": 104,
+      "cmpxchg": 23
+    },
+    "handler_kernels": [
+      "ntkrnlmp.exe",
+      "ntoskrnl.exe"
+    ]
+  }
+]

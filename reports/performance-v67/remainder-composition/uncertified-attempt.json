@@ -1,0 +1,9 @@
+{
+  "status": "INCONCLUSIVE_UNKNOWN_NOT_A_PROOF",
+  "query": "div10-thread-local-commutation",
+  "configured_timeout_ms": 15000,
+  "observed_result": "unknown",
+  "reason_unknown_not_retained": true,
+  "source_SHA256": "94823f6a4fdeb14ac7c19f120848fbc0da5ed169bfb12d8da573e60b385cdc60",
+  "scope": "Combined symbolic arithmetic and extensional array query; no candidate admitted, no VM interrupted."
+}

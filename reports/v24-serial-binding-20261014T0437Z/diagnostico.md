@@ -1,0 +1,13 @@
+# Ratón serie Microsoft: asociación PnP y prueba física
+
+El usuario confirmó que el ratón serie Microsoft se mueve y hace clic después de añadir la asociación con sermouse. También confirmó previamente funcionamiento de Microsoft InPort, teclado y ratón PS/2. Estas confirmaciones corresponden a la copia de prueba v24; no validan todos los modelos de placa ni todos los protocolos serie.
+
+Antes del cambio, la nueva instancia SERENUM Mouse 1&f691522&0&0000 tenía HardwareID *PNP0F01 y CompatibleIDs SERIAL_MOUSE, sin Service ni ClassGUID. Se añadieron únicamente Service=sermouse y la clase Mouse en CriticalDeviceDatabase para ambos identificadores en ControlSet001 y ControlSet002 (8 valores). Los demás valores y los bytes del disco fuera de los rangos de la modificación se verificaron con el aplicador; report.json y los rangos de rollback conservan la evidencia.
+
+La captura de RAM preservada en ../v24-serial-devices-20261014T0445Z/guest-ram.zip muestra Serial y serenum cargados. La instancia detectada está asociada a sermouse; su dispositivo 0xfcd1aac0 está unido a Mouclass 0xfcd1a8f0. El nodo SERENUM tiene campo de problema inferido en cero. No requiere una lista propia de recursos del bus: usa el dispositivo serie inferior. COM1 y COM2 tienen recursos y campo de problema cero. Los scripts inspect_loaded_modules.py, inspect_devices.py e inspect_device_nodes.py en ese directorio reproducen el análisis y validan enlaces entre objetos. La captura en vivo no es atómica.
+
+El estado UART conservado en ../v24-serial-host-20261014T0442Z/host-uart.json es coherente: LSR=0x60, Data Ready desactivado, FIFO vacío, configuración de 1200 baudios/7 bits y dato 0x4d (identificación Microsoft). No reproduce el estado incoherente observado en v17. No se aplicó el arreglo de UART al ejecutable de 86Box.
+
+Durante la comprobación inicial 86Box indicaba que se debía hacer clic para capturar el ratón. La observación siguiente indicaba Control+Fin o botón central para liberarlo, confirmando captura activa. El usuario confirmó entonces movimiento y clics físicos. Ver el cursor antes de capturarlo no era prueba suficiente.
+
+Los ratones de bus clásicos siguen pendientes: MSMOUSE.INF original desactiva explícitamente sus secciones de soporte NT5. El controlador busmouse del medio es legado, no PnP; no se ha instalado ni habilitado a ciegas. Otros protocolos serie, incluido Logitech, requieren validación separada. La nueva ISO v26 incorpora las asociaciones verificadas del ratón serie Microsoft, conservando las correcciones PCI/ISA de v25. No se ha probado una instalación desde cero con v26.

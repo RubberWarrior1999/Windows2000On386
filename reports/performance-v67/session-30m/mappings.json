@@ -1,0 +1,50 @@
+[
+  {
+    "run": 21,
+    "k": 3,
+    "counts": {
+      "structural_mappings": 635,
+      "synchronous_mappings": 244,
+      "pass": 236,
+      "size_112": 236,
+      "busy_1": 8,
+      "busy_0": 228,
+      "aliases": 8
+    },
+    "metadata_hash": "0160be9702f7dfc101b902b3293d1425ab34c298deec184489dd23b0846bc92e",
+    "checkpoint": "a94a517b684c0e2faa819fca8940d12f49150ef721d7eb17afb26a590dec10a5",
+    "ram": "8b3c8e53081dea6efb1342138cc32e13e316d4a4b0269f27b71fc62485f7a0ca"
+  },
+  {
+    "run": 13,
+    "k": 2,
+    "counts": {
+      "structural_mappings": 612,
+      "synchronous_mappings": 240,
+      "pass": 234,
+      "size_112": 234,
+      "busy_0": 226,
+      "busy_1": 8,
+      "aliases": 6
+    },
+    "metadata_hash": "34ca7bc70aaf80523db9ef2ec93163ac525e9c5bfd7f64bd2c9e0c0f5e9fbbbc",
+    "checkpoint": "67b44a9b3c1ced8538e8e9d6b40dd67c1b025b155f0594e11ddcd8e253d3a5cb",
+    "ram": "d70b962e3f815f9e09acfff361f338fa199ca6d9d9b08e3571d5f951704aff9f"
+  },
+  {
+    "run": 13,
+    "k": 4,
+    "counts": {
+      "structural_mappings": 592,
+      "synchronous_mappings": 240,
+      "pass": 236,
+      "size_112": 236,
+      "busy_1": 8,
+      "busy_0": 228,
+      "aliases": 4
+    },
+    "metadata_hash": "6a9e6a1cba2fa8b65b5a3fe297d8a64a1227240225dd6fd9b7df913059e5148b",
+    "checkpoint": "e5d4b0c55e64cd536a69f1f6ea5dd047a66eea293152685435d66a131c3aa654",
+    "ram": "cc84f584ada9344bace8725769f50d0cb2e24b78c135b559ad89cd6d297c84c4"
+  }
+]

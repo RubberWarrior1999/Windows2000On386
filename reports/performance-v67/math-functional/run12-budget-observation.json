@@ -1,0 +1,235 @@
+{
+  "status": "JOURNAL_BUDGET_OBSERVATION_NOT_API_BENCHMARK",
+  "source_SHA256": "0f725b4a7732f6d123e1f07dc8ecc35a6d200b2a04f862abc486db5b658ed0cb",
+  "cases": [
+    {
+      "case": 7,
+      "before_stage": 10,
+      "elapsed_ms_including_journal_flush_and_observation": 75,
+      "return": 13
+    },
+    {
+      "case": 0,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 11
+    },
+    {
+      "case": 1,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 11
+    },
+    {
+      "case": 2,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 21
+    },
+    {
+      "case": 3,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 18
+    },
+    {
+      "case": 4,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 13
+    },
+    {
+      "case": 5,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 15
+    },
+    {
+      "case": 6,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 13
+    },
+    {
+      "case": 7,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 13
+    },
+    {
+      "case": 8,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 11
+    },
+    {
+      "case": 9,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 11
+    },
+    {
+      "case": 10,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 19
+    },
+    {
+      "case": 11,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 18
+    },
+    {
+      "case": 12,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 12
+    },
+    {
+      "case": 13,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 14
+    },
+    {
+      "case": 14,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 15
+    },
+    {
+      "case": 15,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 15
+    },
+    {
+      "case": 16,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 10
+    },
+    {
+      "case": 17,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 10
+    },
+    {
+      "case": 18,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 25
+    },
+    {
+      "case": 19,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 26
+    },
+    {
+      "case": 20,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 10
+    },
+    {
+      "case": 21,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 11
+    },
+    {
+      "case": 22,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 28
+    },
+    {
+      "case": 23,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 28
+    },
+    {
+      "case": 24,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 10
+    },
+    {
+      "case": 25,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 10
+    },
+    {
+      "case": 26,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 23
+    },
+    {
+      "case": 27,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 26
+    },
+    {
+      "case": 28,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 9
+    },
+    {
+      "case": 29,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 9
+    },
+    {
+      "case": 30,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 23
+    },
+    {
+      "case": 31,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 27
+    },
+    {
+      "case": 32,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 0
+    },
+    {
+      "case": 33,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 0
+    },
+    {
+      "case": 34,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 15,
+      "return": 10
+    },
+    {
+      "case": 35,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 0
+    },
+    {
+      "case": 36,
+      "before_stage": 20,
+      "elapsed_ms_including_journal_flush_and_observation": 0,
+      "return": 0
+    }
+  ],
+  "scope": "GetTickCount journal envelopes include pre-call flush, observation, and original one-shot debugging. Only useful for bounded campaign planning, not candidate costs, completed-operation frequency or speedup."
+}

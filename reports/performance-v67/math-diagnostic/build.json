@@ -1,0 +1,129 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_math_diagnostic_v67.c",
+  "source_sha256": "6146d463265b58accafbef90f93d8995913c43216b7a3ab6344092ac42e27314",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\math-diagnostic\\probe.exe",
+  "exe_sha256": "8b1da9c74694ce56f6ce835cbffa648dce1c83cd5dbf8650fee9df194c79e454",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\math-diagnostic\\probe.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_math_diagnostic_v67.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-Xlinker",
+    "--stack",
+    "-Xlinker",
+    "2097152,65536"
+  ],
+  "preparation_resume": "Compiler completed successfully before metadata KeyError; same executable reused without recompilation",
+  "family": "public-api-diagnostic",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "phase_VA": 4216864,
+  "ready_VA": 4216832,
+  "rows_VA": 4210688,
+  "extra_files": [],
+  "source_headers": [],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    2,
+    3
+  ],
+  "power_transition_phases": [
+    3
+  ],
+  "has_timed_work": false,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 2400,
+  "kernel_live_windows": [
+    {
+      "name": "rooted-boot-timer-call",
+      "RVA": 119263,
+      "bytes": "e83cd30400"
+    },
+    {
+      "name": "timer-period-tailcall",
+      "RVA": 435488,
+      "bytes": "c7442410c8000000e9650ffcff"
+    }
+  ],
+  "additional_live_windows": [
+    {
+      "name": "original-remainder10",
+      "VA": 2086394146,
+      "phase_bytes": {
+        "2": "8bd06bd2f603da4883f808",
+        "3": "8bd06bd2f603da4883f808"
+      }
+    },
+    {
+      "name": "original-remainder100",
+      "VA": 2086394022,
+      "phase_bytes": {
+        "2": "8bc86bc99c03d983f803",
+        "3": "8bc86bc99c03d983f803"
+      }
+    }
+  ],
+  "expected_timer_period": 200,
+  "source_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "prepared_only": true,
+  "system_DLLs_modified": false,
+  "code_alternatives_applied": false,
+  "reason": "run10 exited without an exact exit status or checkpoint. Separate original-only diagnostic records durable call stages, exact wait/thread status, first-hit domain witnesses and exceptions.",
+  "durable_journal": "/B67MDIAG.BIN",
+  "journal_record_bytes": 128,
+  "journal_max_normal_records": 79,
+  "journal_max_normal_logical_bytes": 10112,
+  "coverage_scope": "One-shot witness per site with case index; not complete frequency counting, paired timings or equivalence admission",
+  "production_promoted": false,
+  "working_reference_descriptor": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\qualified-working-reference.json",
+  "working_reference_disk_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "storage_correction_separate_from_code_optimization": true
+}

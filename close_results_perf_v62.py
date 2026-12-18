@@ -1,0 +1,10 @@
+import json,sqlite3
+from perf_storage_v59 import R,OUT as STORE,sha
+OUT=R/'reports/performance-v62'
+def main():
+    pilot=json.loads((OUT/'pilot-result.json').read_text());assert pilot['status']=='PRIVATE_COMPONENT_PILOTS_PASS_GLOBAL_CONTRACTS_OPEN';verify=json.loads((OUT/'verification.json').read_text());assert verify['unit_success'];protected=json.loads((OUT/'protected-verification.json').read_text());assert protected['all_match'];load=json.loads((STORE/'windows/v62-native-resume/persistence.json').read_text());assert not load['changes'];assert 'END V59 COMBINED LOAD PASS' in load['logs']['/B59LOAD.TXT'];assert 'END V59 APPLICATIONS PASS' in load['logs']['/B59APP.TXT']
+    with sqlite3.connect('file:'+str(OUT/'corpus/pipeline.sqlite')+'?mode=ro',uri=True) as db:
+        states=dict(db.execute('select state,count(*) from jobs group by state'));assert not states.get('RUNNING',0)
+    result=dict(status='V62_PRIVATE_INTEGRATION_PILOT_PASS_NO_GLOBAL_PROMOTION',pilot_result_SHA256=sha(OUT/'pilot-result.json'),verification_SHA256=sha(OUT/'verification.json'),protected_verification_SHA256=sha(OUT/'protected-verification.json'),unit_tests=verify['unit_tests'],site_query_replays=len(verify['source_bound_unique_queries']),lemma_query_rows=verify['mask_parametric_query_rows_replayed'],new_source_bound_windows=7,initial_active_attempts=145,active_images=9,PIT_non_control_pairs=65,PIT_raw_pairs_including_controls=75,PIT_profiles=5,experimental_placement=dict(KERNEL32_private_COW_bytes=8,NTDLL_installed_bytes_changed=0,system_DLL_files_changed=0),Windows_kernel_speedup_measured=False,representative_dynamic_frequencies_obtained=False,full_system_certified=False,source_global_entries_certified=False,corpus_states=states,space=json.loads((OUT/'space-ledger.json').read_text()),Strict_changed=False,ISO_changed=False,production_promoted=False,protected_checkpoint_replaced=False,positive_writer_identified=False,native_SFC_after_initialized_long_load_certified=False,clean_shutdown_restart_cycles_completed=False)
+    (OUT/'continuation-result.json').write_text(json.dumps(result,indent=2));print(result['status'],states)
+if __name__=='__main__':main()

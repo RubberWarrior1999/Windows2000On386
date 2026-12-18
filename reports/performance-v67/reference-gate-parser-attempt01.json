@@ -1,0 +1,180 @@
+{
+  "status": "FAIL_REFERENCE_GATES",
+  "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65r2-consumer-b2\\vm\\disk.img",
+  "disk_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "gates": {
+    "FAT_copies_equal": true,
+    "no_crosslinks": true,
+    "no_short_chains": true,
+    "no_orphans": true,
+    "no_owned_free_clusters": true,
+    "no_invalid_links": true,
+    "hives_valid": true,
+    "core_identity": true,
+    "clean_volume": true,
+    "native_Autochk": false,
+    "SFC_enabled": true,
+    "animation_enabled": true,
+    "WIN32K_regression_rejected": true
+  },
+  "ownership": {
+    "files": 9424,
+    "directories": 427,
+    "crosslinked_clusters": {},
+    "short_chains": [],
+    "FAT_copies_equal": true,
+    "logical_file_SHA256": {},
+    "volume_data_cluster_count": 32765,
+    "orphan_allocated_clusters": [],
+    "owned_clusters_marked_free": [],
+    "invalid_cluster_links": {},
+    "marked_bad_clusters": [],
+    "all_file_and_directory_owners_included": true,
+    "dot_directory_aliases_excluded": true
+  },
+  "hives": {
+    "SYSTEM": {
+      "signature": "regf",
+      "sequence": [
+        445,
+        445
+      ],
+      "checksum_stored": "0x66079515",
+      "checksum_expected": "0x66079515",
+      "valid_header": true,
+      "bins_bytes": 2158592,
+      "bytes": 2162688,
+      "root_cell": 32,
+      "bins_scanned": 502,
+      "all_bins_contiguous": true,
+      "first_bad_offset": null
+    },
+    "SOFTWARE": {
+      "signature": "regf",
+      "sequence": [
+        632,
+        632
+      ],
+      "checksum_stored": "0xe40616fc",
+      "checksum_expected": "0xe40616fc",
+      "valid_header": true,
+      "bins_bytes": 6967296,
+      "bytes": 6971392,
+      "root_cell": 32,
+      "bins_scanned": 1675,
+      "all_bins_contiguous": true,
+      "first_bad_offset": null
+    },
+    "DEFAULT": {
+      "signature": "regf",
+      "sequence": [
+        10,
+        10
+      ],
+      "checksum_stored": "0xab6a17bb",
+      "checksum_expected": "0xab6a17bb",
+      "valid_header": true,
+      "bins_bytes": 122880,
+      "bytes": 126976,
+      "root_cell": 32,
+      "bins_scanned": 30,
+      "all_bins_contiguous": true,
+      "first_bad_offset": null
+    },
+    "SAM": {
+      "signature": "regf",
+      "sequence": [
+        87,
+        87
+      ],
+      "checksum_stored": "0x961a0c8b",
+      "checksum_expected": "0x961a0c8b",
+      "valid_header": true,
+      "bins_bytes": 16384,
+      "bytes": 20480,
+      "root_cell": 32,
+      "bins_scanned": 4,
+      "all_bins_contiguous": true,
+      "first_bad_offset": null
+    },
+    "SECURITY": {
+      "signature": "regf",
+      "sequence": [
+        251,
+        251
+      ],
+      "checksum_stored": "0xccad7cb8",
+      "checksum_expected": "0xccad7cb8",
+      "valid_header": true,
+      "bins_bytes": 16384,
+      "bytes": 20480,
+      "root_cell": 32,
+      "bins_scanned": 4,
+      "all_bins_contiguous": true,
+      "first_bad_offset": null
+    }
+  },
+  "components": {
+    "NTOSKRNL.EXE": {
+      "bytes": 3858688,
+      "SHA256": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+      "valid": true
+    },
+    "V66KRNL.EXE": {
+      "bytes": 3858688,
+      "SHA256": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+      "valid": true
+    },
+    "HAL.DLL": {
+      "bytes": 95456,
+      "SHA256": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+      "valid": true
+    },
+    "WIN32K.SYS": {
+      "bytes": 1650448,
+      "SHA256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+      "valid": true
+    },
+    "BOOTVID.DLL": {
+      "bytes": 10784,
+      "SHA256": "01c2b2965418a98758f725c75145088ef94456a85cb91a5d0a3d11efa37efd20",
+      "valid": true
+    },
+    "NTDLL.DLL": {
+      "bytes": 487424,
+      "SHA256": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+      "valid": true
+    },
+    "SMSS.EXE": {
+      "bytes": 45840,
+      "SHA256": "58a2f74495826a7210632782cf34142c8c35b15fed6319b3ff3a092a7b471668",
+      "valid": true
+    },
+    "AUTOCHK.EXE": {
+      "bytes": 579856,
+      "SHA256": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+      "valid": true
+    }
+  },
+  "volume_flags": {
+    "FAT_entry1": 65535,
+    "BPB25": 0
+  },
+  "BootExecute": {
+    "type": 7,
+    "value": [
+      "autocheck autochk *",
+      "",
+      ""
+    ]
+  },
+  "SFCDisable": 0,
+  "boot_ini": "[boot loader]\r\ntimeout=0\r\ndefault=multi(0)disk(0)rdisk(0)partition(1)\\WINNT.1\r\n[operating systems]\r\nmulti(0)disk(0)rdisk(0)partition(1)\\WINNT.1=\"Windows 2000 386-compatible\" /fastdetect /BASEVIDEO /SOS /KERNEL=V66KRNL.EXE\r\n",
+  "WIN32K_regression": {
+    "historical_padded_length": 1769472,
+    "correct_length": 1650448,
+    "padded_variant_rejected": true
+  },
+  "source_modified": false,
+  "require_clean": true
+}

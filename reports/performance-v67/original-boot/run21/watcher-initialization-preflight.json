@@ -1,0 +1,20 @@
+{
+  "watcher_pid": 14116,
+  "initial_observation": {
+    "unix": 1796890357.9294138,
+    "CPU_PC": 43500,
+    "CS_base": 983040,
+    "CR0": 2147483633,
+    "IF_enabled": false,
+    "VM": false,
+    "CS_selector": 48,
+    "CR3": 0,
+    "linear_PC": 1026540,
+    "VRAM_SHA256": "28a408892cd4b9282c3d54f09549bba28855b7448cca1ff59f37b810994a9e24",
+    "VRAM_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run21\\watch-1796890357.VRAM.gz",
+    "WIN32K_directory_record": "57494e33324b2020535953201800b3a5283e875d0000b3a5283e5d3a102f1900",
+    "WIN32K_file_bytes": 1650448
+  },
+  "source_SHA256": "8677bcde21503ca438fc4f61c61d137c41149d96720dbbad4f26eebd074238fd",
+  "before_workload_polling": true
+}

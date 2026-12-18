@@ -1,0 +1,8 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\source-inventory\final\f0e9446a81ac3ec60a514c51c9995bd8c9290e9bc9b402855f6a9529792dcdfb.cab: redist.rsp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\source-inventory\final\f0e9446a81ac3ec60a514c51c9995bd8c9290e9bc9b402855f6a9529792dcdfb.cab: mdaccore.rsp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\source-inventory\final\f0e9446a81ac3ec60a514c51c9995bd8c9290e9bc9b402855f6a9529792dcdfb.cab: sqlclnt.rsp
+
+3 total de archivos.

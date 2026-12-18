@@ -1,0 +1,45 @@
+{
+  "changes": [
+    {
+      "path": "/DOCUME~1/ALLUSE~1.1/STARTM~1/PROGRAMS/STARTUP/B43PROBE.EXE",
+      "before_sha256": "9c775dff99a5e8432cfe9d6192e0fee011b6f20dfb3361b59aa0ef11ff1dae6c",
+      "after_sha256": "b303d155cbb3bf3f56dae12c4c93a3644ce9e545882679f2bb8eb74a7d25e196",
+      "before_bytes": 30711,
+      "after_bytes": 8983,
+      "new_clusters": 0
+    },
+    {
+      "path": "/B67ORIG.DLL",
+      "action": "added",
+      "sha256": "10b7483ac554b79c81c1039332a846bbd3e2ecac742b4de41e1dee56db900ffc"
+    },
+    {
+      "path": "/B67PATCH.DLL",
+      "action": "added",
+      "sha256": "670f83bdb16bc3ea6059babe8ada1b68979c40fd85a068e161634fbc5d891f5e"
+    },
+    {
+      "path": "/B67MSVC.EXE",
+      "action": "added",
+      "sha256": "c964301575cc9d2109118e7e729bba0b6859f8b18b70e1dfcd24d5a26e0eeacc"
+    }
+  ],
+  "all_other_logical_files_unchanged": true,
+  "system_MSVCRT_versions": {
+    "/WINNT.0/SYSTEM32/MSVCRT.DLL": {
+      "bytes": 286773,
+      "SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3"
+    },
+    "/WINNT.1/SYSTEM32/DLLCACHE/MSVCRT.DLL": {
+      "bytes": 286773,
+      "SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3"
+    },
+    "/WINNT.1/SYSTEM32/MSVCRT.DLL": {
+      "bytes": 286773,
+      "SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3"
+    }
+  },
+  "no_system_DLL_replacement": true,
+  "no_dirty_flags_cleared": true,
+  "source_reference_unchanged": true
+}

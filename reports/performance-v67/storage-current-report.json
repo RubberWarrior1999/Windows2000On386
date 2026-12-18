@@ -1,0 +1,117 @@
+{
+  "status": "INTERMEDIATE_MEASURED_CHECKPOINT",
+  "initial_free_bytes": 149088296960,
+  "current_free_bytes": 201829814272,
+  "lowest_sampled_global_free_bytes": 118730424320,
+  "baseline_project_allocated_bytes": 2189774848,
+  "current_project_allocated_bytes": 4291211264,
+  "current_net_growth_bytes": 2101436416,
+  "peak_sampled_project_net_growth_bytes": 2101436416,
+  "peak_is_sampled_not_continuous": true,
+  "disk_capture_policy": "One reused sparse/compressed RAW, compressed RAM roundtrip checks and CAS objects; no extra full RAW",
+  "global_free_changes_include_other_projects": true,
+  "largest_new_files": [
+    {
+      "path": "reports\\performance-v59\\windows\\v67-working\\vm\\disk.img",
+      "bytes": 2265661440,
+      "allocated": 760684544
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run17\\checkpoint-1-RAM.gz",
+      "bytes": 15444845,
+      "allocated": 15441920
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run08\\checkpoint-6-RAM.gz",
+      "bytes": 15353761,
+      "allocated": 15351808
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run05\\checkpoint-4-RAM.gz",
+      "bytes": 15336793,
+      "allocated": 15339520
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run15\\checkpoint-4-RAM.gz",
+      "bytes": 15279381,
+      "allocated": 15278080
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run12\\checkpoint-1-RAM.gz",
+      "bytes": 15272841,
+      "allocated": 15269888
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run18\\checkpoint-1-RAM.gz",
+      "bytes": 15272198,
+      "allocated": 15269888
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run13\\checkpoint-1-RAM.gz",
+      "bytes": 15167635,
+      "allocated": 15167488
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run16\\checkpoint-1-RAM.gz",
+      "bytes": 15155249,
+      "allocated": 15155200
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run15\\checkpoint-2-RAM.gz",
+      "bytes": 15151149,
+      "allocated": 15151104
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run13\\checkpoint-4-RAM.gz",
+      "bytes": 15119248,
+      "allocated": 15122432
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run22\\checkpoint-2-RAM.gz",
+      "bytes": 15125905,
+      "allocated": 15122432
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run05\\checkpoint-2-RAM.gz",
+      "bytes": 15116467,
+      "allocated": 15118336
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run21\\checkpoint-1-RAM.gz",
+      "bytes": 15099509,
+      "allocated": 15097856
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run16\\checkpoint-3-RAM.gz",
+      "bytes": 15084411,
+      "allocated": 15081472
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run20\\checkpoint-1-RAM.gz",
+      "bytes": 15073731,
+      "allocated": 15073280
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run04\\checkpoint-1-RAM.gz",
+      "bytes": 15062742,
+      "allocated": 15060992
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run07\\checkpoint-2-RAM.gz",
+      "bytes": 15048799,
+      "allocated": 15048704
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run19\\checkpoint-2-RAM.gz",
+      "bytes": 15050100,
+      "allocated": 15048704
+    },
+    {
+      "path": "reports\\performance-v67\\original-boot\\run15\\checkpoint-3-RAM.gz",
+      "bytes": 15014275,
+      "allocated": 15011840
+    }
+  ],
+  "growth_limit_bytes": 10000000000,
+  "operating_free_reserve_bytes": 25000000000
+}

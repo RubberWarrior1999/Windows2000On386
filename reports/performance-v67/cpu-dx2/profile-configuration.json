@@ -1,0 +1,20 @@
+{
+  "profile": "dx2",
+  "source_config_SHA256": "d17db5c837d642d5e023818d3b921e22f5bd5c866b563dc6507d9ea4ff43f8d0",
+  "config_SHA256": "d17db5c837d642d5e023818d3b921e22f5bd5c866b563dc6507d9ea4ff43f8d0",
+  "CMOS_source_SHA256": "fb63e0516e5f462f8cd723f800b87dc7413442504a063c5e79baf403624dd75e",
+  "CMOS_all_four_checksums_valid": true,
+  "time_sync": "disabled, matching archived486 profile; Am386 local-time configuration unchanged",
+  "kernel": {
+    "path": "/WINNT.1/SYSTEM32/V66KRNL.EXE",
+    "before_sha256": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+    "after_sha256": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+    "before_bytes": 3858688,
+    "after_bytes": 3858688,
+    "new_clusters": 0
+  },
+  "kernel_chain_unchanged": true,
+  "all_other_logical_files_unchanged": true,
+  "protected_reference_not_attached": true,
+  "no_new_RAW": true
+}

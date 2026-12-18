@@ -1,0 +1,45 @@
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.49
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.48
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.47
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.46
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.47
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.45
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.44
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.43
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.42
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.41
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.4
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.4
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.39
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.38
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.36
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.36
+V66_IO_CHECKPOINT 1 phase 2 RAM records True raw exact True
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.32
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.32
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.31
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.3
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.29
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.29
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.28
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.28
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.27
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.3
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.3
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.29
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.3
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.29
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.28
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.28
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.28
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.28
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.27
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 228, in <module>
+    if experiment in ['msvcrt-integration-r2','msvcrt-integration-r3','msvcrt-integration-r4']:
+                    ^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 179, in main
+    bind(resources.path,lease,extra=pi.dwProcessId)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Owned emulator exited before both checkpoints

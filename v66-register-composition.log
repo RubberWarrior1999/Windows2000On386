@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\compose_register_contract_v66.py", line 23, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\compose_register_contract_v66.py", line 11, in main
+    for name in names:assert sha(Path(proofs[name]['query']))==proofs[name]['sha256']
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

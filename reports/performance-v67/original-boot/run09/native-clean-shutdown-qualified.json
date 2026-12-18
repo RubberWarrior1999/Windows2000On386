@@ -1,0 +1,129 @@
+{
+  "observed": true,
+  "kernel_shutdown_observed": true,
+  "filesystem_clean_mark": true,
+  "source": "Three coherent HAL HLT/IF0/paging/ring0 samples; zero bugcheck; visually qualified native safe-poweroff text; clean FAT and BPB; fresh functional checkpoints",
+  "Event6006_required": false,
+  "Event6006_present_before_emulator_close": true,
+  "reference": {
+    "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\run06\\watch-1796571681.VRAM.gz",
+    "source_SHA256": "d8ddb582c5750924f198a6bae48b5db183874470d253be2725da9700340ecee0",
+    "VRAM_SHA256": "2767ce987556ab0151eb13ca850125c1ee5df6b767e9cad75bc8bef65f80c2aa",
+    "region": {
+      "x": 200,
+      "y": 278,
+      "width": 248,
+      "height": 18
+    },
+    "phrase_region_SHA256": "724399caf17e8aeff7148a198f5954524c26570a03031da4483e0256198ab543",
+    "qualification": "Visually reviewed native Windows2000 It is now safe to turn off your computer screen; same fixed640x480 VGA profile"
+  },
+  "evidence": [
+    {
+      "unix": 1796772758.0167296,
+      "CPU_PC": 2147904397,
+      "CR3": 13193216,
+      "CR0": 4294705137,
+      "IF_enabled": false,
+      "HAL_HLT": true,
+      "bugcheck": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_safe_shutdown_phrase_region_matches": true,
+      "disk": {
+        "FAT_entry1": 65535,
+        "boot25": 0,
+        "latest6005": 80,
+        "latest6006": 81,
+        "events_complete": true
+      }
+    },
+    {
+      "unix": 1796772759.0872757,
+      "CPU_PC": 2147904397,
+      "CR3": 13193216,
+      "CR0": 4294705137,
+      "IF_enabled": false,
+      "HAL_HLT": true,
+      "bugcheck": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_safe_shutdown_phrase_region_matches": true,
+      "disk": {
+        "FAT_entry1": 65535,
+        "boot25": 0,
+        "latest6005": 80,
+        "latest6006": 81,
+        "events_complete": true
+      }
+    },
+    {
+      "unix": 1796772760.1593373,
+      "CPU_PC": 2147904397,
+      "CR3": 13193216,
+      "CR0": 4294705137,
+      "IF_enabled": false,
+      "HAL_HLT": true,
+      "bugcheck": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_safe_shutdown_phrase_region_matches": true,
+      "disk": {
+        "FAT_entry1": 65535,
+        "boot25": 0,
+        "latest6005": 80,
+        "latest6006": 81,
+        "events_complete": true
+      }
+    }
+  ],
+  "guest_memory_written": false,
+  "scope": "Native Windows AT safe-poweroff state, not automatic physical ATX power removal",
+  "workload_results": [
+    {
+      "checkpoint": 1,
+      "failures": 0
+    },
+    {
+      "checkpoint": 2,
+      "failures": 1
+    },
+    {
+      "checkpoint": 3,
+      "failures": 1
+    },
+    {
+      "checkpoint": 4,
+      "failures": 0
+    },
+    {
+      "checkpoint": 5,
+      "failures": 1
+    },
+    {
+      "checkpoint": 6,
+      "failures": 1
+    }
+  ],
+  "workload_errors_allowed_for_power_state_only": true,
+  "disk_after_emulator_close": {
+    "FAT_entry1": 65535,
+    "boot25": 0,
+    "latest6005": 80,
+    "latest6006": 81,
+    "events_complete": true
+  },
+  "Event6006_present_after_emulator_close": true
+}

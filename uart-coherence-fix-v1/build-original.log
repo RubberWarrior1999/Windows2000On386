@@ -1,0 +1,4 @@
+/mnt/c/Users/user/Downloads/win2000-386-plan/uart-coherence-fix-v1/test-original.c: In function ‘main’:
+/mnt/c/Users/user/Downloads/win2000-386-plan/uart-coherence-fix-v1/test-original.c:1133:11: warning: unused variable ‘cases’ [-Wunused-variable]
+ 1133 |  unsigned cases=0;serial_t *d=init(1,1);receive(d,0x4d);assert(d->timeout_timer.enabled);serial_write(0x3fa,3,d);fire(d);unsigned reads=drain(d,64);
+      |           ^~~~~

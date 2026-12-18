@@ -1,0 +1,30 @@
+{
+  "unix": 1796889224.7263691,
+  "status": "RUN20_FINITE_REJECT_BOTH_AND_INSTALLED_CRT_FULL_GPR_DEFINED_FLAGS_PROOF_PASS_NOT_ADMITTED",
+  "current_state_SHA256": "3c4885e31e725b1eb076cf0db531a0ea26cf9de622778a95f8b6fee461f503b4",
+  "obligation_queue_SHA256": "a000387a7f9137936a30895f721715f9a687d079ff2035e8df837aaa1c9e525e",
+  "backups": {
+    "CURRENT-STATE.md": {
+      "archive": "reports\\performance-v67\\checkpoints\\20261210-075344-before-run20-and-installed-contract-CURRENT-STATE.md.gz",
+      "SHA256": "e45d43de04a9e50b35d6e753358d4b80b5c3af04c190e3b07620131d77458919",
+      "content_SHA256": "5e8db384dd9cea8e7698c9cf2765633fb97cce8438614a2603afedaaee450303"
+    },
+    "reports\\performance-v67\\obligation-queue.json": {
+      "archive": "reports\\performance-v67\\checkpoints\\20261210-075344-before-run20-and-installed-contract-obligation-queue.json.gz",
+      "SHA256": "91a292118b1b3047bf8da5f64beb35fe6e875fc5b5e7cac73120d69a442bd56c",
+      "content_SHA256": "7a9f167c134cf9a1b35e3f8804534f5cde5d035b2faa5bf19910c43c5d019f89"
+    }
+  },
+  "sources": {
+    "original-boot/run20/math-cost-analysis.json": "deb80c8c2682f61c026a84d407bbcc53bf22aee13ea0d0c0148cc22c75b0eb99",
+    "slot-archives/v67-math-finite-cost-native-complete-no-admission.json": "79f7d041fd2576124e7056597afe8ed54d2519c3356c58fa360024930f543876",
+    "installed-msvcrt-value-contract/contract.json": "081f2e893e371bfdcda61c2fb825f00e0572e9bb619786bec5e5b08743c5eb99",
+    "installed-msvcrt-adaptation-contract/contract.json": "71a64b29e0cc87608bb0b06acfe95951642db5a1baa599f6506184ba8d6887fa",
+    "installed-msvcrt-adaptation-contract/queries-progress.json": "c3ab1825905858781d747c42b68d083670c281beb1abae81c6e933d312994f37",
+    "installed-msvcrt-fullstate-adaptation/candidate.json": "f50dcb64226ea8c14f6e6abf4f589967f748d021a5b66b1532ecb41325cb1af7",
+    "storage-current-report.json": "8601c40f390736e8e1e6a281641161e8cc0f14cfd6f4d1eb12f060e28c5d2344"
+  },
+  "canonical_seed_not_modified": true,
+  "VM_active": false,
+  "next": "Installed-source private stack and entry/reference closure; no automatic Windows integration"
+}

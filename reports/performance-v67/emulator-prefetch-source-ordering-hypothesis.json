@@ -1,0 +1,78 @@
+{
+  "status": "MEASURED_STATE_CHANGE_SOURCE_ORDERING_HYPOTHESIS",
+  "unix": 1796879819.8549323,
+  "measured": [
+    {
+      "checkpoint": 1,
+      "phase": 1,
+      "failures": 0,
+      "prefetch": 2,
+      "checkpoint_SHA256": "ec7688ccf4ebf11565588897cdc3ba3e18ec9afe00a06f391abe59e2a7872058"
+    },
+    {
+      "checkpoint": 2,
+      "phase": 2,
+      "failures": 0,
+      "prefetch": 2,
+      "checkpoint_SHA256": "d30c6216a4fa5e8d3ce5ac607980697585e7e5728cfcc06646fa3d135712b5f4"
+    },
+    {
+      "checkpoint": 3,
+      "phase": 1,
+      "failures": 0,
+      "prefetch": 7,
+      "checkpoint_SHA256": "9bc56815bc92717018217c8a4757072ed6812d6da71ee7aaae60cf397ab5a818"
+    },
+    {
+      "checkpoint": 4,
+      "phase": 3,
+      "failures": 0,
+      "prefetch": 7,
+      "checkpoint_SHA256": "0c9e2e517754069e79b5e2ae9a519bc45be5ed514c6bdf0e3d04919661b4005c"
+    }
+  ],
+  "local_source": "C:\\Users\\user\\Downloads\\86box-ezra-local\\source",
+  "source_declares_version": "5.2",
+  "source_is_proven_bit_identical_to_exact_emulator_build": false,
+  "evidence": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\86box-ezra-local\\source\\src\\86box.c",
+      "SHA256": "8f6473ad8e65303b9721e227aa1ca019d924c5564642e6000c082f552c0dc470",
+      "first_line": 1695,
+      "last_line": 1704,
+      "text": "    /* Reset the CPU module. */\n    resetx86();\n    dma_reset();\n    pci_pic_reset();\n    cpu_cache_int_enabled = cpu_cache_ext_enabled = 0;\n\n    atfullspeed = 0;\n    pc_full_speed();\n\n    cycles = 0;"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\86box-ezra-local\\source\\src\\cpu\\x86.c",
+      "SHA256": "8e9d3adca3e2558d65de34cafdcddd3aaa7b692b9f1f3110b6a0f3d710234e2b",
+      "first_line": 281,
+      "last_line": 290,
+      "text": "\n    if (hascache)\n        cr0 = 1 << 30;\n    else\n        cr0 = 0;\n    if (is386 && !is486 && ((fpu_type == FPU_387) || (fpu_type == FPU_NONE)))\n        cr0 |= 0x10;\n    cpu_cache_int_enabled = 0;  \n    cpu_update_waitstates();\n    cr4              = 0;"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\86box-ezra-local\\source\\src\\cpu\\cpu.c",
+      "SHA256": "5fd58b985dcea27d619f5e297ee106e11f078036b2d9450c72b4a1c510df274d",
+      "first_line": 1119,
+      "last_line": 1125,
+      "text": "            timing_jmp_pm             = 27;\n            timing_jmp_pm_gate        = 45;\n\n            if (cpu_s->cpu_type == CPU_386DX)\n                cpu_cache_ext_enabled = 1;\n            break;\n"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\86box-ezra-local\\source\\src\\cpu\\cpu.c",
+      "SHA256": "5fd58b985dcea27d619f5e297ee106e11f078036b2d9450c72b4a1c510df274d",
+      "first_line": 4553,
+      "last_line": 4594,
+      "text": "cpu_update_waitstates(void)\n{\n    cpu_s = (CPU *) &cpu_f->cpus[cpu_effective];\n\n    if (is486)\n        cpu_prefetch_width = 16;\n    else\n        cpu_prefetch_width = cpu_16bitbus ? 2 : 4;\n\n    if (cpu_cache_int_enabled) {\n        /* Disable prefetch emulation */\n        cpu_prefetch_cycles = 0;\n    } else if (cpu_cache_ext_enabled) {\n        /* Use cache timings */\n        cpu_prefetch_cycles = cpu_s->cache_read_cycles;\n        cpu_cycles_read     = cpu_s->cache_read_cycles;\n        cpu_cycles_read_l   = (cpu_16bitbus ? 2 : 1) * cpu_s->cache_read_cycles;\n        cpu_cycles_write    = cpu_s->cache_write_cycles;\n        cpu_cycles_write_l  = (cpu_16bitbus ? 2 : 1) * cpu_s->cache_write_cycles;\n    } else if (cpu_waitstates && (cpu_s->cpu_type >= CPU_286 && cpu_s->cpu_type <= CPU_386DX)) {\n        /* Waitstates override */\n        cpu_prefetch_cycles = cpu_waitstates + 1;\n        cpu_cycles_read     = cpu_waitstates + 1;\n        cpu_cycles_read_l   = (cpu_16bitbus ? 2 : 1) * (cpu_waitstates + 1);\n        cpu_cycles_write    = cpu_waitstates + 1;\n        cpu_cycles_write_l  = (cpu_16bitbus ? 2 : 1) * (cpu_waitstates + 1);\n    } else {\n        /* Use memory timings */\n        cpu_prefetch_cycles = cpu_s->mem_read_cycles;\n        cpu_cycles_read     = cpu_s->mem_read_cycles;\n        cpu_cycles_read_l   = (cpu_16bitbus ? 2 : 1) * cpu_s->mem_read_cycles;\n        cpu_cycles_write    = cpu_s->mem_write_cycles;\n        cpu_cycles_write_l  = (cpu_16bitbus ? 2 : 1) * cpu_s->mem_write_cycles;\n    }\n\n    if (is486)\n        cpu_prefetch_cycles = (cpu_prefetch_cycles * 11) / 16;\n\n    cpu_mem_prefetch_cycles = cpu_prefetch_cycles;\n\n    if (cpu_s->rspeed <= 8000000)\n        cpu_rom_prefetch_cycles = cpu_mem_prefetch_cycles;"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\86box-ezra-local\\source\\src\\config.c",
+      "SHA256": "44cd5052340dabd12aa24c09d365dd95d585b7d8864de8effe54bef744f206d8",
+      "first_line": 465,
+      "last_line": 472,
+      "text": "        }\n    }\n    cpu_s = (CPU *) &cpu_f->cpus[cpu];\n\n    cpu_waitstates = ini_section_get_int(cat, \"cpu_waitstates\", 0);\n\n    p        = ini_section_get_string(cat, \"fpu_type\", \"none\");\n    fpu_type = fpu_get_type(cpu_f, cpu, p);"
+    }
+  ],
+  "hypothesis": "Cold initialization updates timings using external cache, then clears cache-enable flags after reset without a timing refresh. Native reset refreshes timings using cleared flags. This predicts cached cold timing2 and warm memory timing7. Source ordering is a lead, not a proof of every instruction in this executable.",
+  "causality_not_proven": true,
+  "control_prepared": "waitstate-control/build.json",
+  "optimization_admitted": false
+}

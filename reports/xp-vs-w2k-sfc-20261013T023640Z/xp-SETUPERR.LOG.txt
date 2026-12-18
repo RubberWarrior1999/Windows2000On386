@@ -1,0 +1,130 @@
+Error:
+Setup had problems registering the following OLE control DLL:
+
+D:\WINDOWS\system32\inetcpl.cpl
+
+Contact your system administrator, who may provide assistance in diagnosing this problem.
+
+***
+
+Error:
+Setup had problems registering the following OLE control DLL:
+
+D:\WINDOWS\PCHealth\HelpCtr\Binaries\HelpSvc.exe
+
+Contact your system administrator, who may provide assistance in diagnosing this problem.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\ntdll.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\ntoskrnl.exe] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\ntoskrnl.exe] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\ole32.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\program files\common files\system\ole db\oledb32.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\comsvcs.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\dpnet.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\dpnsvr.exe] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\dpvoice.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\duser.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\drivers\ksecdd.sys] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\msdart.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\program files\common files\system\ole db\msdatl3.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\msdtctm.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\txflog.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+
+Error:
+Setup detected that the system file named [d:\windows\system32\wmvcore.dll] is not signed properly
+by Microsoft.  This file could not be restored to the correct Microsoft version.
+Use the SFC utility to verify the integrity of the file.
+
+***
+

@@ -1,0 +1,47 @@
+{
+  "UTC": "2026-12-15T21:35:15.231628+00:00",
+  "required_bases": {
+    "w2k63": {
+      "project": "win2000-386-plan",
+      "path": "reports/performance-v63/sources-and-results.zip",
+      "bytes": 113047574,
+      "mtime_ns": 1796514191234454900,
+      "attributes": 2080,
+      "physical_before": 112340992,
+      "sha256": "7954521a03654c91cec6f3d16d2b18890a67ec19a43a74216bd7841809025513",
+      "kind": "base"
+    },
+    "w2kgzbase0": {
+      "project": "win2000-386-plan",
+      "path": "reports/performance-v59/v65r2-consumer-b4-PAGEFILE.gz",
+      "bytes": 17808508,
+      "mtime_ns": 1796535853865140600,
+      "attributes": 2080,
+      "physical_before": 17793024,
+      "sha256": "9a7b32027c132ddea3b5b3fe926b8587f7e19f674e0e0e62499765dea73222fd",
+      "kind": "base"
+    },
+    "w2kgzbase1": {
+      "project": "win2000-386-plan",
+      "path": "reports/performance-v59/v65-consumer-b2-PAGEFILE.gz",
+      "bytes": 16867459,
+      "mtime_ns": 1796531469671837400,
+      "attributes": 2080,
+      "physical_before": 16859136,
+      "sha256": "fcb5def39e65ea540d903187b83a621de4a3d65f0e61a1a5bad29edb4018e0d1",
+      "kind": "base"
+    },
+    "w2kgzbase2": {
+      "project": "win2000-386-plan",
+      "path": "reports/performance-v59/v64-profile-b2-PAGEFILE.gz",
+      "bytes": 16912379,
+      "mtime_ns": 1796520951796909900,
+      "attributes": 2080,
+      "physical_before": 16908288,
+      "sha256": "15ba38886ed801d839af7f4c4e23657e015ceed639a9335efe4cdcd5907a9697",
+      "kind": "base"
+    }
+  },
+  "guide": "../WIN2000-XP-LARGE-BACKUP-CAS-20261215/RESTAURAR.md",
+  "rule": "Keep these exact base files: archived backups depend on their byte ranges. They may not be removed by a future cleanup without a separately verified replacement."
+}

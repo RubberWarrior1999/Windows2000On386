@@ -1,0 +1,25 @@
+{
+  "status": "FILE_TYPE_LAYOUT_CANDIDATE_WITNESS_NOT_ALLOCATOR_PROOF",
+  "existing_site_RVA": 699211,
+  "checkpoint_SHA256": "a94a517b684c0e2faa819fca8940d12f49150ef721d7eb17afb26a590dec10a5",
+  "RAM_archive_SHA256": "1f18479e0b9447b77bd764d27c05694da4cc607f2d8f222e7eded99b08d15abc",
+  "actual_RAM_SHA256": "8b3c8e53081dea6efb1342138cc32e13e316d4a4b0269f27b71fc62485f7a0ca",
+  "kernel_global_VA": 2152169320,
+  "type_pointer": 4279096352,
+  "candidate_name": "File",
+  "candidate_typeinfo_length_at_60": 76,
+  "candidate_pool_selector_at_80": 0,
+  "candidate_valid_access_at_78": 2032127,
+  "candidate_default_charges_at_84_88": [
+    1024,
+    232
+  ],
+  "raw_type_bytes": "4077478020d50dff0000000000000000000000008875baff000000000000000000000000000000000500000000000000000000000000000058d40dff58d40dff08000a0048db22e15c0000001a0000005c0200005c0100005d0200005d0100004c000000300100008900120016011200a0001200ff011f00ff011f00000100000000000000040000e800000000000000000000000a044c80c48942806a004c80e6074c80bc004c800000000046696c65",
+  "new_VM_or_capture": false,
+  "kernel_modified": false,
+  "allocator_contract_certified": false,
+  "limitations": [
+    "Layout +60/+80 must be tied to actual ObCreateObjectType/ObCreateObject source before treating this as an allocation proof.",
+    "A selector witness does not establish all live FILE_OBJECT mappings, permissions or COW."
+  ]
+}

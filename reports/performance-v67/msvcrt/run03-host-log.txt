@@ -1,0 +1,78 @@
+V67_HISTORICAL_VM_STARTED 13068
+V67_RUNNING 6 checkpoints [] owner None free_GB 179.28
+V67_RUNNING 67 checkpoints [] owner None free_GB 179.19
+V67_RUNNING 127 checkpoints [] owner None free_GB 178.85
+V67_RUNNING 188 checkpoints [] owner None free_GB 178.5
+V67_RUNNING 248 checkpoints [] owner None free_GB 178.07
+V67_RUNNING 309 checkpoints [] owner None free_GB 177.63
+V67_RUNNING 369 checkpoints [] owner None free_GB 177.23
+V67_RUNNING 430 checkpoints [] owner None free_GB 176.88
+V67_RUNNING 490 checkpoints [] owner None free_GB 176.53
+V67_RUNNING 550 checkpoints [] owner None free_GB 176.14
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_RUNNING 611 checkpoints [] owner 764 free_GB 175.68
+V67_NONRESIDENT_SAMPLE ValueError('PDE nonresident')
+V67_RUNNING 671 checkpoints [] owner None free_GB 175.3
+V67_RUNNING 732 checkpoints [] owner None free_GB 174.96
+V67_RUNNING 793 checkpoints [] owner None free_GB 174.85
+V67_RUNNING 854 checkpoints [] owner None free_GB 174.47
+V67_RUNNING 914 checkpoints [] owner None free_GB 174.27
+V67_RUNNING 975 checkpoints [] owner None free_GB 175.79
+V67_RUNNING 1036 checkpoints [] owner None free_GB 176.57
+V67_RUNNING 1096 checkpoints [] owner None free_GB 176.11
+V67_RUNNING 1156 checkpoints [] owner None free_GB 175.79
+V67_RUNNING 1217 checkpoints [] owner None free_GB 175.71
+V67_RUNNING 1277 checkpoints [] owner None free_GB 178.32
+V67_RUNNING 1338 checkpoints [] owner None free_GB 182.25
+V67_RUNNING 1398 checkpoints [] owner None free_GB 181.87
+V67_RUNNING 1459 checkpoints [] owner None free_GB 181.55
+V67_RUNNING 1519 checkpoints [] owner None free_GB 181.5
+V67_RUNNING 1580 checkpoints [] owner None free_GB 182.37
+V67_RUNNING 1640 checkpoints [] owner None free_GB 182.23
+V67_RUNNING 1701 checkpoints [] owner None free_GB 182.01
+V67_RUNNING 1762 checkpoints [] owner None free_GB 181.84
+V67_RUNNING 1822 checkpoints [] owner None free_GB 181.59
+V67_RUNNING 1882 checkpoints [] owner None free_GB 181.38
+V67_RUNNING 1942 checkpoints [] owner None free_GB 181.24
+V67_RUNNING 2003 checkpoints [] owner None free_GB 181.0
+V67_RUNNING 2063 checkpoints [] owner None free_GB 180.77
+V67_RUNNING 2123 checkpoints [] owner None free_GB 180.3
+V67_RUNNING 2184 checkpoints [] owner None free_GB 179.86
+V67_RUNNING 2245 checkpoints [] owner None free_GB 179.41
+V67_RUNNING 2305 checkpoints [] owner None free_GB 178.91
+V67_RUNNING 2365 checkpoints [] owner None free_GB 178.44
+V67_RUNNING 2426 checkpoints [] owner None free_GB 177.92
+V67_RUNNING 2487 checkpoints [] owner None free_GB 177.27
+V67_RUNNING 2547 checkpoints [] owner None free_GB 176.72
+V67_RUNNING 2607 checkpoints [] owner None free_GB 180.64
+V67_RUNNING 2667 checkpoints [] owner None free_GB 180.75
+V67_RUNNING 2727 checkpoints [] owner None free_GB 180.21
+V67_RUNNING 2788 checkpoints [] owner None free_GB 179.99
+V67_RUNNING 2849 checkpoints [] owner None free_GB 179.79
+V67_RUNNING 2909 checkpoints [] owner None free_GB 179.53
+V67_RUNNING 2969 checkpoints [] owner None free_GB 178.67
+V67_RUNNING 3030 checkpoints [] owner None free_GB 177.87
+V67_RUNNING 3091 checkpoints [] owner None free_GB 176.86
+V67_RUNNING 3151 checkpoints [] owner None free_GB 177.44
+V67_RUNNING 3212 checkpoints [] owner None free_GB 176.75
+V67_RUNNING 3272 checkpoints [] owner None free_GB 175.72
+V67_RUNNING 3333 checkpoints [] owner None free_GB 175.28
+V67_RUNNING 3393 checkpoints [] owner None free_GB 174.47
+V67_RUNNING 3454 checkpoints [] owner None free_GB 173.61
+V67_RUNNING 3514 checkpoints [] owner None free_GB 172.87
+V67_RUNNING 3575 checkpoints [] owner None free_GB 171.83
+V67_RUNNING 3635 checkpoints [] owner None free_GB 170.87
+V67_RUNNING 3695 checkpoints [] owner None free_GB 170.13
+V67_RUNNING 3756 checkpoints [] owner None free_GB 169.58
+V67_RUNNING 3817 checkpoints [] owner None free_GB 168.84
+{"status": "INCOMPLETE", "checkpoints": [], "native_shutdown": false, "forced_owned_close": false, "error": "AssertionError('VM exited before native certificate')", "elapsed_host_seconds": 3830.8791275999974}
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 168, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]) if len(sys.argv)>1 else 1,'--attach' in sys.argv)
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 126, in main
+    assert k.WaitForSingleObject(pi.hProcess,0)==258,'VM exited before native certificate'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: VM exited before native certificate

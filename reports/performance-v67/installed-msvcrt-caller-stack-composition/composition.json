@@ -1,0 +1,71 @@
+{
+  "status": "CALLER_OVERWRITES12_OF16_SPILL_BYTES_ONE_DEAD_DWORD_REMAINS_NOT_FULL_MEMORY_EQUALITY",
+  "installed_source_SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+  "analysis_source_SHA256": "a4c80c5f1ab4e01aac7990a680a13cc7dee4a1abf3e8e90d75b32d76b4d7f9c4",
+  "full_GPR_flags_proof_SHA256": "71a64b29e0cc87608bb0b06acfe95951642db5a1baa599f6506184ba8d6887fa",
+  "reverse_helper_instructions": 54,
+  "reverse_helper_stack_pushes": [
+    [
+      8071,
+      "ebx"
+    ],
+    [
+      8078,
+      "esi"
+    ]
+  ],
+  "mandatory_overwrites_relative_to_first_helper_SP": [
+    {
+      "RVA": 7938,
+      "offset": -4,
+      "bytes": 4,
+      "kind": "reverse CALL return address"
+    },
+    {
+      "RVA": 8071,
+      "offset": -8,
+      "bytes": 4,
+      "kind": "reverse saved EBX"
+    },
+    {
+      "RVA": 8078,
+      "offset": -12,
+      "bytes": 4,
+      "kind": "reverse saved ESI"
+    }
+  ],
+  "residual_private_bytes": [
+    -16,
+    -12
+  ],
+  "residual_original_value": "Input ESI to first helper",
+  "queries": [
+    {
+      "name": "valid-frame-domain",
+      "result": "sat",
+      "expected": "sat",
+      "SHA256": "4f3f635cd98d6b8cc8bdff6937e41b2e3627dfb042822be51829f0adf5f1a855",
+      "model": "[first_helper_entry_SP = 2147483648]"
+    },
+    {
+      "name": "all-memory-equal-outside-one-dead-DWORD",
+      "result": "unsat",
+      "expected": "unsat",
+      "SHA256": "8c69fc275bd6689032f480c1a458d1f95572c8855936a88b1343fc63106e4e20"
+    },
+    {
+      "name": "negative-whole-memory-equality-residual-can-differ",
+      "result": "sat",
+      "expected": "sat",
+      "SHA256": "f6458014a99035a41febd8f3233bc107f155863f73c8b14d74b92a427ee38896",
+      "model": "[equal_input_EBX = 0,\n equal_merged_control_ESI = 0,\n initial_memory = Store(K(BitVec(32), 120), 134217720, 32),\n first_helper_entry_SP = 134217736,\n arbitrary_byte_address = 134217720,\n input_ESI = 2]"
+    }
+  ],
+  "whole_memory_equality_claimed": false,
+  "private_unobserved_writable_stack_precondition_still_required": true,
+  "public_API_entry_domain": "Exports _controlfp and _control87, normal direct calls/returns, immutable module during each epoch; no arbitrary internal-PC invocation.",
+  "external_PDB_note": "No embedded FPO table. Old external symbols have not been tested; original internal addresses/TF trace are not required by Performance.",
+  "Windows_runtime_claims_added": false,
+  "binary_modified": false,
+  "system_integration_admitted": false
+}

@@ -1,0 +1,24 @@
+{
+  "status": "HOST_REBOOT_INTERRUPTION_CONFIRMED_CAMPAIGN_NATIVE_FINAL_MISSING",
+  "observed_UTC": "2026-12-10T11:43:41.026295+00:00",
+  "last_host_log_UTC": "2026-12-10T09:07:56Z",
+  "host_events": "host-reboot-events-qualified.json",
+  "VM_pid": 22412,
+  "OpenProcess_SYNCHRONIZE_failed_Win32": 87,
+  "read_only_exclusive_disk_open_succeeded": true,
+  "coordinator_seen_in_process_query": false,
+  "original_result_json_missing": true,
+  "last_verified_checkpoints": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "cold_matrix_complete": true,
+  "cold_both_APIs_fail_fixed_all_load_AA": true,
+  "warm_final_measurements_and_native_stop_uncertified": true,
+  "no_result_json_fabricated": true,
+  "no_VM_or_process_stopped_by_agent": true,
+  "host_update_settings_not_modified": true,
+  "diagnostic_read_limitation": "Default sandbox could not read System log; empty/unqualified file retained. Qualified event capture used the separately authorized read-only escalation."
+}

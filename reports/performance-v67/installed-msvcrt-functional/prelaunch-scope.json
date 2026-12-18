@@ -1,0 +1,11 @@
+{
+  "unix": 1796890336.3714235,
+  "status": "CONTROLLED_DIAGNOSTIC_ONLY_NOT_SYSTEM_ADMISSION",
+  "active_build_SHA256": "bbdb9b11fd141a9019cbbe70fd908bc57748d743d537841151d2169771f71b82",
+  "one_reused_WORK": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm",
+  "new_full_RAW": false,
+  "protected_reference_attached": false,
+  "system_DLL_files_modified": false,
+  "new_journal_absent": true,
+  "no_timing": true
+}

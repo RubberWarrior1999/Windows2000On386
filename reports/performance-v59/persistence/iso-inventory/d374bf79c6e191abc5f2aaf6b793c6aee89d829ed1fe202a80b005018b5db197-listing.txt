@@ -1,0 +1,57 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: INFCond.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Microsoft XML Parser for Java.osd
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: xml.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: XML4IE3.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: SchemaNode.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: XMLDSO.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: XMLParserThread.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: XMLRowsetProvider.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Document.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: DocumentBeanInfo.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Element.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementCollection.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementDeclEnumeration.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementEnumeration.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementFactory.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementFactoryImpl.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementImpl.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementImplBeanInfo.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: AttDef.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Choice.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Closure.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ClosurePlus.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ContentModel.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Context.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: DTD.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementDecl.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ElementDeclEnumeration.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Entity.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: EntityReader.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: IDCheck.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Node.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Notation.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ParseException.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Parser.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Qmark.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Sequence.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Terminal.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Atom.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Attribute.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Attributes.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ByteSwapInputStream.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ByteSwapOutputStream.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Entry.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: EnumWrapper.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: Name.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: NameSpaceContext.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: ReadOnlyAttributes.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: StringHashtable.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: StringInputStream.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: XMLInputStream.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: XMLOutputStream.class
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d374bf79c6e191abc5f2aaf6b793c6aee89d829ed1fe202a80b005018b5db197-xmldso.cab: XMLStreamReader.class
+
+52 total de archivos.

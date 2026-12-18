@@ -1,0 +1,17 @@
+{
+  "project": "win2000-386-plan",
+  "sources": {
+    "temporary_ssa.py": "ae42d9bc84886df87e5326b0aa0e2b86604b447995210895559d32c3a1654138",
+    "encoding_grammar.py": "47a9b0db51cb7c7c7969aeacb93c4a8e02ddc47edf88c03e81373395aaf07b42"
+  },
+  "SSA_modes": [
+    16,
+    32
+  ],
+  "encoding_modes": [
+    32
+  ],
+  "source_offsets_transferred": false,
+  "measurements_transferred": false,
+  "integration_certificates_transferred": false
+}

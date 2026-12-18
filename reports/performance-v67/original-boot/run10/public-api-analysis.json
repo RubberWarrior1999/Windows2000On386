@@ -1,0 +1,30 @@
+{
+  "status": "PARTIAL_NO_ADMISSION",
+  "family": "remainder-api",
+  "stages": [],
+  "system_DLLs_replaced": false,
+  "production_promoted": false,
+  "whole_Windows_savings": null,
+  "new_global_optimization_admitted": false,
+  "host_result": {
+    "status": "INCOMPLETE",
+    "checkpoints": [],
+    "native_shutdown": false,
+    "forced_owned_close": false,
+    "error": "RuntimeError('Owned consumer exited before publishing a power transition')",
+    "diagnostic_host_close": {
+      "request": "WM_CLOSE on exact owned hidden desktop windows",
+      "windows": [
+        {
+          "handle": 462206,
+          "title": "vm - 86Box 5.2 [build 8000]"
+        }
+      ],
+      "process_exited": true,
+      "exit_code": 0,
+      "forced": false,
+      "Windows_clean_shutdown": false
+    },
+    "elapsed_host_seconds": 1100.8387427000562
+  }
+}

@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c7d9871dc4d8ad40768b0b598f34228b70948cb35abeb567e843b27e941c14aa-mab66b~1.cab: X3DAudio1_6.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c7d9871dc4d8ad40768b0b598f34228b70948cb35abeb567e843b27e941c14aa-mab66b~1.cab: X3DAudio1_6_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c7d9871dc4d8ad40768b0b598f34228b70948cb35abeb567e843b27e941c14aa-mab66b~1.cab: X3DAudio1_6_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c7d9871dc4d8ad40768b0b598f34228b70948cb35abeb567e843b27e941c14aa-mab66b~1.cab: X3DAudio1_6_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c7d9871dc4d8ad40768b0b598f34228b70948cb35abeb567e843b27e941c14aa-mab66b~1.cab: Mar2009_X3DAudio_x86.inf
+
+5 total de archivos.

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "actual-open-size-scalar-all32bits",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "c4c2f4677ede59714029c19f34642b4f3637abe452eb6e8aa6baac1b54793223"
+  },
+  {
+    "name": "actual-open-size70-attainable",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "4515019e3ce02372a697d767fb48b2f5db26782448a4dd2b3c10398fe30329b5",
+    "model": "[eax = 0]"
+  },
+  {
+    "name": "actual-open-size7c-attainable",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "eae402cd1109d8544cdbc3d8182f8b371ad989b118ea52b4bb7fc5ee790fc986",
+    "model": "[eax = 3]"
+  },
+  {
+    "name": "typed-allocation-domain",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "dbae6119028e63df249f80e86534c7e90f9917139d67697a4a743ac886f9b7d2",
+    "model": "[handle_extra = 0,\n allocation_base = 2147483648,\n body_size = 112,\n name_extra = 0,\n creator_extra = 0,\n quota_extra = 0]"
+  },
+  {
+    "name": "entire-request-small-and-nonzero",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "b9514fcb0eb70b7646b8917d9d37a3c019523c61488a53fe8071d95384ba4fd2"
+  },
+  {
+    "name": "busy-entire-DWORD-in-request-and-body",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "7059e2f5a09319d59f334c433d1b70c24f192a6e4c8fbb1d78d4a065a3c32bb1"
+  },
+  {
+    "name": "busy-DWORD-aligned",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "fa558e5dff2c054f64d2702b45336dc8763c20527fcc7fc376aea470336d7370"
+  },
+  {
+    "name": "busy-cannot-cross-page",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "45d3f5cdf522381b6c875c8a93565e4101b918dd931068c53683063d08a88480"
+  },
+  {
+    "name": "zero-selector-passes-NonPaged-argument",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "d4b7d21bf180d2309d55bea3b561875ac765df151d0b4c5b398133ecaba65f7a"
+  },
+  {
+    "name": "negative-offset-beyond-body",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "333b6d2e91d3039b0a40db0fa524457110258a03e098a95439d7e2fb140ecabc",
+    "model": "[handle_extra = 0,\n creator_extra = 0,\n body_size = 112,\n name_extra = 0,\n quota_extra = 0,\n allocation_base = 2147483648]"
+  }
+]

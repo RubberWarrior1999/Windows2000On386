@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\0ba00c41443639dea9b816fa2608088ccef5dbe850531dff4c1e7993804b0b60-feb201~2.cab: xactengine3_6.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\0ba00c41443639dea9b816fa2608088ccef5dbe850531dff4c1e7993804b0b60-feb201~2.cab: XACT3_6_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\0ba00c41443639dea9b816fa2608088ccef5dbe850531dff4c1e7993804b0b60-feb201~2.cab: XACT3_6_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\0ba00c41443639dea9b816fa2608088ccef5dbe850531dff4c1e7993804b0b60-feb201~2.cab: XACT3_6_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\0ba00c41443639dea9b816fa2608088ccef5dbe850531dff4c1e7993804b0b60-feb201~2.cab: FEB2010_XACT_x86.inf
+
+5 total de archivos.

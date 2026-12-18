@@ -1,0 +1,45 @@
+Windows 2000 SP4 en Am386DX40: iteracion 10
+
+Esta revision adapta las correcciones conocidas del experimento NT 4 v12
+a los binarios exactos de Windows 2000. No reutiliza sus offsets.
+
+Cobertura revisada contra los archivos instalados en WINNT.1:
+- NTDLL: 96 sitios; CD y UNIPROC son identicos y se deduplican.
+- KERNEL32: cinco Interlocked en CD y cinco en UNIPROC. Se agregan los
+  cinco sitios UNIPROC: el fallo observado en v9 fue CMPXCHG en 7C57B609.
+- CSRSRV: 11 sitios; WIN32K: 48; VGA: 13 BSWAP; VIDEOPRT: 5;
+  NTFS: 105; KSecDD: 2. Se conserva su cobertura previamente verificada.
+- ADVAPI32: sin sitios XADD/CMPXCHG/BSWAP identificados en esta version.
+  El problema de sus datos compartidos visto en NT 4 se atiende en el
+  gestor de memoria, mediante copia privada anticipada de paginas COW.
+- WINSRV: sin sitios identificados de estas instrucciones. El archivo
+  instalado coincide exactamente con el del CD. Su checksum PE ya era
+  inconsistente en el original; no se modifica para ocultarlo.
+
+Las DLL y los drivers conservan sus bytes. El kernel emula solo los
+sitios reconocidos por la tabla de compatibilidad y conserva las rutas
+nativas de error. Se generan tanto NTOSKRNL UP como NTKRNLMP.
+
+Nueva ruta COW:
+Tras resolver con exito un fallo nativo, un unico CPU familia 3 solicita
+a MmAccessFault una copia privada de una pagina de usuario presente y
+marcada COW. Se verifican limites, PDE/PTE, RAM y exclusiones MMIO. Se
+conservan los argumentos originales y se propagan los errores de la
+segunda llamada. No se escriben PTE directamente. Esta politica puede
+adelantar asignaciones de memoria privada.
+
+Se conservan los dos desvíos de diagnostico CR4 de v9: EAX=0 solo en el
+386; las demas familias conservan la lectura original. No se alteran
+las demas lecturas ni las escrituras a CR4.
+
+Informes reproducibles en ../reports/iteration10-*.json:
+catalogo y hashes, evidencia del ABI nativo COW, pruebas de instrucciones,
+pruebas completas Interlocked CD/UP, COW y errores, y diagnostico CR4.
+
+La ISO incluye ambos kernels. La VM v10 se clona desde v9 detenido;
+solo se sustituye WINNT.1/SYSTEM32/NTOSKRNL.EXE en el disco principal.
+Conserva la particion de 2 GiB, el logotipo, el arranque de la instalacion
+existente, el Am386DX40 y los 32 MiB. No modifica los proyectos NT4/Me.
+
+Limite: cubrir estos fallos conocidos no demuestra compatibilidad con
+todo Windows 2000. La instalacion completa requiere validacion en 86Box.

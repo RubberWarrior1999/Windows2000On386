@@ -1,0 +1,74 @@
+LOGS {
+  "/WINNT.1/REPAIR/SETUP.LOG": {
+    "size": 141337,
+    "sha256": "9b54afc923d6d6109e2d535b58bc8c26a822281e0b3751ffb0ce921265667bbe",
+    "tail": [
+      "\\WINNT.1\\system32\\aaaamon.dll = \"aaaamon.dll\",\"15730\"",
+      "\\WINNT.1\\inf\\1394.inf = \"1394.inf\",\"805b\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0804.csv = \"0804.csv\",\"17777\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0419.csv = \"0419.csv\",\"15c28\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0416.csv = \"0416.csv\",\"1cf9f\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0415.csv = \"0415.csv\",\"16ad3\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0414.csv = \"0414.csv\",\"1a04d\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0413.csv = \"0413.csv\",\"1de96\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0412.csv = \"0412.csv\",\"1657c\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0411.csv = \"0411.csv\",\"178b1\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0410.csv = \"0410.csv\",\"11a5e\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0408.csv = \"0408.csv\",\"14db0\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0407.csv = \"0407.csv\",\"1bf56\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0406.csv = \"0406.csv\",\"1cc1c\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0405.csv = \"0405.csv\",\"1354d\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0404.csv = \"0404.csv\",\"1dc11\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0401.csv = \"0401.csv\",\"111b8\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\041f.csv = \"041f.csv\",\"16172\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\041d.csv = \"041d.csv\",\"1b4c1\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\040e.csv = \"040e.csv\",\"155f6\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\040d.csv = \"040d.csv\",\"184e6\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\040c.csv = \"040c.csv\",\"1c0a7\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\040b.csv = \"040b.csv\",\"1a278\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0c0a.csv = \"0c0a.csv\",\"1cc0b\"",
+      "\\WINNT.1\\_default.pif = \"_default.pif\",\"5966\""
+    ]
+  },
+  "/WINNT.1/SETUPACT.LOG": {
+    "size": 171,
+    "sha256": "774c707719551d6d78235ab2543c65ffcd91d7d9f1751f64201424af60f01846",
+    "tail": [
+      "GUI mode Setup has started.",
+      "",
+      "The signature for E:\\I386\\DTCSETUP.CAT is invalid.  The error code is 800b0110.",
+      "",
+      "The certificate is not valid for the requested usage.",
+      ""
+    ]
+  },
+  "/WINNT.1/SETUPERR.LOG": {
+    "size": 159,
+    "sha256": "fa510ec2135d0f3cd22c902b807ff8f249bdbaee229371a7bea3e1469302870a",
+    "tail": [
+      "Error:",
+      "",
+      "The signature for E:\\I386\\DTCSETUP.CAT is invalid.  The error code is 800b0110.",
+      "",
+      "The certificate is not valid for the requested usage.",
+      "",
+      "",
+      "***",
+      ""
+    ]
+  },
+  "/WINNT.1/SETUPAPI.LOG": {
+    "size": 291,
+    "sha256": "ef2b6127d2eba495acac9f6fb2b0a36c8ba93f4b46b0d9624f1f96e1ab13c9b6",
+    "tail": [
+      "[2026/10/05 16:32:10 196.5]",
+      "Munged cmdline: setup -newsetup",
+      "EXE name: D:\\WINNT.1\\system32\\setup.exe",
+      "An unsigned or incorrectly signed driver (E:\\I386\\DTCSETUP.CAT) was installed for Windows 2000 Professional Setup. Error 0x800b0110: The certificate is not valid for the requested usage."
+    ]
+  }
+}
+PC OWNERS (preferred bases) {
+  "0x803a85a1": []
+}
+PAGE DIRECTORIES []

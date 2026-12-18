@@ -1,0 +1,26 @@
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.82
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.81
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.81
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.8
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.8
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.8
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.8
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.79
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.79
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.8
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.79
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.79
+V66_IO_CHECKPOINT 1 phase 2 RAM records True raw exact True
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.75
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.74
+V66_IO_CHECKPOINT 2 phase 3 RAM records True raw exact True
+V66_IO_COMPLETE post_close_exact True

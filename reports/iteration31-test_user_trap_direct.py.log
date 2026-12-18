@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "kernel_sha256": "917da78e84a18f629160ba0f241b1ce0fb90719fb5c661e9b52239db2bec6b75",
+  "native_trap_entry": "0x80466480",
+  "cases": 2280,
+  "instruction_sites": 285,
+  "limits": "Real W2K exception entry and IRETD, supplied hardware frame and modeled PTE admission; no live VM mutation or complete MM test."
+}
+User-mode real #UD / IRETD 2280 PASS

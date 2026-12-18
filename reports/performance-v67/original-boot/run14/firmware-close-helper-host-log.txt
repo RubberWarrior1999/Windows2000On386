@@ -1,0 +1,61 @@
+{
+  "reason": "Stable firmware checksum/defaults prompt awaits F1; no Windows checkpoint or kernel timer test",
+  "VM_pid": 26032,
+  "before_NVR_SHA256": "fb63e0516e5f462f8cd723f800b87dc7413442504a063c5e79baf403624dd75e",
+  "original_CMOS_reference_retained": true,
+  "Windows_native_shutdown_claim": false,
+  "keyboard_events_sent": false,
+  "normal_close": {
+    "request": "WM_CLOSE on exact owned hidden desktop windows",
+    "windows": [
+      {
+        "handle": 658668,
+        "title": "vm - 86Box 5.2 [build 8000]"
+      }
+    ],
+    "process_exited": true,
+    "exit_code": 0,
+    "forced": false,
+    "Windows_clean_shutdown": false
+  },
+  "after_NVR_SHA256": "ee0fcc7831f141a298213e39444b9050fa2c6146180c9ed82e51842478a3c905",
+  "NVR_changed_offsets": [
+    {
+      "offset": 0,
+      "before": 1,
+      "after": 85
+    },
+    {
+      "offset": 2,
+      "before": 0,
+      "after": 23
+    }
+  ],
+  "after_NVR_bytes": 128,
+  "post_BIOS_checksum_checks": [
+    {
+      "start": 16,
+      "end": 45,
+      "destination": 46,
+      "valid": true
+    },
+    {
+      "start": 52,
+      "end": 56,
+      "destination": 57,
+      "valid": true
+    },
+    {
+      "start": 64,
+      "end": 97,
+      "destination": 98,
+      "valid": true
+    },
+    {
+      "start": 103,
+      "end": 121,
+      "destination": 122,
+      "valid": true
+    }
+  ]
+}

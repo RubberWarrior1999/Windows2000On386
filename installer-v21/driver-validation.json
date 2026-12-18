@@ -1,0 +1,35 @@
+{
+  "hashes": {
+    "inport.sys": "7438ede6de500c95de8abc0f49d6ea300d1b2608fe8128260b33d930f4c98a71",
+    "intelide.sys": "ae178efd4d389c662b80593f1ebd18efd04685149aa7ffc3a6f2b97245287325",
+    "pciide.sys": "e75c617b7e4104cbb8e36b67a533e7d08b844b8fe393d63f6b1d48a3aa5c49f0"
+  },
+  "opcode_candidates": [
+    {
+      "module": "inport.sys",
+      "candidate_rva": "0x180d",
+      "instruction_rva": "0x180c",
+      "instruction": "je 0x181d",
+      "bytes": "740f",
+      "candidate_inside_operand": true
+    },
+    {
+      "module": "intelide.sys",
+      "candidate_rva": "0x97d",
+      "instruction_rva": "0x97c",
+      "instruction": "and al, 0xf",
+      "bytes": "240f",
+      "candidate_inside_operand": true
+    },
+    {
+      "module": "intelide.sys",
+      "candidate_rva": "0x9cd",
+      "instruction_rva": "0x9cc",
+      "instruction": "and al, 0xf",
+      "bytes": "240f",
+      "candidate_inside_operand": true
+    }
+  ],
+  "new_shim_sites_required": false,
+  "scope": "Exact previously audited binaries; opcode candidates are instruction operands, not executable 486/P6 operations. Runtime not tested."
+}

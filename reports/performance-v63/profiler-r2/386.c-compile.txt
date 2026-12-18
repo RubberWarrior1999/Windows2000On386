@@ -1,0 +1,33 @@
+In file included from C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\386.c:41:
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h: In function 'p43_kind':
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:49:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   49 |   if(x!=0x0f)return 0;if(!p34_byte(pc+ ++i,dir,&x)){p43_unreadable++;return 0;}if(i<8)b[(*n)++]=x;
+      |   ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:49:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   49 |   if(x!=0x0f)return 0;if(!p34_byte(pc+ ++i,dir,&x)){p43_unreadable++;return 0;}if(i<8)b[(*n)++]=x;
+      |                       ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:50:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   50 |   if(x==0xb0||x==0xb1)return 1;if(x==0xc0||x==0xc1)return 2;if(x>=0xc8&&x<=0xcf)return 3;
+      |   ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:50:32: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   50 |   if(x==0xb0||x==0xb1)return 1;if(x==0xc0||x==0xc1)return 2;if(x>=0xc8&&x<=0xcf)return 3;
+      |                                ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:51:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   51 |   if(x==0xa2)return 6;if(x==0x31)return 7;
+      |   ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:51:23: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   51 |   if(x==0xa2)return 6;if(x==0x31)return 7;
+      |                       ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:53:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   53 |     if(x==0xc7&&((mod>>3)&7)==1)return 4;if(x==0x01&&((mod>>3)&7)==7)return 5;}
+      |     ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:53:42: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   53 |     if(x==0xc7&&((mod>>3)&7)==1)return 4;if(x==0x01&&((mod>>3)&7)==7)return 5;}
+      |                                          ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h: In function 'nt4_p32_retire':
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:113:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  113 |     if(!nt4_p32_initialized)nt4_p32_init();if(!nt4_p32_count)return;nt4_p32_retired++;
+      |     ^~
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v63\profiler-r2\nt4_profile_v32.h:113:44: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  113 |     if(!nt4_p32_initialized)nt4_p32_init();if(!nt4_p32_count)return;nt4_p32_retired++;
+      |                                            ^~

@@ -1,0 +1,6 @@
+{
+  "name": "div10-thread-local-commutation",
+  "result": "unsat",
+  "expected": "unsat",
+  "SHA256": "f1b399b8223b280773a8c2957d38e6b6f5599332e131bfb58f9272a0c6e22c5e"
+}

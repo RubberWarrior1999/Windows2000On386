@@ -1,0 +1,7 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\source-inventory\final\df11fd9dadf06080d821a9734366f9a7b15854c2b5ccce8d7929e89fadd6bbce.cab: odbcconf.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\source-inventory\final\df11fd9dadf06080d821a9734366f9a7b15854c2b5ccce8d7929e89fadd6bbce.cab: odbcconf.dll
+
+2 total de archivos.

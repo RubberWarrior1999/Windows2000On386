@@ -1,0 +1,298 @@
+{
+  "aggregate": "0f6e0b556c9a6862bb0b0395dd637b899bc2b42f99173596bc0c4c828127ec60",
+  "cases": 480,
+  "fault_cases": [
+    {
+      "candidate": {
+        "address": 2101760,
+        "ecx": 1,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "R",
+        "rva": "0x361ee",
+        "size": 4
+      },
+      "case": "pair_read_first",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2101760,
+        "ecx": 1,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "R",
+        "rva": "0x361ee",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2105344,
+        "ecx": 1,
+        "edi": 2109952,
+        "esi": 2105344,
+        "op": "R",
+        "rva": "0x361f0",
+        "size": 4
+      },
+      "case": "pair_read_second",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2105344,
+        "ecx": 1,
+        "edi": 2109952,
+        "esi": 2105340,
+        "op": "R",
+        "rva": "0x361f0",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2109952,
+        "ecx": 1,
+        "edi": 2109952,
+        "esi": 2101768,
+        "op": "W",
+        "rva": "0x36206",
+        "size": 4
+      },
+      "case": "pair_write_first",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2109952,
+        "ecx": 1,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "W",
+        "rva": "0x361fd",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2113536,
+        "ecx": 1,
+        "edi": 2113532,
+        "esi": 2101768,
+        "op": "W",
+        "rva": "0x3620a",
+        "size": 4
+      },
+      "case": "pair_write_second",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2113536,
+        "ecx": 1,
+        "edi": 2113532,
+        "esi": 2101760,
+        "op": "W",
+        "rva": "0x361ff",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2118656,
+        "ecx": 1,
+        "edi": 2109960,
+        "esi": 2101768,
+        "op": "R",
+        "rva": "0x36213",
+        "size": 4
+      },
+      "case": "tail_test_after_pair",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2118656,
+        "ecx": 0,
+        "edi": 2109960,
+        "esi": 2101768,
+        "op": "R",
+        "rva": "0x3620b",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2118656,
+        "ecx": 1,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "R",
+        "rva": "0x36213",
+        "size": 4
+      },
+      "case": "tail_test_zero",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2118656,
+        "ecx": 0,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "R",
+        "rva": "0x3620b",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2101760,
+        "ecx": 0,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "R",
+        "rva": "0x36219",
+        "size": 4
+      },
+      "case": "tail_read",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2101760,
+        "ecx": 0,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "R",
+        "rva": "0x36214",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2109952,
+        "ecx": 0,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "W",
+        "rva": "0x36206",
+        "size": 4
+      },
+      "case": "tail_write",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2109952,
+        "ecx": 0,
+        "edi": 2109952,
+        "esi": 2101760,
+        "op": "W",
+        "rva": "0x3621b",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2105344,
+        "ecx": 0,
+        "edi": 2109960,
+        "esi": 2105344,
+        "op": "R",
+        "rva": "0x36219",
+        "size": 4
+      },
+      "case": "tail_read_after_pair",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2105344,
+        "ecx": 0,
+        "edi": 2109960,
+        "esi": 2105344,
+        "op": "R",
+        "rva": "0x36214",
+        "size": 4
+      }
+    },
+    {
+      "candidate": {
+        "address": 2113536,
+        "ecx": 0,
+        "edi": 2113536,
+        "esi": 2101768,
+        "op": "W",
+        "rva": "0x36206",
+        "size": 4
+      },
+      "case": "tail_write_after_pair",
+      "resumed_to_oracle": true,
+      "source": {
+        "address": 2113536,
+        "ecx": 0,
+        "edi": 2113536,
+        "esi": 2101768,
+        "op": "W",
+        "rva": "0x3621b",
+        "size": 4
+      }
+    }
+  ],
+  "negative_DF1": {
+    "candidate_ESI": "0x2011f8",
+    "candidate_second_read": "0x2011fc",
+    "memory_diverged": true,
+    "source_ESI": "0x201208",
+    "source_second_read": "0x201204"
+  },
+  "scope": "Unicorn abstract 32-bit, flat ordinary mapped RAM, no live Windows #UD, no atomicity or privileged recovery claim; protected aligned accesses only for forced faults.",
+  "seed": 221676,
+  "summary": {
+    "arg_dest": {
+      "cases": 40,
+      "events": 1934,
+      "parity_changed": 17
+    },
+    "arg_source": {
+      "cases": 40,
+      "events": 1842,
+      "parity_changed": 0
+    },
+    "cross_arg": {
+      "cases": 40,
+      "events": 1668,
+      "parity_changed": 0
+    },
+    "cross_dest": {
+      "cases": 40,
+      "events": 2078,
+      "parity_changed": 0
+    },
+    "cross_source": {
+      "cases": 40,
+      "events": 1960,
+      "parity_changed": 0
+    },
+    "minus3": {
+      "cases": 40,
+      "events": 1788,
+      "parity_changed": 0
+    },
+    "minus4": {
+      "cases": 40,
+      "events": 2198,
+      "parity_changed": 0
+    },
+    "plus1": {
+      "cases": 40,
+      "events": 1988,
+      "parity_changed": 0
+    },
+    "plus4": {
+      "cases": 40,
+      "events": 2092,
+      "parity_changed": 0
+    },
+    "same": {
+      "cases": 40,
+      "events": 1704,
+      "parity_changed": 0
+    },
+    "separate": {
+      "cases": 40,
+      "events": 2114,
+      "parity_changed": 0
+    },
+    "unaligned": {
+      "cases": 40,
+      "events": 2116,
+      "parity_changed": 0
+    }
+  },
+  "unicorn": "2.1.4"
+}

@@ -1,0 +1,136 @@
+{
+  "status": "PARTIAL_NOT_QUALIFIED",
+  "stages": [
+    {
+      "checkpoint": 1,
+      "phase": 1,
+      "creation": [
+        210786368,
+        31294936
+      ],
+      "sequence": 2,
+      "failures": 0,
+      "threads_pass": true,
+      "wait_all": 3,
+      "stored48_exact": true,
+      "source_bound": true,
+      "native_bootexecute_exact": true
+    },
+    {
+      "checkpoint": 2,
+      "phase": 2,
+      "creation": [
+        210786368,
+        31294936
+      ],
+      "sequence": 2,
+      "failures": 0,
+      "threads_pass": true,
+      "wait_all": 3,
+      "stored48_exact": true,
+      "source_bound": true,
+      "native_bootexecute_exact": true,
+      "stress_errors": {
+        "15": 0,
+        "17": 0,
+        "19": 0,
+        "20": 0,
+        "22": 0,
+        "26": 0
+      },
+      "stress_counts": {
+        "14": 11600,
+        "16": 190054400,
+        "18": 2969600,
+        "21": 1,
+        "24": 725,
+        "25": 23200,
+        "27": 601877
+      },
+      "prolonged_load_pass": true,
+      "file_roundtrip_pass": true
+    },
+    {
+      "checkpoint": 3,
+      "phase": 1,
+      "creation": [
+        605724672,
+        31294939
+      ],
+      "sequence": 3,
+      "failures": 0,
+      "threads_pass": true,
+      "wait_all": 2,
+      "stored48_exact": true,
+      "source_bound": true,
+      "native_bootexecute_exact": true
+    },
+    {
+      "checkpoint": 4,
+      "phase": 3,
+      "creation": [
+        605724672,
+        31294939
+      ],
+      "sequence": 3,
+      "failures": 0,
+      "threads_pass": true,
+      "wait_all": 2,
+      "stored48_exact": true,
+      "source_bound": true,
+      "native_bootexecute_exact": true,
+      "stress_errors": {
+        "15": 0,
+        "17": 0,
+        "19": 0,
+        "20": 0,
+        "22": 0,
+        "26": 0
+      },
+      "stress_counts": {
+        "14": 4592,
+        "16": 75235328,
+        "18": 1175552,
+        "21": 1,
+        "24": 287,
+        "25": 9184,
+        "27": 604666
+      },
+      "prolonged_load_pass": true,
+      "file_roundtrip_pass": true
+    }
+  ],
+  "source_payload_SHA256": "2b8e58c71ace8c6d72c56d63aad8c31c8d8734ef524d6efa7b9011fa68f17afe",
+  "native_reboot_qualified": false,
+  "protected_reference_attached": false,
+  "additional_full_RAW_created": false,
+  "performance_optimization_admitted": false,
+  "host_result": {
+    "status": "INCOMPLETE",
+    "checkpoints": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "native_shutdown": false,
+    "forced_owned_close": false,
+    "coverage_misses": [],
+    "consumer_failures": 0,
+    "error": "AssertionError()",
+    "diagnostic_host_close": {
+      "request": "WM_CLOSE on exact owned hidden desktop windows",
+      "windows": [
+        {
+          "handle": 1641548406,
+          "title": "vm - 86Box 5.2 [build 8000]"
+        }
+      ],
+      "process_exited": true,
+      "exit_code": 0,
+      "forced": false,
+      "Windows_clean_shutdown": false
+    },
+    "elapsed_host_seconds": 4769.155766799988
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_math_functional_v67.c",
+  "source_sha256": "f634fe6f6ebe628ec77fc0607c613f95e72ea2f92432ee47f398c412d0129c0a",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\math-functional\\probe.exe",
+  "exe_sha256": "863c00fb9c26305e4e873170ec3ad2b2db1bf148e171f798fb13a456356a4cf5",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\math-functional\\probe.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_math_functional_v67.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-Xlinker",
+    "--stack",
+    "-Xlinker",
+    "2097152,65536"
+  ],
+  "family": "public-api-diagnostic",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "phase_VA": 4220960,
+  "ready_VA": 4220928,
+  "rows_VA": 4214784,
+  "extra_files": [],
+  "source_headers": [],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    2,
+    4,
+    5,
+    3
+  ],
+  "power_transition_phases": [
+    3
+  ],
+  "has_timed_work": false,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 3000,
+  "kernel_live_windows": [
+    {
+      "name": "rooted-boot-timer-call",
+      "RVA": 119263,
+      "bytes": "e83cd30400"
+    },
+    {
+      "name": "timer-period-tailcall",
+      "RVA": 435488,
+      "bytes": "c7442410c8000000e9650ffcff"
+    }
+  ],
+  "additional_live_windows": [
+    {
+      "name": "remainder10",
+      "VA": 2086394146,
+      "phase_bytes": {
+        "2": "8bd06bd2f603da4883f808",
+        "4": "29da8d1c1383e80183f808",
+        "5": "8bd06bd2f603da4883f808",
+        "3": "8bd06bd2f603da4883f808"
+      }
+    },
+    {
+      "name": "remainder100",
+      "VA": 2086394022,
+      "phase_bytes": {
+        "2": "8bc86bc99c03d983f803",
+        "4": "8bc86bc99c03d983f803",
+        "5": "89d129d98d5a0083f803",
+        "3": "8bc86bc99c03d983f803"
+      }
+    }
+  ],
+  "expected_timer_period": 200,
+  "source_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "prepared_only": true,
+  "system_DLLs_modified": false,
+  "code_alternatives_applied": true,
+  "timing_measurements": false,
+  "global_optimization_admitted": false,
+  "durable_journal": "/B67MFUNC.BIN",
+  "journal_record_bytes": 128,
+  "journal_max_normal_records": 239,
+  "journal_max_normal_logical_bytes": 30592,
+  "cases_per_variant": 38,
+  "variants": [
+    0,
+    1,
+    2
+  ],
+  "candidates_combined": false,
+  "debugging": "One-shot DR0/DR1 entries, then TF over the first instruction only; no repeated RF breakpoint counting",
+  "coverage_scope": "Single cold process, 38 real API calls per variant including37 bounded cases and warm case7. No frequency, profitability, fault recovery or system integration claim.",
+  "original_diagnostic_evidence": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run12\\math-diagnostic-analysis.json",
+  "original_diagnostic_evidence_SHA256": "0f725b4a7732f6d123e1f07dc8ecc35a6d200b2a04f862abc486db5b658ed0cb",
+  "first_step_instruction_lengths": [
+    {
+      "divisor": 10,
+      "original_first": 2,
+      "alternative_first": 2
+    },
+    {
+      "divisor": 100,
+      "original_first": 2,
+      "alternative_first": 2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "unix": 1796879901.21474,
+  "status": "RUN15_NATIVE_STORAGE_PASS_PREFETCH_CHANGE_MEASURED_CONTROL_PENDING",
+  "current_state_SHA256": "77773f2e542fb3dde567e47fb6ba2c015d2b5ff5827758090735dfcda9788c4f",
+  "prior_state_compressed_archive": "reports\\performance-v67\\checkpoints\\20261210-051821-before-run15-complete.md.gz",
+  "prior_archive_SHA256": "1c43bb2039e996f673cdb7b98348cacaea0c985d2f0b4907fa66e4b7d7616c29",
+  "sources": {
+    "original-boot/run15/result.json": "a8f393d5031b19163fe254404efb7b8a6b285d63b24a8e8cfcd2d5b3cab0a373",
+    "original-boot/run15/prefetch-state-analysis.json": "5c969d538d6aedacd09831e47e57acbef7adcfef48e68bb932b4040a19490bd4",
+    "original-boot/run15/clock-calibration-analysis.json": "a942f5fcb88610c3dee50b6549b9924518f2887ababe670b00e014911fff1876",
+    "emulator-prefetch-source-ordering-hypothesis.json": "76698c40fd604ae4dfc468f2452d57506553e97ea00e4d4fef5158f5432ee825",
+    "waitstate-control/build.json": "d5ccd3eb3766e9c0e2258c3f3798e488b6ebc64018ee0e8e271ef53a56050dba",
+    "math-functional/build.json": "199d6ff936416ea6f46fc9df7220e174fc41fce69d39e802d02ab4ed1579c94d"
+  },
+  "protected_references_not_modified": true
+}

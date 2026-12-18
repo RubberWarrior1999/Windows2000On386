@@ -1,0 +1,426 @@
+{
+  "replacements": {
+    "/I386/VIDEOPRT.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file000\\new-VIDEOPRT.SY_",
+    "/I386/VGA.DL_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file001\\new-VGA.DL_",
+    "/I386/TCPIP.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file002\\new-TCPIP.SY_",
+    "/I386/SRV.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file003\\new-SRV.SY_",
+    "/I386/SPUD.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file004\\new-SPUD.SY_",
+    "/I386/SBP2PORT.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file005\\new-SBP2PORT.SY_",
+    "/I386/PSCHED.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file006\\new-PSCHED.SY_",
+    "/I386/OHCI1394.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file007\\new-OHCI1394.SY_",
+    "/I386/NWLNKSPX.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file008\\new-NWLNKSPX.SY_",
+    "/I386/NWLNKNB.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file009\\new-NWLNKNB.SY_",
+    "/I386/NWLNKIPX.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file010\\new-NWLNKIPX.SY_",
+    "/I386/NWLNKFWD.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file011\\new-NWLNKFWD.SY_",
+    "/I386/NWLNKFLT.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file012\\new-NWLNKFLT.SY_",
+    "/I386/NTOSKRNL.EX_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file013\\new-NTOSKRNL.EX_",
+    "/I386/NTKRNLMP.EX_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file014\\new-NTKRNLMP.EX_",
+    "/I386/NTFS40.SYS": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\6e1c4c10c3df3712-ntfs40.sys",
+    "/I386/NTFS.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file016\\new-NTFS.SY_",
+    "/I386/NTDLL.DLL": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\ntdll.dll",
+    "/I386/NETBT.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file018\\new-NETBT.SY_",
+    "/I386/MSIRCOMM.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file019\\new-MSIRCOMM.SY_",
+    "/I386/KSECDD.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file020\\new-KSECDD.SY_",
+    "/I386/IPSEC.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file021\\new-IPSEC.SY_",
+    "/I386/IPFLTDRV.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file022\\new-IPFLTDRV.SY_",
+    "/I386/FIPS.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file023\\new-FIPS.SY_",
+    "/I386/DXAPI.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file024\\new-DXAPI.SY_",
+    "/I386/AFD.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file025\\new-AFD.SY_",
+    "/I386/ACPI.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file026\\new-ACPI.SY_",
+    "/I386/1394BUS.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file027\\new-1394BUS.SY_",
+    "/I386/SYSTEM32/NTDLL.DLL": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\ntdll.dll",
+    "/I386/UNIPROC/WIN32K.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file029\\new-WIN32K.SY_",
+    "/I386/UNIPROC/NTDLL.DLL": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\ntdll.dll",
+    "/I386/WINNTUPG/OEM/NOVELL/REDIR/NWSIPX32.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file031\\new-NWSIPX32.SY_",
+    "/I386/WINNTUPG/OEM/NOVELL/REDIR/NWSAP.SY_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\main\\file032\\new-NWSAP.SY_",
+    "/I386/SP4.CAB": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\cabinets\\cab00\\updated.cab",
+    "/I386/DRIVER.CAB": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\media\\cabinets\\cab01\\updated.cab"
+  },
+  "replacement_sha256": {
+    "/I386/VIDEOPRT.SY_": "e270e0c64e7d37f5a96201fd6cbfbbca1c847c55fc468dc2445af4237e294afa",
+    "/I386/VGA.DL_": "733760cddae450876671ebf985babed9c5dc4bb9cfe665c7650490567aadecd8",
+    "/I386/TCPIP.SY_": "97f762a09be375ac7114c91e601d76b691e3bf07da63d05da472f331ca291fee",
+    "/I386/SRV.SY_": "1d7194bc0e4fc4f5ab0c00a2fa191a6d28b067b983e792e69bee0bf33c61bff0",
+    "/I386/SPUD.SY_": "4cd3900645539df84ce460466fd54e9b48c86248e197a85394f5dabb362c97f4",
+    "/I386/SBP2PORT.SY_": "d6a109b23b254c704fc74aae310189356623936f5352e196946d7b526c136689",
+    "/I386/PSCHED.SY_": "3fe06e9260d447bb431b0c4243b10c0a236477c72de1fcba9f4f9f9862ed56d3",
+    "/I386/OHCI1394.SY_": "251e393c65f4e5e1484587fe8e849826c47c5b1913066014ac51ea2c13222d3e",
+    "/I386/NWLNKSPX.SY_": "1d0426bda31389ad8f3e3baf71ad7e100d9d59e5138b9715415b7e6e8ea218a0",
+    "/I386/NWLNKNB.SY_": "0c2a6f30fec0b0f2a6d01cd52d3d12d875ba1b757081d213215801f45c5031e6",
+    "/I386/NWLNKIPX.SY_": "3ca04a5de1d667387c232690bbabaaf62fb53f8f0d99f93d628dd6cd5d814ba9",
+    "/I386/NWLNKFWD.SY_": "35e8a2f7b44a9cae0903ba7164437d0fb91979237e1ca2e37101a23eeccb6a1c",
+    "/I386/NWLNKFLT.SY_": "9306b9c161f2dcd83276cf5019aec077bb11c8fcb470b0c2495aff4cddeda498",
+    "/I386/NTOSKRNL.EX_": "35dfc0ea4ab52314be3c3b18a661e601353a38f3666161aa067e716f001617e7",
+    "/I386/NTKRNLMP.EX_": "d9f5a00dbbb912e5328b883cce16ee7e2fb0db3ecdade0ab6b84487f7001cdbc",
+    "/I386/NTFS40.SYS": "547933531f5a17395a2282f2ce60a239f05f9041a3f52faa55b065d8ce0eadaa",
+    "/I386/NTFS.SY_": "aca2b0cb9134a651aba480a5c560e48e995a3616e83576ef678a7827a78b6927",
+    "/I386/NTDLL.DLL": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b",
+    "/I386/NETBT.SY_": "2f52b33c4fd8fe50ca0ed12944019eea83cbbc48b1ea799eb88df289aec4887d",
+    "/I386/MSIRCOMM.SY_": "b648f59dfd8979c5ef57e0a7bbebe02e92cdaa40bef7d70f7df638bf9d7d63c1",
+    "/I386/KSECDD.SY_": "e9f03989affe5b26fdf07c502d328c8dbf6773d213b601af64914c3afe3b92c8",
+    "/I386/IPSEC.SY_": "dbb71ca56d4585643ef985d52d0a87dfa1e08125da99d6ff1e989c3c9a62b481",
+    "/I386/IPFLTDRV.SY_": "056380d4dbb11f63e8a693258e10d66dd9d972a3159de7ac7552cceb50532ee0",
+    "/I386/FIPS.SY_": "c21d3f38f8dd5c8a630e7ec16ee80f753d050263a5c3daee019fbdeee95693bc",
+    "/I386/DXAPI.SY_": "eb7ed86de0d9c0e964ab7f3ba7db4791a8118bebe84b2a9b0e9aff173fbce252",
+    "/I386/AFD.SY_": "3cd7dd290267c5ca9f3db794373e51c4d2df6f71da94a0e8ae38427d35c9c088",
+    "/I386/ACPI.SY_": "cd7d8e6525e08fd62772f7d243c5b7fc98d40cd00986b7c2c5cb5dfb93a49d83",
+    "/I386/1394BUS.SY_": "9d547f140235c14115263d795c9633ed962b917cd3f44be2a55dc16c27ea6f74",
+    "/I386/SYSTEM32/NTDLL.DLL": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b",
+    "/I386/UNIPROC/WIN32K.SY_": "32b97b4f4e8e7f4052097829f179a1ca773471ce8c41368e88ffaa2dd1176c85",
+    "/I386/UNIPROC/NTDLL.DLL": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b",
+    "/I386/WINNTUPG/OEM/NOVELL/REDIR/NWSIPX32.SY_": "62c0ca24d0860f642195e1ffe22219e79f9e9c4ab040b8522775a8d162162b1e",
+    "/I386/WINNTUPG/OEM/NOVELL/REDIR/NWSAP.SY_": "a3adcf55740115914d692903ab49c889c7869b5a869dee03e18faa7bc780d46d",
+    "/I386/SP4.CAB": "c01fe0e33cc1aabc7e5ad8dc1a8651b39437ecdbffe8177901896b3bad89d519",
+    "/I386/DRIVER.CAB": "5aa7225e943842d770a59f25ca32c3fa894614ea9a13b25486a9a9292b3cabb9"
+  },
+  "changes": [
+    {
+      "path": "/I386/VIDEOPRT.SY_",
+      "before_sha256": "40cd79d6c94bdffdcc6e384255b2eb4e7d3860a5dea95ca2368fd4e41db1fa5b",
+      "after_sha256": "e2e1cfe1006fb450e52d188f371ca34b52ac14f10c7b6617e4d4c2b515498b54"
+    },
+    {
+      "path": "/I386/VGA.DL_",
+      "before_sha256": "900d42f45391225b227cdfc4337b180542b46d0856d65ac11bee6526b89faee6",
+      "after_sha256": "2fd5a5f43f67ea8b194433fa1e5c31eec0e786e90e325e9002de6c53ab0bfe2f"
+    },
+    {
+      "path": "/I386/TCPIP.SY_",
+      "before_sha256": "80af01f8079a33934d674ca71fd4b90256119cf720a476996b31d055253a74fc",
+      "after_sha256": "94958a8187fc9c5fb44275d6d6d494d00dae748058d751def542b28a9444dc7a"
+    },
+    {
+      "path": "/I386/SRV.SY_",
+      "before_sha256": "52ce28bde2dbef839ece0f894f1e7927c53a993697c8c265f9d359441f9c7359",
+      "after_sha256": "a21db2307b18347ae1d2463b64b9dc01d52ee3689d0cc448e8850ddd66d38a3a"
+    },
+    {
+      "path": "/I386/SPUD.SY_",
+      "before_sha256": "06525155107d75f41c1e2477453cda56645b139cbc75559a74b55cc7c58a8efe",
+      "after_sha256": "b67824c38439839191c4f58f0a3b66851b8a6bf6a6a1233407f405a2e97aa38e"
+    },
+    {
+      "path": "/I386/SBP2PORT.SY_",
+      "before_sha256": "23eb29817a56adaf29461af9f707f22de25cf138cc0fd0f53bcd39b43ff3a85d",
+      "after_sha256": "668c895dc75bad2d660f29f620c594982d91f8945e63e3f1dfd4da3f378a5da5"
+    },
+    {
+      "path": "/I386/PSCHED.SY_",
+      "before_sha256": "c204cd6953da16fc999c46ee2a195b564de9e36ebec15ce064e0d58db5bb1cc3",
+      "after_sha256": "201ae13dc011805939df4a8d5f0e32336cd572908a7b7d6169778acc32e7d146"
+    },
+    {
+      "path": "/I386/OHCI1394.SY_",
+      "before_sha256": "2706bc430dd38042db0ae8c4a30de96802f627047f527c48d6b460430b86b507",
+      "after_sha256": "7df4c8d1aa4f264332333b4ed0763a8e339b2a34199890de30d95741e5484402"
+    },
+    {
+      "path": "/I386/NWLNKSPX.SY_",
+      "before_sha256": "a5add971dc05bcc0db81d397ecf3bd225f009f54d93f9d602c821372c0693f4f",
+      "after_sha256": "dd7bcc4e3944dbaca81d7a1e705085fe2520e8710e6b3081964d3ac89a567c28"
+    },
+    {
+      "path": "/I386/NWLNKNB.SY_",
+      "before_sha256": "206f7cb7911f1e118741e20c1a768a579a03ba04b73d6b57ff2c103ac6e35e8d",
+      "after_sha256": "562335c9e41170ca3fa1eba79f45011d0b701001197ae5a26b6b9618ead34764"
+    },
+    {
+      "path": "/I386/NWLNKIPX.SY_",
+      "before_sha256": "25760421ad97b628d5550f86e0bb88006689c48cfe43d051cbb993bebea140d3",
+      "after_sha256": "aaaeb7502b8f0ba6b7a823824e07b0e4f47babc96656327225384c2ad1c8a9df"
+    },
+    {
+      "path": "/I386/NWLNKFWD.SY_",
+      "before_sha256": "6431a2a1e62bff5b94d78b191225cc8c8265d61fb081e611a3aaf3423c3508d0",
+      "after_sha256": "ed8634242af0117d855bdece7c8d7590dabadc442f5c2db06328ef1c082d6fd9"
+    },
+    {
+      "path": "/I386/NWLNKFLT.SY_",
+      "before_sha256": "f0f67ef092e4f09f409a5bdc54ec70ff1ef750d18531c7928465d7b35c9a7310",
+      "after_sha256": "b8857ec39056a2ee32273868d45f5fcf652f3fe2ce0ee443c7d725764f07627f"
+    },
+    {
+      "path": "/I386/NTOSKRNL.EX_",
+      "before_sha256": "b4be2f47568ae153e26ccdea08fe2c12996757f3c9ed1879394894f4b3c13a9d",
+      "after_sha256": "917da78e84a18f629160ba0f241b1ce0fb90719fb5c661e9b52239db2bec6b75"
+    },
+    {
+      "path": "/I386/NTKRNLMP.EX_",
+      "before_sha256": "251b15a25e13dbe31aff27fce1a7ba2db4422d48415b6e9d8d18a1a836301fd6",
+      "after_sha256": "25997b8ccbcbd8cf2fdc9c3d32b9bae191802df2207f5217b2e6e3f1c7bfbf80"
+    },
+    {
+      "path": "/I386/NTFS40.SYS",
+      "before_sha256": "6e1c4c10c3df3712cfed9a531395e8d570f1631d42144d0e16788d9baf8d37a2",
+      "after_sha256": "547933531f5a17395a2282f2ce60a239f05f9041a3f52faa55b065d8ce0eadaa"
+    },
+    {
+      "path": "/I386/NTFS.SY_",
+      "before_sha256": "1b9d38390fb3111eeebdf9f9a496a202525f118b4e77abfe9f4420a607c5ba60",
+      "after_sha256": "394afe827e9910cb617c1c5f2b62610055e97e185cec6facb40f8a6b8c901f33"
+    },
+    {
+      "path": "/I386/NTDLL.DLL",
+      "before_sha256": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+      "after_sha256": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b"
+    },
+    {
+      "path": "/I386/NETBT.SY_",
+      "before_sha256": "b2ea2c3586427b7d575cc2877812c617632fd529994814827598b023d5d8830d",
+      "after_sha256": "9f611f43c42d500393c9f76bb7f6942fd6f7032652375541a08a0bffcfb25a30"
+    },
+    {
+      "path": "/I386/MSIRCOMM.SY_",
+      "before_sha256": "db6653d618b90b52388d6513f1f56ce5827079b528f371f9a4d83ae755a4e14b",
+      "after_sha256": "691ad095856e606e6cb8b81a2083ab9cec208bd267739eb12abe0f4f83e6ee28"
+    },
+    {
+      "path": "/I386/KSECDD.SY_",
+      "before_sha256": "4038e2e1a1a52edd0c2fcfc72ffaaf2639ed4468bd63ea4c797dbd2ce3d46772",
+      "after_sha256": "63efd6e9ba81eb4964ffb1d0f9b3b82cc6749c32f6c486e8b3babb3f4657613d"
+    },
+    {
+      "path": "/I386/IPSEC.SY_",
+      "before_sha256": "f620cd500dda650d7fb945b205aa9d68cd42038b07eb064d9ed1c557df88a98a",
+      "after_sha256": "d6a4613a681f87f105949fcc25899c1712826e7f4b92ba3d8546be0f00d8a3bd"
+    },
+    {
+      "path": "/I386/IPFLTDRV.SY_",
+      "before_sha256": "f5e1c78f96a7c1e94a2a6927b28a3be3cc047a5e791345f395c887831a534503",
+      "after_sha256": "908a0316d19e83a3dc4ce434fd928602f36e3c075218ed0d3ab867821738e8c2"
+    },
+    {
+      "path": "/I386/FIPS.SY_",
+      "before_sha256": "90528f7f8315d46ed554592531a05f54d6cf44f4e1b7838d9a2e62d40f0fa6e4",
+      "after_sha256": "cf7a2f3f66529560f56a41ada1bb29676a9b7d447a1ad08eead72fb1e082d699"
+    },
+    {
+      "path": "/I386/DXAPI.SY_",
+      "before_sha256": "943e53683ce11630f3dd4954208c1f1e16c2b59efd4f4f4b977c794a4aa1abb7",
+      "after_sha256": "c24f2ea6735f997e9f792f4f1419327884addc946f60cab93a32529359e49e2d"
+    },
+    {
+      "path": "/I386/AFD.SY_",
+      "before_sha256": "5c43ba799e6e07d46a195241bdd27d0b35290b0d493047632fa3207e9b566560",
+      "after_sha256": "210055bdefc2389a8e75dc6a11aff6ce5bee5ec4e194440e211e0dff3c596108"
+    },
+    {
+      "path": "/I386/ACPI.SY_",
+      "before_sha256": "ab3e720cc7dc1f15bc01dbb42d751f21b6e1562cf8262e6b64dece62f7336c58",
+      "after_sha256": "9263f4d032f6af595c982624f0c6b24d805862500f18c0cc86ad7fffc17992af"
+    },
+    {
+      "path": "/I386/1394BUS.SY_",
+      "before_sha256": "49be92cb77bef5a0db44e76d94b968ae63c6269f21a0aa43a5dc1b461bba5720",
+      "after_sha256": "205f580bf6a3ee3903679fb0ea1329aec61437950ceaa6eaf2a9390a782edf12"
+    },
+    {
+      "path": "/I386/SYSTEM32/NTDLL.DLL",
+      "before_sha256": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+      "after_sha256": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b"
+    },
+    {
+      "path": "/I386/UNIPROC/WIN32K.SY_",
+      "before_sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+      "after_sha256": "4153f8d6a709491533dfecdf15f4f586a1cdd799f11398768cf6f7d1699c5bb1"
+    },
+    {
+      "path": "/I386/UNIPROC/NTDLL.DLL",
+      "before_sha256": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+      "after_sha256": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b"
+    },
+    {
+      "path": "/I386/WINNTUPG/OEM/NOVELL/REDIR/NWSIPX32.SY_",
+      "before_sha256": "ef2c61d115da0eeb472b76ed2437c124dd0451a71220081e975a2024bbcf2a66",
+      "after_sha256": "72dc0c210f195df617163d7dd17ae4aed7062fdbac30cb1b3f076f636b3e5913"
+    },
+    {
+      "path": "/I386/WINNTUPG/OEM/NOVELL/REDIR/NWSAP.SY_",
+      "before_sha256": "b3b322f90674b3e6684db87b821eba7224bf63849cccf3d934e29ff39a40f5b8",
+      "after_sha256": "8c815040d44f0e06eda44a965a1faf32ed30b376f8f1a57c181851f867d4a910"
+    },
+    {
+      "path": "/I386/SP4.CAB",
+      "members_replaced": [
+        {
+          "name": "1394bus.sys",
+          "before_sha256": "49be92cb77bef5a0db44e76d94b968ae63c6269f21a0aa43a5dc1b461bba5720",
+          "after_sha256": "205f580bf6a3ee3903679fb0ea1329aec61437950ceaa6eaf2a9390a782edf12"
+        },
+        {
+          "name": "acpi.sys",
+          "before_sha256": "ab3e720cc7dc1f15bc01dbb42d751f21b6e1562cf8262e6b64dece62f7336c58",
+          "after_sha256": "9263f4d032f6af595c982624f0c6b24d805862500f18c0cc86ad7fffc17992af"
+        },
+        {
+          "name": "msdv.sys",
+          "before_sha256": "0c7fb8c17f5ea058cd65ce8f5e6fe47b76b99fad4a59667974c2989c99468078",
+          "after_sha256": "0427307c617288dfa5e958f66d54ad6c45bd69f649082dc95728bebacc897fea"
+        },
+        {
+          "name": "msircomm.sys",
+          "before_sha256": "db6653d618b90b52388d6513f1f56ce5827079b528f371f9a4d83ae755a4e14b",
+          "after_sha256": "691ad095856e606e6cb8b81a2083ab9cec208bd267739eb12abe0f4f83e6ee28"
+        },
+        {
+          "name": "ntdll.dll",
+          "before_sha256": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+          "after_sha256": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b"
+        },
+        {
+          "name": "ntkrnlmp.exe",
+          "before_sha256": "251b15a25e13dbe31aff27fce1a7ba2db4422d48415b6e9d8d18a1a836301fd6",
+          "after_sha256": "25997b8ccbcbd8cf2fdc9c3d32b9bae191802df2207f5217b2e6e3f1c7bfbf80"
+        },
+        {
+          "name": "ntoskrnl.exe",
+          "before_sha256": "b4be2f47568ae153e26ccdea08fe2c12996757f3c9ed1879394894f4b3c13a9d",
+          "after_sha256": "917da78e84a18f629160ba0f241b1ce0fb90719fb5c661e9b52239db2bec6b75"
+        },
+        {
+          "name": "ohci1394.sys",
+          "before_sha256": "2706bc430dd38042db0ae8c4a30de96802f627047f527c48d6b460430b86b507",
+          "after_sha256": "7df4c8d1aa4f264332333b4ed0763a8e339b2a34199890de30d95741e5484402"
+        },
+        {
+          "name": "sbp2port.sys",
+          "before_sha256": "23eb29817a56adaf29461af9f707f22de25cf138cc0fd0f53bcd39b43ff3a85d",
+          "after_sha256": "668c895dc75bad2d660f29f620c594982d91f8945e63e3f1dfd4da3f378a5da5"
+        },
+        {
+          "name": "sonydcam.sys",
+          "before_sha256": "1bcf1ff11688570103152d33185c55bdcdbc9084124cf4f10b66033d025479af",
+          "after_sha256": "82b23d8ae6ba157ea8a143a093d0e351de48bcd2a5effa4cfda0cb3223ba1354"
+        },
+        {
+          "name": "win32k.sys",
+          "before_sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+          "after_sha256": "4153f8d6a709491533dfecdf15f4f586a1cdd799f11398768cf6f7d1699c5bb1"
+        }
+      ],
+      "members_roundtrip_verified": 158,
+      "after_sha256": "c01fe0e33cc1aabc7e5ad8dc1a8651b39437ecdbffe8177901896b3bad89d519"
+    },
+    {
+      "path": "/I386/DRIVER.CAB",
+      "members_replaced": [
+        {
+          "name": "a1base.sys",
+          "before_sha256": "218252d8081a8a265d791a6b38f023ac68a513fadf6a46987f4b89f8e4c4cc03",
+          "after_sha256": "b17f1d2069fa7de33afbd4979b0260f8c499ca12e1cda7902c08c20247fe9740"
+        },
+        {
+          "name": "b1cbase.sys",
+          "before_sha256": "fac19fc18500a50cb4e8809f1f1946f50d031504acc887cca4ae8479c3820372",
+          "after_sha256": "29c054b036aa8b452f308b74d3c866f5875b60b20686ab9b738c5e0d6185ee21"
+        },
+        {
+          "name": "banshee.dll",
+          "before_sha256": "f7a3da67f6fc22fb6c407a4a36af2dcefafbd98d5b4346f4223b8d195f6d2610",
+          "after_sha256": "41467f07d1d1043a098ccc943756ba6d396d612e7b56f0f778b06593a63a1324"
+        },
+        {
+          "name": "fbase.sys",
+          "before_sha256": "2c2a16c9012dbf5f697863b8a3021d853d3ceb10ad28a93e37fa735a7cf47a4d",
+          "after_sha256": "032a38a7f4086b945df5989990f144ff34f560657324a3915e8d301eaf30e9f5"
+        },
+        {
+          "name": "fpcibase.sys",
+          "before_sha256": "9127a06f0256e608f35f3989cfda7fa555f6837cf6d5e57a2d28add4f98bbeff",
+          "after_sha256": "30d308c5ec8aae7f5fe676bc8ea420158432e79ea8095eefacb47b9d020ab6df"
+        },
+        {
+          "name": "fpcmbase.sys",
+          "before_sha256": "53d73c0b0dd6968481e9216ec303f3a397489e4c408ba2f2dbdcd00e95a85a71",
+          "after_sha256": "192e024f2f878f4ea6f07f580095400a9fc985e5cf45243e01d6170813963d37"
+        },
+        {
+          "name": "fpnpbase.sys",
+          "before_sha256": "bf1ebd31214755345329770185f99a73f971d5bd5bb618ac05aa667cdcbb0e60",
+          "after_sha256": "33d14635ec985aa6118e9f605adf2bb22110517475b8da531844d3d87b03a2ef"
+        },
+        {
+          "name": "fusbbase.sys",
+          "before_sha256": "288d0a926a2cc1d98901c29bd27d57370dc4a678544837dbf48310371bc5d66e",
+          "after_sha256": "a689402adce87c5e187295e7d78de5b16b5638835d32412f4c0c8c88a5c45fee"
+        },
+        {
+          "name": "fxusbase.sys",
+          "before_sha256": "75aa18685056cf44d1e608a37ec200a886d3408e5a330f9f66d90b7071fa9315",
+          "after_sha256": "d1b68612351a0bc9f08f92e54e5e35b9dc980c34a8bb13a19cd7dd3ba508d255"
+        },
+        {
+          "name": "lvcodek.sys",
+          "before_sha256": "cdb704a9096ddab76ae12207f36cb5f66eb5678c8384f2613185cefb9dba5cc6",
+          "after_sha256": "40a9e65acbad1ccfe533907f8725d4820080ece4d3e3fa99748038f4f5507a8c"
+        },
+        {
+          "name": "pca200e.sys",
+          "before_sha256": "dd043ea312677de335a6fd84d93607a077a6b700caed03a438d2d40e8fe1839a",
+          "after_sha256": "a96019a5d5b590e00a18d9b420afe68f2e149d2a20514edd0812dbb53dc421a0"
+        },
+        {
+          "name": "perm2dll.dll",
+          "before_sha256": "fa6d595c2caa48fb972872df9e06780e1b1bb9082f1ec178f9758642062106ea",
+          "after_sha256": "098d0279a4e53f01ef31ad14645e76def6742650111b383a0f69dc3424269788"
+        },
+        {
+          "name": "voodoo3.dll",
+          "before_sha256": "df62058d6470b91596140ac531fd1cfd28e2309158579715b2fb1787ff164e65",
+          "after_sha256": "ffaed6e7a4968125ec3f4d2cf6e78c8e9cb3a256ba13d51becec737ba1e0f93c"
+        }
+      ],
+      "members_roundtrip_verified": 3276,
+      "after_sha256": "5aa7225e943842d770a59f25ca32c3fa894614ea9a13b25486a9a9292b3cabb9"
+    }
+  ],
+  "unknown": [],
+  "binary_sha256": {
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\52ce28bde2dbef83-srv.sys": "a21db2307b18347ae1d2463b64b9dc01d52ee3689d0cc448e8850ddd66d38a3a",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\bf1ebd3121475534-fpnpbase.sys": "33d14635ec985aa6118e9f605adf2bb22110517475b8da531844d3d87b03a2ef",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\2c2a16c9012dbf5f-fbase.sys": "032a38a7f4086b945df5989990f144ff34f560657324a3915e8d301eaf30e9f5",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\dd043ea312677de3-pca200e.sys": "a96019a5d5b590e00a18d9b420afe68f2e149d2a20514edd0812dbb53dc421a0",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\f7a3da67f6fc22fb-banshee.dll": "41467f07d1d1043a098ccc943756ba6d396d612e7b56f0f778b06593a63a1324",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\ef2c61d115da0eeb-nwsipx32.sys": "72dc0c210f195df617163d7dd17ae4aed7062fdbac30cb1b3f076f636b3e5913",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\206f7cb7911f1e11-nwlnknb.sys": "562335c9e41170ca3fa1eba79f45011d0b701001197ae5a26b6b9618ead34764",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\f0f67ef092e4f09f-nwlnkflt.sys": "b8857ec39056a2ee32273868d45f5fcf652f3fe2ce0ee443c7d725764f07627f",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\db6653d618b90b52-msircomm.sys": "691ad095856e606e6cb8b81a2083ab9cec208bd267739eb12abe0f4f83e6ee28",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\b3b322f90674b3e6-nwsap.sys": "8c815040d44f0e06eda44a965a1faf32ed30b376f8f1a57c181851f867d4a910",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\f5e1c78f96a7c1e9-ipfltdrv.sys": "908a0316d19e83a3dc4ce434fd928602f36e3c075218ed0d3ab867821738e8c2",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\1bcf1ff116885701-sonydcam.sys": "82b23d8ae6ba157ea8a143a093d0e351de48bcd2a5effa4cfda0cb3223ba1354",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\23eb29817a56adaf-sbp2port.sys": "668c895dc75bad2d660f29f620c594982d91f8945e63e3f1dfd4da3f378a5da5",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\2706bc430dd38042-ohci1394.sys": "7df4c8d1aa4f264332333b4ed0763a8e339b2a34199890de30d95741e5484402",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\a5add971dc05bcc0-nwlnkspx.sys": "dd7bcc4e3944dbaca81d7a1e705085fe2520e8710e6b3081964d3ac89a567c28",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\40cd79d6c94bdffd-videoprt.sys": "e2e1cfe1006fb450e52d188f371ca34b52ac14f10c7b6617e4d4c2b515498b54",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\900d42f45391225b-vga.dll": "2fd5a5f43f67ea8b194433fa1e5c31eec0e786e90e325e9002de6c53ab0bfe2f",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\0c7fb8c17f5ea058-msdv.sys": "0427307c617288dfa5e958f66d54ad6c45bd69f649082dc95728bebacc897fea",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\288d0a926a2cc1d9-fusbbase.sys": "a689402adce87c5e187295e7d78de5b16b5638835d32412f4c0c8c88a5c45fee",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\ntoskrnl.exe": "917da78e84a18f629160ba0f241b1ce0fb90719fb5c661e9b52239db2bec6b75",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\218252d8081a8a26-a1base.sys": "b17f1d2069fa7de33afbd4979b0260f8c499ca12e1cda7902c08c20247fe9740",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\f620cd500dda650d-ipsec.sys": "d6a4613a681f87f105949fcc25899c1712826e7f4b92ba3d8546be0f00d8a3bd",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\ntkrnlmp.exe": "25997b8ccbcbd8cf2fdc9c3d32b9bae191802df2207f5217b2e6e3f1c7bfbf80",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\943e53683ce11630-dxapi.sys": "c24f2ea6735f997e9f792f4f1419327884addc946f60cab93a32529359e49e2d",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\90528f7f8315d46e-fips.sys": "cf7a2f3f66529560f56a41ada1bb29676a9b7d447a1ad08eead72fb1e082d699",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\ntdll.dll": "83e89773616c32afcf12827f622e0b35820c5a19a26c500fdbbb38a24075497b",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\25760421ad97b628-nwlnkipx.sys": "aaaeb7502b8f0ba6b7a823824e07b0e4f47babc96656327225384c2ad1c8a9df",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\80af01f8079a3393-tcpip.sys": "94958a8187fc9c5fb44275d6d6d494d00dae748058d751def542b28a9444dc7a",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\414cc2568ba7f11f-win32k.sys": "4153f8d6a709491533dfecdf15f4f586a1cdd799f11398768cf6f7d1699c5bb1",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\75aa18685056cf44-fxusbase.sys": "d1b68612351a0bc9f08f92e54e5e35b9dc980c34a8bb13a19cd7dd3ba508d255",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\53d73c0b0dd69684-fpcmbase.sys": "192e024f2f878f4ea6f07f580095400a9fc985e5cf45243e01d6170813963d37",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\b2ea2c3586427b7d-netbt.sys": "9f611f43c42d500393c9f76bb7f6942fd6f7032652375541a08a0bffcfb25a30",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\c204cd6953da16fc-psched.sys": "201ae13dc011805939df4a8d5f0e32336cd572908a7b7d6169778acc32e7d146",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\ab3e720cc7dc1f15-acpi.sys": "9263f4d032f6af595c982624f0c6b24d805862500f18c0cc86ad7fffc17992af",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\9127a06f0256e608-fpcibase.sys": "30d308c5ec8aae7f5fe676bc8ea420158432e79ea8095eefacb47b9d020ab6df",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\6e1c4c10c3df3712-ntfs40.sys": "547933531f5a17395a2282f2ce60a239f05f9041a3f52faa55b065d8ce0eadaa",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\fa6d595c2caa48fb-perm2dll.dll": "098d0279a4e53f01ef31ad14645e76def6742650111b383a0f69dc3424269788",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\df62058d6470b915-voodoo3.dll": "ffaed6e7a4968125ec3f4d2cf6e78c8e9cb3a256ba13d51becec737ba1e0f93c",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\49be92cb77bef5a0-1394bus.sys": "205f580bf6a3ee3903679fb0ea1329aec61437950ceaa6eaf2a9390a782edf12",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\06525155107d75f4-spud.sys": "b67824c38439839191c4f58f0a3b66851b8a6bf6a6a1233407f405a2e97aa38e",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\4038e2e1a1a52edd-ksecdd.sys": "63efd6e9ba81eb4964ffb1d0f9b3b82cc6749c32f6c486e8b3babb3f4657613d",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\6431a2a1e62bff5b-nwlnkfwd.sys": "ed8634242af0117d855bdece7c8d7590dabadc442f5c2db06328ef1c082d6fd9",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\5c43ba799e6e07d4-afd.sys": "210055bdefc2389a8e75dc6a11aff6ce5bee5ec4e194440e211e0dff3c596108",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\fac19fc18500a50c-b1cbase.sys": "29c054b036aa8b452f308b74d3c866f5875b60b20686ab9b738c5e0d6185ee21",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\cdb704a9096ddab7-lvcodek.sys": "40a9e65acbad1ccfe533907f8725d4820080ece4d3e3fa99748038f4f5507a8c",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v31\\drivers\\1b9d38390fb3111e-ntfs.sys": "394afe827e9910cb617c1c5f2b62610055e97e185cec6facb40f8a6b8c901f33"
+  }
+}

@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1efd7636fca7ac198c7532f65081cbc9863bc48ffd13a608a8d8a88fe170e683-ap4df0~1.cab: d3dx9_33_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1efd7636fca7ac198c7532f65081cbc9863bc48ffd13a608a8d8a88fe170e683-ap4df0~1.cab: d3dx9_33.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1efd7636fca7ac198c7532f65081cbc9863bc48ffd13a608a8d8a88fe170e683-ap4df0~1.cab: apr2007_d3dx9_33_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1efd7636fca7ac198c7532f65081cbc9863bc48ffd13a608a8d8a88fe170e683-ap4df0~1.cab: d3dx9_33_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1efd7636fca7ac198c7532f65081cbc9863bc48ffd13a608a8d8a88fe170e683-ap4df0~1.cab: d3dx9_33_x86_xp.inf
+
+5 total de archivos.

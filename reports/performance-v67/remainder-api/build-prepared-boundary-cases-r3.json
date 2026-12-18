@@ -1,0 +1,143 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_remainder_api_v67.c",
+  "source_sha256": "75b3823d9ad76436ffb62249048661add6dceb011733a632a9c6f7f469c4ecca",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\remainder-api\\probe-owned-debug-r2.exe",
+  "exe_sha256": "6b1840cc4f99c8dc03633d044707ef733cad92e71a996e6f2e5738e8dafb0fd0",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\remainder-api\\probe-owned-debug-r2.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_remainder_api_v67.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-lgdi32"
+  ],
+  "family": "reference-stress",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "phase_VA": 4255712,
+  "ready_VA": 4249344,
+  "rows_VA": 4249568,
+  "baseline_VA": 4249376,
+  "maintenance_VA": 4249504,
+  "diagnostic_VA": 4249088,
+  "stress_rows_VA": 4242944,
+  "extra_files": [],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    1,
+    2,
+    1,
+    3
+  ],
+  "has_timed_work": true,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 10800,
+  "checkpoint_guest_ms": 90000,
+  "stability_guest_ms_per_boot": 60000,
+  "source_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "system_DLLs_modified": false,
+  "private_CRTs_loaded": false,
+  "thread_diagnostic": "WaitAll return and immediate GetLastError; individual waits and exit codes; worker counters and hashes",
+  "errors_trigger_native_shutdown": true,
+  "source_headers": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\remainder_api_v67.h",
+      "SHA256": "f262c165ec56de221d0cf0dec131963f4b1751f5c880ea9ceb2ae49242b2a76c"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\stability_remainder_v67.h",
+      "SHA256": "e66588a780c8eedf38a6541fb156bc48c8e8184ff3385e0552f16b554531d128"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reference_threads_v67_r4.h",
+      "SHA256": "656660bf2a26e69b2c506d2b0b13ba1e5463ff34f212404349cc4e6179900145"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_storage_integrity_v66.c",
+      "SHA256": "6bd05fe5e7d2b0aad84dceee36d5dd2ef112d99e94464deb1ed4f4d3d5d21a41"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\native_boot_check_v66.h",
+      "SHA256": "5c07b7b3fcc1a826ed0e871b213cd0f68ea6d7f768c61493d90772d9eeb8ef14"
+    }
+  ],
+  "snapshot_pages_pinned": true,
+  "original_prepared_not_executed": true,
+  "early_thread_diagnostics": true,
+  "errors_trigger_native_shutdown_before_prolonged_load": true,
+  "wait_all_success_predicate": "unsigned(status - WAIT_OBJECT_0) < nCount",
+  "additional_record_tables": [
+    {
+      "key": "remainder_api_records",
+      "VA": 4222976,
+      "count": 156
+    }
+  ],
+  "finite_timing_matrix": "3 candidates, 3 loads, 6 AA and 3 ABBA/3 BAAB per load",
+  "process_private_COW_only": true,
+  "coverage": "Owned suspended worker with exact DR0/DR1 execution breakpoints; real API call, count and actual quotient/remainder witness",
+  "source_kernel32_SHA256": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+  "restored_system_windows": [
+    {
+      "table": "remainder_api_records",
+      "row": 4,
+      "column": 3,
+      "RVA": 317730,
+      "bytes": "8bd06bd2f603da4883f808"
+    },
+    {
+      "table": "remainder_api_records",
+      "row": 4,
+      "column": 3,
+      "RVA": 317606,
+      "bytes": "8bc86bc99c03d983f803"
+    }
+  ]
+}

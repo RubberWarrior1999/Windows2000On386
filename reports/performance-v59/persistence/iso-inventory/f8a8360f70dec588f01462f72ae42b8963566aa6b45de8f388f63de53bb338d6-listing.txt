@@ -1,0 +1,16 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Wmsui32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Emsuix32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Gapi32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Mapi32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Mmfmig32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Newprof.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Omint.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Omipstnt.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Scanpst.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Scanpst.hlp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8a8360f70dec588f01462f72ae42b8963566aa6b45de8f388f63de53bb338d6-98omi.cab: Cdo.dll
+
+11 total de archivos.

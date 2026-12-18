@@ -1,0 +1,206 @@
+original ENTRY 0x4692 BASE 0x5ff70000 EXPORTS []
+IMPORTS [{'dll': 'WIN32K.SYS', 'symbols': [{'name': 'EngAssociateSurface', 'ordinal': None, 'IAT': 63552}, {'name': 'EngDeviceIoControl', 'ordinal': None, 'IAT': 63556}, {'name': 'EngBitBlt', 'ordinal': None, 'IAT': 63560}, {'name': 'BRUSHOBJ_pvGetRbrush', 'ordinal': None, 'IAT': 63564}, {'name': 'CLIPOBJ_bEnum', 'ordinal': None, 'IAT': 63568}, {'name': 'CLIPOBJ_cEnumStart', 'ordinal': None, 'IAT': 63572}, {'name': 'EngDeleteSurface', 'ordinal': None, 'IAT': 63576}, {'name': 'EngUnlockSurface', 'ordinal': None, 'IAT': 63580}, {'name': 'BRUSHOBJ_pvAllocRbrush', 'ordinal': None, 'IAT': 63584}, {'name': 'EngCopyBits', 'ordinal': None, 'IAT': 63588}, {'name': 'EngLockSurface', 'ordinal': None, 'IAT': 63592}, {'name': 'EngCreateBitmap', 'ordinal': None, 'IAT': 63596}, {'name': 'EngFreeMem', 'ordinal': None, 'IAT': 63600}, {'name': 'EngAllocMem', 'ordinal': None, 'IAT': 63604}, {'name': 'EngCreateDeviceBitmap', 'ordinal': None, 'IAT': 63608}, {'name': 'EngDeletePalette', 'ordinal': None, 'IAT': 63612}, {'name': 'EngCreatePalette', 'ordinal': None, 'IAT': 63616}, {'name': 'EngCreateDeviceSurface', 'ordinal': None, 'IAT': 63620}, {'name': 'PATHOBJ_bEnum', 'ordinal': None, 'IAT': 63624}, {'name': 'EngFillPath', 'ordinal': None, 'IAT': 63628}, {'name': 'PATHOBJ_bEnumClipLines', 'ordinal': None, 'IAT': 63632}, {'name': 'PATHOBJ_vEnumStartClipLines', 'ordinal': None, 'IAT': 63636}, {'name': 'PATHOBJ_vEnumStart', 'ordinal': None, 'IAT': 63640}, {'name': 'EngFreeUserMem', 'ordinal': None, 'IAT': 63644}, {'name': 'STROBJ_bEnum', 'ordinal': None, 'IAT': 63648}, {'name': 'EngAllocUserMem', 'ordinal': None, 'IAT': 63652}]}]
+SECTIONS [{'name': '.text', 'RVA': 704, 'virtual_size': 62836, 'raw': 704, 'raw_size': 62848, 'flags': '0x68000020'}, {'name': '.rdata', 'RVA': 63552, 'virtual_size': 308, 'raw': 63552, 'raw_size': 320, 'flags': '0x48000040'}, {'name': '.data', 'RVA': 63872, 'virtual_size': 15192, 'raw': 63872, 'raw_size': 15200, 'flags': '0xc8000040'}, {'name': 'INIT', 'RVA': 79072, 'virtual_size': 672, 'raw': 79072, 'raw_size': 672, 'flags': '0xe2000020'}, {'name': '.rsrc', 'RVA': 79744, 'virtual_size': 1072, 'raw': 79744, 'raw_size': 1088, 'flags': '0x4a000040'}, {'name': '.reloc', 'RVA': 80832, 'virtual_size': 2756, 'raw': 80832, 'raw_size': 2784, 'flags': '0x42000040'}]
+0x4692 8b442408 mov eax, dword ptr [esp + 8]
+0x4696 8b4c240c mov ecx, dword ptr [esp + 0xc]
+0x469a c1e802 shr eax, 2
+0x469d 48 dec eax
+0x469e 7414 je 0x46b4
+0x46a0 48 dec eax
+0x46a1 740a je 0x46ad
+0x46a3 48 dec eax
+0x46a4 7514 jne 0x46ba
+0x46a6 c74108b02ff85f mov dword ptr [ecx + 8], 0x5ff82fb0
+0x46ad c7410414000000 mov dword ptr [ecx + 4], 0x14
+0x46b4 c70100000200 mov dword ptr [ecx], 0x20000
+0x46ba 6a01 push 1
+0x46bc 58 pop eax
+0x46bd c20c00 ret 0xc
+0x46c0 55 push ebp
+0x46c1 8bec mov ebp, esp
+0x46c3 53 push ebx
+0x46c4 56 push esi
+0x46c5 57 push edi
+0x46c6 6844766761 push 0x61677644
+0x46cb 33f6 xor esi, esi
+0x46cd 680c030000 push 0x30c
+0x46d2 56 push esi
+0x46d3 e8a0210000 call 0x6878
+0x46d8 8bd8 mov ebx, eax
+0x46da 3bde cmp ebx, esi
+0x46dc 0f8413010000 je 0x47f5
+0x46e2 b9c3000000 mov ecx, 0xc3
+0x46e7 33c0 xor eax, eax
+0x46e9 8bfb mov edi, ebx
+0x46eb 56 push esi
+0x46ec f3ab rep stosd dword ptr es:[edi], eax
+0x46ee 8b4530 mov eax, dword ptr [ebp + 0x30]
+0x46f1 897328 mov dword ptr [ebx + 0x28], esi
+0x46f4 89732c mov dword ptr [ebx + 0x2c], esi
+0x46f7 897330 mov dword ptr [ebx + 0x30], esi
+0x46fa be5030f85f mov esi, 0x5ff83050
+0x46ff c7430456504456 mov dword ptr [ebx + 4], 0x56445056
+0x4706 56 push esi
+0x4707 894308 mov dword ptr [ebx + 8], eax
+0x470a ff7508 push dword ptr [ebp + 8]
+0x470d 66c743244001 mov word ptr [ebx + 0x24], 0x140
+0x4713 66c74326f000 mov word ptr [ebx + 0x26], 0xf0
+0x4719 c7433801000000 mov dword ptr [ebx + 0x38], 1
+0x4720 53 push ebx
+0x4721 e8220b0000 call 0x5248
+0x4726 85c0 test eax, eax
+0x4728 0f84c1000000 je 0x47ef
+0x472e 8b4d18 mov ecx, dword ptr [ebp + 0x18]
+0x4731 b830010000 mov eax, 0x130
+0x4736 3bc8 cmp ecx, eax
+0x4738 7202 jb 0x473c
+0x473a 8bc8 mov ecx, eax
+0x473c 8b7d1c mov edi, dword ptr [ebp + 0x1c]
+0x473f 8bc1 mov eax, ecx
+0x4741 c1e902 shr ecx, 2
+0x4744 f3a5 rep movsd dword ptr es:[edi], dword ptr [esi]
+0x4746 8bc8 mov ecx, eax
+0x4748 83e103 and ecx, 3
+0x474b f3a4 rep movsb byte ptr es:[edi], byte ptr [esi]
+0x474d 33f6 xor esi, esi
+0x474f 56 push esi
+0x4750 56 push esi
+0x4751 56 push esi
+0x4752 6834f9f75f push 0x5ff7f934
+0x4757 6a10 push 0x10
+0x4759 6a01 push 1
+0x475b e878210000 call 0x68d8
+0x4760 3bc6 cmp eax, esi
+0x4762 8983b4020000 mov dword ptr [ebx + 0x2b4], eax
+0x4768 0f8481000000 je 0x47ef
+0x476e 8b4524 mov eax, dword ptr [ebp + 0x24]
+0x4771 6a4b push 0x4b
+0x4773 59 pop ecx
+0x4774 be8031f85f mov esi, 0x5ff83180
+0x4779 8bf8 mov edi, eax
+0x477b f3a5 rep movsd dword ptr es:[edi], dword ptr [esi]
+0x477d 8b8bb4020000 mov ecx, dword ptr [ebx + 0x2b4]
+0x4783 be44766761 mov esi, 0x61677644
+0x4788 56 push esi
+0x4789 6a10 push 0x10
+0x478b 5f pop edi
+0x478c 898824010000 mov dword ptr [eax + 0x124], ecx
+0x4792 57 push edi
+0x4793 6a00 push 0
+0x4795 e8de200000 call 0x6878
+0x479a 85c0 test eax, eax
+0x479c 8983ac020000 mov dword ptr [ebx + 0x2ac], eax
+0x47a2 740f je 0x47b3
+0x47a4 83a3a802000000 and dword ptr [ebx + 0x2a8], 0
+0x47ab 89bbb0020000 mov dword ptr [ebx + 0x2b0], edi
+0x47b1 eb0a jmp 0x47bd
+0x47b3 c783a802000001000000 mov dword ptr [ebx + 0x2a8], 1
+0x47bd 56 push esi
+0x47be 6800050000 push 0x500
+0x47c3 6a00 push 0
+0x47c5 e8ae200000 call 0x6878
+0x47ca 85c0 test eax, eax
+0x47cc 8983cc020000 mov dword ptr [ebx + 0x2cc], eax
+modified ENTRY 0x15b10 BASE 0x5ff70000 EXPORTS []
+IMPORTS [{'dll': 'WIN32K.SYS', 'symbols': [{'name': 'EngAssociateSurface', 'ordinal': None, 'IAT': 63552}, {'name': 'EngDeviceIoControl', 'ordinal': None, 'IAT': 63556}, {'name': 'EngBitBlt', 'ordinal': None, 'IAT': 63560}, {'name': 'BRUSHOBJ_pvGetRbrush', 'ordinal': None, 'IAT': 63564}, {'name': 'CLIPOBJ_bEnum', 'ordinal': None, 'IAT': 63568}, {'name': 'CLIPOBJ_cEnumStart', 'ordinal': None, 'IAT': 63572}, {'name': 'EngDeleteSurface', 'ordinal': None, 'IAT': 63576}, {'name': 'EngUnlockSurface', 'ordinal': None, 'IAT': 63580}, {'name': 'BRUSHOBJ_pvAllocRbrush', 'ordinal': None, 'IAT': 63584}, {'name': 'EngCopyBits', 'ordinal': None, 'IAT': 63588}, {'name': 'EngLockSurface', 'ordinal': None, 'IAT': 63592}, {'name': 'EngCreateBitmap', 'ordinal': None, 'IAT': 63596}, {'name': 'EngFreeMem', 'ordinal': None, 'IAT': 63600}, {'name': 'EngAllocMem', 'ordinal': None, 'IAT': 63604}, {'name': 'EngCreateDeviceBitmap', 'ordinal': None, 'IAT': 63608}, {'name': 'EngDeletePalette', 'ordinal': None, 'IAT': 63612}, {'name': 'EngCreatePalette', 'ordinal': None, 'IAT': 63616}, {'name': 'EngCreateDeviceSurface', 'ordinal': None, 'IAT': 63620}, {'name': 'PATHOBJ_bEnum', 'ordinal': None, 'IAT': 63624}, {'name': 'EngFillPath', 'ordinal': None, 'IAT': 63628}, {'name': 'PATHOBJ_bEnumClipLines', 'ordinal': None, 'IAT': 63632}, {'name': 'PATHOBJ_vEnumStartClipLines', 'ordinal': None, 'IAT': 63636}, {'name': 'PATHOBJ_vEnumStart', 'ordinal': None, 'IAT': 63640}, {'name': 'EngFreeUserMem', 'ordinal': None, 'IAT': 63644}, {'name': 'STROBJ_bEnum', 'ordinal': None, 'IAT': 63648}, {'name': 'EngAllocUserMem', 'ordinal': None, 'IAT': 63652}]}, {'dll': 'ntoskrnl.exe', 'symbols': [{'name': 'KeNumberProcessors', 'ordinal': None, 'IAT': 88760}]}]
+SECTIONS [{'name': '.text', 'RVA': 704, 'virtual_size': 62836, 'raw': 704, 'raw_size': 62848, 'flags': '0x68000020'}, {'name': '.rdata', 'RVA': 63552, 'virtual_size': 308, 'raw': 63552, 'raw_size': 320, 'flags': '0x48000040'}, {'name': '.data', 'RVA': 63872, 'virtual_size': 15192, 'raw': 63872, 'raw_size': 15200, 'flags': '0xc8000040'}, {'name': 'INIT', 'RVA': 79072, 'virtual_size': 672, 'raw': 79072, 'raw_size': 672, 'flags': '0xe2000020'}, {'name': '.rsrc', 'RVA': 79744, 'virtual_size': 1072, 'raw': 79744, 'raw_size': 1088, 'flags': '0x4a000040'}, {'name': '.386dir', 'RVA': 80832, 'virtual_size': 8960, 'raw': 80832, 'raw_size': 8960, 'flags': '0xe0000060'}]
+0x15b10 9c pushfd 
+0x15b11 60 pushal 
+0x15b12 fc cld 
+0x15b13 e800000000 call 0x15b18
+0x15b18 5b pop ebx
+0x15b19 81eb185b0100 sub ebx, 0x15b18
+0x15b1f 64803d3801000003 cmp byte ptr fs:[0x138], 3
+0x15b27 0f858c030000 jne 0x15eb9
+0x15b2d 8b83b85a0100 mov eax, dword ptr [ebx + 0x15ab8]
+0x15b33 85c0 test eax, eax
+0x15b35 0f847e030000 je 0x15eb9
+0x15b3b 803801 cmp byte ptr [eax], 1
+0x15b3e 0f8575030000 jne 0x15eb9
+0x15b44 c683005b010000 mov byte ptr [ebx + 0x15b00], 0
+0x15b4b 81bb067400000fca8955 cmp dword ptr [ebx + 0x7406], 0x5589ca0f
+0x15b55 7510 jne 0x15b67
+0x15b57 80bb0a740000b0 cmp byte ptr [ebx + 0x740a], 0xb0
+0x15b5e 7507 jne 0x15b67
+0x15b60 c683005b010001 mov byte ptr [ebx + 0x15b00], 1
+0x15b67 c683015b010000 mov byte ptr [ebx + 0x15b01], 0
+0x15b6e 81bb0b7400000facc204 cmp dword ptr [ebx + 0x740b], 0x4c2ac0f
+0x15b78 7512 jne 0x15b8c
+0x15b7a 6681bb0f7400000fca cmp word ptr [ebx + 0x740f], 0xca0f
+0x15b83 7507 jne 0x15b8c
+0x15b85 c683015b010001 mov byte ptr [ebx + 0x15b01], 1
+0x15b8c c683025b010000 mov byte ptr [ebx + 0x15b02], 0
+0x15b93 81bb018500000fc80fa5 cmp dword ptr [ebx + 0x8501], 0xa50fc80f
+0x15b9d 7510 jne 0x15baf
+0x15b9f 80bb05850000c2 cmp byte ptr [ebx + 0x8505], 0xc2
+0x15ba6 7507 jne 0x15baf
+0x15ba8 c683025b010001 mov byte ptr [ebx + 0x15b02], 1
+0x15baf c683035b010000 mov byte ptr [ebx + 0x15b03], 0
+0x15bb6 81bb068500000fca8917 cmp dword ptr [ebx + 0x8506], 0x1789ca0f
+0x15bc0 751b jne 0x15bdd
+0x15bc2 6681bb0a85000083c7 cmp word ptr [ebx + 0x850a], 0xc783
+0x15bcb 7510 jne 0x15bdd
+0x15bcd 80bb0c85000004 cmp byte ptr [ebx + 0x850c], 4
+0x15bd4 7507 jne 0x15bdd
+0x15bd6 c683035b010001 mov byte ptr [ebx + 0x15b03], 1
+0x15bdd c683045b010000 mov byte ptr [ebx + 0x15b04], 0
+0x15be4 81bb148500000fc80fa5 cmp dword ptr [ebx + 0x8514], 0xa50fc80f
+0x15bee 7510 jne 0x15c00
+0x15bf0 80bb18850000c2 cmp byte ptr [ebx + 0x8518], 0xc2
+0x15bf7 7507 jne 0x15c00
+0x15bf9 c683045b010001 mov byte ptr [ebx + 0x15b04], 1
+0x15c00 c683055b010000 mov byte ptr [ebx + 0x15b05], 0
+0x15c07 81bb198500000fca8917 cmp dword ptr [ebx + 0x8519], 0x1789ca0f
+0x15c11 751b jne 0x15c2e
+0x15c13 6681bb1d85000083c7 cmp word ptr [ebx + 0x851d], 0xc783
+0x15c1c 7510 jne 0x15c2e
+0x15c1e 80bb1f85000004 cmp byte ptr [ebx + 0x851f], 4
+0x15c25 7507 jne 0x15c2e
+0x15c27 c683055b010001 mov byte ptr [ebx + 0x15b05], 1
+0x15c2e c683065b010000 mov byte ptr [ebx + 0x15b06], 0
+0x15c35 81bb25850000d3e20fca cmp dword ptr [ebx + 0x8525], 0xca0fe2d3
+0x15c3f 7512 jne 0x15c53
+0x15c41 6681bb298500008917 cmp word ptr [ebx + 0x8529], 0x1789
+0x15c4a 7507 jne 0x15c53
+0x15c4c c683065b010001 mov byte ptr [ebx + 0x15b06], 1
+0x15c53 c683075b010000 mov byte ptr [ebx + 0x15b07], 0
+0x15c5a 81bb3d85000083c6040f cmp dword ptr [ebx + 0x853d], 0xf04c683
+0x15c64 7510 jne 0x15c76
+0x15c66 80bb41850000ca cmp byte ptr [ebx + 0x8541], 0xca
+0x15c6d 7507 jne 0x15c76
+0x15c6f c683075b010001 mov byte ptr [ebx + 0x15b07], 1
+0x15c76 c683085b010000 mov byte ptr [ebx + 0x15b08], 0
+0x15c7d 81bb518500000fc80fa5 cmp dword ptr [ebx + 0x8551], 0xa50fc80f
+0x15c87 7510 jne 0x15c99
+0x15c89 80bb55850000c2 cmp byte ptr [ebx + 0x8555], 0xc2
+0x15c90 7507 jne 0x15c99
+0x15c92 c683085b010001 mov byte ptr [ebx + 0x15b08], 1
+0x15c99 c683095b010000 mov byte ptr [ebx + 0x15b09], 0
+0x15ca0 81bb568500000fca8917 cmp dword ptr [ebx + 0x8556], 0x1789ca0f
+0x15caa 751b jne 0x15cc7
+0x15cac 6681bb5a85000083c7 cmp word ptr [ebx + 0x855a], 0xc783
+0x15cb5 7510 jne 0x15cc7
+0x15cb7 80bb5c85000004 cmp byte ptr [ebx + 0x855c], 4
+0x15cbe 7507 jne 0x15cc7
+0x15cc0 c683095b010001 mov byte ptr [ebx + 0x15b09], 1
+0x15cc7 c6830a5b010000 mov byte ptr [ebx + 0x15b0a], 0
+0x15cce 81bb648500000fc80fa5 cmp dword ptr [ebx + 0x8564], 0xa50fc80f
+0x15cd8 7510 jne 0x15cea
+0x15cda 80bb68850000c2 cmp byte ptr [ebx + 0x8568], 0xc2
+0x15ce1 7507 jne 0x15cea
+0x15ce3 c6830a5b010001 mov byte ptr [ebx + 0x15b0a], 1
+0x15cea c6830b5b010000 mov byte ptr [ebx + 0x15b0b], 0
+0x15cf1 81bb698500000fca8917 cmp dword ptr [ebx + 0x8569], 0x1789ca0f
+0x15cfb 751b jne 0x15d18
+0x15cfd 6681bb6d85000083c7 cmp word ptr [ebx + 0x856d], 0xc783
+0x15d06 7510 jne 0x15d18
+0x15d08 80bb6f85000004 cmp byte ptr [ebx + 0x856f], 4
+0x15d0f 7507 jne 0x15d18
+0x15d11 c6830b5b010001 mov byte ptr [ebx + 0x15b0b], 1
+0x15d18 c6830c5b010000 mov byte ptr [ebx + 0x15b0c], 0
+0x15d1f 81bb75850000d3e20fca cmp dword ptr [ebx + 0x8575], 0xca0fe2d3
+0x15d29 7512 jne 0x15d3d
+0x15d2b 6681bb798500008917 cmp word ptr [ebx + 0x8579], 0x1789
+0x15d34 7507 jne 0x15d3d
+0x15d36 c6830c5b010001 mov byte ptr [ebx + 0x15b0c], 1
+0x15d3d 80bb005b010000 cmp byte ptr [ebx + 0x15b00], 0

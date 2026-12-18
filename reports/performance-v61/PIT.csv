@@ -1,0 +1,151 @@
+﻿cpu,family,old,new,original_bytes,new_bytes,old_PIT_ticks,new_PIT_ticks,cycles_saved,two_tick_resolution,dead_EFLAGS_mask,classification,contract
+am386-dx40,LEA-0,89ca01c283c280,8d540880,7,4,1971.0,1911.0,2.011428264925217,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-1,89ca01c2,8d1408,4,3,1911.0,1911.0,0.0,0.06704760883084056,2261,BYTES_ONLY_OR_SPEED_UNRESOLVED,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-2,89ca01c283c27f,8d54087f,7,4,1971.0,1911.0,2.011428264925217,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-3,89ca01c281c200100000,8d940800100000,10,7,2030.5,1971.0,1.9946663627175065,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-4,89cac1e20101c283c280,8d544880,10,4,2061.0,1912.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-5,89cac1e20101c2,8d1448,7,3,2001.0,1911.0,3.017142397387825,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,1971.0,1971.0,0.0,0.06704760883084056,0,IDENTITY_CONTROL,Paired identity control
+intel-dx2-66,LEA-0,89ca01c283c280,8d540880,7,4,470.0,434.0,2.011428244810934,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-1,89ca01c2,8d1408,4,3,452.0,434.0,1.005714122405467,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-2,89ca01c283c27f,8d54087f,7,4,470.0,434.0,2.011428244810934,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-3,89ca01c281c200100000,8d940800100000,10,7,470.0,434.0,2.011428244810934,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-4,89cac1e20101c283c280,8d544880,10,4,523.0,434.0,4.972697605227032,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-5,89cac1e20101c2,8d1448,7,3,505.5,434.0,3.9949199862217166,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,470.0,470.0,0.0,0.11174601360060746,0,IDENTITY_CONTROL,Paired identity control
+intel-dx4-100,LEA-0,89ca01c283c280,8d540880,7,4,314.5,290.5,2.0114282649252164,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-1,89ca01c2,8d1408,4,3,302.0,290.5,0.963809376943333,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-2,89ca01c283c27f,8d54087f,7,4,314.0,290.0,2.0114282649252164,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-3,89ca01c281c200100000,8d940800100000,10,7,314.0,290.5,1.9695235094059413,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-4,89cac1e20101c283c280,8d544880,10,4,350.0,290.0,5.028570662313042,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-5,89cac1e20101c2,8d1448,7,3,338.0,290.0,4.022856529850433,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,314.0,314.0,0.0,0.1676190220771014,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-133,LEA-0,89ca01c283c280,8d540880,7,4,237.0,219.0,2.011428259896646,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-1,89ca01c2,8d1408,4,3,228.0,219.0,1.005714129948323,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-2,89ca01c283c27f,8d54087f,7,4,237.0,219.0,2.011428259896646,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-3,89ca01c281c200100000,8d940800100000,10,7,236.0,219.0,1.8996822454579436,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-4,89cac1e20101c283c280,8d544880,10,4,263.0,219.0,4.916824635302913,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-5,89cac1e20101c2,8d1448,7,3,254.5,219.0,3.966983512573941,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,237.0,236.5,0.05587300721935128,0.22349202887740513,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-160,LEA-0,89ca01c283c280,8d540880,7,4,198.0,183.0,2.011428264925217,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-1,89ca01c2,8d1408,4,3,190.0,183.0,0.9386665236317678,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-2,89ca01c283c27f,8d54087f,7,4,198.0,183.0,2.011428264925217,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-3,89ca01c281c200100000,8d940800100000,10,7,198.0,183.0,2.011428264925217,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-4,89cac1e20101c283c280,8d544880,10,4,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-5,89cac1e20101c2,8d1448,7,3,213.0,183.0,4.022856529850434,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,198.0,198.0,0.0,0.26819043532336223,0,IDENTITY_CONTROL,Paired identity control
+am386-dx40,LEA-6,89cac1e20101c283c27f,8d54487f,10,4,2060.0,1911.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-7,89cac1e20101c281c200100000,8d944800100000,13,7,2120.0,1971.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-8,89cac1e20201c283c280,8d548880,10,4,2061.0,1912.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-9,89cac1e20201c2,8d1488,7,3,2001.0,1911.0,3.017142397387825,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-10,89cac1e20201c283c27f,8d54887f,10,4,2060.0,1911.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-11,89cac1e20201c281c200100000,8d948800100000,13,7,2120.0,1971.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,1971.0,1971.0,0.0,0.06704760883084056,0,IDENTITY_CONTROL,Paired identity control
+intel-dx2-66,LEA-6,89cac1e20101c283c27f,8d54487f,10,4,523.0,434.0,4.972697605227032,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-7,89cac1e20101c281c200100000,8d944800100000,13,7,523.5,434.0,5.0006341086271835,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-8,89cac1e20201c283c280,8d548880,10,4,524.0,434.0,5.028570612027336,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-9,89cac1e20201c2,8d1488,7,3,505.5,434.0,3.9949199862217166,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-10,89cac1e20201c283c27f,8d54887f,10,4,523.0,434.0,4.972697605227032,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-11,89cac1e20201c281c200100000,8d948800100000,13,7,524.0,434.0,5.028570612027336,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,470.0,470.0,0.0,0.11174601360060746,0,IDENTITY_CONTROL,Paired identity control
+intel-dx4-100,LEA-6,89cac1e20101c283c27f,8d54487f,10,4,350.0,290.0,5.028570662313042,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-7,89cac1e20101c281c200100000,8d944800100000,13,7,350.0,290.0,5.028570662313042,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-8,89cac1e20201c283c280,8d548880,10,4,350.0,290.0,5.028570662313042,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-9,89cac1e20201c2,8d1488,7,3,338.0,291.0,3.9390470188118827,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-10,89cac1e20201c283c27f,8d54887f,10,4,350.0,290.5,4.986665906793767,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-11,89cac1e20201c281c200100000,8d948800100000,13,7,350.0,290.5,4.986665906793767,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,314.0,314.0,0.0,0.1676190220771014,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-133,LEA-6,89cac1e20101c283c27f,8d54487f,10,4,263.5,219.0,4.972697642522264,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-7,89cac1e20101c281c200100000,8d944800100000,13,7,263.0,219.0,4.916824635302913,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-8,89cac1e20201c283c280,8d548880,10,4,263.5,219.0,4.972697642522264,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-9,89cac1e20201c2,8d1488,7,3,254.5,219.0,3.966983512573941,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-10,89cac1e20201c283c27f,8d54887f,10,4,263.0,219.0,4.916824635302913,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-11,89cac1e20201c281c200100000,8d948800100000,13,7,264.0,219.0,5.028570649741615,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,236.5,237.0,-0.05587300721935128,0.22349202887740513,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-160,LEA-6,89cac1e20101c283c27f,8d54487f,10,4,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-7,89cac1e20101c281c200100000,8d944800100000,13,7,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-8,89cac1e20201c283c280,8d548880,10,4,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-9,89cac1e20201c2,8d1488,7,3,213.0,183.0,4.022856529850434,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-10,89cac1e20201c283c27f,8d54887f,10,4,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-11,89cac1e20201c281c200100000,8d948800100000,13,7,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,198.0,198.0,0.0,0.26819043532336223,0,IDENTITY_CONTROL,Paired identity control
+am386-dx40,LEA-12,89cac1e20301c283c280,8d54c880,10,4,2060.0,1911.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-13,89cac1e20301c2,8d14c8,7,3,2001.0,1911.0,3.017142397387825,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-14,89cac1e20301c283c27f,8d54c87f,10,4,2060.0,1911.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,LEA-15,89cac1e20301c281c200100000,8d94c800100000,13,7,2120.0,1971.0,4.995046857897622,0.06704760883084056,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+am386-dx40,TEST-CMP,83f800,85c0,3,2,1911.0,1911.0,0.0,0.06704760883084056,16,BYTES_ONLY_OR_SPEED_UNRESOLVED,AF dead; other five arithmetic flags live
+am386-dx40,zero-XOR-SUB,29c0,31c0,2,2,1911.0,1911.0,0.0,0.06704760883084056,16,NO_DEMONSTRATED_WIN,AF dead
+am386-dx40,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,1971.0,1971.0,0.0,0.06704760883084056,0,IDENTITY_CONTROL,Paired identity control
+intel-dx2-66,LEA-12,89cac1e20301c283c280,8d54c880,10,4,523.0,434.0,4.972697605227032,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-13,89cac1e20301c2,8d14c8,7,3,506.0,434.0,4.022856489621868,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-14,89cac1e20301c283c27f,8d54c87f,10,4,523.0,434.0,4.972697605227032,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,LEA-15,89cac1e20301c281c200100000,8d94c800100000,13,7,523.5,434.0,5.0006341086271835,0.11174601360060746,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx2-66,TEST-CMP,83f800,85c0,3,2,434.0,434.0,0.0,0.11174601360060746,16,BYTES_ONLY_OR_SPEED_UNRESOLVED,AF dead; other five arithmetic flags live
+intel-dx2-66,zero-XOR-SUB,29c0,31c0,2,2,434.0,434.0,0.0,0.11174601360060746,16,NO_DEMONSTRATED_WIN,AF dead
+intel-dx2-66,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,470.0,470.0,0.0,0.11174601360060746,0,IDENTITY_CONTROL,Paired identity control
+intel-dx4-100,LEA-12,89cac1e20301c283c280,8d54c880,10,4,350.0,290.0,5.028570662313042,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-13,89cac1e20301c2,8d14c8,7,3,338.0,290.0,4.022856529850433,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-14,89cac1e20301c283c27f,8d54c87f,10,4,350.0,290.5,4.986665906793767,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,LEA-15,89cac1e20301c281c200100000,8d94c800100000,13,7,350.0,290.5,4.986665906793767,0.1676190220771014,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+intel-dx4-100,TEST-CMP,83f800,85c0,3,2,290.5,290.0,0.04190475551927535,0.1676190220771014,16,BYTES_ONLY_OR_SPEED_UNRESOLVED,AF dead; other five arithmetic flags live
+intel-dx4-100,zero-XOR-SUB,29c0,31c0,2,2,290.0,290.0,0.0,0.1676190220771014,16,NO_DEMONSTRATED_WIN,AF dead
+intel-dx4-100,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,314.0,314.0,0.0,0.1676190220771014,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-133,LEA-12,89cac1e20301c283c280,8d54c880,10,4,263.5,219.0,4.972697642522264,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-13,89cac1e20301c2,8d14c8,7,3,254.5,219.0,3.966983512573941,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-14,89cac1e20301c283c27f,8d54c87f,10,4,263.0,219.0,4.916824635302913,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,LEA-15,89cac1e20301c281c200100000,8d94c800100000,13,7,264.0,219.0,5.028570649741615,0.22349202887740513,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-133,TEST-CMP,83f800,85c0,3,2,218.5,219.0,-0.05587300721935128,0.22349202887740513,16,BYTES_ONLY_OR_SPEED_UNRESOLVED,AF dead; other five arithmetic flags live
+amd-am5x86-133,zero-XOR-SUB,29c0,31c0,2,2,219.0,218.0,0.11174601443870257,0.22349202887740513,16,NO_DEMONSTRATED_WIN,AF dead
+amd-am5x86-133,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,236.5,237.0,-0.05587300721935128,0.22349202887740513,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-160,LEA-12,89cac1e20301c283c280,8d54c880,10,4,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-13,89cac1e20301c2,8d14c8,7,3,213.0,183.0,4.022856529850434,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-14,89cac1e20301c283c27f,8d54c87f,10,4,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,LEA-15,89cac1e20301c281c200100000,8d94c800100000,13,7,220.0,183.0,4.9615230534822015,0.26819043532336223,2261,BYTES_AND_CYCLES,Synthetic affine calculation; all six arithmetic flags dead; complete GPR outputs
+amd-am5x86-160,TEST-CMP,83f800,85c0,3,2,183.0,183.0,0.0,0.26819043532336223,16,BYTES_ONLY_OR_SPEED_UNRESOLVED,AF dead; other five arithmetic flags live
+amd-am5x86-160,zero-XOR-SUB,29c0,31c0,2,2,183.0,183.0,0.0,0.26819043532336223,16,NO_DEMONSTRATED_WIN,AF dead
+amd-am5x86-160,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,198.0,198.0,0.0,0.26819043532336223,0,IDENTITY_CONTROL,Paired identity control
+am386-dx40,NEG-context,f7d04039f3,f7d839f3,5,4,1971.0,1911.0,2.011428264925217,0.06704760883084056,0,BYTES_AND_CYCLES,Actual common CMP redefines all six flags
+am386-dx40,rotate-context,d1c0d1c039f3,c1c00239f3,6,5,2031.0,2000.5,1.0224760346703186,0.06704760883084056,0,BYTES_AND_CYCLES,Actual common CMP redefines flags
+am386-dx40,permutation-context,89c289c889d189f2,9189f2,8,3,1971.0,1941.0,1.0057141324626084,0.06704760883084056,0,BYTES_AND_CYCLES,Actual common MOV kills temporary EDX; MOV/XCHG preserve flags
+am386-dx40,INC-context,83c001,40,3,1,1911.5,1911.0,0.01676190220771014,0.06704760883084056,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+am386-dx40,DEC-context,83e801,48,3,1,1911.0,1911.0,0.0,0.06704760883084056,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+am386-dx40,boolean-context,f7d0f7d039f3,39f3,6,2,1971.0,1911.0,2.011428264925217,0.06704760883084056,0,BYTES_AND_CYCLES,All GPRs and defined final flags
+am386-dx40,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,1971.0,1971.0,0.0,0.06704760883084056,0,IDENTITY_CONTROL,Paired identity control
+intel-dx2-66,NEG-context,f7d04039f3,f7d839f3,5,4,470.0,452.0,1.005714122405467,0.11174601360060746,0,BYTES_AND_CYCLES,Actual common CMP redefines all six flags
+intel-dx2-66,rotate-context,d1c0d1c039f3,c1c00239f3,6,5,541.0,488.0,2.9612693604160976,0.11174601360060746,0,BYTES_AND_CYCLES,Actual common CMP redefines flags
+intel-dx2-66,permutation-context,89c289c889d189f2,9189f2,8,3,487.0,488.0,-0.05587300680030373,0.11174601360060746,0,BYTES_ONLY_OR_SPEED_UNRESOLVED,Actual common MOV kills temporary EDX; MOV/XCHG preserve flags
+intel-dx2-66,INC-context,83c001,40,3,1,434.0,434.0,0.0,0.11174601360060746,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+intel-dx2-66,DEC-context,83e801,48,3,1,434.0,434.0,0.0,0.11174601360060746,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+intel-dx2-66,boolean-context,f7d0f7d039f3,39f3,6,2,470.0,434.0,2.011428244810934,0.11174601360060746,0,BYTES_AND_CYCLES,All GPRs and defined final flags
+intel-dx2-66,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,470.0,470.0,0.0,0.11174601360060746,0,IDENTITY_CONTROL,Paired identity control
+intel-dx4-100,NEG-context,f7d04039f3,f7d839f3,5,4,314.0,302.0,1.0057141324626082,0.1676190220771014,0,BYTES_AND_CYCLES,Actual common CMP redefines all six flags
+intel-dx4-100,rotate-context,d1c0d1c039f3,c1c00239f3,6,5,362.0,326.5,2.9752376418685498,0.1676190220771014,0,BYTES_AND_CYCLES,Actual common CMP redefines flags
+intel-dx4-100,permutation-context,89c289c889d189f2,9189f2,8,3,326.0,326.0,0.0,0.1676190220771014,0,BYTES_ONLY_OR_SPEED_UNRESOLVED,Actual common MOV kills temporary EDX; MOV/XCHG preserve flags
+intel-dx4-100,INC-context,83c001,40,3,1,290.0,290.0,0.0,0.1676190220771014,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+intel-dx4-100,DEC-context,83e801,48,3,1,290.0,290.0,0.0,0.1676190220771014,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+intel-dx4-100,boolean-context,f7d0f7d039f3,39f3,6,2,314.0,290.0,2.0114282649252164,0.1676190220771014,0,BYTES_AND_CYCLES,All GPRs and defined final flags
+intel-dx4-100,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,314.0,314.0,0.0,0.1676190220771014,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-133,NEG-context,f7d04039f3,f7d839f3,5,4,237.0,227.5,1.0615871371676744,0.22349202887740513,0,BYTES_AND_CYCLES,Actual common CMP redefines all six flags
+amd-am5x86-133,rotate-context,d1c0d1c039f3,c1c00239f3,6,5,272.5,245.5,3.0171423898449694,0.22349202887740513,0,BYTES_AND_CYCLES,Actual common CMP redefines flags
+amd-am5x86-133,permutation-context,89c289c889d189f2,9189f2,8,3,245.5,245.5,0.0,0.22349202887740513,0,BYTES_ONLY_OR_SPEED_UNRESOLVED,Actual common MOV kills temporary EDX; MOV/XCHG preserve flags
+amd-am5x86-133,INC-context,83c001,40,3,1,218.0,219.0,-0.11174601443870257,0.22349202887740513,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+amd-am5x86-133,DEC-context,83e801,48,3,1,219.0,218.5,0.05587300721935128,0.22349202887740513,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+amd-am5x86-133,boolean-context,f7d0f7d039f3,39f3,6,2,236.5,219.0,1.9555552526772948,0.22349202887740513,0,BYTES_AND_CYCLES,All GPRs and defined final flags
+amd-am5x86-133,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,236.5,237.0,-0.05587300721935128,0.22349202887740513,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-160,NEG-context,f7d04039f3,f7d839f3,5,4,198.0,190.0,1.072761741293449,0.26819043532336223,0,BYTES_AND_CYCLES,Actual common CMP redefines all six flags
+amd-am5x86-160,rotate-context,d1c0d1c039f3,c1c00239f3,6,5,228.0,205.0,3.0841900062186656,0.26819043532336223,0,BYTES_AND_CYCLES,Actual common CMP redefines flags
+amd-am5x86-160,permutation-context,89c289c889d189f2,9189f2,8,3,205.0,205.0,0.0,0.26819043532336223,0,BYTES_ONLY_OR_SPEED_UNRESOLVED,Actual common MOV kills temporary EDX; MOV/XCHG preserve flags
+amd-am5x86-160,INC-context,83c001,40,3,1,183.0,183.0,0.0,0.26819043532336223,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+amd-am5x86-160,DEC-context,83e801,48,3,1,183.0,183.0,0.0,0.26819043532336223,1,BYTES_ONLY_OR_SPEED_UNRESOLVED,CF dead
+amd-am5x86-160,boolean-context,f7d0f7d039f3,39f3,6,2,198.0,183.0,2.011428264925217,0.26819043532336223,0,BYTES_AND_CYCLES,All GPRs and defined final flags
+amd-am5x86-160,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,198.0,198.0,0.0,0.26819043532336223,0,IDENTITY_CONTROL,Paired identity control
+am386-dx40,REAL-KERNEL32-3636E,8d340183e603f7de83e60303ce8d34d103f0,8d3401f7de83e60303ce8d34d103f0,18,15,2150.0,2090.0,2.011428264925217,0.06704760883084056,0,BYTES_AND_CYCLES,Exact source-bound seven-instruction register run; all eight GPR and six defined arithmetic flags equal at endpoint; entries/fetch/async obligations open
+am386-dx40,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,1971.0,1971.0,0.0,0.06704760883084056,0,IDENTITY_CONTROL,Paired identity control
+intel-dx2-66,REAL-KERNEL32-3636E,8d340183e603f7de83e60303ce8d34d103f0,8d3401f7de83e60303ce8d34d103f0,18,15,541.0,523.0,1.005714122405467,0.11174601360060746,0,BYTES_AND_CYCLES,Exact source-bound seven-instruction register run; all eight GPR and six defined arithmetic flags equal at endpoint; entries/fetch/async obligations open
+intel-dx2-66,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,470.0,470.0,0.0,0.11174601360060746,0,IDENTITY_CONTROL,Paired identity control
+intel-dx4-100,REAL-KERNEL32-3636E,8d340183e603f7de83e60303ce8d34d103f0,8d3401f7de83e60303ce8d34d103f0,18,15,362.0,350.0,1.0057141324626082,0.1676190220771014,0,BYTES_AND_CYCLES,Exact source-bound seven-instruction register run; all eight GPR and six defined arithmetic flags equal at endpoint; entries/fetch/async obligations open
+intel-dx4-100,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,314.5,314.0,0.04190475551927535,0.1676190220771014,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-133,REAL-KERNEL32-3636E,8d340183e603f7de83e60303ce8d34d103f0,8d3401f7de83e60303ce8d34d103f0,18,15,272.0,263.5,0.9498411227289718,0.22349202887740513,0,BYTES_AND_CYCLES,Exact source-bound seven-instruction register run; all eight GPR and six defined arithmetic flags equal at endpoint; entries/fetch/async obligations open
+amd-am5x86-133,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,236.5,237.0,-0.05587300721935128,0.22349202887740513,0,IDENTITY_CONTROL,Paired identity control
+amd-am5x86-160,REAL-KERNEL32-3636E,8d340183e603f7de83e60303ce8d34d103f0,8d3401f7de83e60303ce8d34d103f0,18,15,228.0,220.0,1.072761741293449,0.26819043532336223,0,BYTES_AND_CYCLES,Exact source-bound seven-instruction register run; all eight GPR and six defined arithmetic flags equal at endpoint; entries/fetch/async obligations open
+amd-am5x86-160,CLOCK_CONTROL,89d001d029d0,89d001d029d0,6,6,198.0,198.0,0.0,0.26819043532336223,0,IDENTITY_CONTROL,Paired identity control

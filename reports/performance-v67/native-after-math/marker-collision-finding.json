@@ -1,0 +1,7 @@
+{
+  "status": "GUARD_REJECTED_EXISTING_MARKER_BEFORE_ACTIVATION",
+  "rejected_marker": "/B67V003.BIN",
+  "payload_prepared_not_executed_SHA256": "be731b9850bae1c5fc31feeeea85e4969e21429f70dbcdac492d002d674af4a7",
+  "startup_not_modified": true,
+  "replacement_prechecked_absent": "/B67P183.BIN"
+}

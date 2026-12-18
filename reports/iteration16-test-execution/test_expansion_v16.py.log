@@ -1,0 +1,26 @@
+[
+  {
+    "kernel": "ntkrnlmp.exe",
+    "kernel_sha256": "e697a078f2b8b90f9f01612885efddf6cbb27a80b83f6f7b4a0e39dde006bd1f",
+    "cases": 832,
+    "new_module_identities": 16,
+    "all_selected_sites_compiled": true,
+    "canonical_prefix_aliases_verified": 50,
+    "confirmed_faults_covered": true,
+    "tcpip_cx8_tested": true,
+    "relocated_HAL_candidates_native_fallback": true,
+    "passed": true
+  },
+  {
+    "kernel": "ntoskrnl.exe",
+    "kernel_sha256": "a2f5d5d66d7d6c09a592fbaddc61a526499dbaa817c79605b3f7a8eb66394b17",
+    "cases": 832,
+    "new_module_identities": 16,
+    "all_selected_sites_compiled": true,
+    "canonical_prefix_aliases_verified": 50,
+    "confirmed_faults_covered": true,
+    "tcpip_cx8_tested": true,
+    "relocated_HAL_candidates_native_fallback": true,
+    "passed": true
+  }
+]

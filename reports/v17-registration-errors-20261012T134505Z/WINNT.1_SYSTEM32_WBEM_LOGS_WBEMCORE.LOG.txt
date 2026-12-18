@@ -1,0 +1,36 @@
+(Wed Jan 01 13:06:16 1992) : Core physically unloaded!
+(Wed Jan 01 13:36:32 1992) : Error 80041002 occured executing queued request
+(Wed Jan 01 13:36:32 1992) : CAsyncReq_GetObjectAsync, Path= WMIBinaryMofResource.HighDateTime=29633682,LowDateTime=2609936128,Name="D:\\WINNT.1\\system32\\wmicore.dll[MofResource]" in namespace Root\WMI using flags 0x0
+(Wed Jan 01 13:39:25 1992) : Error 80041002 occured executing queued request
+(Wed Jan 01 13:39:25 1992) : CAsyncReq_GetObjectAsync, Path= WMIBinaryMofResource.HighDateTime=29703150,LowDateTime=921817600,Name="D:\\WINNT.1\\system32\\Services.exe[MofResourceName]" in namespace Root\WMI using flags 0x0
+(Wed Jan 01 13:39:26 1992) : Error 80041002 occured executing queued request
+(Wed Jan 01 13:39:26 1992) : CAsyncReq_GetObjectAsync, Path= WMIBinaryMofResource.HighDateTime=29612964,LowDateTime=3402374656,Name="D:\\WINNT.1\\System32\\Drivers\\atapi.SYS[MofResourceName]" in namespace Root\WMI using flags 0x0
+(Wed Jan 01 13:39:26 1992) : Error 80041002 occured executing queued request
+(Wed Jan 01 13:39:26 1992) : CAsyncReq_GetObjectAsync, Path= WMIBinaryMofResource.HighDateTime=29620850,LowDateTime=4070278400,Name="D:\\WINNT.1\\System32\\Drivers\\Disk.SYS[MofResourceName]" in namespace Root\WMI using flags 0x0
+(Wed Jan 01 13:39:27 1992) : Error 80041002 occured executing queued request
+(Wed Jan 01 13:39:27 1992) : CAsyncReq_GetObjectAsync, Path= WMIBinaryMofResource.HighDateTime=29686094,LowDateTime=3584018176,Name="D:\\WINNT.1\\system32\\msv1_0.dll[MofResource]" in namespace Root\WMI using flags 0x0
+(Wed Jan 01 13:39:37 1992) : Error 80041002 occured executing queued request
+(Wed Jan 01 13:39:37 1992) : CAsyncReq_GetObjectAsync, Path= WMIBinaryMofResource.HighDateTime=29681111,LowDateTime=1486054144,Name="D:\\WINNT.1\\system32\\lsass.exe[LsaMofResource]" in namespace Root\WMI using flags 0x0
+(Wed Jan 01 13:40:13 1992) : Error 80041002 occured executing queued request
+(Wed Jan 01 13:40:13 1992) : CAsyncReq_GetObjectAsync, Path= RuntimeBinaryMofsAdded in namespace Root\WMI using flags 0x0
+(Wed Jan 01 13:40:13 1992) : Error 80041002 occured executing queued request
+(Wed Jan 01 13:40:13 1992) : CAsyncReq_GetObjectAsync, Path= RuntimeBinaryMofsDeleted in namespace Root\WMI using flags 0x0
+(Wed Jan 01 13:41:18 1992) : Failed to CoGetClassObject provider Microsoft|DSLDAPClassProvider|V1.0: error code 0x80040154 (Class not registered)
+(Wed Jan 01 13:41:18 1992) : Class provider Microsoft|DSLDAPClassProvider|V1.0 failed miserably for DS_LDAP_Class_Containment
+(Wed Jan 01 13:41:18 1992) : Error 80040154 occured executing queued request
+(Wed Jan 01 13:41:18 1992) : Loading provider(Wed Jan 01 13:41:19 1992) : Failed to CoGetClassObject provider Microsoft|DSLDAPClassProvider|V1.0: error code 0x80040154 (Class not registered)
+(Wed Jan 01 13:41:19 1992) : Class provider 'Microsoft|DSLDAPClassProvider|V1.0' installed in namespace 'root\directory\LDAP' failed to enumerate classes, returning error code 0x80041013. Operations will continue as if the class provider had no classes.  This provider-specific error condition needs to be corrected before this class provider can contribute to this namespace.
+(Wed Jan 01 13:41:19 1992) : Error 80040154 occured executing queued request
+(Wed Jan 01 13:41:19 1992) : Loading provider(Wed Jan 01 13:41:21 1992) : Failed to CoGetClassObject provider Microsoft|DSLDAPClassProvider|V1.0: error code 0x80040154 (Class not registered)
+(Wed Jan 01 13:41:21 1992) : Error 80040154 occured executing queued request
+(Wed Jan 01 13:41:21 1992) : Loading provider(Wed Jan 01 13:41:21 1992) : Class provider Microsoft|DSLDAPClassProvider|V1.0 failed miserably for DS_LDAP_Instance_Containment
+(Wed Jan 01 13:41:22 1992) : Failed to CoGetClassObject provider Microsoft|DSLDAPClassProvider|V1.0: error code 0x80040154 (Class not registered)
+(Wed Jan 01 13:41:22 1992) : Class provider 'Microsoft|DSLDAPClassProvider|V1.0' installed in namespace 'root\directory\LDAP' failed to enumerate classes, returning error code 0x80041013. Operations will continue as if the class provider had no classes.  This provider-specific error condition needs to be corrected before this class provider can contribute to this namespace.
+(Wed Jan 01 13:41:22 1992) : Error 80040154 occured executing queued request
+(Wed Jan 01 13:41:22 1992) : Loading provider(Wed Jan 01 13:41:23 1992) : Failed to CoGetClassObject provider Microsoft|DSLDAPClassProvider|V1.0: error code 0x80040154 (Class not registered)
+(Wed Jan 01 13:41:23 1992) : Class provider Microsoft|DSLDAPClassProvider|V1.0 failed miserably for DN_Class
+(Wed Jan 01 13:41:23 1992) : Error 80040154 occured executing queued request
+(Wed Jan 01 13:41:23 1992) : Loading provider(Wed Jan 01 13:41:24 1992) : Failed to CoGetClassObject provider Microsoft|DSLDAPClassProvider|V1.0: error code 0x80040154 (Class not registered)
+(Wed Jan 01 13:41:24 1992) : Class provider Microsoft|DSLDAPClassProvider|V1.0 failed miserably for DSClass_To_DNInstance
+(Wed Jan 01 13:41:24 1992) : Error 80040154 occured executing queued request
+(Wed Jan 01 13:41:24 1992) : Loading provider

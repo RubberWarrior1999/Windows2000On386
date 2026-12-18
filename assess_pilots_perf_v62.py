@@ -1,0 +1,14 @@
+"""Classify frozen results; never promote an incomplete or unexecuted probe."""
+import json,re,sys
+from perf_storage_v59 import R,OUT as STORE,sha
+OUT=R/'reports/performance-v62'
+def main():
+    label='v62-pilots-r6' if '--r6' in sys.argv else 'v62-pilots-r5';case=STORE/'windows'/label;rt=R/'reports'/('perf-'+label);runtime=json.loads((rt/'result.json').read_text());assert runtime['stopped_snapshot'];raw=json.loads((case/'pilots.json').read_text());logs=raw['logs'];parent=logs.get('/B62WR.TXT','');ntlabel='v62-pilots-r5';ntsource=STORE/'windows'/ntlabel/'pilots.json';nt=json.loads(ntsource.read_text())['logs'].get('/B62SD.TXT','');kernel=logs.get('/B62KR.TXT','');child=logs.get('/B62KRCH.TXT','')
+    nr=re.search(r'COMPONENT checks ([0-9a-f]+) faults ([0-9a-f]+) failures ([0-9a-f]+)',nt);nt_counts=[int(v,16) for v in nr.groups()] if nr else None;nt_pass=nt_counts==[192,256,0] and 'V62 COMPONENT PASS' in nt
+    kr=re.findall(r'RESOURCE phase ([0-9a-f]+) first-site-hits ([0-9a-f]+) failures ([0-9a-f]+)',kernel);phases=[[int(x,16) for x in row] for row in kr]
+    k_pass=phases==[[0,1,0],[1,1,0],[2,1,0]] and 'CHILD ORIGINAL BYTES PASS' in child and 'RESTORED original bytes 00000001 failures 00000000' in kernel and 'V62 KERNEL32 PILOT PASS' in kernel
+    exits=re.findall(r'PID ([0-9a-f]+) WAIT ([0-9a-f]+) EXIT ([0-9a-f]+)',parent);normal_exits=len(exits)==(1 if '--r6' in sys.argv else 2) and all(int(wait,16)==0 and int(code,16)==0 for _,wait,code in exits)
+    intentional_outputs=[p for p in raw['unexpected_binary_drift'] if p['path']=='/B62RES.EXE' and p['before'] is None];unexpected=[p for p in raw['unexpected_binary_drift'] if p not in intentional_outputs]
+    result=dict(status='PRIVATE_COMPONENT_PILOTS_PASS_GLOBAL_CONTRACTS_OPEN' if nt_pass and k_pass and normal_exits and not unexpected else 'INCOMPLETE_OR_FAILED_COMPONENT_PILOTS_NOT_APPROVED',runtime_SHA256=sha(rt/'result.json'),raw_receipt_SHA256=sha(case/'pilots.json'),logs=logs,NTDLL=dict(case=ntlabel,raw_receipt_SHA256=sha(ntsource),complete=nt_pass,pairs_faults_failures=nt_counts,log=nt,placement='Private copied function; installed NTDLL not patched'),KERNEL32=dict(case=label,complete=k_pass,phases_hits_failures=phases,placement='Actual test-process SEC_IMAGE COW code page at RVA36371, original/new/original, restored before exit',child_original_bytes='CHILD ORIGINAL BYTES PASS' in child),children_all_exit_zero=normal_exits,child_status_records=exits,expected_resource_output=intentional_outputs,unexpected_existing_binary_drift=unexpected,full_system_DLL_installation=False,representative_frequency=False,Windows_speedup_measured=False,global_indirect_entries_closed=False,TF_DB_full_validation=False,long_stability_certified=False,certified_assignable_bytes=0,production_promoted=False)
+    (OUT/'pilot-result.json').write_text(json.dumps(result,indent=2));print(result['status'],nt_counts,phases,'exits',normal_exits)
+if __name__=='__main__':main()

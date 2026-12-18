@@ -1,0 +1,160 @@
+{
+  "checked_at_utc": "2026-12-04T13:57:52.344980+00:00",
+  "retained_hashes": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v58\\protected-am386-explorer\\disk.img",
+      "bytes": 2265661440,
+      "sha256": "832ec9db058ea049ccbea594c7442a6104cdfeceb21ff6b6bfec23d05f581d88"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso",
+      "bytes": 613883904,
+      "sha256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e"
+    }
+  ],
+  "remaining_project_media": [
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v58\\protected-am386-explorer\\disk.img"
+  ],
+  "remaining_windows2000_isos": [
+    "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso"
+  ],
+  "exactly_one_disk_and_iso": true,
+  "completed_passes": [
+    {
+      "report": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\cleanup\\pass-1796392574240694300.json",
+      "removed_this_pass": 11,
+      "logical_bytes_removed": 24922275840,
+      "free_before": 78399537152,
+      "free_after": 121095143424,
+      "free_delta_not_exclusive_to_this_task": true,
+      "deferred": [
+        {
+          "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\am386-combined\\vm\\disk.img",
+          "reason": "Current experiment not closed"
+        },
+        {
+          "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\dx2-sp3g-f1\\vm\\disk.img",
+          "reason": "Current experiment not closed"
+        }
+      ],
+      "remaining_images": [
+        "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v58\\protected-am386-explorer\\disk.img",
+        "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\am386-combined\\vm\\disk.img",
+        "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\dx2-sp3g-f1\\vm\\disk.img"
+      ],
+      "keep_disk_SHA256": "832ec9db058ea049ccbea594c7442a6104cdfeceb21ff6b6bfec23d05f581d88",
+      "keep_ISO_SHA256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+      "other_projects_modified": false
+    },
+    {
+      "report": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\cleanup\\pass-1796392645176685300.json",
+      "removed_this_pass": 2,
+      "logical_bytes_removed": 4531322880,
+      "free_before": 121362628608,
+      "free_after": 122590416896,
+      "free_delta_not_exclusive_to_this_task": true,
+      "deferred": [],
+      "remaining_images": [
+        "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v58\\protected-am386-explorer\\disk.img"
+      ],
+      "keep_disk_SHA256": "832ec9db058ea049ccbea594c7442a6104cdfeceb21ff6b6bfec23d05f581d88",
+      "keep_ISO_SHA256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+      "other_projects_modified": false
+    }
+  ],
+  "historical_and_current_journal_removed_count": 34,
+  "historical_and_current_journal_logical_bytes": 72522473472,
+  "absent_with_only_pre_removal_receipt": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v58\\windows\\am386-chs-extended-long\\vm\\disk.img",
+      "SHA256": "832ec9db058ea049ccbea594c7442a6104cdfeceb21ff6b6bfec23d05f581d88",
+      "bytes": 2265661440,
+      "scope_checked": true,
+      "exclusive_handle": true,
+      "phase": "VERIFIED_BEFORE_REMOVAL",
+      "recovery": "Latest functional Am386 checkpoint retained; old mutable guest state is discarded unless a separate CAS/recovery manifest is recorded",
+      "timestamp": 1796387913.0568202,
+      "related_evidence": [
+        {
+          "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v58\\windows\\am386-chs-extended-long\\plan.json",
+          "SHA256": "acee41ebbb61f6787391f8eaecdf24c6ca27a67cdd3a4764edd8da5892b6047a"
+        },
+        {
+          "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v58\\windows\\am386-chs-extended-long\\result.json",
+          "SHA256": "1af6b569df86a482e8118b171aafb0a2b963886c5ce217d8c04d91b10fea125a"
+        }
+      ]
+    }
+  ],
+  "physical_space_not_inferred_from_logical_size": true,
+  "archived_inputs_verification": {
+    "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\atomic-contracts-v61\\DXTMSFT\\reproduction-v62\\manifest.json",
+    "files_verified": 38,
+    "all_hashes_match": true,
+    "iso_v43_recovery_verification": "PASS: 613883904 bytes, b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+    "ISO_archives_checked_now": [
+      {
+        "revision": 26,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v26.delta.gz",
+        "sha256": "b196609b74377d919bf58447765666edf62388e407728d80d56c0f6f8c2722a1"
+      },
+      {
+        "revision": 31,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v31.delta.gz",
+        "sha256": "910043024d7e14fb4ef1b7a6638eda1a7b61e72876e357f0c9bc061a95f523b7"
+      },
+      {
+        "revision": 32,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v32.delta.gz",
+        "sha256": "7cda51a3b1e841f1022f6f70b3d838167cd67f3e481eec0a82c87842b4bf689f"
+      },
+      {
+        "revision": 33,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v33.delta.gz",
+        "sha256": "5f79690e0002558793649e5bb57f16309a95514ff64bea54c881d9dfbc2123ca"
+      },
+      {
+        "revision": 34,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v34.delta.gz",
+        "sha256": "6ca26168081250e619309130f38395405f9291a8143d0ac3e551d6d1f2bbb282"
+      },
+      {
+        "revision": 35,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v35.delta.gz",
+        "sha256": "39cb31b020621fee63d25a0c97b8486563fac70f09a9770cd71bbdb5437e9171"
+      },
+      {
+        "revision": 38,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v38.delta.gz",
+        "sha256": "cc0ca3669f24a7078b202f025f811d0a3f270ecc78956f4823567182006bbacc"
+      },
+      {
+        "revision": 39,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v39.delta.gz",
+        "sha256": "d1dbb06c81ed294e1382f867b4b2ccd82473d46c824e18f8b93fc72caed53cec"
+      },
+      {
+        "revision": 40,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v40.delta.gz",
+        "sha256": "a089e69752101ab920ff22f38c1920b72bb71f7616564338438b5c93e417cd25"
+      },
+      {
+        "revision": 41,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v41.delta.gz",
+        "sha256": "5c9aa6fe8ecab2e33e46b4bb00b904375a90156db2b819a99f7453278dfaa71b"
+      },
+      {
+        "revision": 42,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v42.delta.gz",
+        "sha256": "6cc95b77ec461bed8d88ec28bd1eb5170fb911cccb5bb796902d2628c18127c6"
+      },
+      {
+        "revision": 43,
+        "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\base-v43.bin.gz",
+        "sha256": "1f445f49bbaf4616504ea03bb6dd0714c577f41ac32ef119b71c41301bae74e5"
+      }
+    ],
+    "historical_all_roundtrips_verified": true
+  },
+  "unchanged_scope": "Windows 2000 only; source binaries, reports, configurations and recovery packages retained"
+}

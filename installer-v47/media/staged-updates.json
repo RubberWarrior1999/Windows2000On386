@@ -1,0 +1,60 @@
+{
+  "replacements": {
+    "/I386/KERNEL32.DL_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v47\\media\\main\\file001\\new-KERNEL32.DL_",
+    "/I386/UNIPROC/KERNEL32.DL_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v47\\media\\main\\file002\\new-KERNEL32.DL_",
+    "/I386/WIN9XUPG/MSVCRT.DLL": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v47\\msvcrt.dll",
+    "/I386/SP4.CAB": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v47\\media\\cabinets\\cab00\\updated.cab"
+  },
+  "replacement_sha256": {
+    "/I386/KERNEL32.DL_": "4c808ae8fc414477c5be7adb6d403ad0bb498584b216f8e2b234d05dd262e948",
+    "/I386/UNIPROC/KERNEL32.DL_": "d4a7212169ecc8a43339ace6912e05b51dc9eace686195de71f0b296b5139933",
+    "/I386/WIN9XUPG/MSVCRT.DLL": "77198dd6c72a566c498b87f8070ff00ee8cc4061e936826d5711033fd85f8113",
+    "/I386/SP4.CAB": "c94d1994e5501e34285e5be7496625724905e44eac87694e1c17d3f6bb3b978b"
+  },
+  "changes": [
+    {
+      "path": "/I386/KERNEL32.DL_",
+      "before_sha256": "8f36bcf59286c8e38ef98d6e86ebde4b66c49c8af3fc8f528030ae2a2d2e962b",
+      "after_sha256": "ee9b89d9f016ca548d5d2a0565d75512b1b2a7ee52e0f9ca936d8bcf5505a14c"
+    },
+    {
+      "path": "/I386/UNIPROC/KERNEL32.DL_",
+      "before_sha256": "eedd747a70c0a5096583e78b02a73581b545a8a86e7e57b171f9411ece30b140",
+      "after_sha256": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6"
+    },
+    {
+      "path": "/I386/WIN9XUPG/MSVCRT.DLL",
+      "before_sha256": "10b7483ac554b79c81c1039332a846bbd3e2ecac742b4de41e1dee56db900ffc",
+      "after_sha256": "77198dd6c72a566c498b87f8070ff00ee8cc4061e936826d5711033fd85f8113"
+    },
+    {
+      "path": "/I386/SP4.CAB",
+      "members_replaced": [
+        {
+          "name": "kernel32.dll",
+          "before_sha256": "8f36bcf59286c8e38ef98d6e86ebde4b66c49c8af3fc8f528030ae2a2d2e962b",
+          "after_sha256": "ee9b89d9f016ca548d5d2a0565d75512b1b2a7ee52e0f9ca936d8bcf5505a14c"
+        }
+      ],
+      "members_roundtrip_verified": 158,
+      "after_sha256": "c94d1994e5501e34285e5be7496625724905e44eac87694e1c17d3f6bb3b978b"
+    }
+  ],
+  "unknown": [
+    {
+      "path": "/I386/MSVCRT.DLL",
+      "sha256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+      "reason": "No exact-image replacement authorized"
+    },
+    {
+      "path": "/I386/WINNTUPG/MSVCRT.DLL",
+      "sha256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+      "reason": "No exact-image replacement authorized"
+    }
+  ],
+  "binary_sha256": {
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v44\\user\\eedd747a70c0a509-kernel32.dll": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v47\\msvcrt.dll": "77198dd6c72a566c498b87f8070ff00ee8cc4061e936826d5711033fd85f8113",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v44\\user\\8f36bcf59286c8e3-kernel32.dll": "ee9b89d9f016ca548d5d2a0565d75512b1b2a7ee52e0f9ca936d8bcf5505a14c"
+  }
+}

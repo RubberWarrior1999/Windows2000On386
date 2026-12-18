@@ -1,0 +1,14 @@
+{
+  "actual_historical_reader_parser": "C:\\Users\\user\\Downloads\\86box-ezra-local\\deps\\ucrt64\\bin\\nm.exe",
+  "parser_SHA256": "2f5e9c58720068b09f88d4d0053811d9aa308ebffedfac9855d8a9ef28542ca3",
+  "parsed_symbol_names": 1,
+  "clock_related": {},
+  "CR3_binding": {
+    "selector_RVA": 884064,
+    "selector_bytes": "3c030f8418010000",
+    "load_RVA": 884352,
+    "load_bytes": "488b1589f5b603480fbe43548b12891483",
+    "global_RVA": 68933508
+  },
+  "no_guest_or_host_memory_accessed": true
+}

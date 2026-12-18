@@ -1,0 +1,12 @@
+{
+  "unix": 1796886752.0263872,
+  "status": "INSTALLED_MSVCRT_LOW16_MAPPING_BRIDGE_PASS_RUN20_WARM_ACTIVE",
+  "current_state_SHA256": "5e8db384dd9cea8e7698c9cf2765633fb97cce8438614a2603afedaaee450303",
+  "prior_archive_SHA256": "dec8247357eb88980f5a678075d19d58af705e10e7de38c8b0f07e1be5524772",
+  "sources": {
+    "msvcrt-return-map-bridge-r2/result.json": "8a2469fde07cdff12b93523a58b67c69fdbc5c54291cbec62245c4d7dfd0caac",
+    "msvcrt-return-map-bridge/setup-failure.json": "50cef27fa3db40bd935dca531067116c8c4eac6a088056ddf28dec6b2efc5d07",
+    "original-boot/run20/checkpoint-4.json": "0e1f34fd20338dc8f4b3117297b50e0676ecd2d333bd6ab2d2e6d12bb4421982"
+  },
+  "live_WORK_not_copied_or_hashed": true
+}

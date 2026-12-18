@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETED_NATIVE_SHUTDOWN",
+  "checkpoints": [
+    1,
+    2
+  ],
+  "native_shutdown": true,
+  "forced_owned_close": false,
+  "coverage_misses": [],
+  "consumer_failures": 0,
+  "all_expected_phases_observed": true,
+  "elapsed_host_seconds": 939.112145000021
+}

@@ -1,0 +1,14 @@
+{
+  "old_glob_names": [
+    "video-1796883065.json",
+    "video-observer-preflight.json"
+  ],
+  "old_selected": "video-observer-preflight.json",
+  "old_selected_has_device": false,
+  "future_selected": [
+    "video-1796883065.json"
+  ],
+  "corrected_receipt_matches_capture_glob": false,
+  "result": "PASS_WITH_RETAINED_REAL_DEVICE_METADATA",
+  "no_VM_launched_for_this_check": true
+}

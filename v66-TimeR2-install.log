@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\prepare_time_controller_v66.py", line 28, in <module>
+    import argparse;p=argparse.ArgumentParser();p.add_argument('action',choices=['build','prepare']);a=p.parse_args();globals()[a.action]()
+                                                                                                                      ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\prepare_time_controller_v66.py", line 18, in prepare
+    assert not audit(fs)['overlaps'];startup=next(p for p in fs.files if p.endswith('/B43PROBE.EXE'));assert '/BX67.PHS' not in fs.files;assert fs.content(startup)==(O/'Windows/native-batch/BX66CTL.EXE').read_bytes();assert hashlib.sha256(fs.content('/WINNT.1/TEMP/NT66.DLL')).hexdigest()==read(O/'Windows/native-Time-r2/build.json')['source_image_SHA256']
+                                                                                                                                                                                                                                                                                                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\dxt_v64_common.py", line 10, in read
+    def read(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\atomic-contracts-v61\\DXTMSFT\\research-v66\\Windows\\native-Time-r2\\build.json'

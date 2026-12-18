@@ -1,0 +1,645 @@
+{
+  "layout_validation": "PDO backlinks, Unicode instance/service names and parent/child links verified",
+  "problem_field_interpretation": "0x20 inferred from NT5 layout; compare before/after and exact kernel code",
+  "nodes": [
+    {
+      "node": "0xfcd39e28",
+      "pdo": "0xfcd39f20",
+      "instance_path": "HTREE\\ROOT\\0",
+      "service": "",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd399e8",
+      "pdo": "0xfcd39af0",
+      "instance_path": "Root\\atapi\\0000",
+      "service": "atapi",
+      "flags": "0x421d9",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe127a008"
+    },
+    {
+      "node": "0xfcd31128",
+      "pdo": "0xfcd2e510",
+      "instance_path": "IDE\\Disk86B_HD00________________________________3.50____\\1&eaf0cd7&0&0.0.0",
+      "service": "disk",
+      "flags": "0x40458",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd396c8",
+      "pdo": "0xfcd397d0",
+      "instance_path": "Root\\atapi\\0001",
+      "service": "atapi",
+      "flags": "0x421d9",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe1275408"
+    },
+    {
+      "node": "0xfcd537c8",
+      "pdo": "0xfcd50030",
+      "instance_path": "IDE\\CdRom86Box_86B_CD00__________________________3.50____\\1&2168bd7c&0&0.0.0",
+      "service": "cdrom",
+      "flags": "0x40458",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd394c8",
+      "pdo": "0xfcd395d0",
+      "instance_path": "Root\\dmio\\0000",
+      "service": "dmio",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd392c8",
+      "pdo": "0xfcd393d0",
+      "instance_path": "Root\\ftdisk\\0000",
+      "service": "ftdisk",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd2dea8",
+      "pdo": "0xfcd2d5b0",
+      "instance_path": "STORAGE\\Volume\\1&30a96598&0&SignatureB985F73DOffset7E00Length80000000",
+      "service": "",
+      "flags": "0x40458",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59008",
+      "pdo": "0xfcd391d0",
+      "instance_path": "Root\\ISA_HAL\\0000",
+      "service": "",
+      "flags": "0x19",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59e08",
+      "pdo": "0xfcd59f10",
+      "instance_path": "Root\\LEGACY_AFD\\0000",
+      "service": "AFD",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59c08",
+      "pdo": "0xfcd59d10",
+      "instance_path": "Root\\LEGACY_BEEP\\0000",
+      "service": "Beep",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59a08",
+      "pdo": "0xfcd59b10",
+      "instance_path": "Root\\LEGACY_DISKPERF\\0000",
+      "service": "Diskperf",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59808",
+      "pdo": "0xfcd59910",
+      "instance_path": "Root\\LEGACY_DMBOOT\\0000",
+      "service": "dmboot",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59608",
+      "pdo": "0xfcd59710",
+      "instance_path": "Root\\LEGACY_DMLOAD\\0000",
+      "service": "dmload",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59408",
+      "pdo": "0xfcd59510",
+      "instance_path": "Root\\LEGACY_FIPS\\0000",
+      "service": "Fips",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59208",
+      "pdo": "0xfcd59310",
+      "instance_path": "Root\\LEGACY_GPC\\0000",
+      "service": "Gpc",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd59128",
+      "pdo": "0xfcd38030",
+      "instance_path": "Root\\LEGACY_INTELIDE\\0000",
+      "service": "IntelIde",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd38e08",
+      "pdo": "0xfcd38f10",
+      "instance_path": "Root\\LEGACY_IPSEC\\0000",
+      "service": "IPSEC",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd38c08",
+      "pdo": "0xfcd38d10",
+      "instance_path": "Root\\LEGACY_ISAPNP\\0000",
+      "service": "isapnp",
+      "flags": "0x2080458",
+      "problem_candidate_at_0x20": 24,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd38a08",
+      "pdo": "0xfcd38b10",
+      "instance_path": "Root\\LEGACY_KSECDD\\0000",
+      "service": "KSecDD",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd38808",
+      "pdo": "0xfcd38910",
+      "instance_path": "Root\\LEGACY_MNMDD\\0000",
+      "service": "mnmdd",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd38608",
+      "pdo": "0xfcd38710",
+      "instance_path": "Root\\LEGACY_MOUNTMGR\\0000",
+      "service": "mountmgr",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd38408",
+      "pdo": "0xfcd38510",
+      "instance_path": "Root\\LEGACY_NDIS\\0000",
+      "service": "NDIS",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd38208",
+      "pdo": "0xfcd38310",
+      "instance_path": "Root\\LEGACY_NDPROXY\\0000",
+      "service": "NDProxy",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd58f28",
+      "pdo": "0xfcd58030",
+      "instance_path": "Root\\LEGACY_NETBT\\0000",
+      "service": "NetBT",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd58d28",
+      "pdo": "0xfcd58e30",
+      "instance_path": "Root\\LEGACY_NETDETECT\\0000",
+      "service": "NetDetect",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd58b28",
+      "pdo": "0xfcd58c30",
+      "instance_path": "Root\\LEGACY_NULL\\0000",
+      "service": "Null",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd58928",
+      "pdo": "0xfcd58a30",
+      "instance_path": "Root\\LEGACY_PARTMGR\\0000",
+      "service": "partmgr",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd58728",
+      "pdo": "0xfcd58830",
+      "instance_path": "Root\\LEGACY_PARVDM\\0000",
+      "service": "ParVdm",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd58528",
+      "pdo": "0xfcd58630",
+      "instance_path": "Root\\LEGACY_RASACD\\0000",
+      "service": "RasAcd",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd58328",
+      "pdo": "0xfcd58430",
+      "instance_path": "Root\\LEGACY_TCPIP\\0000",
+      "service": "Tcpip",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37008",
+      "pdo": "0xfcd58230",
+      "instance_path": "Root\\LEGACY_VGASAVE\\0000",
+      "service": "VgaSave",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37e08",
+      "pdo": "0xfcd37f10",
+      "instance_path": "Root\\LEGACY_WANARP\\0000",
+      "service": "Wanarp",
+      "flags": "0xc0459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37c08",
+      "pdo": "0xfcd37d10",
+      "instance_path": "Root\\MEDIA\\MS_MMACM",
+      "service": "audstub",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37a08",
+      "pdo": "0xfcd37b10",
+      "instance_path": "Root\\MEDIA\\MS_MMDRV",
+      "service": "audstub",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37808",
+      "pdo": "0xfcd37910",
+      "instance_path": "Root\\MEDIA\\MS_MMMCI",
+      "service": "audstub",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37608",
+      "pdo": "0xfcd37710",
+      "instance_path": "Root\\MEDIA\\MS_MMVCD",
+      "service": "audstub",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37408",
+      "pdo": "0xfcd37510",
+      "instance_path": "Root\\MEDIA\\MS_MMVID",
+      "service": "audstub",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37208",
+      "pdo": "0xfcd37310",
+      "instance_path": "Root\\MS_L2TPMINIPORT\\0000",
+      "service": "Rasl2tp",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd37128",
+      "pdo": "0xfcd57030",
+      "instance_path": "Root\\MS_NDISWANIP\\0000",
+      "service": "NdisWan",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd57e08",
+      "pdo": "0xfcd57f10",
+      "instance_path": "Root\\MS_PPTPMINIPORT\\0000",
+      "service": "PptpMiniport",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd57c08",
+      "pdo": "0xfcd57d10",
+      "instance_path": "Root\\MS_PTIMINIPORT\\0000",
+      "service": "Raspti",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd57a08",
+      "pdo": "0xfcd57b10",
+      "instance_path": "Root\\PARALLELCLASS\\0000",
+      "service": "Parallel",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd57808",
+      "pdo": "0xfcd57910",
+      "instance_path": "Root\\PCI_HAL\\0000",
+      "service": "",
+      "flags": "0x405dd",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd56788",
+      "pdo": "0xfcd36df0",
+      "instance_path": "PCI_HAL\\PNP0A03\\0",
+      "service": "PCI",
+      "flags": "0x421d8",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe1245908"
+    },
+    {
+      "node": "0xfcd56148",
+      "pdo": "0xfcd55ad0",
+      "instance_path": "PCI\\VEN_8086&DEV_7180&SUBSYS_00000000&REV_03\\2&ebb567f&0&00",
+      "service": "",
+      "flags": "0x40458",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd557e8",
+      "pdo": "0xfcd558f0",
+      "instance_path": "PCI\\VEN_8086&DEV_7181&SUBSYS_00000000&REV_03\\2&ebb567f&0&08",
+      "service": "pci",
+      "flags": "0x421d8",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe125d768"
+    },
+    {
+      "node": "0xfcd336c8",
+      "pdo": "0xfcd33e50",
+      "instance_path": "PCI\\VEN_8086&DEV_7110&SUBSYS_00000000&REV_02\\2&ebb567f&0&38",
+      "service": "isapnp",
+      "flags": "0x40458",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd33268",
+      "pdo": "0xfcd32dd0",
+      "instance_path": "ISAPNP\\ReadDataPort\\0",
+      "service": "",
+      "flags": "0x421d8",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe1268088"
+    },
+    {
+      "node": "0xfcd335e8",
+      "pdo": "0xfcd33c70",
+      "instance_path": "PCI\\VEN_8086&DEV_7111&SUBSYS_00000000&REV_01\\2&ebb567f&0&39",
+      "service": "pciide",
+      "flags": "0x421d8",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe1204708"
+    },
+    {
+      "node": "0xfcd32208",
+      "pdo": "0xfcd32310",
+      "instance_path": "PCIIDE\\IDEChannel\\3&2a0e595e&0&0",
+      "service": "atapi",
+      "flags": "0x20001d8",
+      "problem_candidate_at_0x20": 12,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd54f28",
+      "pdo": "0xfcd54030",
+      "instance_path": "PCIIDE\\IDEChannel\\3&2a0e595e&0&1",
+      "service": "atapi",
+      "flags": "0x20001d8",
+      "problem_candidate_at_0x20": 12,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd33508",
+      "pdo": "0xfcd33930",
+      "instance_path": "PCI\\VEN_8086&DEV_7112&SUBSYS_00000000&REV_01\\2&ebb567f&0&3A",
+      "service": "uhcd",
+      "flags": "0x2000998",
+      "problem_candidate_at_0x20": 31,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd57608",
+      "pdo": "0xfcd57710",
+      "instance_path": "Root\\SYSTEM\\0000",
+      "service": "swenum",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd57408",
+      "pdo": "0xfcd57510",
+      "instance_path": "Root\\SYSTEM\\0001",
+      "service": "update",
+      "flags": "0x40459",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd36228",
+      "pdo": "0xfcd36330",
+      "instance_path": "Root\\*PNP0000\\PnPBIOS_1",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd364e8",
+      "pdo": "0xfcd354d0",
+      "instance_path": "Root\\*PNP0100\\PnPBIOS_3",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd352a8",
+      "pdo": "0xfcd353b0",
+      "instance_path": "Root\\*PNP0200\\PnPBIOS_2",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd350a8",
+      "pdo": "0xfcd351b0",
+      "instance_path": "Root\\*PNP030b\\1_0_22_0_32_0",
+      "service": "i8042prt",
+      "flags": "0x421d9",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe12a0008"
+    },
+    {
+      "node": "0xfcd34f28",
+      "pdo": "0xfcd34030",
+      "instance_path": "Root\\*PNP0400\\PnPBIOS_13",
+      "service": "Parport",
+      "flags": "0x420d9",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe129a328"
+    },
+    {
+      "node": "0xfcd34d28",
+      "pdo": "0xfcd34e30",
+      "instance_path": "Root\\*PNP0501\\PnPBIOS_11",
+      "service": "Serial",
+      "flags": "0x421d9",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe129d528"
+    },
+    {
+      "node": "0xfcd34b28",
+      "pdo": "0xfcd34c30",
+      "instance_path": "Root\\*PNP0501\\PnPBIOS_12",
+      "service": "Serial",
+      "flags": "0x421d9",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe1272008"
+    },
+    {
+      "node": "0xfcd34928",
+      "pdo": "0xfcd34a30",
+      "instance_path": "Root\\*PNP0700\\PnPBIOS_14",
+      "service": "fdc",
+      "flags": "0x421d9",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe12ae008"
+    },
+    {
+      "node": "0xfcd1fe88",
+      "pdo": "0xfcd22030",
+      "instance_path": "FDC\\GENERIC_FLOPPY_DRIVE\\1&16038ace&0&0",
+      "service": "",
+      "flags": "0x2000018",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd34728",
+      "pdo": "0xfcd34830",
+      "instance_path": "Root\\*PNP0800\\PnPBIOS_6",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd34528",
+      "pdo": "0xfcd34630",
+      "instance_path": "Root\\*PNP0B00\\PnPBIOS_4",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd34328",
+      "pdo": "0xfcd34430",
+      "instance_path": "Root\\*PNP0C01\\PnPBIOS_0",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd56008",
+      "pdo": "0xfcd34230",
+      "instance_path": "Root\\*PNP0C02\\PnPBIOS_8",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd56e08",
+      "pdo": "0xfcd56f10",
+      "instance_path": "Root\\*PNP0C02\\PnPBIOS_9",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd56c08",
+      "pdo": "0xfcd56d10",
+      "instance_path": "Root\\*PNP0C04\\PnPBIOS_7",
+      "service": "",
+      "flags": "0x2000199",
+      "problem_candidate_at_0x20": 1,
+      "resource_list": "0x0"
+    },
+    {
+      "node": "0xfcd56a08",
+      "pdo": "0xfcd56b10",
+      "instance_path": "Root\\*PNP0F02\\1_0_21_0_31_0",
+      "service": "inport",
+      "flags": "0x421d9",
+      "problem_candidate_at_0x20": 0,
+      "resource_list": "0xe124f7e8"
+    }
+  ]
+}

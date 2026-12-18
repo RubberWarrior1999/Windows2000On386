@@ -1,0 +1,27 @@
+{
+  "status": "NATIVE_AFTER_MATH_PARTIAL",
+  "stages": [
+    {
+      "phase": 1,
+      "failures": 0,
+      "source_bound": true,
+      "native_Autochk": true,
+      "stored48_exact": true,
+      "SHA256": "ecf640f8406ba4a3f0a099370107b4fc8a86666b4ed6c39428de521eee477aa6"
+    },
+    {
+      "phase": 3,
+      "failures": 0,
+      "source_bound": true,
+      "native_Autochk": true,
+      "stored48_exact": true,
+      "SHA256": "ddc7fca10773ec5d63e29b18a4c347695f23f96c273adcfe4d231eed4f00f3f2"
+    }
+  ],
+  "parent_functional_evidence_SHA256": "a5f856b4b70c120af8389c1384181b41d6248aa945b44d698f112c4c30a89246",
+  "original_run17_host_result_SHA256": "8b4565aa5b36d209f68836f19df799e443ee7e09fc1376dd915cf727cdff7852",
+  "original_run17_host_status_retained": "INCOMPLETE",
+  "no_retroactive_run17_native_certificate": true,
+  "KERNEL32_candidate_cases_repeated": false,
+  "global_optimization_admitted": false
+}

@@ -1,0 +1,51 @@
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.9
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.94
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.97
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.92
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.78
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.55
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 81.36
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.05
+V66_IO_CHECKPOINT 1 phase 2 RAM records True raw exact False
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.73
+V66_IO_RUNNING checkpoint_hits 1 free_GB 84.1
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.48
+V66_IO_RUNNING checkpoint_hits 1 free_GB 81.43
+V66_IO_CHECKPOINT 2 phase 4 RAM records True raw exact False
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.37
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.4
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.37
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.35
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.32
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.31
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.28
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.26
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.24
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.22
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.1
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.06
+V66_IO_RUNNING checkpoint_hits 2 free_GB 81.04
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.82
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.77
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.75
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.73
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.71
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.68
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.65
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.61
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.58
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.55
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.52
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.49
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.47
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.44
+V66_IO_RUNNING checkpoint_hits 2 free_GB 80.4
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 212, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 173, in main
+    assert k.WaitForSingleObject(pi.hProcess,2000)==258,'Owned emulator exited before both checkpoints'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Owned emulator exited before both checkpoints

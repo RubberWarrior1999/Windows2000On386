@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\native_runtime_v66.py", line 107, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--label',default='v66-native-COM-r1');p.add_argument('--seconds',type=int,default=2700);p.add_argument('--controller-prefix',choices=['DX66','BX66','BX67','BX68','BX69'],default='DX66');a=p.parse_args();CONTROLLER_PREFIX=a.controller_prefix;run(a.label,a.seconds)
+                                                                                                                                                                                                                                                                                                 ~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\native_runtime_v66.py", line 63, in run
+    assert lease,'Shared resource lease unavailable'
+           ^^^^^
+AssertionError: Shared resource lease unavailable

@@ -1,0 +1,10 @@
+{
+  "issue": "86BOX-AM5X86-160-CONFIG-CORRECTION-20261204",
+  "registry": "C:\\Users\\user\\Downloads\\x86-instrumentation-limitations\\registry.json",
+  "immutable_entry": {
+    "path": "C:\\Users\\user\\Downloads\\x86-instrumentation-limitations\\immutable\\objects\\41\\415626da20dab55890cd004263acc28bc0a350fd43e5ab4500275677a57b3402",
+    "sha256": "415626da20dab55890cd004263acc28bc0a350fd43e5ab4500275677a57b3402"
+  },
+  "local_reproduction_required": true,
+  "certificates_or_CPU_costs_transferred": false
+}

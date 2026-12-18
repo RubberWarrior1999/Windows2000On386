@@ -1,0 +1,109 @@
+{
+  "reason": "Stable firmware checksum/defaults prompt awaits F1; no Windows checkpoint or kernel timer test",
+  "VM_pid": 26032,
+  "latest_pre_OS_observation": {
+    "unix": 1796877068.5012941,
+    "CPU_PC": 59480,
+    "CS_base": 983040,
+    "CR0": 1610612752,
+    "IF_enabled": true,
+    "VM": false,
+    "CS_selector": 61440,
+    "CR3": 0,
+    "linear_PC": 1042520,
+    "VRAM_SHA256": "b8b24992b4b30565b60ecc987b449986d016143cf9e5a494c1299f275220bab1",
+    "WIN32K_directory_record": "57494e33324b2020535953201800b3a5283e875d0000b3a5283e5d3a102f1900",
+    "WIN32K_file_bytes": 1650448
+  },
+  "screen_evidence": {
+    "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run14\\watch-1796876001.VRAM.gz",
+    "source_SHA256": "189a7597f3ace00278df19f09d79ccae617b8674d28c2edc50fe5f7f56a116a5",
+    "layout": "VGA text odd/even: character at8*cell, attribute at8*cell+1",
+    "lines": [
+      "",
+      "   Award Modular BIOS v4.51G, An Energy Star Ally",
+      "   Copyright (C) 1984-94, Award Software, Inc.",
+      "",
+      "#401A0-0306-1",
+      "",
+      "80486DX2 CPU at 66MHz",
+      "Memory Test : 131072K OK",
+      "",
+      "",
+      "CMOS checksum error - Defaults loaded",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Press F1 to continue, DEL to enter SETUP",
+      "04/21/99-SATURN-II-P/I-SP3GC-00"
+    ],
+    "diagnostic_only": true,
+    "Windows_started": false
+  },
+  "before_NVR_SHA256": "fb63e0516e5f462f8cd723f800b87dc7413442504a063c5e79baf403624dd75e",
+  "original_CMOS_reference_retained": true,
+  "Windows_native_shutdown_claim": false,
+  "keyboard_events_sent": false,
+  "normal_close": {
+    "request": "WM_CLOSE on exact owned hidden desktop windows",
+    "windows": [
+      {
+        "handle": 658668,
+        "title": "vm - 86Box 5.2 [build 8000]"
+      }
+    ],
+    "process_exited": true,
+    "exit_code": 0,
+    "forced": false,
+    "Windows_clean_shutdown": false
+  },
+  "after_NVR_SHA256": "ee0fcc7831f141a298213e39444b9050fa2c6146180c9ed82e51842478a3c905",
+  "NVR_changed_offsets": [
+    {
+      "offset": 0,
+      "before": 1,
+      "after": 85
+    },
+    {
+      "offset": 2,
+      "before": 0,
+      "after": 23
+    }
+  ],
+  "after_NVR_bytes": 128,
+  "post_BIOS_checksum_checks": [
+    {
+      "start": 16,
+      "end": 45,
+      "destination": 46,
+      "valid": true
+    },
+    {
+      "start": 52,
+      "end": 56,
+      "destination": 57,
+      "valid": true
+    },
+    {
+      "start": 64,
+      "end": 97,
+      "destination": 98,
+      "valid": true
+    },
+    {
+      "start": 103,
+      "end": 121,
+      "destination": 122,
+      "valid": true
+    }
+  ]
+}

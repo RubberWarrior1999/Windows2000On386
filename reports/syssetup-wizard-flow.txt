@@ -1,0 +1,1972 @@
+START 0x67015f86
+67015f86: push ebp 
+67015f87: mov ebp, esp 
+67015f89: sub esp, 0x21c 
+67015f8f: push ebx 
+67015f90: push esi 
+67015f91: push edi 
+67015f92: xor edi, edi 
+67015f94: cmp dword ptr [0x67032834], edi 
+67015f9a: jne 0x67015fa9 
+67015f9c: call 0x67015e68 
+67015fa1: cmp dword ptr [0x67032834], edi 
+67015fa7: je 0x67015fb0 
+67015fa9: mov eax, dword ptr [0x6702f634] 
+67015fae: jmp 0x67015fb5 
+67015fb0: mov eax, dword ptr [0x6702f620] 
+67015fb5: lea ecx, [ebp - 4] 
+67015fb8: push ecx 
+67015fb9: push 0x20019 
+67015fbe: push edi 
+67015fbf: push eax 
+67015fc0: push 0x80000002 
+67015fc5: call dword ptr [0x6703039c] 
+67015fcb: cmp eax, edi 
+67015fcd: je 0x67015fe0 
+67015fcf: push edi 
+67015fd0: push edi 
+67015fd1: push dword ptr [0x6702f620] 
+67015fd7: push eax 
+67015fd8: push dword ptr [0x6702f5e8] 
+67015fde: jmp 0x67016031 
+67015fe0: cmp dword ptr [0x67032834], edi 
+67015fe6: mov eax, dword ptr [0x6702f638] 
+67015feb: mov dword ptr [ebp - 0x10], 0x20a 
+67015ff2: jne 0x67015ff9 
+67015ff4: mov eax, dword ptr [0x6702f628] 
+67015ff9: lea ecx, [ebp - 0x10] 
+67015ffc: push ecx 
+67015ffd: lea ecx, [ebp - 0x21c] 
+67016003: push ecx 
+67016004: lea ecx, [ebp - 8] 
+67016007: push ecx 
+67016008: push edi 
+67016009: push eax 
+6701600a: push dword ptr [ebp - 4] 
+6701600d: call dword ptr [0x67030398] 
+67016013: push dword ptr [ebp - 4] 
+67016016: mov esi, eax 
+67016018: call dword ptr [0x6703047c] 
+6701601e: cmp esi, edi 
+67016020: je 0x6701603b 
+67016022: push edi 
+67016023: push edi 
+67016024: push dword ptr [0x6702f628] 
+6701602a: push esi 
+6701602b: push dword ptr [0x6702f5ec] 
+67016031: push 0xee4b 
+67016036: jmp 0x67016221 
+6701603b: cmp dword ptr [0x67032834], edi 
+67016041: je 0x670160d1 
+67016047: mov ebx, dword ptr [0x66ff12bc] wcsncpy
+6701604d: lea eax, [ebp - 0x21c] 
+67016053: push 6 
+67016055: push eax 
+67016056: push 0x67032e80 
+6701605b: call ebx 
+6701605d: add esp, 0xc 
+67016060: lea eax, [ebp - 0x210] 
+67016066: mov esi, 0x67032fe0 
+6701606b: mov word ptr [0x67032e8a], di 
+67016072: push 4 
+67016074: push eax 
+67016075: push esi 
+67016076: call ebx 
+67016078: mov ebx, dword ptr [0x66ff12f0] _wcsicmp
+6701607e: add esp, 0xc 
+67016081: mov word ptr [0x67032fe6], di 
+67016088: push dword ptr [0x6702f62c] 
+6701608e: push esi 
+6701608f: call ebx 
+67016091: pop ecx 
+67016092: test eax, eax 
+67016094: pop ecx 
+67016095: je 0x67016150 
+6701609b: push dword ptr [0x6702f630] 
+670160a1: push esi 
+670160a2: call ebx 
+670160a4: pop ecx 
+670160a5: test eax, eax 
+670160a7: pop ecx 
+670160a8: jne 0x670160bc 
+670160aa: push 1 
+670160ac: pop eax 
+670160ad: mov dword ptr [0x67032fe8], eax 
+670160b2: mov dword ptr [0x6702f684], eax 
+670160b7: jmp 0x67016237 
+670160bc: mov dword ptr [0x67032fe8], edi 
+670160c2: mov dword ptr [0x6702f684], 1 
+670160cc: jmp 0x67016209 
+670160d1: cmp dword ptr [ebp - 8], 1 
+670160d5: jne 0x6701620e 
+670160db: lea eax, [ebp - 0x21c] 
+670160e1: push eax 
+670160e2: call dword ptr [0x66ff12c8] wcslen
+670160e8: mov esi, eax 
+670160ea: pop ecx 
+670160eb: cmp esi, edi 
+670160ed: mov dword ptr [ebp - 0xc], esi 
+670160f0: je 0x67016100 
+670160f2: cmp esi, 5 
+670160f5: je 0x67016100 
+670160f7: cmp esi, 8 
+670160fa: jne 0x6701620e 
+67016100: mov ebx, dword ptr [0x66ff12bc] wcsncpy
+67016106: lea eax, [ebp - 0x21c] 
+6701610c: push 6 
+6701610e: push eax 
+6701610f: push 0x67032e80 
+67016114: call ebx 
+67016116: add esp, 0xc 
+67016119: cmp esi, 5 
+6701611c: mov word ptr [0x67032e8a], di 
+67016123: jbe 0x6701624c 
+67016129: lea eax, [ebp - 0x212] 
+6701612f: push 4 
+67016131: mov esi, 0x67032fe0 
+67016136: push eax 
+67016137: push esi 
+67016138: call ebx 
+6701613a: add esp, 0xc 
+6701613d: push dword ptr [0x6702f62c] 
+67016143: push esi 
+67016144: call dword ptr [0x66ff12f0] _wcsicmp
+6701614a: pop ecx 
+6701614b: test eax, eax 
+6701614d: pop ecx 
+6701614e: jne 0x67016192 
+67016150: mov dword ptr [0x67032fe8], 2 
+6701615a: mov eax, 0x67032fa0 
+6701615f: mov word ptr [eax], di 
+67016162: add eax, 0xc 
+67016165: cmp eax, 0x67032fdc 
+6701616a: jb 0x6701615f 
+6701616c: mov dword ptr [0x6702f684], edi 
+67016172: call 0x67015531 
+67016177: test eax, eax 
+67016179: jne 0x67016188 
+6701617b: push edi 
+6701617c: push edi 
+6701617d: push dword ptr [ebp - 0xc] 
+67016180: push dword ptr [ebp - 8] 
+67016183: jmp 0x67016216 
+67016188: cmp dword ptr [0x67032834], edi 
+6701618e: je 0x670161c8 
+67016190: jmp 0x67016209 
+67016192: push dword ptr [0x6702f630] 
+67016198: push esi 
+67016199: call dword ptr [0x66ff12f0] _wcsicmp
+6701619f: pop ecx 
+670161a0: test eax, eax 
+670161a2: pop ecx 
+670161a3: jne 0x6701623c 
+670161a9: cmp dword ptr [0x6703284c], edi 
+670161af: push 1 
+670161b1: pop eax 
+670161b2: mov dword ptr [0x67032fe8], eax 
+670161b7: je 0x670161c3 
+670161b9: call 0x67015d8e 
+670161be: neg eax 
+670161c0: sbb eax, eax 
+670161c2: inc eax 
+670161c3: mov dword ptr [0x6702f684], eax 
+670161c8: lea eax, [ebp - 4] 
+670161cb: push eax 
+670161cc: push 0x2000000 
+670161d1: push edi 
+670161d2: push 0x66ff6598 
+670161d7: push 0x80000002 
+670161dc: call dword ptr [0x6703039c] 
+670161e2: cmp eax, edi 
+670161e4: jne 0x67016209 
+670161e6: push 0x66ff6480 
+670161eb: push dword ptr [ebp - 4] 
+670161ee: call 0x67028330 
+670161f3: push 0x66ff6588 
+670161f8: push dword ptr [ebp - 4] 
+670161fb: call 0x67028330 
+67016200: push dword ptr [ebp - 4] 
+67016203: call dword ptr [0x6703047c] 
+67016209: push 1 
+6701620b: pop eax 
+6701620c: jmp 0x67016237 
+6701620e: push edi 
+6701620f: push edi 
+67016210: push dword ptr [ebp - 0xc] 
+67016213: push dword ptr [ebp - 8] 
+67016216: push dword ptr [0x6702f5ec] 
+6701621c: push 0xef11 
+67016221: push 1 
+67016223: push edi 
+67016224: push 0xef10 
+67016229: push 1 
+6701622b: push 3 
+6701622d: call 0x6700f54b 
+67016232: add esp, 0x2c 
+67016235: xor eax, eax 
+67016237: pop edi 
+67016238: pop esi 
+67016239: pop ebx 
+6701623a: leave  
+6701623b: ret  
+6701623c: push 4 
+6701623e: push 0x66ff6580 
+67016243: mov dword ptr [0x67032fe8], edi 
+67016249: push esi 
+6701624a: jmp 0x6701625e 
+6701624c: push 4 
+6701624e: push 0x66ff6580 
+67016253: mov dword ptr [0x67032fe8], edi 
+67016259: push 0x67032fe0 
+6701625e: call ebx 
+67016260: add esp, 0xc 
+67016263: cmp dword ptr [0x6703284c], edi 
+67016269: mov word ptr [0x67032fe6], di 
+67016270: jne 0x670161b9 
+67016276: mov dword ptr [0x6702f684], 1 
+67016280: jmp 0x670161c8 
+67016285: push ebp 
+67016286: mov ebp, esp 
+67016288: sub esp, 0x410 
+6701628e: push ebx 
+6701628f: push esi 
+67016290: push edi 
+67016291: mov edi, dword ptr [0x66ff11b4] GetPrivateProfileStringW
+67016297: mov ebx, 0x208 
+6701629c: push 0x67032900 
+670162a1: lea eax, [ebp - 0x410] 
+670162a7: push ebx 
+670162a8: push eax 
+670162a9: push 0x66ff9728 
+670162ae: push 0x66ff6674 
+670162b3: push 0x66ff325c 
+670162b8: call edi 
+670162ba: mov esi, dword ptr [0x66ff1174] lstrcmpiW
+670162c0: lea eax, [ebp - 0x410] 
+670162c6: push 0x66ff9720 
+670162cb: push eax 
+670162cc: call esi 
+670162ce: neg eax 
+670162d0: sbb eax, eax 
+670162d2: inc eax 
+670162d3: cmp dword ptr [0x67032834], 0 
+670162da: mov dword ptr [0x67032b08], eax 
+670162df: je 0x670162ed 
+670162e1: mov dword ptr [0x67032df8], 1 
+670162eb: jmp 0x67016329 
+670162ed: push 0x67032900 
+670162f2: lea eax, [ebp - 0x410] 
+670162f8: push ebx 
+670162f9: push eax 
+670162fa: push 0x66ff9728 
+670162ff: push 0x66ff6658 
+67016304: push 0x66ff325c 
+67016309: call edi 
+6701630b: lea eax, [ebp - 0x410] 
+67016311: push 0x66ff9720 
+67016316: push eax 
+67016317: call esi 
+67016319: neg eax 
+6701631b: sbb eax, eax 
+6701631d: inc eax 
+6701631e: mov dword ptr [0x67032df8], eax 
+67016323: je 0x67016433 
+67016329: mov esi, 0x6702f694 
+6701632e: mov eax, dword ptr [esi - 0xc] 
+67016331: test eax, eax 
+67016333: mov ecx, eax 
+67016335: jne 0x6701633c 
+67016337: mov ecx, 0x67032900 
+6701633c: mov eax, dword ptr [esi] 
+6701633e: push ecx 
+6701633f: lea ecx, [ebp - 0x410] 
+67016345: push ebx 
+67016346: push ecx 
+67016347: push eax 
+67016348: push dword ptr [esi - 4] 
+6701634b: push dword ptr [esi - 8] 
+6701634e: call edi 
+67016350: xor eax, eax 
+67016352: cmp word ptr [ebp - 0x410], ax 
+67016359: je 0x67016367 
+6701635b: lea eax, [ebp - 0x410] 
+67016361: push eax 
+67016362: call 0x6702827c 
+67016367: mov ecx, dword ptr [esi + 4] 
+6701636a: mov dword ptr [ecx], eax 
+6701636c: cmp word ptr [ebp - 0x410], 0 
+67016374: je 0x67016382 
+67016376: mov eax, dword ptr [esi + 4] 
+67016379: cmp dword ptr [eax], 0 
+6701637c: je 0x6701643b 
+67016382: add esi, 0x18 
+67016385: cmp esi, 0x6702f6dc 
+6701638b: jl 0x6701632e 
+6701638d: mov eax, dword ptr [0x67032e0c] 
+67016392: xor edi, edi 
+67016394: cmp eax, edi 
+67016396: je 0x670163fa 
+67016398: mov esi, dword ptr [0x66ff12d8] wcsstr
+6701639e: push 0x66ff6640 
+670163a3: push eax 
+670163a4: call esi 
+670163a6: pop ecx 
+670163a7: test eax, eax 
+670163a9: pop ecx 
+670163aa: jne 0x670163d2 
+670163ac: push 0x66ff6628 
+670163b1: push dword ptr [0x67032e0c] 
+670163b7: call esi 
+670163b9: pop ecx 
+670163ba: test eax, eax 
+670163bc: pop ecx 
+670163bd: jne 0x670163d2 
+670163bf: push dword ptr [0x67032e0c] 
+670163c5: call 0x6702825e 
+670163ca: mov dword ptr [0x67032e0c], edi 
+670163d0: jmp 0x670163fa 
+670163d2: mov eax, dword ptr [0x67032e0c] 
+670163d7: cmp word ptr [eax], di 
+670163da: je 0x670163fa 
+670163dc: xor edx, edx 
+670163de: cmp word ptr [eax + edx], 0x2a 
+670163e3: lea ecx, [eax + edx] 
+670163e6: jne 0x670163f2 
+670163e8: mov word ptr [ecx], 0xa 
+670163ed: mov eax, dword ptr [0x67032e0c] 
+670163f2: inc edx 
+670163f3: inc edx 
+670163f4: cmp word ptr [eax + edx], di 
+670163f8: jne 0x670163de 
+670163fa: push edi 
+670163fb: push dword ptr [0x67032e08] 
+67016401: call 0x6701644a 
+67016406: push 1 
+67016408: push dword ptr [0x67032e10] 
+6701640e: call 0x6701644a 
+67016413: push 1 
+67016415: push edi 
+67016416: push dword ptr [0x67032b20] 
+6701641c: call dword ptr [0x66ff15b0] InvalidateRect
+67016422: push dword ptr [0x67032b20] 
+67016428: call dword ptr [0x66ff1600] UpdateWindow
+6701642e: call 0x670166d3 
+67016433: push 1 
+67016435: pop eax 
+67016436: pop edi 
+67016437: pop esi 
+67016438: pop ebx 
+67016439: leave  
+6701643a: ret  
+6701643b: push dword ptr [0x67032b20] 
+67016441: call 0x6702833c 
+67016446: xor eax, eax 
+67016448: jmp 0x67016436 
+6701644a: push ebp 
+6701644b: mov ebp, esp 
+6701644d: sub esp, 0x214 
+67016453: push ebx 
+67016454: push esi 
+67016455: push edi 
+67016456: xor edi, edi 
+67016458: cmp dword ptr [ebp + 8], edi 
+6701645b: je 0x670165b3 
+67016461: cmp dword ptr [0x67032834], edi 
+67016467: mov dword ptr [ebp - 4], edi 
+6701646a: jne 0x6701648c 
+6701646c: lea eax, [ebp - 0x214] 
+67016472: push 0x67032ba0 
+67016477: push eax 
+67016478: call dword ptr [0x66ff1188] lstrcpyW
+6701647e: mov ebx, 0x104 
+67016483: push edi 
+67016484: push ebx 
+67016485: push 0x66ff669c 
+6701648a: jmp 0x670164ad 
+6701648c: mov ebx, 0x104 
+67016491: lea eax, [ebp - 0x214] 
+67016497: push ebx 
+67016498: push eax 
+67016499: call dword ptr [0x66ff11c0] GetWindowsDirectoryW
+6701649f: push edi 
+670164a0: push ebx 
+670164a1: mov word ptr [ebp - 0x20e], di 
+670164a8: push 0x66ff668c 
+670164ad: lea eax, [ebp - 0x214] 
+670164b3: push eax 
+670164b4: call 0x6702826a 
+670164b9: push 0x2c 
+670164bb: push dword ptr [ebp + 8] 
+670164be: call dword ptr [0x66ff12d4] wcschr
+670164c4: pop ecx 
+670164c5: cmp eax, edi 
+670164c7: pop ecx 
+670164c8: mov dword ptr [ebp - 0xc], eax 
+670164cb: je 0x67016570 
+670164d1: cmp eax, dword ptr [ebp + 8] 
+670164d4: mov esi, eax 
+670164d6: jbe 0x670164fe 
+670164d8: mov cx, word ptr [esi - 2] 
+670164dc: lea eax, [esi - 2] 
+670164df: cmp cx, 0x22 
+670164e3: mov dword ptr [ebp - 8], eax 
+670164e6: je 0x670164f7 
+670164e8: push ecx 
+670164e9: call dword ptr [0x66ff1270] iswspace
+670164ef: test eax, eax 
+670164f1: pop ecx 
+670164f2: je 0x670164fe 
+670164f4: mov eax, dword ptr [ebp - 8] 
+670164f7: mov esi, eax 
+670164f9: cmp esi, dword ptr [ebp + 8] 
+670164fc: ja 0x670164d8 
+670164fe: mov eax, dword ptr [ebp - 0xc] 
+67016501: mov word ptr [esi], di 
+67016504: lea esi, [eax + 2] 
+67016507: mov ax, word ptr [esi] 
+6701650a: cmp ax, di 
+6701650d: je 0x67016525 
+6701650f: cmp ax, 0x22 
+67016513: je 0x67016521 
+67016515: push eax 
+67016516: call dword ptr [0x66ff1270] iswspace
+6701651c: test eax, eax 
+6701651e: pop ecx 
+6701651f: je 0x67016525 
+67016521: inc esi 
+67016522: inc esi 
+67016523: jmp 0x67016507 
+67016525: push edi 
+67016526: push ebx 
+67016527: push dword ptr [ebp + 8] 
+6701652a: lea eax, [ebp - 0x214] 
+67016530: push eax 
+67016531: call 0x6702826a 
+67016536: push 2 
+67016538: lea eax, [ebp - 0x214] 
+6701653e: push edi 
+6701653f: push eax 
+67016540: call dword ptr [0x66ff10c4] LoadLibraryExW
+67016546: mov ebx, eax 
+67016548: cmp ebx, edi 
+6701654a: je 0x67016597 
+6701654c: push 0xa 
+6701654e: push edi 
+6701654f: push esi 
+67016550: call dword ptr [0x66ff12ec] wcstoul
+67016556: movzx eax, ax 
+67016559: add esp, 0xc 
+6701655c: push eax 
+6701655d: push ebx 
+6701655e: call dword ptr [0x66ff1584] LoadBitmapW
+67016564: push ebx 
+67016565: mov dword ptr [ebp - 4], eax 
+67016568: call dword ptr [0x66ff11b0] FreeLibrary
+6701656e: jmp 0x67016597 
+67016570: push edi 
+67016571: push ebx 
+67016572: push dword ptr [ebp + 8] 
+67016575: lea eax, [ebp - 0x214] 
+6701657b: push eax 
+6701657c: call 0x6702826a 
+67016581: push 0x10 
+67016583: push edi 
+67016584: push edi 
+67016585: lea eax, [ebp - 0x214] 
+6701658b: push edi 
+6701658c: push eax 
+6701658d: push edi 
+6701658e: call dword ptr [0x66ff15c4] LoadImageW
+67016594: mov dword ptr [ebp - 4], eax 
+67016597: cmp dword ptr [ebp - 4], edi 
+6701659a: je 0x670165b3 
+6701659c: push dword ptr [ebp - 4] 
+6701659f: push dword ptr [ebp + 0xc] 
+670165a2: push 0x8003 
+670165a7: push dword ptr [0x67032b20] 
+670165ad: call dword ptr [0x66ff1590] SendMessageW
+670165b3: pop edi 
+670165b4: pop esi 
+670165b5: pop ebx 
+670165b6: leave  
+670165b7: ret 8 
+670165ba: push ebp 
+670165bb: mov ebp, esp 
+670165bd: sub esp, 0x230 
+670165c3: push ebx 
+670165c4: lea eax, [ebp + 8] 
+670165c7: push esi 
+670165c8: push eax 
+670165c9: push 0x20019 
+670165ce: push 0 
+670165d0: push dword ptr [ebp + 0x10] 
+670165d3: push dword ptr [ebp + 8] 
+670165d6: call dword ptr [0x6703039c] 
+670165dc: test eax, eax 
+670165de: jne 0x670166cd 
+670165e4: lea eax, [ebp - 4] 
+670165e7: mov esi, dword ptr [0x67030398] 
+670165ed: push eax 
+670165ee: lea eax, [ebp - 0x230] 
+670165f4: push eax 
+670165f5: lea eax, [ebp - 8] 
+670165f8: push eax 
+670165f9: push 0 
+670165fb: push 0x66ff66d4 
+67016600: mov dword ptr [ebp - 4], 0x20a 
+67016607: push dword ptr [ebp + 8] 
+6701660a: call esi 
+6701660c: mov ebx, eax 
+6701660e: test ebx, ebx 
+67016610: je 0x67016622 
+67016612: push dword ptr [ebp + 8] 
+67016615: call dword ptr [0x6703047c] 
+6701661b: mov eax, ebx 
+6701661d: jmp 0x670166cd 
+67016622: xor ebx, ebx 
+67016624: cmp dword ptr [ebp - 0x230], 1 
+6701662b: sete bl 
+6701662e: test ebx, ebx 
+67016630: je 0x67016660 
+67016632: lea eax, [ebp - 4] 
+67016635: mov dword ptr [ebp - 4], 0x20a 
+6701663c: push eax 
+6701663d: lea eax, [ebp - 0x230] 
+67016643: push eax 
+67016644: lea eax, [ebp - 8] 
+67016647: push eax 
+67016648: push 0 
+6701664a: push 0x66ff66a8 
+6701664f: push dword ptr [ebp + 8] 
+67016652: call esi 
+67016654: test eax, eax 
+67016656: je 0x67016660 
+67016658: and word ptr [ebp - 0x230], 0 
+67016660: push dword ptr [ebp + 8] 
+67016663: call dword ptr [0x6703047c] 
+67016669: push 4 
+6701666b: push dword ptr [ebp + 0x10] 
+6701666e: push dword ptr [ebp + 0xc] 
+67016671: call dword ptr [0x670303d8] 
+67016677: mov esi, eax 
+67016679: test esi, esi 
+6701667b: je 0x6701668c 
+6701667d: lea eax, [ebp - 0x24] 
+67016680: push eax 
+67016681: push esi 
+67016682: call dword ptr [0x670303f8] 
+67016688: test eax, eax 
+6701668a: jne 0x67016694 
+6701668c: call dword ptr [0x66ff11a0] GetLastError
+67016692: jmp 0x670166cd 
+67016694: push esi 
+67016695: call dword ptr [0x670303d4] 
+6701669b: cmp dword ptr [ebp - 0x20], 1 
+6701669f: jne 0x670166a8 
+670166a1: push 4 
+670166a3: push dword ptr [ebp + 0x10] 
+670166a6: jmp 0x670166c6 
+670166a8: test ebx, ebx 
+670166aa: je 0x670166cb 
+670166ac: lea eax, [ebp - 0x230] 
+670166b2: push eax 
+670166b3: call dword ptr [0x66ff1194] lstrlenW
+670166b9: test eax, eax 
+670166bb: je 0x670166cb 
+670166bd: lea eax, [ebp - 0x230] 
+670166c3: push 4 
+670166c5: push eax 
+670166c6: call 0x67019f39 
+670166cb: xor eax, eax 
+670166cd: pop esi 
+670166ce: pop ebx 
+670166cf: leave  
+670166d0: ret 0xc 
+670166d3: push ebp 
+670166d4: mov ebp, esp 
+670166d6: sub esp, 0x228 
+670166dc: push ebx 
+670166dd: push esi 
+670166de: push edi 
+670166df: call 0x670167f4 
+670166e4: lea eax, [ebp - 4] 
+670166e7: mov ebx, dword ptr [0x6703039c] 
+670166ed: push eax 
+670166ee: xor esi, esi 
+670166f0: push 0x20019 
+670166f5: push esi 
+670166f6: push dword ptr [0x6702f6d0] 
+670166fc: push 0x80000002 
+67016701: call ebx 
+67016703: cmp eax, esi 
+67016705: je 0x67016716 
+67016707: xor ecx, ecx 
+67016709: cmp eax, 2 
+6701670c: sete cl 
+6701670f: mov eax, ecx 
+67016711: jmp 0x670167ef 
+67016716: push esi 
+67016717: push esi 
+67016718: push esi 
+67016719: push esi 
+6701671a: push esi 
+6701671b: push esi 
+6701671c: lea eax, [ebp - 0xc] 
+6701671f: push esi 
+67016720: push eax 
+67016721: push esi 
+67016722: push esi 
+67016723: push esi 
+67016724: push dword ptr [ebp - 4] 
+67016727: call dword ptr [0x6703040c] 
+6701672d: cmp eax, esi 
+6701672f: jne 0x67016754 
+67016731: cmp dword ptr [ebp - 0xc], esi 
+67016734: je 0x670167ec 
+6701673a: push 0xf003f 
+6701673f: push esi 
+67016740: push esi 
+67016741: call dword ptr [0x670303dc] 
+67016747: cmp eax, esi 
+67016749: mov dword ptr [ebp - 0x14], eax 
+6701674c: jne 0x6701675b 
+6701674e: call dword ptr [0x66ff11a0] GetLastError
+67016754: xor eax, eax 
+67016756: jmp 0x670167ef 
+6701675b: xor edi, edi 
+6701675d: cmp dword ptr [ebp - 0xc], esi 
+67016760: mov dword ptr [ebp - 8], esi 
+67016763: jbe 0x670167b5 
+67016765: lea eax, [ebp - 0x1c] 
+67016768: mov dword ptr [ebp - 0x10], 0x105 
+6701676f: push eax 
+67016770: push esi 
+67016771: push esi 
+67016772: lea eax, [ebp - 0x10] 
+67016775: push esi 
+67016776: push eax 
+67016777: lea eax, [ebp - 0x228] 
+6701677d: push eax 
+6701677e: push dword ptr [ebp - 8] 
+67016781: push dword ptr [ebp - 4] 
+67016784: call dword ptr [0x67030414] 
+6701678a: cmp eax, esi 
+6701678c: jne 0x670167a4 
+6701678e: lea eax, [ebp - 0x228] 
+67016794: push eax 
+67016795: push dword ptr [ebp - 0x14] 
+67016798: push dword ptr [ebp - 4] 
+6701679b: call 0x670165ba 
+670167a0: cmp eax, esi 
+670167a2: je 0x670167aa 
+670167a4: cmp edi, esi 
+670167a6: jne 0x670167aa 
+670167a8: mov edi, eax 
+670167aa: inc dword ptr [ebp - 8] 
+670167ad: mov eax, dword ptr [ebp - 8] 
+670167b0: cmp eax, dword ptr [ebp - 0xc] 
+670167b3: jb 0x67016765 
+670167b5: push dword ptr [ebp - 4] 
+670167b8: mov edi, dword ptr [0x6703047c] 
+670167be: call edi 
+670167c0: lea eax, [ebp - 4] 
+670167c3: push eax 
+670167c4: push 0x2000000 
+670167c9: push esi 
+670167ca: push 0x66ff6598 
+670167cf: push 0x80000002 
+670167d4: call ebx 
+670167d6: cmp eax, esi 
+670167d8: jne 0x670167ec 
+670167da: push 0x66ff66f0 
+670167df: push dword ptr [ebp - 4] 
+670167e2: call 0x67028330 
+670167e7: push dword ptr [ebp - 4] 
+670167ea: call edi 
+670167ec: push 1 
+670167ee: pop eax 
+670167ef: pop edi 
+670167f0: pop esi 
+670167f1: pop ebx 
+670167f2: leave  
+670167f3: ret  
+670167f4: push ebp 
+670167f5: mov ebp, esp 
+670167f7: push ecx 
+670167f8: lea eax, [ebp - 4] 
+670167fb: push esi 
+670167fc: push eax 
+670167fd: push 2 
+670167ff: push 0 
+67016801: push 0x66ff6728 
+67016806: push 0x80000002 
+6701680b: call dword ptr [0x6703039c] 
+67016811: mov esi, eax 
+67016813: test esi, esi 
+67016815: jne 0x67016827 
+67016817: push 0x66ff6708 
+6701681c: push dword ptr [ebp - 4] 
+6701681f: call dword ptr [0x670303f0] 
+67016825: mov esi, eax 
+67016827: push dword ptr [ebp - 4] 
+6701682a: call dword ptr [0x6703047c] 
+67016830: xor eax, eax 
+67016832: test esi, esi 
+67016834: sete al 
+67016837: pop esi 
+67016838: leave  
+67016839: ret  
+6701683a: push ebp 
+6701683b: mov ebp, esp 
+6701683d: sub esp, 0x430 
+67016843: push ebx 
+67016844: push esi 
+67016845: lea eax, [ebp - 0x430] 
+6701684b: push edi 
+6701684c: mov esi, 0x104 
+67016851: push eax 
+67016852: push esi 
+67016853: call dword ptr [0x66ff1128] GetCurrentDirectoryW
+67016859: xor edi, edi 
+6701685b: test eax, eax 
+6701685d: jne 0x67016866 
+6701685f: mov word ptr [ebp - 0x430], di 
+67016866: lea eax, [ebp - 0x228] 
+6701686c: push 0x67032ba0 
+67016871: push eax 
+67016872: call dword ptr [0x66ff1188] lstrcpyW
+67016878: push edi 
+67016879: push esi 
+6701687a: lea eax, [ebp - 0x228] 
+67016880: push 0x66ff669c 
+67016885: push eax 
+67016886: call 0x6702826a 
+6701688b: lea eax, [ebp - 0x228] 
+67016891: push eax 
+67016892: call dword ptr [0x66ff1120] SetCurrentDirectoryW
+67016898: push edi 
+67016899: push esi 
+6701689a: lea eax, [ebp - 0x228] 
+670168a0: push 0x66ff6790 
+670168a5: push eax 
+670168a6: call 0x6702826a 
+670168ab: lea eax, [ebp - 0x228] 
+670168b1: push edi 
+670168b2: push eax 
+670168b3: mov dword ptr [ebp - 4], edi 
+670168b6: call 0x670282e2 
+670168bb: test eax, eax 
+670168bd: je 0x67016933 
+670168bf: push edi 
+670168c0: push 1 
+670168c2: pop esi 
+670168c3: lea eax, [ebp - 0x228] 
+670168c9: push esi 
+670168ca: push edi 
+670168cb: push eax 
+670168cc: call dword ptr [0x66ff1324] SetupOpenInfFileW
+670168d2: cmp eax, -1 
+670168d5: mov dword ptr [ebp - 8], eax 
+670168d8: jne 0x670168df 
+670168da: mov dword ptr [ebp - 4], esi 
+670168dd: jmp 0x67016933 
+670168df: mov esi, 0x66ff677c 
+670168e4: push esi 
+670168e5: push eax 
+670168e6: call dword ptr [0x66ff1450] SetupGetLineCountW
+670168ec: xor ebx, ebx 
+670168ee: cmp eax, edi 
+670168f0: mov dword ptr [ebp - 0xc], eax 
+670168f3: jle 0x67016933 
+670168f5: lea eax, [ebp - 0x20] 
+670168f8: push eax 
+670168f9: push ebx 
+670168fa: push esi 
+670168fb: push dword ptr [ebp - 8] 
+670168fe: call dword ptr [0x66ff1414] SetupGetLineByIndexW
+67016904: test eax, eax 
+67016906: je 0x67016926 
+67016908: lea eax, [ebp - 0x20] 
+6701690b: push 1 
+6701690d: push eax 
+6701690e: call 0x670282c4 
+67016913: cmp eax, edi 
+67016915: je 0x67016926 
+67016917: lea ecx, [ebp - 0x10] 
+6701691a: push ecx 
+6701691b: push eax 
+6701691c: push edi 
+6701691d: call 0x6700facc 
+67016922: test eax, eax 
+67016924: jne 0x6701692d 
+67016926: mov dword ptr [ebp - 4], 1 
+6701692d: inc ebx 
+6701692e: cmp ebx, dword ptr [ebp - 0xc] 
+67016931: jl 0x670168f5 
+67016933: cmp word ptr [ebp - 0x430], di 
+6701693a: je 0x67016949 
+6701693c: lea eax, [ebp - 0x430] 
+67016942: push eax 
+67016943: call dword ptr [0x66ff1120] SetCurrentDirectoryW
+67016949: cmp dword ptr [ebp - 4], edi 
+6701694c: je 0x67016961 
+6701694e: push edi 
+6701694f: push edi 
+67016950: push 0xee8c 
+67016955: push 1 
+67016957: push 2 
+67016959: call 0x6700f54b 
+6701695e: add esp, 0x14 
+67016961: xor eax, eax 
+67016963: cmp dword ptr [ebp - 4], edi 
+67016966: pop edi 
+67016967: pop esi 
+67016968: sete al 
+6701696b: pop ebx 
+6701696c: leave  
+6701696d: ret  
+6701696e: push 0 
+67016970: push dword ptr [0x6702f6d4] 
+67016976: call 0x67019f55 
+6701697b: ret  
+6701697c: sub esp, 0x20 
+6701697f: push ebx 
+67016980: push ebp 
+67016981: push esi 
+67016982: push edi 
+67016983: push 1 
+67016985: xor esi, esi 
+67016987: pop edi 
+67016988: push edi 
+67016989: push esi 
+6701698a: push esi 
+6701698b: call dword ptr [0x670303dc] 
+67016991: mov ebx, eax 
+67016993: cmp ebx, esi 
+67016995: jne 0x670169b2 
+67016997: call dword ptr [0x66ff11a0] GetLastError
+6701699d: push esi 
+6701699e: mov ebx, eax 
+670169a0: push esi 
+670169a1: push 0x66ff67e4 
+670169a6: push ebx 
+670169a7: push dword ptr [0x6702f8d4] 
+670169ad: jmp 0x67016ae6 
+670169b2: push 0x14 
+670169b4: push 0x66ff67ac 
+670169b9: push ebx 
+670169ba: call dword ptr [0x670303d8] 
+670169c0: push ebx 
+670169c1: mov ebx, dword ptr [0x670303d4] 
+670169c7: mov ebp, eax 
+670169c9: call ebx 
+670169cb: cmp ebp, esi 
+670169cd: jne 0x670169ea 
+670169cf: call dword ptr [0x66ff11a0] GetLastError
+670169d5: push esi 
+670169d6: mov ebx, eax 
+670169d8: push esi 
+670169d9: push 0x66ff67ac 
+670169de: push ebx 
+670169df: push dword ptr [0x6702f8e0] 
+670169e5: jmp 0x67016ae6 
+670169ea: push esi 
+670169eb: push esi 
+670169ec: push ebp 
+670169ed: call dword ptr [0x670303fc] 
+670169f3: cmp eax, esi 
+670169f5: jne 0x67016a38 
+670169f7: call dword ptr [0x66ff11a0] GetLastError
+670169fd: cmp eax, 0x420 
+67016a02: mov dword ptr [esp + 0x10], eax 
+67016a06: je 0x67016a38 
+67016a08: push esi 
+67016a09: push esi 
+67016a0a: push 0x66ff67ac 
+67016a0f: push eax 
+67016a10: push dword ptr [0x6702f8e4] 
+67016a16: push 0xee4b 
+67016a1b: push edi 
+67016a1c: push esi 
+67016a1d: push 0xee72 
+67016a22: push edi 
+67016a23: push edi 
+67016a24: call 0x6700f54b 
+67016a29: add esp, 0x2c 
+67016a2c: push ebp 
+67016a2d: call ebx 
+67016a2f: mov eax, dword ptr [esp + 0x10] 
+67016a33: jmp 0x67016b73 
+67016a38: call dword ptr [0x66ff10c0] GetTickCount
+67016a3e: mov dword ptr [esp + 0x10], eax 
+67016a42: lea eax, [esp + 0x14] 
+67016a46: push eax 
+67016a47: push ebp 
+67016a48: call dword ptr [0x670303f8] 
+67016a4e: test eax, eax 
+67016a50: je 0x67016aac 
+67016a52: cmp dword ptr [esp + 0x18], 4 
+67016a57: je 0x67016abd 
+67016a59: cmp dword ptr [esp + 0x18], 2 
+67016a5e: jne 0x67016a87 
+67016a60: call dword ptr [0x66ff10c0] GetTickCount
+67016a66: sub eax, dword ptr [esp + 0x10] 
+67016a6a: cmp eax, 0x7530 
+67016a6f: jae 0x67016a7e 
+67016a71: push 0x3e8 
+67016a76: call dword ptr [0x66ff116c] Sleep
+67016a7c: jmp 0x67016a42 
+67016a7e: push esi 
+67016a7f: push esi 
+67016a80: push 0xee79 
+67016a85: jmp 0x67016a8e 
+67016a87: push esi 
+67016a88: push esi 
+67016a89: push 0xee7a 
+67016a8e: push edi 
+67016a8f: push esi 
+67016a90: push 0xee72 
+67016a95: push edi 
+67016a96: push edi 
+67016a97: call 0x6700f54b 
+67016a9c: add esp, 0x20 
+67016a9f: push ebp 
+67016aa0: call ebx 
+67016aa2: mov eax, 0x6ba 
+67016aa7: jmp 0x67016b73 
+67016aac: call dword ptr [0x66ff11a0] GetLastError
+67016ab2: push 0x2710 
+67016ab7: call dword ptr [0x66ff116c] Sleep
+67016abd: push ebp 
+67016abe: call ebx 
+67016ac0: push 0x66ff67d4 
+67016ac5: call dword ptr [0x66ff11c4] LoadLibraryW
+67016acb: mov ebx, eax 
+67016acd: cmp ebx, esi 
+67016acf: jne 0x67016b00 
+67016ad1: call dword ptr [0x66ff11a0] GetLastError
+67016ad7: push esi 
+67016ad8: mov ebx, eax 
+67016ada: push esi 
+67016adb: push 0x66ff67bc 
+67016ae0: push ebx 
+67016ae1: push 0x66ff3b34 
+67016ae6: push 0xee4b 
+67016aeb: push edi 
+67016aec: push esi 
+67016aed: push 0xee72 
+67016af2: push edi 
+67016af3: push edi 
+67016af4: call 0x6700f54b 
+67016af9: add esp, 0x2c 
+67016afc: mov eax, ebx 
+67016afe: jmp 0x67016b73 
+67016b00: push edi 
+67016b01: push ebx 
+67016b02: call dword ptr [0x66ff11bc] GetProcAddress
+67016b08: cmp eax, esi 
+67016b0a: jne 0x67016b39 
+67016b0c: call dword ptr [0x66ff11a0] GetLastError
+67016b12: push esi 
+67016b13: mov ebp, eax 
+67016b15: push esi 
+67016b16: push 0x66ff67bc 
+67016b1b: push ebp 
+67016b1c: push 0x66ff3a7c 
+67016b21: push 0xee4b 
+67016b26: push edi 
+67016b27: push esi 
+67016b28: push 0xee72 
+67016b2d: push edi 
+67016b2e: push edi 
+67016b2f: call 0x6700f54b 
+67016b34: add esp, 0x2c 
+67016b37: jmp 0x67016b6a 
+67016b39: push 0x67032dc0 
+67016b3e: push dword ptr [0x67032b20] 
+67016b44: call eax 
+67016b46: mov ebp, eax 
+67016b48: cmp ebp, esi 
+67016b4a: je 0x67016b6a 
+67016b4c: push esi 
+67016b4d: push esi 
+67016b4e: push ebp 
+67016b4f: push 0x66ff67bc 
+67016b54: push 0xee4a 
+67016b59: push edi 
+67016b5a: push esi 
+67016b5b: push 0xee72 
+67016b60: push edi 
+67016b61: push edi 
+67016b62: call 0x6700f54b 
+67016b67: add esp, 0x28 
+67016b6a: push ebx 
+67016b6b: call dword ptr [0x66ff11b0] FreeLibrary
+67016b71: mov eax, ebp 
+67016b73: pop edi 
+67016b74: pop esi 
+67016b75: pop ebp 
+67016b76: pop ebx 
+67016b77: add esp, 0x20 
+67016b7a: ret  
+67016b7b: push esi 
+67016b7c: push 0x1c 
+67016b7e: call 0x67028264 
+67016b83: mov esi, eax 
+67016b85: test esi, esi 
+67016b87: je 0x67016bae 
+67016b89: mov ecx, dword ptr [esp + 0xc] 
+67016b8d: mov eax, dword ptr [esp + 8] 
+67016b91: push 0xf003f 
+67016b96: push 1 
+67016b98: push 0 
+67016b9a: push 1 
+67016b9c: push ecx 
+67016b9d: push eax 
+67016b9e: mov dword ptr [esi], eax 
+67016ba0: mov dword ptr [esi + 4], ecx 
+67016ba3: call dword ptr [0x66ff14e4] SetupDiOpenDevRegKey
+67016ba9: mov dword ptr [esi + 8], eax 
+67016bac: mov eax, esi 
+67016bae: pop esi 
+67016baf: ret 8 
+67016bb2: push esi 
+67016bb3: mov esi, dword ptr [esp + 8] 
+67016bb7: mov eax, dword ptr [esi + 8] 
+67016bba: cmp eax, -1 
+67016bbd: je 0x67016bc6 
+67016bbf: push eax 
+67016bc0: call dword ptr [0x6703047c] 
+67016bc6: push esi 
+67016bc7: call 0x6702825e 
+67016bcc: pop esi 
+67016bcd: ret 4 
+67016bd0: mov eax, dword ptr [esp + 4] 
+67016bd4: push eax 
+67016bd5: mov dword ptr [eax], 0x30 
+67016bdb: mov dword ptr [eax + 4], 0x80 
+67016be2: mov ecx, dword ptr [0x670333e4] 
+67016be8: mov dword ptr [eax + 0xc], 0xcf 
+67016bef: mov dword ptr [eax + 8], ecx 
+67016bf2: mov ecx, dword ptr [esp + 0xc] 
+67016bf6: mov dword ptr [eax + 0x18], 0x67016cb3 
+67016bfd: mov dword ptr [eax + 0x1c], ecx 
+67016c00: mov dword ptr [eax + 0x20], 0x67016c95 
+67016c07: call dword ptr [0x67030490] 
+67016c0d: ret 8 
+67016c10: push ebp 
+67016c11: mov ebp, esp 
+67016c13: sub esp, 0x34 
+67016c16: push esi 
+67016c17: mov esi, dword ptr [ebp + 8] 
+67016c1a: push edi 
+67016c1b: cmp dword ptr [esi + 4], 3 
+67016c1f: jne 0x67016c8c 
+67016c21: push dword ptr [esi + 0xc] 
+67016c24: push dword ptr [esi + 8] 
+67016c27: call 0x67016b7b 
+67016c2c: mov edi, eax 
+67016c2e: test edi, edi 
+67016c30: je 0x67016c88 
+67016c32: cmp dword ptr [edi + 8], -1 
+67016c36: jne 0x67016c40 
+67016c38: push edi 
+67016c39: call 0x67016bb2 
+67016c3e: jmp 0x67016c88 
+67016c40: mov eax, dword ptr [esi + 0xc] 
+67016c43: push 0 
+67016c45: push dword ptr [eax + 0x14] 
+67016c48: lea eax, [ebp - 4] 
+67016c4b: push eax 
+67016c4c: lea eax, [ebp + 8] 
+67016c4f: push eax 
+67016c50: call dword ptr [0x66ff149c] CM_Get_DevNode_Status
+67016c56: test eax, eax 
+67016c58: jne 0x67016c66 
+67016c5a: test byte ptr [ebp + 9], 4 
+67016c5e: je 0x67016c66 
+67016c60: test byte ptr [ebp - 4], 0x20 
+67016c64: jne 0x67016c88 
+67016c66: lea eax, [ebp - 0x34] 
+67016c69: push edi 
+67016c6a: push eax 
+67016c6b: call 0x67016bd0 
+67016c70: mov esi, eax 
+67016c72: test esi, esi 
+67016c74: je 0x67016c88 
+67016c76: push dword ptr [ebp + 0x10] 
+67016c79: push esi 
+67016c7a: call dword ptr [ebp + 0xc] 
+67016c7d: test eax, eax 
+67016c7f: jne 0x67016c8c 
+67016c81: push esi 
+67016c82: call dword ptr [0x67030494] 
+67016c88: xor eax, eax 
+67016c8a: jmp 0x67016c8f 
+67016c8c: push 1 
+67016c8e: pop eax 
+67016c8f: pop edi 
+67016c90: pop esi 
+67016c91: leave  
+67016c92: ret 0xc 
+67016c95: mov eax, dword ptr [esp + 8] 
+67016c99: dec eax 
+67016c9a: je 0x67016ca2 
+67016c9c: dec eax 
+67016c9d: push 1 
+67016c9f: pop eax 
+67016ca0: jmp 0x67016cb0 
+67016ca2: mov eax, dword ptr [esp + 0xc] 
+67016ca6: push dword ptr [eax + 0x1c] 
+67016ca9: call 0x67016bb2 
+67016cae: xor eax, eax 
+67016cb0: ret 0xc 
+67016cb3: push ebp 
+67016cb4: mov ebp, esp 
+67016cb6: mov eax, dword ptr [ebp + 0xc] 
+67016cb9: sub eax, 0x4e 
+67016cbc: je 0x67016d30 
+67016cbe: sub eax, 5 
+67016cc1: je 0x67016d21 
+67016cc3: sub eax, 0x28 
+67016cc6: je 0x67016d0d 
+67016cc8: sub eax, 0x95 
+67016ccd: je 0x67016cfd 
+67016ccf: dec eax 
+67016cd0: je 0x67016ce4 
+67016cd2: sub eax, 0x27 
+67016cd5: jne 0x67016d2c 
+67016cd7: push dword ptr [ebp + 0x14] 
+67016cda: push dword ptr [ebp + 0x10] 
+67016cdd: call 0x67016e1a 
+67016ce2: jmp 0x67016d3b 
+67016ce4: mov eax, dword ptr [ebp + 0x10] 
+67016ce7: shr eax, 0x10 
+67016cea: push eax 
+67016ceb: movzx eax, word ptr [ebp + 0x10] 
+67016cef: push dword ptr [ebp + 0x14] 
+67016cf2: push eax 
+67016cf3: push dword ptr [ebp + 8] 
+67016cf6: call 0x67016db8 
+67016cfb: jmp 0x67016d2c 
+67016cfd: push dword ptr [ebp + 0x14] 
+67016d00: push dword ptr [ebp + 0x10] 
+67016d03: push dword ptr [ebp + 8] 
+67016d06: call 0x67016e76 
+67016d0b: jmp 0x67016d3b 
+67016d0d: mov eax, dword ptr [ebp + 0x14] 
+67016d10: shr eax, 0x10 
+67016d13: push eax 
+67016d14: push dword ptr [ebp + 0x14] 
+67016d17: push dword ptr [ebp + 0x10] 
+67016d1a: call 0x67016dff 
+67016d1f: jmp 0x67016d3b 
+67016d21: push dword ptr [ebp + 0x14] 
+67016d24: push dword ptr [ebp + 8] 
+67016d27: call 0x67016e54 
+67016d2c: xor eax, eax 
+67016d2e: jmp 0x67016d3b 
+67016d30: push dword ptr [ebp + 0x14] 
+67016d33: push dword ptr [ebp + 8] 
+67016d36: call 0x67016ffb 
+67016d3b: pop ebp 
+67016d3c: ret 0x10 
+67016d3f: push ebx 
+67016d40: mov ebx, dword ptr [esp + 8] 
+67016d44: push ebp 
+67016d45: push esi 
+67016d46: push edi 
+67016d47: mov edi, dword ptr [0x66ff155c] GetDlgItem
+67016d4d: push 0x64 
+67016d4f: mov ebp, 0x467 
+67016d54: push 0 
+67016d56: push ebp 
+67016d57: push 0x437 
+67016d5c: push ebx 
+67016d5d: call edi 
+67016d5f: mov esi, dword ptr [0x66ff1590] SendMessageW
+67016d65: push eax 
+67016d66: call esi 
+67016d68: push 0x3c 
+67016d6a: push 0 
+67016d6c: push ebp 
+67016d6d: push 0x435 
+67016d72: push ebx 
+67016d73: call edi 
+67016d75: push eax 
+67016d76: call esi 
+67016d78: xor ebp, ebp 
+67016d7a: push ebp 
+67016d7b: push 2 
+67016d7d: push 0x14e 
+67016d82: push 0x438 
+67016d87: push ebx 
+67016d88: call edi 
+67016d8a: push eax 
+67016d8b: call esi 
+67016d8d: push ebp 
+67016d8e: push 1 
+67016d90: push 0xf1 
+67016d95: push 0x43a 
+67016d9a: push ebx 
+67016d9b: call edi 
+67016d9d: push eax 
+67016d9e: call esi 
+67016da0: push ebp 
+67016da1: push ebx 
+67016da2: push 0x468 
+67016da7: push ebx 
+67016da8: call dword ptr [0x66ff1554] GetParent
+67016dae: push eax 
+67016daf: call esi 
+67016db1: pop edi 
+67016db2: pop esi 
+67016db3: pop ebp 
+67016db4: pop ebx 
+67016db5: ret 8 
+67016db8: push esi 
+67016db9: mov esi, dword ptr [esp + 8] 
+67016dbd: push 8 
+67016dbf: push esi 
+67016dc0: call dword ptr [0x66ff15bc] GetWindowLongW
+67016dc6: cmp dword ptr [esp + 0x14], 1 
+67016dcb: je 0x67016ddc 
+67016dcd: mov ecx, dword ptr [esp + 0xc] 
+67016dd1: sub ecx, 0x439 
+67016dd7: je 0x67016df4 
+67016dd9: dec ecx 
+67016dda: jne 0x67016dfb 
+67016ddc: push 0 
+67016dde: push esi 
+67016ddf: push 0x468 
+67016de4: push esi 
+67016de5: call dword ptr [0x66ff1554] GetParent
+67016deb: push eax 
+67016dec: call dword ptr [0x66ff1590] SendMessageW
+67016df2: jmp 0x67016dfb 
+67016df4: push eax 
+67016df5: push esi 
+67016df6: call 0x67016d3f 
+67016dfb: pop esi 
+67016dfc: ret 0x10 
+67016dff: push 0x66ff6810 
+67016e04: push 0xa 
+67016e06: push 0x6702f6d8 
+67016e0b: push dword ptr [esp + 0x10] 
+67016e0f: call dword ptr [0x66ff1574] WinHelpW
+67016e15: xor eax, eax 
+67016e17: ret 0xc 
+67016e1a: push dword ptr [esp + 8] 
+67016e1e: call dword ptr [0x66ff15fc] GetDlgCtrlID
+67016e24: cmp eax, 0x434 
+67016e29: je 0x67016e36 
+67016e2b: cmp eax, 0x436 
+67016e30: je 0x67016e36 
+67016e32: xor eax, eax 
+67016e34: jmp 0x67016e51 
+67016e36: push 5 
+67016e38: call dword ptr [0x66ff15d0] GetSysColor
+67016e3e: push eax 
+67016e3f: push dword ptr [esp + 8] 
+67016e43: call dword ptr [0x66ff1034] SetBkColor
+67016e49: push 5 
+67016e4b: call dword ptr [0x66ff15f0] GetSysColorBrush
+67016e51: ret 8 
+67016e54: mov eax, dword ptr [esp + 8] 
+67016e58: cmp dword ptr [eax + 4], 1 
+67016e5c: jne 0x67016e73 
+67016e5e: push 0x66ff6810 
+67016e63: push 0xc 
+67016e65: push 0x6702f6d8 
+67016e6a: push dword ptr [eax + 0xc] 
+67016e6d: call dword ptr [0x66ff1574] WinHelpW
+67016e73: ret 8 
+67016e76: push esi 
+67016e77: push 8 
+67016e79: push dword ptr [esp + 0xc] 
+67016e7d: call dword ptr [0x66ff15bc] GetWindowLongW
+67016e83: mov eax, dword ptr [esp + 0x10] 
+67016e87: mov esi, dword ptr [eax + 0x1c] 
+67016e8a: push esi 
+67016e8b: push 8 
+67016e8d: push dword ptr [esp + 0x10] 
+67016e91: call dword ptr [0x66ff1548] SetWindowLongW
+67016e97: push esi 
+67016e98: push dword ptr [esp + 0xc] 
+67016e9c: call 0x67017263 
+67016ea1: push 1 
+67016ea3: pop eax 
+67016ea4: pop esi 
+67016ea5: ret 0xc 
+67016ea8: push ebp 
+67016ea9: mov ebp, esp 
+67016eab: sub esp, 0x23c 
+67016eb1: push ebx 
+67016eb2: push esi 
+67016eb3: xor ebx, ebx 
+67016eb5: mov esi, dword ptr [0x66ff155c] GetDlgItem
+67016ebb: push edi 
+67016ebc: push ebx 
+67016ebd: push ebx 
+67016ebe: push 0x147 
+67016ec3: push 0x438 
+67016ec8: push dword ptr [ebp + 8] 
+67016ecb: call esi 
+67016ecd: mov edi, dword ptr [0x66ff1590] SendMessageW
+67016ed3: push eax 
+67016ed4: call edi 
+67016ed6: push ebx 
+67016ed7: push ebx 
+67016ed8: push 0x468 
+67016edd: push 0x435 
+67016ee2: push dword ptr [ebp + 8] 
+67016ee5: mov dword ptr [ebp - 0x10], eax 
+67016ee8: call esi 
+67016eea: push eax 
+67016eeb: call edi 
+67016eed: push ebx 
+67016eee: push ebx 
+67016eef: push 0x468 
+67016ef4: push 0x437 
+67016ef9: push dword ptr [ebp + 8] 
+67016efc: mov dword ptr [ebp - 8], eax 
+67016eff: call esi 
+67016f01: push eax 
+67016f02: call edi 
+67016f04: push ebx 
+67016f05: push ebx 
+67016f06: push 0xf0 
+67016f0b: push 0x43a 
+67016f10: push dword ptr [ebp + 8] 
+67016f13: mov dword ptr [ebp - 0xc], eax 
+67016f16: call esi 
+67016f18: push eax 
+67016f19: call edi 
+67016f1b: mov esi, dword ptr [ebp + 0xc] 
+67016f1e: mov ecx, dword ptr [ebp - 0x10] 
+67016f21: neg eax 
+67016f23: sbb eax, eax 
+67016f25: inc eax 
+67016f26: cmp ecx, dword ptr [esi + 0xc] 
+67016f29: mov dword ptr [ebp - 4], eax 
+67016f2c: je 0x67016f90 
+67016f2e: mov ecx, 0x8b 
+67016f33: xor eax, eax 
+67016f35: lea edi, [ebp - 0x23c] 
+67016f3b: rep stosd dword ptr es:[edi], eax 
+67016f3d: lea eax, [ebp - 0x23c] 
+67016f43: mov dword ptr [ebp - 0x23c], 0x22c 
+67016f4d: push eax 
+67016f4e: push dword ptr [esi + 4] 
+67016f51: push dword ptr [esi] 
+67016f53: call dword ptr [0x66ff1334] SetupDiGetDeviceInstallParamsW
+67016f59: lea eax, [ebp - 0x23c] 
+67016f5f: or byte ptr [ebp - 0x237], 1 
+67016f66: push eax 
+67016f67: push dword ptr [esi + 4] 
+67016f6a: push dword ptr [esi] 
+67016f6c: call dword ptr [0x66ff132c] SetupDiSetDeviceInstallParamsW
+67016f72: lea eax, [ebp - 0x10] 
+67016f75: mov edi, dword ptr [0x670303a0] 
+67016f7b: push 4 
+67016f7d: push eax 
+67016f7e: push 4 
+67016f80: push ebx 
+67016f81: push 0x6702f730 
+67016f86: push dword ptr [esi + 8] 
+67016f89: call edi 
+67016f8b: mov eax, dword ptr [ebp - 4] 
+67016f8e: jmp 0x67016f96 
+67016f90: mov edi, dword ptr [0x670303a0] 
+67016f96: mov ecx, dword ptr [ebp - 8] 
+67016f99: cmp ecx, dword ptr [esi + 0x10] 
+67016f9c: je 0x67016fb4 
+67016f9e: lea eax, [ebp - 8] 
+67016fa1: push 4 
+67016fa3: push eax 
+67016fa4: push 4 
+67016fa6: push ebx 
+67016fa7: push 0x6702f718 
+67016fac: push dword ptr [esi + 8] 
+67016faf: call edi 
+67016fb1: mov eax, dword ptr [ebp - 4] 
+67016fb4: mov ecx, dword ptr [ebp - 0xc] 
+67016fb7: cmp ecx, dword ptr [esi + 0x14] 
+67016fba: je 0x67016fd2 
+67016fbc: lea eax, [ebp - 0xc] 
+67016fbf: push 4 
+67016fc1: push eax 
+67016fc2: push 4 
+67016fc4: push ebx 
+67016fc5: push 0x6702f6f0 
+67016fca: push dword ptr [esi + 8] 
+67016fcd: call edi 
+67016fcf: mov eax, dword ptr [ebp - 4] 
+67016fd2: cmp eax, ebx 
+67016fd4: je 0x67016fdc 
+67016fd6: push 1 
+67016fd8: pop eax 
+67016fd9: mov dword ptr [ebp - 4], eax 
+67016fdc: cmp eax, dword ptr [esi + 0x18] 
+67016fdf: je 0x67016ff4 
+67016fe1: lea eax, [ebp - 4] 
+67016fe4: push 4 
+67016fe6: push eax 
+67016fe7: push 4 
+67016fe9: push ebx 
+67016fea: push 0x6702f760 
+67016fef: push dword ptr [esi + 8] 
+67016ff2: call edi 
+67016ff4: pop edi 
+67016ff5: pop esi 
+67016ff6: pop ebx 
+67016ff7: leave  
+67016ff8: ret 8 
+67016ffb: push esi 
+67016ffc: mov esi, dword ptr [esp + 8] 
+67017000: push 8 
+67017002: push esi 
+67017003: call dword ptr [0x66ff15bc] GetWindowLongW
+67017009: mov ecx, dword ptr [esp + 0xc] 
+6701700d: mov ecx, dword ptr [ecx + 8] 
+67017010: cmp ecx, 0xfffffd2e 
+67017016: je 0x67017037 
+67017018: cmp ecx, 0xffffff36 
+6701701e: jne 0x6701704d 
+67017020: push eax 
+67017021: push esi 
+67017022: call 0x67016ea8 
+67017027: push 0 
+67017029: push 0 
+6701702b: push esi 
+6701702c: call dword ptr [0x66ff1548] SetWindowLongW
+67017032: push 1 
+67017034: pop eax 
+67017035: jmp 0x6701704f 
+67017037: push 0 
+67017039: push esi 
+6701703a: push 0x468 
+6701703f: push esi 
+67017040: call dword ptr [0x66ff1554] GetParent
+67017046: push eax 
+67017047: call dword ptr [0x66ff1590] SendMessageW
+6701704d: xor eax, eax 
+6701704f: pop esi 
+67017050: ret 8 
+67017053: push ebp 
+67017054: mov ebp, esp 
+67017056: sub esp, 0x10 
+67017059: movzx eax, word ptr [ebp + 0x14] 
+6701705d: movzx ecx, word ptr [ebp + 0x18] 
+67017061: push ebx 
+67017062: push esi 
+67017063: shl eax, 0x10 
+67017066: mov esi, dword ptr [0x66ff1590] SendMessageW
+6701706c: push edi 
+6701706d: or eax, ecx 
+6701706f: xor edi, edi 
+67017071: push eax 
+67017072: push edi 
+67017073: push 0x465 
+67017078: push dword ptr [ebp + 0xc] 
+6701707b: call esi 
+6701707d: lea eax, [ebp - 8] 
+67017080: mov dword ptr [ebp - 8], 4 
+67017087: push eax 
+67017088: lea eax, [ebp - 4] 
+6701708b: push eax 
+6701708c: push edi 
+6701708d: push edi 
+6701708e: push dword ptr [ebp + 0x10] 
+67017091: push dword ptr [ebp + 8] 
+67017094: call dword ptr [0x67030398] 
+6701709a: test eax, eax 
+6701709c: je 0x670170a7 
+6701709e: movsx ecx, word ptr [ebp + 0x1c] 
+670170a2: mov dword ptr [ebp - 4], ecx 
+670170a5: jmp 0x670170aa 
+670170a7: mov ecx, dword ptr [ebp - 4] 
+670170aa: cmp cx, word ptr [ebp + 0x14] 
+670170ae: jl 0x670170b6 
+670170b0: cmp cx, word ptr [ebp + 0x18] 
+670170b4: jle 0x670170bd 
+670170b6: movsx ecx, word ptr [ebp + 0x1c] 
+670170ba: mov dword ptr [ebp - 4], ecx 
+670170bd: movsx ebx, word ptr [ebp + 0x20] 
+670170c1: mov eax, ecx 
+670170c3: xor edx, edx 
+670170c5: div ebx 
+670170c7: cmp edx, edi 
+670170c9: je 0x670170cd 
+670170cb: sub ecx, edx 
+670170cd: movzx eax, cx 
+670170d0: push eax 
+670170d1: push edi 
+670170d2: push 0x467 
+670170d7: push dword ptr [ebp + 0xc] 
+670170da: call esi 
+670170dc: lea eax, [ebp - 0x10] 
+670170df: mov dword ptr [ebp - 0x10], edi 
+670170e2: push eax 
+670170e3: push 1 
+670170e5: push 0x46b 
+670170ea: mov dword ptr [ebp - 0xc], ebx 
+670170ed: push dword ptr [ebp + 0xc] 
+670170f0: call esi 
+670170f2: mov eax, dword ptr [ebp - 4] 
+670170f5: pop edi 
+670170f6: pop esi 
+670170f7: pop ebx 
+670170f8: leave  
+670170f9: ret 0x1c 
+670170fc: push ebp 
+670170fd: mov ebp, esp 
+670170ff: sub esp, 0xbc 
+67017105: and dword ptr [ebp - 8], 0 
+67017109: push esi 
+6701710a: push edi 
+6701710b: mov edi, dword ptr [0x66ff1590] SendMessageW
+67017111: mov dword ptr [ebp - 0x1c], 0x47f 
+67017118: mov dword ptr [ebp - 0x18], 0x480 
+6701711f: mov dword ptr [ebp - 0x14], 0x481 
+67017126: lea esi, [ebp - 0x1c] 
+67017129: mov dword ptr [ebp - 0xc], 3 
+67017130: lea eax, [ebp - 0xbc] 
+67017136: push 0x50 
+67017138: push eax 
+67017139: push dword ptr [esi] 
+6701713b: push dword ptr [0x670333e4] 
+67017141: call dword ptr [0x66ff1564] LoadStringW
+67017147: lea eax, [ebp - 0xbc] 
+6701714d: push eax 
+6701714e: push 0 
+67017150: push 0x143 
+67017155: push dword ptr [ebp + 8] 
+67017158: call edi 
+6701715a: add esi, 4 
+6701715d: dec dword ptr [ebp - 0xc] 
+67017160: jne 0x67017130 
+67017162: lea eax, [ebp - 0x10] 
+67017165: xor esi, esi 
+67017167: push eax 
+67017168: lea eax, [ebp - 4] 
+6701716b: push eax 
+6701716c: push esi 
+6701716d: push esi 
+6701716e: push 0x6702f730 
+67017173: push dword ptr [ebp + 0xc] 
+67017176: mov dword ptr [ebp - 0x10], 4 
+6701717d: call dword ptr [0x67030398] 
+67017183: push 2 
+67017185: pop edx 
+67017186: push 1 
+67017188: test eax, eax 
+6701718a: pop ecx 
+6701718b: je 0x67017193 
+6701718d: mov dword ptr [ebp - 4], edx 
+67017190: mov dword ptr [ebp - 8], ecx 
+67017193: cmp dword ptr [ebp - 4], edx 
+67017196: jbe 0x6701719e 
+67017198: mov dword ptr [ebp - 4], edx 
+6701719b: mov dword ptr [ebp - 8], ecx 
+6701719e: push esi 
+6701719f: push dword ptr [ebp - 4] 
+670171a2: push 0x14e 
+670171a7: push dword ptr [ebp + 8] 
+670171aa: call edi 
+670171ac: cmp dword ptr [ebp - 8], esi 
+670171af: je 0x670171b6 
+670171b1: or eax, 0xffffffff 
+670171b4: jmp 0x670171b9 
+670171b6: mov eax, dword ptr [ebp - 4] 
+670171b9: pop edi 
+670171ba: pop esi 
+670171bb: leave  
+670171bc: ret 8 
+670171bf: push ebp 
+670171c0: mov ebp, esp 
+670171c2: sub esp, 0x10 
+670171c5: push ebx 
+670171c6: push esi 
+670171c7: push edi 
+670171c8: push 4 
+670171ca: pop ebx 
+670171cb: lea eax, [ebp - 8] 
+670171ce: push eax 
+670171cf: lea eax, [ebp - 4] 
+670171d2: mov esi, dword ptr [0x67030398] 
+670171d8: xor edi, edi 
+670171da: push eax 
+670171db: push edi 
+670171dc: push edi 
+670171dd: push 0x6702f760 
+670171e2: push dword ptr [ebp + 0xc] 
+670171e5: mov dword ptr [ebp - 0x10], edi 
+670171e8: mov dword ptr [ebp - 0xc], edi 
+670171eb: mov dword ptr [ebp - 8], ebx 
+670171ee: call esi 
+670171f0: push 1 
+670171f2: test eax, eax 
+670171f4: pop ecx 
+670171f5: je 0x670171fd 
+670171f7: mov dword ptr [ebp - 4], edi 
+670171fa: mov dword ptr [ebp - 0xc], ecx 
+670171fd: cmp dword ptr [ebp - 4], edi 
+67017200: je 0x6701720d 
+67017202: cmp dword ptr [ebp - 4], ecx 
+67017205: je 0x6701720d 
+67017207: mov dword ptr [ebp - 4], ecx 
+6701720a: mov dword ptr [ebp - 0xc], ecx 
+6701720d: xor eax, eax 
+6701720f: cmp dword ptr [ebp - 4], edi 
+67017212: push edi 
+67017213: sete al 
+67017216: push eax 
+67017217: push 0xf1 
+6701721c: push dword ptr [ebp + 8] 
+6701721f: call dword ptr [0x66ff1590] SendMessageW
+67017225: lea eax, [ebp - 8] 
+67017228: mov dword ptr [ebp - 8], ebx 
+6701722b: push eax 
+6701722c: lea eax, [ebp - 0x10] 
+6701722f: push eax 
+67017230: push edi 
+67017231: push edi 
+67017232: push 0x6702f790 
+67017237: push dword ptr [ebp + 0xc] 
+6701723a: call esi 
+6701723c: test eax, eax 
+6701723e: jne 0x6701724f 
+67017240: cmp dword ptr [ebp - 0x10], edi 
+67017243: je 0x6701724f 
+67017245: push edi 
+67017246: push dword ptr [ebp + 8] 
+67017249: call dword ptr [0x66ff1558] EnableWindow
+6701724f: cmp dword ptr [ebp - 0xc], edi 
+67017252: je 0x67017259 
+67017254: or eax, 0xffffffff 
+67017257: jmp 0x6701725c 
+67017259: mov eax, dword ptr [ebp - 4] 
+6701725c: pop edi 
+6701725d: pop esi 
+6701725e: pop ebx 
+6701725f: leave  
+67017260: ret 8 
+67017263: push esi 
+67017264: mov esi, dword ptr [esp + 0xc] 
+67017268: cmp dword ptr [esi + 8], -1 
+6701726c: je 0x670172e9 
+6701726e: push edi 
+6701726f: mov edi, dword ptr [0x66ff155c] GetDlgItem
+67017275: push ebx 
+67017276: mov ebx, dword ptr [esp + 0x10] 
+6701727a: push 0xa 
+6701727c: push 0x64 
+6701727e: push 0x12c 
+67017283: push 0x64 
+67017285: .byte 0x68 
+START 0x67021a00
+67021a00: push 0x670008c0 
+67021a05: call 0x67019f39 
+67021a0a: test eax, eax 
+67021a0c: jne 0x67021a25 
+67021a0e: push 0x67000868 
+67021a13: push 0x9dc 
+67021a18: push ebp 
+67021a19: call 0x6700f2eb 
+67021a1e: add esp, 0xc 
+67021a21: mov dword ptr [esp + 0x10], edi 
+67021a25: cmp dword ptr [0x67032834], edi 
+67021a2b: jne 0x67021a54 
+67021a2d: push 3 
+67021a2f: push 0x67000850 
+67021a34: call 0x67019f39 
+67021a39: test eax, eax 
+67021a3b: jne 0x67021a54 
+67021a3d: push 0x670007f0 
+67021a42: push 0x9e0 
+67021a47: push ebp 
+67021a48: call 0x6700f2eb 
+67021a4d: add esp, 0xc 
+67021a50: mov dword ptr [esp + 0x10], edi 
+67021a54: push edi 
+67021a55: push edi 
+67021a56: push ebx 
+67021a57: push dword ptr [esp + 0x129c] 
+67021a5e: call esi 
+67021a60: lea eax, [esp + 0x18] 
+67021a64: push eax 
+67021a65: call 0x67013f91 
+67021a6a: cmp dword ptr [0x67032b10], edi 
+67021a70: je 0x67021ab5 
+67021a72: mov eax, dword ptr [0x6702fab0] 
+67021a77: cmp eax, edi 
+67021a79: je 0x67021ab5 
+67021a7b: push 0x66ff9720 
+67021a80: push eax 
+67021a81: call dword ptr [0x66ff1174] lstrcmpiW
+67021a87: test eax, eax 
+67021a89: jne 0x67021ab5 
+67021a8b: lea eax, [esp + 0x18] 
+67021a8f: push 0x67033000 
+67021a94: push eax 
+67021a95: call 0x67017cbb 
+67021a9a: test eax, eax 
+67021a9c: jne 0x67021ab5 
+67021a9e: push 0x6700079c 
+67021aa3: push 0x9f0 
+67021aa8: push ebp 
+67021aa9: call 0x6700f2eb 
+67021aae: add esp, 0xc 
+67021ab1: mov dword ptr [esp + 0x10], edi 
+67021ab5: push edi 
+67021ab6: push edi 
+67021ab7: push ebx 
+67021ab8: push dword ptr [esp + 0x129c] 
+67021abf: call esi 
+67021ac1: lea eax, [esp + 0x44] 
+67021ac5: push 0x67000778 
+67021aca: push eax 
+67021acb: call dword ptr [0x66ff1188] lstrcpyW
+67021ad1: cmp dword ptr [0x67032834], edi 
+67021ad7: jne 0x67021b23 
+67021ad9: lea eax, [esp + 0x44] 
+67021add: push 1 
+67021adf: push eax 
+67021ae0: push 0x6700076c 
+67021ae5: call 0x670173b0 
+67021aea: lea eax, [esp + 0x44] 
+67021aee: push 1 
+67021af0: push eax 
+67021af1: push 0x67000764 
+67021af6: call 0x670173b0 
+67021afb: cmp dword ptr [0x67032834], edi 
+67021b01: jne 0x67021b23 
+67021b03: call 0x670032ff 
+67021b08: test eax, eax 
+67021b0a: jne 0x67021b23 
+67021b0c: push 0x6700071c 
+67021b11: push 0xa1e 
+67021b16: push ebp 
+67021b17: call 0x6700f2eb 
+67021b1c: add esp, 0xc 
+67021b1f: mov dword ptr [esp + 0x10], edi 
+67021b23: cmp dword ptr [0x67032df0], edi 
+67021b29: je 0x67021b3b 
+67021b2b: mov eax, dword ptr [0x67032b18] 
+67021b30: cmp eax, edi 
+67021b32: je 0x67021b3b 
+67021b34: push edi 
+67021b35: push edi 
+67021b36: push edi 
+67021b37: push 4 
+67021b39: call eax 
+67021b3b: push edi 
+67021b3c: push edi 
+67021b3d: push ebx 
+67021b3e: push dword ptr [esp + 0x129c] 
+67021b45: call esi 
+67021b47: push 0x67000704 
+67021b4c: call 0x67022d10 
+67021b51: cmp dword ptr [0x67032834], edi 
+67021b57: jne 0x67021b66 
+67021b59: cmp dword ptr [0x6703283c], edi 
+67021b5f: je 0x67021b66 
+67021b61: call 0x67022cc9 
+67021b66: push edi 
+67021b67: push edi 
+67021b68: push ebx 
+67021b69: push dword ptr [esp + 0x129c] 
+67021b70: call esi 
+67021b72: cmp dword ptr [0x67032834], edi 
+67021b78: jne 0x67021ba7 
+67021b7a: call 0x670184d6 
+67021b7f: cmp dword ptr [0x67032834], edi 
+67021b85: jne 0x67021ba7 
+67021b87: call 0x6701151d 
+67021b8c: test eax, eax 
+67021b8e: jne 0x67021ba7 
+67021b90: push 0x670006cc 
+67021b95: push 0xa3b 
+67021b9a: push ebp 
+67021b9b: call 0x6700f2eb 
+67021ba0: add esp, 0xc 
+67021ba3: mov dword ptr [esp + 0x10], edi 
+67021ba7: push edi 
+67021ba8: push edi 
+67021ba9: push ebx 
+67021baa: push dword ptr [esp + 0x129c] 
+67021bb1: call esi 
+67021bb3: cmp dword ptr [0x67032834], edi 
+67021bb9: jne 0x67021bc0 
+67021bbb: call 0x67011df7 
+67021bc0: push edi 
+67021bc1: push edi 
+67021bc2: push ebx 
+67021bc3: push dword ptr [esp + 0x129c] 
+67021bca: call esi 
+67021bcc: cmp dword ptr [0x67032834], edi 
+67021bd2: jne 0x67021bed 
+67021bd4: call 0x67025765 
+67021bd9: test eax, eax 
+67021bdb: jne 0x67021c79 
+67021be1: push 0x67000688 
+67021be6: push 0xa56 
+67021beb: jmp 0x67021c6c 
+67021bed: lea eax, [esp + 0x24c] 
+67021bf4: push 0x104 
+67021bf9: push eax 
+67021bfa: call dword ptr [0x66ff1180] GetSystemDirectoryW
+START 0x67022000
+67022000: call esi 
+67022002: push dword ptr [0x67032b80] 
+67022008: call 0x6701a386 
+6702200d: test eax, eax 
+6702200f: jne 0x67022028 
+67022011: push 0x67000c14 
+67022016: push 0xb2b 
+6702201b: push ebp 
+6702201c: call 0x6700f2eb 
+67022021: add esp, 0xc 
+67022024: mov dword ptr [esp + 0x10], ebx 
+67022028: push ebx 
+67022029: push ebx 
+6702202a: push edi 
+6702202b: push dword ptr [esp + 0x2a4] 
+67022032: call esi 
+67022034: lea eax, [esp + 0x20] 
+67022038: push eax 
+67022039: lea eax, [esp + 0x1c] 
+6702203d: push eax 
+6702203e: lea eax, [esp + 0x24] 
+67022042: push eax 
+67022043: push 0x6700076c 
+67022048: push 0x67000b98 
+6702204d: call 0x67018a87 
+67022052: cmp eax, ebx 
+67022054: je 0x67022088 
+67022056: lea eax, [esp + 0x24] 
+6702205a: push 0x67000b70 
+6702205f: push eax 
+67022060: call dword ptr [0x66ff1188] lstrcpyW
+67022066: lea eax, [esp + 0x24] 
+6702206a: push 1 
+6702206c: push eax 
+6702206d: push 0x6700076c 
+67022072: call 0x670173b0 
+67022077: lea eax, [esp + 0x24] 
+6702207b: push 1 
+6702207d: push eax 
+6702207e: push 0x67000764 
+67022083: call 0x670173b0 
+67022088: call 0x670032ff 
+6702208d: test eax, eax 
+6702208f: jne 0x670220a8 
+67022091: push 0x6700071c 
+67022096: push 0xb4b 
+6702209b: push ebp 
+6702209c: call 0x6700f2eb 
+670220a1: add esp, 0xc 
+670220a4: mov dword ptr [esp + 0x10], ebx 
+670220a8: push ebx 
+670220a9: push ebx 
+670220aa: push edi 
+670220ab: push dword ptr [esp + 0x2a4] 
+670220b2: call esi 
+670220b4: call 0x67017bc3 
+670220b9: test eax, eax 
+670220bb: jne 0x670220d4 
+670220bd: push 0x67000b24 
+670220c2: push 0xb52 
+670220c7: push ebp 
+670220c8: call 0x6700f2eb 
+670220cd: add esp, 0xc 
+670220d0: mov dword ptr [esp + 0x10], ebx 
+670220d4: cmp dword ptr [0x67032df0], ebx 
+670220da: je 0x670220ec 
+670220dc: mov eax, dword ptr [0x67032b18] 
+670220e1: cmp eax, ebx 
+670220e3: je 0x670220ec 
+670220e5: push ebx 
+670220e6: push ebx 
+670220e7: push ebx 
+670220e8: push 4 
+670220ea: call eax 
+670220ec: push 0x67000704 
+670220f1: call 0x67022d10 
+670220f6: cmp dword ptr [0x6703283c], ebx 
+670220fc: je 0x67022103 
+670220fe: call 0x67022cc9 
+67022103: push ebx 
+67022104: push ebx 
+67022105: push edi 
+67022106: push dword ptr [esp + 0x2a4] 
+6702210d: call esi 
+6702210f: call 0x670184d6 
+67022114: push ebx 
+67022115: push ebx 
+67022116: push edi 
+67022117: push dword ptr [esp + 0x2a4] 
+6702211e: call esi 
+START 0x67020c90
+67020c90: add byte ptr [eax], al 
+67020c92: and al, 0xef 
+67020c94: push eax 
+67020c95: call 0x670282f4 
+67020c9a: jmp 0x67020ccb 
+67020c9c: lea eax, [ebp - 0x1490] 
+67020ca2: push eax 
+67020ca3: call 0x6700be99 
+67020ca8: test eax, eax 
+67020caa: jne 0x67020cc6 
+67020cac: push dword ptr [ebp - 0x1490] 
+67020cb2: call 0x67005ef9 
+67020cb7: push edi 
+67020cb8: push edi 
+67020cb9: push 0xee6e 
+67020cbe: call 0x67020575 
+67020cc3: add esp, 0xc 
+67020cc6: mov esi, 0x104 
+67020ccb: push 0x670000c4 
+67020cd0: call 0x67013a40 
+67020cd5: mov dword ptr [0x67032df0], eax 
+67020cda: cmp eax, edi 
+67020cdc: je 0x67020cf1 
+67020cde: push 0x670000ac 
+67020ce3: push eax 
+67020ce4: call dword ptr [0x66ff11bc] GetProcAddress
+67020cea: mov dword ptr [0x67032b18], eax 
+67020cef: jmp 0x67020d15 
+67020cf1: call dword ptr [0x66ff11a0] GetLastError
+67020cf7: cmp eax, 2 
+67020cfa: je 0x67020d15 
+67020cfc: cmp eax, 3 
+67020cff: je 0x67020d15 
+67020d01: push edi 
+67020d02: push edi 
+67020d03: push eax 
+67020d04: push 0xf625 
+67020d09: push 1 
+67020d0b: push 1 
+67020d0d: call 0x6700f54b 
+67020d12: add esp, 0x18 
+67020d15: cmp dword ptr [0x67032df0], edi 
+67020d1b: je 0x67020d2d 
+67020d1d: mov eax, dword ptr [0x67032b18] 
+67020d22: cmp eax, edi 
+67020d24: je 0x67020d2d 
+67020d26: push edi 
+67020d27: push edi 
+67020d28: push edi 
+67020d29: push 1 
+67020d2b: call eax 
+67020d2d: cmp dword ptr [0x67032b28], edi 
+67020d33: je 0x67020d3a 
+67020d35: call 0x6700387e 
+67020d3a: call 0x6702098d 
+67020d3f: cmp dword ptr [0x67032834], edi 
+67020d45: jne 0x67020d4e 
+67020d47: call 0x67016285 
+67020d4c: jmp 0x67020d53 
+67020d4e: .byte 0xe8 
+67020d4f: .byte 0x24 

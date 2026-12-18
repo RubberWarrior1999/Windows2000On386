@@ -1,0 +1,28 @@
+{
+  "status": "INCOMPLETE",
+  "checkpoints": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "native_shutdown": false,
+  "forced_owned_close": false,
+  "coverage_misses": [],
+  "consumer_failures": 0,
+  "error": "IndexError('list index out of range')",
+  "diagnostic_host_close": {
+    "request": "WM_CLOSE on exact owned hidden desktop windows",
+    "windows": [
+      {
+        "handle": 1050946,
+        "title": "vm - 86Box 5.2 [build 8000]"
+      }
+    ],
+    "process_exited": true,
+    "exit_code": 0,
+    "forced": false,
+    "Windows_clean_shutdown": false
+  },
+  "elapsed_host_seconds": 681.5844652999658
+}

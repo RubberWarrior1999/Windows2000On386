@@ -1,0 +1,11 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6a4f3aec4ca22a1e57d6c5d87dafc7ee05d8126548290129024519a1b82565f0-jubf6a~1.cab: d3dx10_38.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6a4f3aec4ca22a1e57d6c5d87dafc7ee05d8126548290129024519a1b82565f0-jubf6a~1.cab: D3DCompiler_38.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6a4f3aec4ca22a1e57d6c5d87dafc7ee05d8126548290129024519a1b82565f0-jubf6a~1.cab: d3dx10_38_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6a4f3aec4ca22a1e57d6c5d87dafc7ee05d8126548290129024519a1b82565f0-jubf6a~1.cab: d3dx10_38_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6a4f3aec4ca22a1e57d6c5d87dafc7ee05d8126548290129024519a1b82565f0-jubf6a~1.cab: d3dx10_38_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6a4f3aec4ca22a1e57d6c5d87dafc7ee05d8126548290129024519a1b82565f0-jubf6a~1.cab: Jun2008_d3dx10_38_x86.inf
+
+6 total de archivos.

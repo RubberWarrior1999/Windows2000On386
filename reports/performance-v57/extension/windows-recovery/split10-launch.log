@@ -1,0 +1,89 @@
+Private invisible 86Box process 6616
+Invisible checkpoint recovery-winchip2a 30 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 60 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 90 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 120 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 150 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-winchip2a 180 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 210 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 240 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 270 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 300 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+{
+  "bugcheck": [
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0"
+  ],
+  "processes": [
+    {
+      "name": "System",
+      "pid": 8,
+      "eprocess": "0xfcd42ce0"
+    }
+  ],
+  "kernel_present": true,
+  "CR3": "0x30000",
+  "kernel_base": "0x80400000",
+  "screen_text": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "emulator_CPU": {
+    "pc": "0x800695a1",
+    "oldpc": "0x800695a1",
+    "cs_base": "0x0",
+    "cr0": "0x8001003b",
+    "abrt": 0,
+    "pc_bytes": "",
+    "BIOS_ticks": 1412322,
+    "registers": {
+      "eax": "0x8046d9c0",
+      "ecx": "0xffdff878",
+      "edx": "0x1a3",
+      "ebx": "0xffdff000",
+      "esp": "0x80471968",
+      "ebp": "0xffdff800",
+      "esi": "0x8046d9c0",
+      "edi": "0x8046d730"
+    }
+  },
+  "VGA_device_text": [],
+  "engine": "86Box 5.2",
+  "cpu": "recovery-winchip2a",
+  "invisible": true,
+  "private_desktop_never_activated": true,
+  "gui_input_used": false,
+  "host_screenshots_used": false,
+  "stopped_snapshot": false,
+  "pid": 6616,
+  "elapsed_seconds": 300,
+  "logon_subsystem_started_at_seconds": null,
+  "first_capture_not_before_seconds": 0,
+  "logon_subsystem_observed_seconds": 0
+}

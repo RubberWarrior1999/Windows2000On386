@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-msvcrt-both-api-native-complete-no-admission",
+  "prior_SHA256": "e4059b65e942123e7e8b8b4e065385029207b8f3abdb384aa7819e9c76c001fc",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "solver": "5.4.1",
+  "UNSAT": 35,
+  "permanent_counterexamples": 2,
+  "scope": "ISA/research-method transfer only; no target-site, address, memory, atomicity, debugger, exception or Windows stability approval",
+  "ISO_changes": 0,
+  "production_promoted": false
+}

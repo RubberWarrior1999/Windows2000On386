@@ -1,0 +1,15 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2902.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2903.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2904.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2905.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2906.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2907.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2908.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2909.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: mdx_1.0.2910.0_x86.cab
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c1d81fa5578d246d6cc4bf0c3134a7d67e31de6d157db9c66b3cd0b70e32ae1f-apr200~4.cab: apr2006_mdx1_x86_archive.inf
+
+10 total de archivos.

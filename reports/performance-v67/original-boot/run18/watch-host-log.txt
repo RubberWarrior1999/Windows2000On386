@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\observe_video_v67.py", line 16, in <module>
+    target.OUT=OUT;target.main(int(sys.argv[2]),10800)
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\watch_historical_boot_v66.py", line 21, in main
+    h=k.OpenProcess(0x100c10,False,owner['pid']);assert h;paused=False;rows=[];started=time.monotonic();video_files=sorted(case.glob('video-*.json'));device=json.loads(video_files[-1].read_text())['device'] if video_files else None;last=None;stable=0
+                                                                                                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'device'

@@ -1,0 +1,14 @@
+WAITING_FOR_FRESH_NATIVE_HALT_QUALIFICATION
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\wait_safe_native_stop_v66.py", line 18, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]))
+                            ~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\wait_safe_native_stop_v66.py", line 14, in main
+    qualify(number);return
+    ~~~~~~~^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\qualify_safe_native_stop_v66.py", line 25, in main
+    base=r.base(h);regions=[v for v in probe.regions(h) if v.Type==0x20000 and v.Protect==4 and (32<<20)<=v.RegionSize<=(32<<20)+4096];assert len(regions)==1;ram=regions[0].BaseAddress
+  File "C:\Users\user\Downloads\win2000-386-plan\observer_reader_perf_v63.py", line 37, in base
+    mods=(W.HMODULE*1024)();needed=W.DWORD();assert ps.EnumProcessModules(handle,mods,C.sizeof(mods),C.byref(needed))
+                                                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

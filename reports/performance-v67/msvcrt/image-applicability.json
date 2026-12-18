@@ -1,0 +1,795 @@
+{
+  "images": [
+    {
+      "label": "historical-private",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\exhaustive\\binaries\\10b7483ac554b79c81c1039332a846bbd3e2ecac742b4de41e1dee56db900ffc.bin",
+      "SHA256": "10b7483ac554b79c81c1039332a846bbd3e2ecac742b4de41e1dee56db900ffc",
+      "bytes": 267536,
+      "ImageBase": 2006908928,
+      "APIs": [
+        {
+          "name": "_controlfp",
+          "RVA": 16750,
+          "instructions": [
+            {
+              "RVA": 16750,
+              "bytes": "8b442408",
+              "assembly": "mov eax, dword ptr [esp + 8]"
+            },
+            {
+              "RVA": 16754,
+              "bytes": "8b4c2404",
+              "assembly": "mov ecx, dword ptr [esp + 4]"
+            },
+            {
+              "RVA": 16758,
+              "bytes": "25fffff7ff",
+              "assembly": "and eax, 0xfff7ffff"
+            },
+            {
+              "RVA": 16763,
+              "bytes": "50",
+              "assembly": "push eax"
+            },
+            {
+              "RVA": 16764,
+              "bytes": "51",
+              "assembly": "push ecx"
+            },
+            {
+              "RVA": 16765,
+              "bytes": "e804000000",
+              "assembly": "call 0x779f4186"
+            },
+            {
+              "RVA": 16770,
+              "bytes": "83c408",
+              "assembly": "add esp, 8"
+            },
+            {
+              "RVA": 16773,
+              "bytes": "c3",
+              "assembly": "ret "
+            }
+          ],
+          "direct_calls": [
+            {
+              "RVA": 16774,
+              "bytes": "83ec04569bd97c24068b44240650e843ffffff8b4c241483c4048bf1234c240cf7d623f00bf156e8a2feffff668944240883c404d96c24048bc65e83c404c3578b7c24088b4c240cf7c1030000000f8531190100bafffefe7e8b0103d083f0ff33c28b1183c104a9000101810f854f1d0000891783c704ebdb8b4c2404f7c1030000000f85b94200008b01bafffefe7e03d083f0ff33c283c104a90001018174e88b41fc84c0742a84e4741ca90000ff000f84a8420000a9000000ff75cb8d41",
+              "assembly": [
+                "00004186: sub esp, 4",
+                "00004189: push esi",
+                "0000418a: wait ",
+                "0000418b: fnstcw word ptr [esp + 6]",
+                "0000418f: mov eax, dword ptr [esp + 6]",
+                "00004193: push eax",
+                "00004194: call 0x779f40dc",
+                "00004199: mov ecx, dword ptr [esp + 0x14]",
+                "0000419d: add esp, 4",
+                "000041a0: mov esi, ecx",
+                "000041a2: and ecx, dword ptr [esp + 0xc]",
+                "000041a6: not esi",
+                "000041a8: and esi, eax",
+                "000041aa: or esi, ecx",
+                "000041ac: push esi",
+                "000041ad: call 0x779f4054",
+                "000041b2: mov word ptr [esp + 8], ax",
+                "000041b7: add esp, 4",
+                "000041ba: fldcw word ptr [esp + 4]",
+                "000041be: mov eax, esi",
+                "000041c0: pop esi",
+                "000041c1: add esp, 4",
+                "000041c4: ret ",
+                "000041c5: push edi",
+                "000041c6: mov edi, dword ptr [esp + 8]",
+                "000041ca: mov ecx, dword ptr [esp + 0xc]",
+                "000041ce: test ecx, 3",
+                "000041d4: jne 0x77a05b0b",
+                "000041da: mov edx, 0x7efefeff",
+                "000041df: mov eax, dword ptr [ecx]",
+                "000041e1: add edx, eax",
+                "000041e3: xor eax, 0xffffffff",
+                "000041e6: xor eax, edx",
+                "000041e8: mov edx, dword ptr [ecx]",
+                "000041ea: add ecx, 4",
+                "000041ed: test eax, 0x81010100",
+                "000041f2: jne 0x779f5f47",
+                "000041f8: mov dword ptr [edi], edx",
+                "000041fa: add edi, 4",
+                "000041fd: jmp 0x779f41da",
+                "000041ff: mov ecx, dword ptr [esp + 4]",
+                "00004203: test ecx, 3",
+                "00004209: jne 0x779f84c8",
+                "0000420f: mov eax, dword ptr [ecx]",
+                "00004211: mov edx, 0x7efefeff",
+                "00004216: add edx, eax",
+                "00004218: xor eax, 0xffffffff",
+                "0000421b: xor eax, edx",
+                "0000421d: add ecx, 4",
+                "00004220: test eax, 0x81010100",
+                "00004225: je 0x779f420f",
+                "00004227: mov eax, dword ptr [ecx - 4]",
+                "0000422a: test al, al",
+                "0000422c: je 0x779f4258",
+                "0000422e: test ah, ah",
+                "00004230: je 0x779f424e",
+                "00004232: test eax, 0xff0000",
+                "00004237: je 0x779f84e5",
+                "0000423d: test eax, 0xff000000",
+                "00004242: jne 0x779f420f"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "_control87",
+          "RVA": 16774,
+          "instructions": [
+            {
+              "RVA": 16774,
+              "bytes": "83ec04",
+              "assembly": "sub esp, 4"
+            },
+            {
+              "RVA": 16777,
+              "bytes": "56",
+              "assembly": "push esi"
+            },
+            {
+              "RVA": 16778,
+              "bytes": "9b",
+              "assembly": "wait "
+            },
+            {
+              "RVA": 16779,
+              "bytes": "d97c2406",
+              "assembly": "fnstcw word ptr [esp + 6]"
+            },
+            {
+              "RVA": 16783,
+              "bytes": "8b442406",
+              "assembly": "mov eax, dword ptr [esp + 6]"
+            },
+            {
+              "RVA": 16787,
+              "bytes": "50",
+              "assembly": "push eax"
+            },
+            {
+              "RVA": 16788,
+              "bytes": "e843ffffff",
+              "assembly": "call 0x779f40dc"
+            },
+            {
+              "RVA": 16793,
+              "bytes": "8b4c2414",
+              "assembly": "mov ecx, dword ptr [esp + 0x14]"
+            },
+            {
+              "RVA": 16797,
+              "bytes": "83c404",
+              "assembly": "add esp, 4"
+            },
+            {
+              "RVA": 16800,
+              "bytes": "8bf1",
+              "assembly": "mov esi, ecx"
+            },
+            {
+              "RVA": 16802,
+              "bytes": "234c240c",
+              "assembly": "and ecx, dword ptr [esp + 0xc]"
+            },
+            {
+              "RVA": 16806,
+              "bytes": "f7d6",
+              "assembly": "not esi"
+            },
+            {
+              "RVA": 16808,
+              "bytes": "23f0",
+              "assembly": "and esi, eax"
+            },
+            {
+              "RVA": 16810,
+              "bytes": "0bf1",
+              "assembly": "or esi, ecx"
+            },
+            {
+              "RVA": 16812,
+              "bytes": "56",
+              "assembly": "push esi"
+            },
+            {
+              "RVA": 16813,
+              "bytes": "e8a2feffff",
+              "assembly": "call 0x779f4054"
+            },
+            {
+              "RVA": 16818,
+              "bytes": "6689442408",
+              "assembly": "mov word ptr [esp + 8], ax"
+            },
+            {
+              "RVA": 16823,
+              "bytes": "83c404",
+              "assembly": "add esp, 4"
+            },
+            {
+              "RVA": 16826,
+              "bytes": "d96c2404",
+              "assembly": "fldcw word ptr [esp + 4]"
+            },
+            {
+              "RVA": 16830,
+              "bytes": "8bc6",
+              "assembly": "mov eax, esi"
+            },
+            {
+              "RVA": 16832,
+              "bytes": "5e",
+              "assembly": "pop esi"
+            },
+            {
+              "RVA": 16833,
+              "bytes": "83c404",
+              "assembly": "add esp, 4"
+            },
+            {
+              "RVA": 16836,
+              "bytes": "c3",
+              "assembly": "ret "
+            }
+          ],
+          "direct_calls": [
+            {
+              "RVA": 16604,
+              "bytes": "668b54240433c0f6c2017405b810000000f6c204740383c808f6c208740383c804f6c210740383c802f6c220740383c801f6c20274050d0000080033c9668bca81e1000c000081f9000400000f846843000081f9000800000f846643000081f9000c00000f846443000033c9668bca81e1000300000f845d43000081f90002000075050d00000100f6c6100f8551430000c38b4424088b4c240425fffff7ff5051e80400000083c408c383ec04569bd97c24068b44240650e843ffffff8b4c24",
+              "assembly": [
+                "000040dc: mov dx, word ptr [esp + 4]",
+                "000040e1: xor eax, eax",
+                "000040e3: test dl, 1",
+                "000040e6: je 0x779f40ed",
+                "000040e8: mov eax, 0x10",
+                "000040ed: test dl, 4",
+                "000040f0: je 0x779f40f5",
+                "000040f2: or eax, 8",
+                "000040f5: test dl, 8",
+                "000040f8: je 0x779f40fd",
+                "000040fa: or eax, 4",
+                "000040fd: test dl, 0x10",
+                "00004100: je 0x779f4105",
+                "00004102: or eax, 2",
+                "00004105: test dl, 0x20",
+                "00004108: je 0x779f410d",
+                "0000410a: or eax, 1",
+                "0000410d: test dl, 2",
+                "00004110: je 0x779f4117",
+                "00004112: or eax, 0x80000",
+                "00004117: xor ecx, ecx",
+                "00004119: mov cx, dx",
+                "0000411c: and ecx, 0xc00",
+                "00004122: cmp ecx, 0x400",
+                "00004128: je 0x779f8496",
+                "0000412e: cmp ecx, 0x800",
+                "00004134: je 0x779f84a0",
+                "0000413a: cmp ecx, 0xc00",
+                "00004140: je 0x779f84aa",
+                "00004146: xor ecx, ecx",
+                "00004148: mov cx, dx",
+                "0000414b: and ecx, 0x300",
+                "00004151: je 0x779f84b4",
+                "00004157: cmp ecx, 0x200",
+                "0000415d: jne 0x779f4164",
+                "0000415f: or eax, 0x10000",
+                "00004164: test dh, 0x10",
+                "00004167: jne 0x779f84be",
+                "0000416d: ret ",
+                "0000416e: mov eax, dword ptr [esp + 8]",
+                "00004172: mov ecx, dword ptr [esp + 4]",
+                "00004176: and eax, 0xfff7ffff",
+                "0000417b: push eax",
+                "0000417c: push ecx",
+                "0000417d: call 0x779f4186",
+                "00004182: add esp, 8",
+                "00004185: ret ",
+                "00004186: sub esp, 4",
+                "00004189: push esi",
+                "0000418a: wait ",
+                "0000418b: fnstcw word ptr [esp + 6]",
+                "0000418f: mov eax, dword ptr [esp + 6]",
+                "00004193: push eax",
+                "00004194: call 0x779f40dc"
+              ]
+            },
+            {
+              "RVA": 16468,
+              "bytes": "6633c08b542404f6c210740466b80100f6c20874020c04f6c20474020c08f6c20274020c10f6c20174020c20f7c20000080074020c028bca81e10003000081f9000100000f84d043000081f9000200000f84cc43000081f9000300000f84c84300008bca81e1000003000f84c243000081f900000100750380cc02f7c2000004000f85b3430000c3668b54240433c0f6c2017405b810000000f6c204740383c808f6c208740383c804f6c210740383c802f6c220740383c801f6c20274050d00",
+              "assembly": [
+                "00004054: xor ax, ax",
+                "00004057: mov edx, dword ptr [esp + 4]",
+                "0000405b: test dl, 0x10",
+                "0000405e: je 0x779f4064",
+                "00004060: mov ax, 1",
+                "00004064: test dl, 8",
+                "00004067: je 0x779f406b",
+                "00004069: or al, 4",
+                "0000406b: test dl, 4",
+                "0000406e: je 0x779f4072",
+                "00004070: or al, 8",
+                "00004072: test dl, 2",
+                "00004075: je 0x779f4079",
+                "00004077: or al, 0x10",
+                "00004079: test dl, 1",
+                "0000407c: je 0x779f4080",
+                "0000407e: or al, 0x20",
+                "00004080: test edx, 0x80000",
+                "00004086: je 0x779f408a",
+                "00004088: or al, 2",
+                "0000408a: mov ecx, edx",
+                "0000408c: and ecx, 0x300",
+                "00004092: cmp ecx, 0x100",
+                "00004098: je 0x779f846e",
+                "0000409e: cmp ecx, 0x200",
+                "000040a4: je 0x779f8476",
+                "000040aa: cmp ecx, 0x300",
+                "000040b0: je 0x779f847e",
+                "000040b6: mov ecx, edx",
+                "000040b8: and ecx, 0x30000",
+                "000040be: je 0x779f8486",
+                "000040c4: cmp ecx, 0x10000",
+                "000040ca: jne 0x779f40cf",
+                "000040cc: or ah, 2",
+                "000040cf: test edx, 0x40000",
+                "000040d5: jne 0x779f848e",
+                "000040db: ret ",
+                "000040dc: mov dx, word ptr [esp + 4]",
+                "000040e1: xor eax, eax",
+                "000040e3: test dl, 1",
+                "000040e6: je 0x779f40ed",
+                "000040e8: mov eax, 0x10",
+                "000040ed: test dl, 4",
+                "000040f0: je 0x779f40f5",
+                "000040f2: or eax, 8",
+                "000040f5: test dl, 8",
+                "000040f8: je 0x779f40fd",
+                "000040fa: or eax, 4",
+                "000040fd: test dl, 0x10",
+                "00004100: je 0x779f4105",
+                "00004102: or eax, 2",
+                "00004105: test dl, 0x20",
+                "00004108: je 0x779f410d",
+                "0000410a: or eax, 1",
+                "0000410d: test dl, 2",
+                "00004110: je 0x779f4117"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "installed-system32",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\exhaustive\\binaries\\0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3.bin",
+      "SHA256": "0a94de325d750e80463ea40e2731177f0f192fd1d7ce5807b185bb34f62af3f3",
+      "bytes": 286773,
+      "ImageBase": 2013265920,
+      "APIs": [
+        {
+          "name": "_controlfp",
+          "RVA": 7881,
+          "instructions": [
+            {
+              "RVA": 7881,
+              "bytes": "8b442408",
+              "assembly": "mov eax, dword ptr [esp + 8]"
+            },
+            {
+              "RVA": 7885,
+              "bytes": "25fffff7ff",
+              "assembly": "and eax, 0xfff7ffff"
+            },
+            {
+              "RVA": 7890,
+              "bytes": "50",
+              "assembly": "push eax"
+            },
+            {
+              "RVA": 7891,
+              "bytes": "ff742408",
+              "assembly": "push dword ptr [esp + 8]"
+            },
+            {
+              "RVA": 7895,
+              "bytes": "e803000000",
+              "assembly": "call 0x78001edf"
+            },
+            {
+              "RVA": 7900,
+              "bytes": "59",
+              "assembly": "pop ecx"
+            },
+            {
+              "RVA": 7901,
+              "bytes": "59",
+              "assembly": "pop ecx"
+            },
+            {
+              "RVA": 7902,
+              "bytes": "c3",
+              "assembly": "ret "
+            }
+          ],
+          "direct_calls": [
+            {
+              "RVA": 7903,
+              "bytes": "558bec51569bd97dfcff75fce8240000008bf08b450cf7d023f08b450823450c0bf056e8800000005989450c59d96d0c8bc65ec9c3538b5c240833c055f6c3015774036a1058f6c30474020c08f6c30874020c04f6c31074020c02f6c32074020c01f6c30274050d000008000fb7cb568bd1be000c0000bf0003000023d6bd000200000f854b01010023cf5e0f84700101003bcd75050d000001005f5df6c7105b0f8565010100c3538b5c240833c056f6c310740140f6c30874020c04f6c304",
+              "assembly": [
+                "00001edf: push ebp",
+                "00001ee0: mov ebp, esp",
+                "00001ee2: push ecx",
+                "00001ee3: push esi",
+                "00001ee4: wait ",
+                "00001ee5: fnstcw word ptr [ebp - 4]",
+                "00001ee8: push dword ptr [ebp - 4]",
+                "00001eeb: call 0x78001f14",
+                "00001ef0: mov esi, eax",
+                "00001ef2: mov eax, dword ptr [ebp + 0xc]",
+                "00001ef5: not eax",
+                "00001ef7: and esi, eax",
+                "00001ef9: mov eax, dword ptr [ebp + 8]",
+                "00001efc: and eax, dword ptr [ebp + 0xc]",
+                "00001eff: or esi, eax",
+                "00001f01: push esi",
+                "00001f02: call 0x78001f87",
+                "00001f07: pop ecx",
+                "00001f08: mov dword ptr [ebp + 0xc], eax",
+                "00001f0b: pop ecx",
+                "00001f0c: fldcw word ptr [ebp + 0xc]",
+                "00001f0f: mov eax, esi",
+                "00001f11: pop esi",
+                "00001f12: leave ",
+                "00001f13: ret ",
+                "00001f14: push ebx",
+                "00001f15: mov ebx, dword ptr [esp + 8]",
+                "00001f19: xor eax, eax",
+                "00001f1b: push ebp",
+                "00001f1c: test bl, 1",
+                "00001f1f: push edi",
+                "00001f20: je 0x78001f25",
+                "00001f22: push 0x10",
+                "00001f24: pop eax",
+                "00001f25: test bl, 4",
+                "00001f28: je 0x78001f2c",
+                "00001f2a: or al, 8",
+                "00001f2c: test bl, 8",
+                "00001f2f: je 0x78001f33",
+                "00001f31: or al, 4",
+                "00001f33: test bl, 0x10",
+                "00001f36: je 0x78001f3a",
+                "00001f38: or al, 2",
+                "00001f3a: test bl, 0x20",
+                "00001f3d: je 0x78001f41",
+                "00001f3f: or al, 1",
+                "00001f41: test bl, 2",
+                "00001f44: je 0x78001f4b",
+                "00001f46: or eax, 0x80000",
+                "00001f4b: movzx ecx, bx",
+                "00001f4e: push esi",
+                "00001f4f: mov edx, ecx",
+                "00001f51: mov esi, 0xc00",
+                "00001f56: mov edi, 0x300",
+                "00001f5b: and edx, esi",
+                "00001f5d: mov ebp, 0x200",
+                "00001f62: jne 0x780120b3",
+                "00001f68: and ecx, edi",
+                "00001f6a: pop esi",
+                "00001f6b: je 0x780120e1",
+                "00001f71: cmp ecx, ebp",
+                "00001f73: jne 0x78001f7a",
+                "00001f75: or eax, 0x10000",
+                "00001f7a: pop edi",
+                "00001f7b: pop ebp",
+                "00001f7c: test bh, 0x10",
+                "00001f7f: pop ebx",
+                "00001f80: jne 0x780120eb",
+                "00001f86: ret ",
+                "00001f87: push ebx",
+                "00001f88: mov ebx, dword ptr [esp + 8]",
+                "00001f8c: xor eax, eax",
+                "00001f8e: push esi",
+                "00001f8f: test bl, 0x10",
+                "00001f92: je 0x78001f95",
+                "00001f94: inc eax",
+                "00001f95: test bl, 8",
+                "00001f98: je 0x78001f9c",
+                "00001f9a: or al, 4",
+                "00001f9c: test bl, 4"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "_control87",
+          "RVA": 7903,
+          "instructions": [
+            {
+              "RVA": 7903,
+              "bytes": "55",
+              "assembly": "push ebp"
+            },
+            {
+              "RVA": 7904,
+              "bytes": "8bec",
+              "assembly": "mov ebp, esp"
+            },
+            {
+              "RVA": 7906,
+              "bytes": "51",
+              "assembly": "push ecx"
+            },
+            {
+              "RVA": 7907,
+              "bytes": "56",
+              "assembly": "push esi"
+            },
+            {
+              "RVA": 7908,
+              "bytes": "9b",
+              "assembly": "wait "
+            },
+            {
+              "RVA": 7909,
+              "bytes": "d97dfc",
+              "assembly": "fnstcw word ptr [ebp - 4]"
+            },
+            {
+              "RVA": 7912,
+              "bytes": "ff75fc",
+              "assembly": "push dword ptr [ebp - 4]"
+            },
+            {
+              "RVA": 7915,
+              "bytes": "e824000000",
+              "assembly": "call 0x78001f14"
+            },
+            {
+              "RVA": 7920,
+              "bytes": "8bf0",
+              "assembly": "mov esi, eax"
+            },
+            {
+              "RVA": 7922,
+              "bytes": "8b450c",
+              "assembly": "mov eax, dword ptr [ebp + 0xc]"
+            },
+            {
+              "RVA": 7925,
+              "bytes": "f7d0",
+              "assembly": "not eax"
+            },
+            {
+              "RVA": 7927,
+              "bytes": "23f0",
+              "assembly": "and esi, eax"
+            },
+            {
+              "RVA": 7929,
+              "bytes": "8b4508",
+              "assembly": "mov eax, dword ptr [ebp + 8]"
+            },
+            {
+              "RVA": 7932,
+              "bytes": "23450c",
+              "assembly": "and eax, dword ptr [ebp + 0xc]"
+            },
+            {
+              "RVA": 7935,
+              "bytes": "0bf0",
+              "assembly": "or esi, eax"
+            },
+            {
+              "RVA": 7937,
+              "bytes": "56",
+              "assembly": "push esi"
+            },
+            {
+              "RVA": 7938,
+              "bytes": "e880000000",
+              "assembly": "call 0x78001f87"
+            },
+            {
+              "RVA": 7943,
+              "bytes": "59",
+              "assembly": "pop ecx"
+            },
+            {
+              "RVA": 7944,
+              "bytes": "89450c",
+              "assembly": "mov dword ptr [ebp + 0xc], eax"
+            },
+            {
+              "RVA": 7947,
+              "bytes": "59",
+              "assembly": "pop ecx"
+            },
+            {
+              "RVA": 7948,
+              "bytes": "d96d0c",
+              "assembly": "fldcw word ptr [ebp + 0xc]"
+            },
+            {
+              "RVA": 7951,
+              "bytes": "8bc6",
+              "assembly": "mov eax, esi"
+            },
+            {
+              "RVA": 7953,
+              "bytes": "5e",
+              "assembly": "pop esi"
+            },
+            {
+              "RVA": 7954,
+              "bytes": "c9",
+              "assembly": "leave "
+            },
+            {
+              "RVA": 7955,
+              "bytes": "c3",
+              "assembly": "ret "
+            }
+          ],
+          "direct_calls": [
+            {
+              "RVA": 7956,
+              "bytes": "538b5c240833c055f6c3015774036a1058f6c30474020c08f6c30874020c04f6c31074020c02f6c32074020c01f6c30274050d000008000fb7cb568bd1be000c0000bf0003000023d6bd000200000f854b01010023cf5e0f84700101003bcd75050d000001005f5df6c7105b0f8565010100c3538b5c240833c056f6c310740140f6c30874020c04f6c30474020c08f6c30274020c10f6c30174020c20f7c30000080074020c028bcbba0003000023cabe000200000f85260101008bcb81e100",
+              "assembly": [
+                "00001f14: push ebx",
+                "00001f15: mov ebx, dword ptr [esp + 8]",
+                "00001f19: xor eax, eax",
+                "00001f1b: push ebp",
+                "00001f1c: test bl, 1",
+                "00001f1f: push edi",
+                "00001f20: je 0x78001f25",
+                "00001f22: push 0x10",
+                "00001f24: pop eax",
+                "00001f25: test bl, 4",
+                "00001f28: je 0x78001f2c",
+                "00001f2a: or al, 8",
+                "00001f2c: test bl, 8",
+                "00001f2f: je 0x78001f33",
+                "00001f31: or al, 4",
+                "00001f33: test bl, 0x10",
+                "00001f36: je 0x78001f3a",
+                "00001f38: or al, 2",
+                "00001f3a: test bl, 0x20",
+                "00001f3d: je 0x78001f41",
+                "00001f3f: or al, 1",
+                "00001f41: test bl, 2",
+                "00001f44: je 0x78001f4b",
+                "00001f46: or eax, 0x80000",
+                "00001f4b: movzx ecx, bx",
+                "00001f4e: push esi",
+                "00001f4f: mov edx, ecx",
+                "00001f51: mov esi, 0xc00",
+                "00001f56: mov edi, 0x300",
+                "00001f5b: and edx, esi",
+                "00001f5d: mov ebp, 0x200",
+                "00001f62: jne 0x780120b3",
+                "00001f68: and ecx, edi",
+                "00001f6a: pop esi",
+                "00001f6b: je 0x780120e1",
+                "00001f71: cmp ecx, ebp",
+                "00001f73: jne 0x78001f7a",
+                "00001f75: or eax, 0x10000",
+                "00001f7a: pop edi",
+                "00001f7b: pop ebp",
+                "00001f7c: test bh, 0x10",
+                "00001f7f: pop ebx",
+                "00001f80: jne 0x780120eb",
+                "00001f86: ret ",
+                "00001f87: push ebx",
+                "00001f88: mov ebx, dword ptr [esp + 8]",
+                "00001f8c: xor eax, eax",
+                "00001f8e: push esi",
+                "00001f8f: test bl, 0x10",
+                "00001f92: je 0x78001f95",
+                "00001f94: inc eax",
+                "00001f95: test bl, 8",
+                "00001f98: je 0x78001f9c",
+                "00001f9a: or al, 4",
+                "00001f9c: test bl, 4",
+                "00001f9f: je 0x78001fa3",
+                "00001fa1: or al, 8",
+                "00001fa3: test bl, 2",
+                "00001fa6: je 0x78001faa",
+                "00001fa8: or al, 0x10",
+                "00001faa: test bl, 1",
+                "00001fad: je 0x78001fb1",
+                "00001faf: or al, 0x20",
+                "00001fb1: test ebx, 0x80000",
+                "00001fb7: je 0x78001fbb",
+                "00001fb9: or al, 2",
+                "00001fbb: mov ecx, ebx",
+                "00001fbd: mov edx, 0x300",
+                "00001fc2: and ecx, edx",
+                "00001fc4: mov esi, 0x200",
+                "00001fc9: jne 0x780120f5",
+                "00001fcf: mov ecx, ebx"
+              ]
+            },
+            {
+              "RVA": 8071,
+              "bytes": "538b5c240833c056f6c310740140f6c30874020c04f6c30474020c08f6c30274020c10f6c30174020c20f7c30000080074020c028bcbba0003000023cabe000200000f85260101008bcb81e1000003000f844401010081f90000010075020bc65ef7c3000004005b0f8533010100c36a04ff3510a90378e827f3ffff59a314a9037885c0590f84b8ce000033c9b890a603788b1514a9037889041183c02083c1043d10a903787cea33c9baa0a60378568bf18bc1c1fe0583e01f8b34b500a203",
+              "assembly": [
+                "00001f87: push ebx",
+                "00001f88: mov ebx, dword ptr [esp + 8]",
+                "00001f8c: xor eax, eax",
+                "00001f8e: push esi",
+                "00001f8f: test bl, 0x10",
+                "00001f92: je 0x78001f95",
+                "00001f94: inc eax",
+                "00001f95: test bl, 8",
+                "00001f98: je 0x78001f9c",
+                "00001f9a: or al, 4",
+                "00001f9c: test bl, 4",
+                "00001f9f: je 0x78001fa3",
+                "00001fa1: or al, 8",
+                "00001fa3: test bl, 2",
+                "00001fa6: je 0x78001faa",
+                "00001fa8: or al, 0x10",
+                "00001faa: test bl, 1",
+                "00001fad: je 0x78001fb1",
+                "00001faf: or al, 0x20",
+                "00001fb1: test ebx, 0x80000",
+                "00001fb7: je 0x78001fbb",
+                "00001fb9: or al, 2",
+                "00001fbb: mov ecx, ebx",
+                "00001fbd: mov edx, 0x300",
+                "00001fc2: and ecx, edx",
+                "00001fc4: mov esi, 0x200",
+                "00001fc9: jne 0x780120f5",
+                "00001fcf: mov ecx, ebx",
+                "00001fd1: and ecx, 0x30000",
+                "00001fd7: je 0x78012121",
+                "00001fdd: cmp ecx, 0x10000",
+                "00001fe3: jne 0x78001fe7",
+                "00001fe5: or eax, esi",
+                "00001fe7: pop esi",
+                "00001fe8: test ebx, 0x40000",
+                "00001fee: pop ebx",
+                "00001fef: jne 0x78012128",
+                "00001ff5: ret ",
+                "00001ff6: push 4",
+                "00001ff8: push dword ptr [0x7803a910]",
+                "00001ffe: call 0x7800132a",
+                "00002003: pop ecx",
+                "00002004: mov dword ptr [0x7803a914], eax",
+                "00002009: test eax, eax",
+                "0000200b: pop ecx",
+                "0000200c: je 0x7800eeca",
+                "00002012: xor ecx, ecx",
+                "00002014: mov eax, 0x7803a690",
+                "00002019: mov edx, dword ptr [0x7803a914]",
+                "0000201f: mov dword ptr [ecx + edx], eax",
+                "00002022: add eax, 0x20",
+                "00002025: add ecx, 4",
+                "00002028: cmp eax, 0x7803a910",
+                "0000202d: jl 0x78002019",
+                "0000202f: xor ecx, ecx",
+                "00002031: mov edx, 0x7803a6a0",
+                "00002036: push esi",
+                "00002037: mov esi, ecx",
+                "00002039: mov eax, ecx",
+                "0000203b: sar esi, 5",
+                "0000203e: and eax, 0x1f"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "historical_certificate_applies_to_System32": false,
+  "reason": "Different image identity; rebind real helper and reprove before any system integration"
+}

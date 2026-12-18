@@ -1,0 +1,16 @@
+Real guest #UD entry 0x80466480
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\test_indirect_native_trap.py", line 98, in <module>
+    try:u.emu_start(entry,ip+len(code),count=20000)
+        ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\xp486-cpuid\tools\python\unicorn\unicorn_py3\unicorn.py", line 766, in emu_start
+    raise UcError(status)
+unicorn.unicorn_py3.unicorn.UcError: Invalid memory read (UC_ERR_READ_UNMAPPED)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\test_indirect_native_trap.py", line 99, in <module>
+    except UcError as exc:raise AssertionError((item,seed,hex(u.reg_read(UC_X86_REG_EIP)),str(exc)))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'rva': 75238, 'size': 4, 'bytes': 'f00fc101', 'asm': 'lock xadd dword ptr [ecx], eax', 'op': 'xadd', 'source_register': 'eax', 'memory': {'base': 'ecx', 'index': '', 'scale': 1, 'displacement': 0}, 'evidence': 'observed-runtime-fault', 'domain': 'driver', 'module_name': 'afd.sys', 'preferred_base': 65536, 'instruction_relocations': [], 'module': {'checksum': 132230, 'image_size': 118880, 'sha256': '5c43ba799e6e07d46a195241bdd27d0b35290b0d493047632fa3207e9b566560'}, 'source_path': 'v15-audit/5c43ba799e6e07d4-afd.sys'}, 0, '0x8042ec0b', 'Invalid memory read (UC_ERR_READ_UNMAPPED)')

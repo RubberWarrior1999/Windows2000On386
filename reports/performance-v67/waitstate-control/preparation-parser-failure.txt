@@ -1,0 +1,27 @@
+V67_EXISTING_SLOT_RESET_VERIFIED
+QUALIFIED_DERIVED_SEED_REPLAYED C:\Users\user\Downloads\win2000-386-plan\reports\performance-v67\qualified-working-reference.json
+V67_CAMPAIGN_ACTIVATED waitstate-control
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import reset_qualified_working_v67 as s; s.main('v67-prefetch-two-seven-native-complete'); import activate_qualified_api_v67 as a; a.main('waitstate-control'); import configure_waitstate_control_v67 as c; c.main()
+                                                                                                                                                                                                                 ~~~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\configure_waitstate_control_v67.py", line 15, in main
+    parsed=configparser.ConfigParser(interpolation=None);parsed.read_string(before)
+                                                         ~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\configparser.py", line 787, in read_string
+    self.read_file(sfile, source)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\configparser.py", line 782, in read_file
+    self._read(f, source)
+    ~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\configparser.py", line 1079, in _read
+    ParsingError._raise_all(self._read_inner(fp, fpname))
+                            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\configparser.py", line 1107, in _read_inner
+    self._handle_rest(st, line, fpname)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\configparser.py", line 1131, in _handle_rest
+    raise MissingSectionHeaderError(fpname, st.lineno, line)
+configparser.MissingSectionHeaderError: File contains no section headers.
+file: '<string>', line: 1
+'confirm_exit = 0\n'

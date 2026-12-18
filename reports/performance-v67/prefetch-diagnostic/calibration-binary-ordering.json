@@ -1,0 +1,101 @@
+{
+  "status": "PINNED_REGISTER_LOOP_AND_QPC_ORDER_VERIFIED",
+  "exe_SHA256": "1a555be2ce4940b1856a8a187d469629125d5e461573a283c4822d70f742e2be",
+  "source_SHA256": "775276b494f6c2728fd0947c9fe21a2497b248965352f8699390a4fae16edf59",
+  "parent_ordering_SHA256": "4b8992972124e834804524018ba230e9e9a3b4d04b96c2ede01a6d57ed342bb5",
+  "checked_window": [
+    {
+      "VA": 4210153,
+      "bytes": "8b8570faffff",
+      "assembly": "mov eax, dword ptr [ebp - 0x590]"
+    },
+    {
+      "VA": 4210159,
+      "bytes": "ffd0",
+      "assembly": "call eax"
+    },
+    {
+      "VA": 4210161,
+      "bytes": "51",
+      "assembly": "push ecx"
+    },
+    {
+      "VA": 4210162,
+      "bytes": "85c0",
+      "assembly": "test eax, eax"
+    },
+    {
+      "VA": 4210164,
+      "bytes": "7403",
+      "assembly": "je 0x403df9"
+    },
+    {
+      "VA": 4210166,
+      "bytes": "83cb02",
+      "assembly": "or ebx, 2"
+    },
+    {
+      "VA": 4210169,
+      "bytes": "bf23c1ab67",
+      "assembly": "mov edi, 0x67abc123"
+    },
+    {
+      "VA": 4210174,
+      "bytes": "8b8558faffff",
+      "assembly": "mov eax, dword ptr [ebp - 0x5a8]"
+    },
+    {
+      "VA": 4210180,
+      "bytes": "69ff0d661900",
+      "assembly": "imul edi, edi, 0x19660d"
+    },
+    {
+      "VA": 4210186,
+      "bytes": "81c75ff36e3c",
+      "assembly": "add edi, 0x3c6ef35f"
+    },
+    {
+      "VA": 4210192,
+      "bytes": "83e801",
+      "assembly": "sub eax, 1"
+    },
+    {
+      "VA": 4210195,
+      "bytes": "75ef",
+      "assembly": "jne 0x403e04"
+    },
+    {
+      "VA": 4210197,
+      "bytes": "8d85a0faffff",
+      "assembly": "lea eax, [ebp - 0x560]"
+    },
+    {
+      "VA": 4210203,
+      "bytes": "890424",
+      "assembly": "mov dword ptr [esp], eax"
+    },
+    {
+      "VA": 4210206,
+      "bytes": "8b8570faffff",
+      "assembly": "mov eax, dword ptr [ebp - 0x590]"
+    },
+    {
+      "VA": 4210212,
+      "bytes": "ffd0",
+      "assembly": "call eax"
+    }
+  ],
+  "checked_pointer_assignment": [
+    {
+      "VA": 4208781,
+      "bytes": "a160524100",
+      "assembly": "mov eax, dword ptr [0x415260]"
+    },
+    {
+      "VA": 4208786,
+      "bytes": "898570faffff",
+      "assembly": "mov dword ptr [ebp - 0x590], eax"
+    }
+  ],
+  "no_runtime_memory_accessed": true
+}

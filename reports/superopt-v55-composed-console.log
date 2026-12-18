@@ -1,0 +1,9 @@
+SSA BEAM MUL32-full64 0 2640 False
+SSA BEAM MUL16-full32 0 3960 False
+SSA BEAM MUL8-full16 0 1220 False
+SSA BEAM IMUL64-signed 0 2440 False
+SSA BEAM chain-3 1 1320 False
+SSA BEAM chain-5 1 1520 False
+SSA BEAM chain-8 1 1520 False
+SSA BEAM chain-12 1 1520 False
+SSA BEAM no-LEA-boolean 1 2030 False

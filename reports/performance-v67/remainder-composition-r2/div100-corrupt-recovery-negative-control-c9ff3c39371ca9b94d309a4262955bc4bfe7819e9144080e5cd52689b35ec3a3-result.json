@@ -1,0 +1,7 @@
+{
+  "name": "div100-corrupt-recovery-negative-control",
+  "result": "sat",
+  "expected": "sat",
+  "SHA256": "c9ff3c39371ca9b94d309a4262955bc4bfe7819e9144080e5cd52689b35ec3a3",
+  "model": "[esi = 0, edx = 0, eax = 0, ebx = 0]"
+}

@@ -1,0 +1,95 @@
+Private invisible 86Box process 22860
+Invisible checkpoint intel-dx4-100 30 seconds; [] bugcheck ['0x0']
+{
+  "bugcheck": [
+    "0x0"
+  ],
+  "processes": [],
+  "marker": "0x57e6d00d",
+  "completed_cases": 7,
+  "reset_EDX_signature": "0x483",
+  "cases": [
+    {
+      "processors": 1,
+      "status": "0x0",
+      "chosen": 0,
+      "stack": "0x90000",
+      "BOOL": 1,
+      "output_count": "0x1",
+      "CPU_level": 4,
+      "calls": 1
+    },
+    {
+      "processors": 2,
+      "status": "0x0",
+      "chosen": 0,
+      "stack": "0x90000",
+      "BOOL": 1,
+      "output_count": "0x2",
+      "CPU_level": 4,
+      "calls": 1
+    },
+    {
+      "processors": 0,
+      "status": "0x0",
+      "chosen": 0,
+      "stack": "0x90000",
+      "BOOL": 1,
+      "output_count": "0x0",
+      "CPU_level": 4,
+      "calls": 1
+    },
+    {
+      "processors": 32,
+      "status": "0x0",
+      "chosen": 0,
+      "stack": "0x90000",
+      "BOOL": 1,
+      "output_count": "0x20",
+      "CPU_level": 4,
+      "calls": 1
+    },
+    {
+      "processors": 255,
+      "status": "0x0",
+      "chosen": 0,
+      "stack": "0x90000",
+      "BOOL": 1,
+      "output_count": "0xffffffff",
+      "CPU_level": 4,
+      "calls": 1
+    },
+    {
+      "processors": 1,
+      "status": "0xc0000001",
+      "chosen": 0,
+      "stack": "0x90000",
+      "BOOL": 0,
+      "output_count": "0x0",
+      "CPU_level": 4,
+      "calls": 1
+    },
+    {
+      "processors": 1,
+      "status": "0x1",
+      "chosen": 0,
+      "stack": "0x90000",
+      "BOOL": 1,
+      "output_count": "0x1",
+      "CPU_level": 4,
+      "calls": 1
+    }
+  ],
+  "engine": "86Box 5.2",
+  "cpu": "intel-dx4-100",
+  "invisible": true,
+  "private_desktop_never_activated": true,
+  "gui_input_used": false,
+  "host_screenshots_used": false,
+  "stopped_snapshot": false,
+  "pid": 22860,
+  "elapsed_seconds": 30,
+  "logon_subsystem_started_at_seconds": null,
+  "first_capture_not_before_seconds": 0,
+  "logon_subsystem_observed_seconds": 0
+}

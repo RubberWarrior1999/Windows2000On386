@@ -1,0 +1,16 @@
+{
+  "status": "CPU_BOOT_INCOMPLETE_OR_FAILED",
+  "profile": "dx2",
+  "stages": [],
+  "host_result": {
+    "status": "INCOMPLETE",
+    "checkpoints": [],
+    "native_shutdown": false,
+    "forced_owned_close": false,
+    "error": "AssertionError('VM exited before native certificate')",
+    "elapsed_host_seconds": 1079.7755644998979
+  },
+  "physical_hardware_certified": false,
+  "comparative_performance_measured": false,
+  "prolonged_stability_certified": false
+}

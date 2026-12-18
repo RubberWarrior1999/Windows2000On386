@@ -1,0 +1,82 @@
+[
+  {
+    "RVA": "4E8E9",
+    "candidate": "XADD F",
+    "before": 271,
+    "after": 264,
+    "Am386_direct": 4.002,
+    "DX2_direct": 1.956,
+    "scope": "6 divergent PDE fault frames",
+    "certified": 0
+  },
+  {
+    "RVA": "4E8E9",
+    "candidate": "XADD S",
+    "before": 271,
+    "after": 266,
+    "Am386_direct": 4.002,
+    "DX2_direct": null,
+    "scope": "30 matched fault frames",
+    "certified": 0
+  },
+  {
+    "RVA": "64250",
+    "candidate": "CAS",
+    "before": 962,
+    "after": 944,
+    "Am386_direct": 9.973,
+    "DX2_direct": 4.994,
+    "scope": "conditional UP",
+    "certified": 0
+  },
+  {
+    "RVA": "AAB4B",
+    "candidate": "XCHG",
+    "before": 287,
+    "after": 281,
+    "Am386_direct": 7.99,
+    "DX2_direct": 2.002,
+    "scope": "private frame",
+    "certified": 0
+  },
+  {
+    "RVA": "24628",
+    "candidate": "QPC MOV",
+    "before": 4,
+    "after": 3,
+    "Am386_direct": 0,
+    "DX2_direct": 0,
+    "scope": "timing below threshold",
+    "certified": 0
+  },
+  {
+    "RVA": "24628",
+    "candidate": "QPC PUSH",
+    "before": 4,
+    "after": 1,
+    "Am386_direct": 1.997,
+    "DX2_direct": 1.001,
+    "scope": "EAX divergence",
+    "certified": 0
+  },
+  {
+    "RVA": "361EC",
+    "candidate": "WIN32K",
+    "before": 49,
+    "after": 49,
+    "Am386_direct": null,
+    "DX2_direct": null,
+    "scope": "DF=0",
+    "certified": 0
+  },
+  {
+    "RVA": "1D698",
+    "candidate": "MDL",
+    "before": 65,
+    "after": 54,
+    "Am386_direct": null,
+    "DX2_direct": null,
+    "scope": "length zero divergence",
+    "certified": 0
+  }
+]

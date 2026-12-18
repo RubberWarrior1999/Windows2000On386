@@ -1,0 +1,32 @@
+{
+  "source_system_sha256": "10dac1e1ff5341c4cc214e5f68b6ec44eb3833856302f1d3c5f659dfb07b3d68",
+  "changes": [
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0a03",
+      "name": "Service",
+      "type": 1,
+      "value": "PCI"
+    },
+    {
+      "key": "ControlSet001\\Control\\CriticalDeviceDatabase\\*pnp0a03",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E97D-E325-11CE-BFC1-08002BE10318}"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0a03",
+      "name": "Service",
+      "type": 1,
+      "value": "PCI"
+    },
+    {
+      "key": "ControlSet002\\Control\\CriticalDeviceDatabase\\*pnp0a03",
+      "name": "ClassGUID",
+      "type": 1,
+      "value": "{4D36E97D-E325-11CE-BFC1-08002BE10318}"
+    }
+  ],
+  "reason": "PCI root bus binding absent; loaded PCI driver has no device objects at STOP 7B",
+  "disk": "C:\\Users\\user\\Downloads\\win2000-386-plan\\vm\\windows2000-386-v24\\windows2000-v24-2gb.img",
+  "source_v23_not_modified": true
+}

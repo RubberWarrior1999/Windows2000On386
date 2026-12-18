@@ -1,0 +1,2 @@
+{'/BX66CTL.TXT': {'passed': None, 'qualified': None, 'failures': None, 'bytes': 361}, '/RTL66.TXT': {'passed': False, 'qualified': False, 'failures': None, 'bytes': 2857}, '/DXT66R4.TXT': {'passed': True, 'qualified': True, 'failures': None, 'bytes': 129000}, '/DXT61.TXT': {'passed': True, 'qualified': True, 'failures': None, 'bytes': 13747}}
+Compiled thread callback regression PASS 8 cases 4096 API calls

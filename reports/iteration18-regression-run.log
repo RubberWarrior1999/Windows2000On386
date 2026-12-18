@@ -1,0 +1,15 @@
+Running test_kernel_386.py
+Test binaries verified: 18 shim
+Passed test_kernel_386.py
+Running test_cr4_diagnostics.py
+Passed test_cr4_diagnostics.py
+Running test_cow_v10.py
+Test binaries verified: 18 cow
+Passed test_cow_v10.py
+Running test_interlocked_v10.py
+Test binaries verified: 18 interlocked
+Passed test_interlocked_v10.py
+Running test_shlwapi_v14.py
+Passed test_shlwapi_v14.py
+Running test_indirect_native_trap.py
+Passed test_indirect_native_trap.py

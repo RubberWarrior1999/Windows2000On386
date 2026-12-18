@@ -1,0 +1,26 @@
+{
+  "status": "EXACT_WIN32K_RESTORED_BY_EOF_METADATA_ONLY_TEST_PENDING",
+  "source_archive": "v66-original52-native-crash",
+  "path": "/WINNT.1/SYSTEM32/WIN32K.SYS",
+  "before_bytes": 1769472,
+  "after_bytes": 1650448,
+  "before_SHA256": "a40373d8231129dcce03ab5ba3ae68fb10a064b5cb79210c78f497fd33486016",
+  "after_SHA256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+  "checksum_valid_after": true,
+  "zero_tail_bytes": 119024,
+  "zero_tail_SHA256": "00e33573813ab9ee4234868cafc6487e9ce90f96c9a6054b07a3475972b39913",
+  "directory_offset": 45048832,
+  "directory_record_before": "57494e33324b2020535953201800b3a5283e865d0000b3a5283e5d3a00001b00",
+  "directory_record_after": "57494e33324b2020535953201800b3a5283e865d0000b3a5283e5d3a102f1900",
+  "only_written_offsets": [
+    45048860,
+    45048861,
+    45048862,
+    45048863
+  ],
+  "all_data_clusters_and_FAT_bytes_unchanged": true,
+  "dirty_flags_unchanged": true,
+  "Autochk_not_disabled": true,
+  "file_protection_not_disabled": true,
+  "full_RAW_copy_created": false
+}

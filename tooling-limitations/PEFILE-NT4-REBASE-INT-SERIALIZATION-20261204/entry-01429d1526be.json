@@ -1,0 +1,10 @@
+{
+  "issue": "PEFILE-NT4-REBASE-INT-SERIALIZATION-20261204",
+  "registry": "C:\\Users\\user\\Downloads\\x86-instrumentation-limitations\\registry.json",
+  "immutable_entry": {
+    "path": "C:\\Users\\user\\Downloads\\x86-instrumentation-limitations\\immutable\\objects\\01\\01429d1526be750893186c18ea074e534df1c117869a41bcb7eeba6b8a929fe8",
+    "sha256": "01429d1526be750893186c18ea074e534df1c117869a41bcb7eeba6b8a929fe8"
+  },
+  "local_reproduction_required": true,
+  "certificates_or_CPU_costs_transferred": false
+}

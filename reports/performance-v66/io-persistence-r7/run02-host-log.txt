@@ -1,0 +1,45 @@
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.55
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.55
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.55
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.55
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.54
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.49
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.96
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.96
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.96
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.96
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.02
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.05
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.06
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.06
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.08
+V66_IO_RUNNING checkpoint_hits 0 free_GB 80.8
+V66_IO_RUNNING checkpoint_hits 0 free_GB 80.01
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.98
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.98
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.98
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.98
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.98
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.98
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.45
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.45
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.44
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.44
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.44
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.44
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.44
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.45
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.45
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.45
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.45
+V66_IO_RUNNING checkpoint_hits 0 free_GB 79.41
+V66_IO_RUNNING checkpoint_hits 0 free_GB 78.73
+V66_IO_RUNNING checkpoint_hits 0 free_GB 76.09
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 286, in <module>
+    if pi.hProcess:
+    
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 230, in main
+    module_attempts.append(dict(attempt=attempt,error=repr(error)))
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Owned emulator exited before both checkpoints

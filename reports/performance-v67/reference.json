@@ -1,0 +1,47 @@
+{
+  "status": "PINNED_EXPERIMENTAL_REFERENCE_V66",
+  "unix": 1796579027.3601124,
+  "disk": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65r2-consumer-b2\\vm\\disk.img",
+  "SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "artifacts": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\slot-archives\\v66-timer200-native-recovery-final.json",
+      "SHA256": "231d5562745c028219a220103304e2e46b7528c5b9963c30d0f889c7337408b5"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v66-timer200-native-recovery-final-disk-CAS.json",
+      "SHA256": "0b3e44c51c71a3eb2f2347057aabf26afb35374f1ea4665291a0c4f0d452afd2"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\slot-archives\\v66-timer200-native-recovery-final-sidecars.zip",
+      "SHA256": "716abf0c6cae70c74c01cba1e30826939d436dd0af0292a7d2900f5b14cd47ff"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\boot-timer200\\recovery-analysis.json",
+      "SHA256": "e9eea68c913f39e3f10240470e6a2784aeb344232d9448da2c7d22ee564aaff3"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\boot-timer200\\profile.json",
+      "SHA256": "1935327a512caf311f0220bf2177983527074f6ab7bc28bdaa2b89618b8e5334"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\run06\\native-clean-shutdown-qualified.json",
+      "SHA256": "c87f119db405bd49ee17a1d9275e2f75b24f9781614db5b2111fcdf3b087e00a"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\run07\\native-clean-shutdown-qualified.json",
+      "SHA256": "69956ac3cc1cfca4f3e53c4a717cc03556a99f6ae5cd19e61b69dbd892dbb4ec"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\win32k-length-repair.json",
+      "SHA256": "c66ecbb2846ad27d90b311db1d09d16aed526eca8be200a7fd8c7e2c3f747ce6"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\private-crosslink-repair-04.json",
+      "SHA256": "201fe75221f083d64e12aafd4d690664e38f5a9f78d164bf36b3155c6828f18a"
+    }
+  ],
+  "qualification": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\reference-gate.json",
+  "not_a_production_release": true,
+  "source_reference_unchanged": true
+}

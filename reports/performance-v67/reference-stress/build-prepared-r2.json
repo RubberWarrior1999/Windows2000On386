@@ -1,0 +1,107 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_reference_stress_v67_r2.c",
+  "source_sha256": "8819923f81b40eab9588b2df2d17ccac6cc4622e65842ab507c0019dc3d395b7",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\reference-stress\\probe-pinned.exe",
+  "exe_sha256": "131f178f08397c51539abe68d4505f307989cc08aabbbf410b12e0f2469e9f15",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\reference-stress\\probe-pinned.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_reference_stress_v67_r2.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-lgdi32"
+  ],
+  "family": "reference-stress",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "phase_VA": 4231648,
+  "ready_VA": 4225280,
+  "rows_VA": 4225504,
+  "baseline_VA": 4225312,
+  "maintenance_VA": 4225440,
+  "diagnostic_VA": 4225024,
+  "stress_rows_VA": 4218880,
+  "extra_files": [],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    2,
+    3
+  ],
+  "has_timed_work": false,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 10800,
+  "checkpoint_guest_ms": 90000,
+  "stability_guest_ms_per_boot": 600000,
+  "source_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "system_DLLs_modified": false,
+  "private_CRTs_loaded": false,
+  "thread_diagnostic": "WaitAll return and immediate GetLastError; individual waits and exit codes; worker counters and hashes",
+  "errors_trigger_native_shutdown": true,
+  "source_headers": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\stability_reference_v67.h",
+      "SHA256": "d2fa0294c6a6f2e8cb0b01523c8d373104f2c6cf9d51967a10860259326a4b9b"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reference_threads_v67.h",
+      "SHA256": "fe14cf30e22b4e18067afd9dc7b69704c52de1b587d261714cf5f88d28b6159d"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_storage_integrity_v66.c",
+      "SHA256": "6bd05fe5e7d2b0aad84dceee36d5dd2ef112d99e94464deb1ed4f4d3d5d21a41"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\native_boot_check_v66.h",
+      "SHA256": "5c07b7b3fcc1a826ed0e871b213cd0f68ea6d7f768c61493d90772d9eeb8ef14"
+    }
+  ],
+  "snapshot_pages_pinned": true,
+  "original_prepared_not_executed": true
+}

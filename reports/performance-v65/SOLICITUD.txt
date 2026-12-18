@@ -1,0 +1,155 @@
+Continúa con Windows 2000 Performance v65 a partir del informe de contratos de CRYPT32 y módulos similares de v64.
+
+Conserva Strict, la ISO v43, el checkpoint funcional, las referencias protegidas y todos los resultados negativos.
+
+**1. Cierre del contrato de CRYPT32**
+
+Prioriza el candidato de seis bytes de CRYPT32 RVA 0xD56A.
+
+Continúa investigando:
+
+- Origen, propiedad y vida útil de los objetos.
+- Entradas públicas e internas.
+- Separación entre objetos y escrituras temporales de pila.
+- Entradas indirectas y observadores alcanzables.
+- Conservación de registros y flags observables.
+- Comportamiento durante excepciones, recuperación y reanudación.
+- Concurrencia y atomicidad.
+
+Aprovecha las 2.048 comparaciones CPL3, las cinco consultas UNSAT y los tres contraejemplos SAT existentes.
+
+Investiga si pueden cerrarse primero contratos correspondientes a consumidores concretos, sin generalizar automáticamente sus resultados a todas las exportaciones públicas.
+
+Mantén diferenciada la equivalencia normal de la equivalencia durante excepciones.
+
+**2. Biblioteca reutilizable de contratos**
+
+Adapta la metodología desarrollada en XP486 R11 y NT4 v47/v48.
+
+Construye resúmenes reutilizables sobre propiedad de objetos, asignaciones, referencias, conservación de registros, flags, pila, atomicidad y recuperación.
+
+Utiliza grafos de llamadas, SSA, análisis de dominancia, vivacidad y componentes fuertemente conexas para organizar las obligaciones.
+
+Prioriza demostrar las precondiciones en los llamadores reales y cerrar contratos completos.
+
+No traslades automáticamente certificados entre sistemas operativos o DLL diferentes.
+
+**3. Priorización por frecuencia dinámica**
+
+Concentra inicialmente la investigación en:
+
+- CRYPT32 0xD56A: 4.695 entregas #UD asociadas.
+- RPCRT4 0x18527: 1.209.
+- RPCRT4 0xD299: 1.044.
+- ADVAPI32 0x18CAD: 484.
+- RPCRT4 0x1D8FB: 155.
+
+Obtén frecuencias verificadas, identidad y generaciones de las imágenes, llamadas completadas y condiciones reales de ejecución.
+
+Determina si los consumidores comparten contratos reutilizables relacionados con contadores de referencias y resultados no utilizados.
+
+No interpretes automáticamente las entregas #UD como llamadas completadas ni extrapoles sus frecuencias a todo Windows.
+
+**4. Validación en Windows 2000 sobre el Am386**
+
+Prepara pruebas privadas que comparen el comportamiento original y las alternativas experimentales dentro del sistema operativo.
+
+Incluye las condiciones normales y las garantías de memoria, concurrencia, recuperación y depuración que continúan pendientes.
+
+Conserva los comportamientos originales de protección de memoria, COW, páginas de guarda y excepciones.
+
+Distingue las pruebas de instrucciones realizadas en Unicorn de las pruebas que ejercitan el manejador #UD real de Windows 2000.
+
+No modifiques los mecanismos de protección para conseguir que las alternativas pasen las pruebas.
+
+**5. Medición del ahorro real**
+
+Mide el camino completo de las operaciones originales y alternativas desde Ring 3.
+
+Utiliza el mismo llamador, condiciones iniciales, alineación, arnés temporal y cargas equivalentes.
+
+Incluye controles A/A, órdenes ABBA/BAAB y arranques independientes.
+
+Separa, cuando pueda medirse legítimamente:
+
+- Costo de preparación de argumentos.
+- Costo de llamada y retorno.
+- Costo del manejador de instrucciones incompatibles.
+- Costo de la operación atómica.
+- Costo total observado por el consumidor.
+
+Compara Am386 DX-40, DX2-66, DX4-100 y Am5x86-133/160.
+
+No presupongas que una alternativa favorable al 386 también beneficia a procesadores con XADD nativo.
+
+No importes las cifras de NT4 ni las mediciones CPL0 de los auxiliares XCHG.
+
+**6. Consolidación de las 227 alternativas**
+
+Conserva las 227 alternativas vinculadas a los 36 sitios de doce módulos.
+
+Organízalas en grupos semánticos para compartir demostraciones cuando corresponda, siguiendo la metodología de las 22 alternativas CX8 de XP486.
+
+Mantén independientes los efectos de cada codificación, referencias, reubicaciones, excepciones y rendimiento.
+
+Prioriza las variantes de longitud exacta que presenten contratos sencillos y ahorros dinámicos significativos.
+
+No amplíes indiscriminadamente el catálogo mientras las alternativas existentes carezcan de mediciones.
+
+**7. Contratos de reubicación**
+
+Conserva las 108 cargas simuladas y los 35 controles negativos de v64.
+
+Comprueba las reubicaciones y referencias de cada candidato antes de considerar su integración.
+
+Cuando exista una variante suficientemente certificada, verifica su comportamiento en una copia privada mediante cargas a distintas bases y comprobación de integridad.
+
+Mantén separados los resultados de simulación de los obtenidos mediante el cargador real de Windows.
+
+No modifiques las DLL originales ni desactives mecanismos de integridad o protección del sistema.
+
+**8. Continuación de las optimizaciones anteriores**
+
+Mantén abiertas las líneas de investigación relacionadas con:
+
+- NTOSKRNL 0x53DCD y sus 47.184 entregas #UD observadas anteriormente.
+- Los dos sitios frecuentes de KERNEL32.
+- Los 21 contextos de convergencia de flags identificados mediante SSA.
+- Las alternativas XCHG de cuatro, cinco y seis bytes.
+- Los guardados y restauraciones redundantes de flags.
+- Las simplificaciones booleanas y multiplicaciones por constantes.
+
+Reutiliza los métodos matemáticos y las herramientas desarrolladas para NT4 y XP486, pero genera certificados y mediciones específicos de Windows 2000.
+
+No presupongas que los resultados anteriores siguen siendo válidos bajo configuraciones distintas.
+
+**9. Matriz de aceptación y frontera de Pareto**
+
+Construye una matriz que distinga para cada candidato:
+
+- Frecuencia dinámica verificada.
+- Ahorro de ciclos por operación.
+- Reducción acumulada estimada y medida.
+- Tamaño original y alternativo.
+- Contratos locales y transitivos.
+- Reubicaciones y referencias.
+- Pruebas funcionales.
+- Resultados negativos.
+- Compatibilidad por procesador.
+- Bloqueos de integración.
+
+Utiliza una frontera de Pareto para priorizar las alternativas según rendimiento, tamaño y complejidad de certificación.
+
+No descartes una alternativa únicamente por ser más larga ni declares dominante otra sin mediciones comparables.
+
+**10. Primera integración experimental**
+
+Cuando se cierre suficientemente el contrato de algún candidato, prepara una copia experimental independiente y realiza pruebas A/B funcionales y de rendimiento.
+
+Comprueba estabilidad, gráficos, concurrencia, almacenamiento, administración de memoria y funcionamiento de los componentes afectados.
+
+Mantén separados los bytes potenciales, certificados, asignados y reutilizados.
+
+El objetivo es reducir progresivamente la dependencia del manejador #UD mediante instrucciones nativas del 386, conservando la semántica, atomicidad, estabilidad y protecciones originales de Windows 2000.
+
+No promociones una nueva ISO mientras existan obligaciones relevantes abiertas.

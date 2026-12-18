@@ -1,0 +1,41 @@
+WINDOWS 2000 / Am386DX40 — V4
+
+ISO: Windows 2000 - 386 installer v4 experimental.iso
+SHA256: d4d97b7e88724975b0688101434231099735457d994b5cd475479cd01a15a1d7
+Acceso directo: Windows 2000 - 386 v4.lnk
+Configuración: vm/windows2000-386-v4/86box.cfg
+CPU: Am386DX40, 387, una CPU, 32 MiB, dynarec desactivado.
+
+Ambos kernels contienen el shim propio de Windows 2000, situado antes de las
+relocaciones. Se emulan XADD, CMPXCHG y BSWAP de 32 bits en sitios exactos;
+INVLPG usa recarga de CR3. Se preserva el marco y las banderas. Los sitios
+desconocidos conservan #UD; las páginas ausentes/no escribibles utilizan #PF
+nativo antes de reintentar. En usuario se verifican permisos de código/datos
+y se usa su ESP guardado. Los controladores requieren identidad de módulo.
+
+V4 pasó 11.262 casos diferenciales/de error en ambos kernels. La ISO y los CAB
+se verificaron. En la VM se comprobaron familia 3, una CPU, shim residente
+idéntico al construido y salto correcto desde #UD. Superó el XADD inicial de
+v2 y el CMPXCHG de usuario en NTDLL que detenía v3. Se observaron dos reintentos
+de página. SETUPDD llegó a esperar teclado sin bugcheck ni #UD rechazados.
+BSWAP no se ejecutó durante esa etapa; su soporte está probado en Unicorn.
+
+El usuario observó una partición demasiado pequeña. Ahora el segundo disco
+windows2000-v4-2gb.img contiene una partición primaria de 2048 MiB exactos
+(2.147.483.648 bytes), inicialmente sin formato. El disco tiene 2160,703125 MiB
+para dejar espacio al MBR y a la alineación. Geometría emulada 4390/16/63;
+el CMOS privado coincide y su checksum es válido. La VM se reinició con él.
+En Setup se debe elegir la partición de 2048 MB del SEGUNDO disco. El primero
+es el auxiliar de arranque de 10 MB y se conserva. Setup formatea el destino.
+El disco anterior de 504 MiB y su configuración se guardaron como referencia.
+
+No se declara instalación completa, escritorio ni arranque instalado probado.
+La capacidad de ATA debe confirmarse dentro de Setup; la traducción del BIOS
+por encima de 1024 cilindros aún no está certificada para el arranque instalado.
+Los informes de reports distinguen pruebas semánticas y evidencia real de VM.
+
+Actualización: Setup muestra que no pudo formatear la partición. La captura
+registra #UD de usuario en 0100961D (CS 1B, ECX 0105EBF8, EDX 1, EAX 0).
+El sitio coincide con LOCK CMPXCHG [ECX],EDX de AUTOFMT.EXE RVA 961D,
+programa aún no admitido en v4. Se prepara v5 para comprobar esta causa.
+La partición de 2048 MiB existe; su formato e instalación siguen pendientes.

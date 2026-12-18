@@ -1,0 +1,91 @@
+{
+  "records": [
+    {
+      "revision": 26,
+      "bytes": 612364288,
+      "sha256": "87e841028cc58c2f98ea6458f18edc0d28c363998102dfa5b6916a42daa4d460",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v26.delta.gz",
+      "archive_SHA256": "b196609b74377d919bf58447765666edf62388e407728d80d56c0f6f8c2722a1"
+    },
+    {
+      "revision": 31,
+      "bytes": 613646336,
+      "sha256": "3eedddb9ef07a3cf176c966399bf68a8ff446c2f10ab04111630ce07bb722eb8",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v31.delta.gz",
+      "archive_SHA256": "910043024d7e14fb4ef1b7a6638eda1a7b61e72876e357f0c9bc061a95f523b7"
+    },
+    {
+      "revision": 32,
+      "bytes": 613662720,
+      "sha256": "c305dd00b49e26e83fcb931b688f52525d779be4a8f99783592f5f8268473bf0",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v32.delta.gz",
+      "archive_SHA256": "7cda51a3b1e841f1022f6f70b3d838167cd67f3e481eec0a82c87842b4bf689f"
+    },
+    {
+      "revision": 33,
+      "bytes": 613664768,
+      "sha256": "483b6a79dea7c89f3b42815b3b61d9923dc9d4ff6202458b7dfeea9dc29e4b25",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v33.delta.gz",
+      "archive_SHA256": "5f79690e0002558793649e5bb57f16309a95514ff64bea54c881d9dfbc2123ca"
+    },
+    {
+      "revision": 34,
+      "bytes": 613679104,
+      "sha256": "06e1898546daec319e45a159aafc30d55002594c4f0da3dd235d222bbe994320",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v34.delta.gz",
+      "archive_SHA256": "6ca26168081250e619309130f38395405f9291a8143d0ac3e551d6d1f2bbb282"
+    },
+    {
+      "revision": 35,
+      "bytes": 613890048,
+      "sha256": "06cf09cae9f933670c6bca834f42857860febe4e71b557ba8806ebfc0710b6cd",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v35.delta.gz",
+      "archive_SHA256": "39cb31b020621fee63d25a0c97b8486563fac70f09a9770cd71bbdb5437e9171"
+    },
+    {
+      "revision": 38,
+      "bytes": 613890048,
+      "sha256": "5ed56727b76d7ab0928502271b3fcdf21e323e6710c74b505bf3f0e05dbdb4c0",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v38.delta.gz",
+      "archive_SHA256": "cc0ca3669f24a7078b202f025f811d0a3f270ecc78956f4823567182006bbacc"
+    },
+    {
+      "revision": 39,
+      "bytes": 613890048,
+      "sha256": "8b82e0adddc1a0cbe160c8ceefc235df4b3eb079da55f5f6df1a75517904b21f",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v39.delta.gz",
+      "archive_SHA256": "d1dbb06c81ed294e1382f867b4b2ccd82473d46c824e18f8b93fc72caed53cec"
+    },
+    {
+      "revision": 40,
+      "bytes": 613890048,
+      "sha256": "619fd51c8d78ccc30b56c078aaa754b3a4a8076674c026d79b1afdbaf4b1d909",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v40.delta.gz",
+      "archive_SHA256": "a089e69752101ab920ff22f38c1920b72bb71f7616564338438b5c93e417cd25"
+    },
+    {
+      "revision": 41,
+      "bytes": 613881856,
+      "sha256": "7ee56fdcf12dfc762bd4e27d43c7fe61adf6a49899e62aa3a634574cdc74fc82",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v41.delta.gz",
+      "archive_SHA256": "5c9aa6fe8ecab2e33e46b4bb00b904375a90156db2b819a99f7453278dfaa71b"
+    },
+    {
+      "revision": 42,
+      "bytes": 613885952,
+      "sha256": "8779508449dd9ca4f900bd83b3731dc0257941cb58d0d37b7b15c73b548c11ff",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v42.delta.gz",
+      "archive_SHA256": "6cc95b77ec461bed8d88ec28bd1eb5170fb911cccb5bb796902d2628c18127c6"
+    },
+    {
+      "revision": 43,
+      "bytes": 613883904,
+      "sha256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+      "archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\base-v43.bin.gz",
+      "archive_SHA256": "1f445f49bbaf4616504ea03bb6dd0714c577f41ac32ef119b71c41301bae74e5"
+    }
+  ],
+  "independent_compressed_base_verified": true,
+  "recovery_tool_SHA256": "fcde7c3540b25575ab8817ea4c843979956aa01014a6da4ec7c6c8d9cb6d2260",
+  "manifest_SHA256": "42955170ee54a6e33d1d2fb1dbdff42d33549e27e6f47fd94573144d152949a5"
+}

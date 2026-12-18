@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\analyze_original_recovery_v66.py", line 62, in <module>
+    if __name__=='__main__':main('--partial' in sys.argv)
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\analyze_original_recovery_v66.py", line 46, in main
+    app1=json.loads((first/'post-stop-allocation-and-autochk.json').read_text());events=[e for e in app1['Winlogon_events'] if e['number']>6 and e['event_ID']==1001 and any('Checking file system on D:' in s and 'Windows has made corrections to the file system.' in s for s in e['strings'])];assert events and app1['all_active_events_found'];result['actual_native_Autochk_completed']=events;result['first_cold_animation']=animation(first)
+                                                                                                                                                                                                                                                                                                                                                                                                                                     ~~~~~~~~~^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\analyze_original_recovery_v66.py", line 29, in animation
+    assert len(bars)>=2 and len(frames)>=2,'Original logo and changing progress-bar bytes not qualified'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Original logo and changing progress-bar bytes not qualified

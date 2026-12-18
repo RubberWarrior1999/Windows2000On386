@@ -1,0 +1,22 @@
+{
+  "reference": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\qualified-working-reference.json",
+  "reference_sha": "4628fb4c6faafd92a1313198081304f4d800478fdc07ca51936f39378404e4b2",
+  "status": "QUALIFIED_DERIVED_STORAGE_REFERENCE",
+  "protected_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "protected_reference_kept_immutable": true,
+  "protected_reference_known_limitation": "One surplus WIN32K cluster exposed when Autochk ran; original RAW and CAS retained unchanged",
+  "disk_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v67-qualified-win32k-chain-native-stop-disk-CAS.json",
+  "manifest_SHA256": "812eff26222fb827853ebdb6e3f943708b61c33ff0e75cac0d1543e1f42df73f",
+  "sidecar_replay": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\qualified-working-sidecar-replay.json",
+  "sidecar_replay_SHA256": "81b75913df8794e5f9306c8c892e64de7d6f559ef2fd4524077f84dfa35d33ff",
+  "qualifying_case": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run07",
+  "storage_gate_file": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run07\\post-close-qualified-storage.json",
+  "allocation_repair_journal": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run06\\WIN32K-overlong-chain-repair.json",
+  "emulator": "Exact86Box5.2",
+  "CPU": "Am386DX40",
+  "boot_timer_ms": 200,
+  "OS_code_bytes_changed_by_allocation_repair": 0,
+  "additional_full_RAW_created": false,
+  "performance_optimization_admitted": false
+}

@@ -1,0 +1,45 @@
+Windows 2000 SP4 en Am386DX40: iteración 6
+
+La partición de 2048 MiB ya se formateó correctamente en la v5 (FAT16).
+Setup pasó a crear la lista y copiar archivos; se observó al menos 7 %.
+Se preserva ese disco y la memoria de la excepción siguiente.
+
+La excepción pendiente de v5 fue 0100790A, CS 1B, ECX 01061BE8, EDX 1,
+EAX 0: coincide con LOCK CMPXCHG [ECX],EDX de AUTOCHK.EXE, RVA 790A.
+V6 añade sus 25 sitios de XADD/CMPXCHG. Sus direcciones son distintas a
+las 25 de AUTOFMT aunque ambos programas usan la base 01000000.
+El generador verifica que no existan direcciones de usuario duplicadas.
+
+Se excluyó un falso BSWAP ECX del catálogo de AUTOCHK: sus dos bytes son
+parte de un DWORD reubicable, un dato dentro de la sección ejecutable.
+Las instrucciones aceptadas conservan comprobaciones de dirección y bytes.
+BSWAP continúa cubierto para los sitios admitidos de kernel, NTDLL y VGA.
+
+V6 usa búsqueda equilibrada para los sitios de kernel y usuario, con un
+máximo logarítmico de comparaciones. La salida desconocida sigue pasando
+por identificación de controladores o por #UD nativo. Se preservan las
+comprobaciones de CPU, RAM, permisos, páginas y el marco/banderas originales.
+
+Las pruebas y la ISO verificadas se registran en reports/iteration6-*.json.
+Instalación completa, escritorio y arranque instalado no se declaran probados.
+
+Resultado comprobado en VM v6, PID 14496: shim residente idéntico al
+construido, una CPU familia 3, sin bugcheck ni instrucciones rechazadas.
+AUTOCHK ejecutó por software el CMPXCHG de 0100790A que rechazaba la v5.
+Se guardaron 253 muestras de sus sitios en el monitor; diez reintentos #PF.
+La partición heredada de 2048 MiB sigue en FAT16 y ambas FAT coinciden.
+La instalación v5 quedó al 16 % de copia; no se declara instalación completa.
+La ventana v6 se detecta minimizada y el control UI reporta entrada del usuario.
+La ISO contiene WINNT.SIF con FullUnattended y AutoPartition=0; estos datos
+explican pasos que continúan automáticamente, aunque la selección de disco
+puede requerir interacción. Ver reports/iteration6-checkpoint.json.
+
+Actualización 7 de octubre: la v6 terminó de copiar archivos, pero quedó
+en Loading information file hivesys.inf. Se confirmó un bucle de #PF en
+804DB57B (LOCK XADD [ECX],EAX), operando E100EE4C y PTE 003E6861.
+El bit Write de software estaba presente y la página ya estaba Dirty,
+pero RW de hardware estaba ausente. MmAccessFault retornaba éxito sin
+cambiar esa PTE y el shim v6 reintentaba indefinidamente.
+Ver reports/iteration6-hivesys-livelock.json y el monitor v6-hivesys-watch-14496.
+Se detuvo solamente esa VM después de guardar otra captura de RAM y CPU.
+Su disco se preservó; la corrección se prueba en una copia nueva v7.

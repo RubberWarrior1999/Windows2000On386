@@ -1,0 +1,126 @@
+0xe830 90 nop 
+0xe831 1e push ds
+0xe832 56 push si
+0xe833 51 push cx
+0xe834 be4000 mov si, 0x40
+0xe837 8ede mov ds, si
+0xe839 8acc mov cl, ah
+0xe83b be1a00 mov si, 0x1a
+0xe83e f6c4ef test ah, 0xef
+0xe841 7527 jne 0xe86a
+0xe843 51 push cx
+0xe844 e888d9 call 0xc1cf
+0xe847 59 pop cx
+0xe848 8b04 mov ax, word ptr [si]
+0xe84a 3b4402 cmp ax, word ptr [si + 2]
+0xe84d 7511 jne 0xe860
+0xe84f fb sti 
+0xe850 b80290 mov ax, 0x9002
+0xe853 cd15 int 0x15
+0xe855 fb sti 
+0xe856 e7e1 out 0xe1, ax
+0xe858 fa cli 
+0xe859 8b04 mov ax, word ptr [si]
+0xe85b 3b4402 cmp ax, word ptr [si + 2]
+0xe85e 74f5 je 0xe855
+0xe860 e89d00 call 0xe900
+0xe863 e8af00 call 0xe915
+0xe866 72e0 jb 0xe848
+0xe868 eb51 jmp 0xe8bb
+0xe86a f6c4ee test ah, 0xee
+0xe86d 7524 jne 0xe893
+0xe86f 51 push cx
+0xe870 e85cd9 call 0xc1cf
+0xe873 59 pop cx
+0xe874 8b04 mov ax, word ptr [si]
+0xe876 3b4402 cmp ax, word ptr [si + 2]
+0xe879 96 xchg si, ax
+0xe87a 8b34 mov si, word ptr [si]
+0xe87c 96 xchg si, ax
+0xe87d 740d je 0xe88c
+0xe87f 9c pushf 
+0xd720 b81800 mov ax, 0x18
+0xd723 8ed8 mov ds, ax
+0xd725 b82000 mov ax, 0x20
+0xd728 8ec0 mov es, ax
+0xd72a 59 pop cx
+0xd72b 58 pop ax
+0xd72c 58 pop ax
+0xd72d b83000 mov ax, 0x30
+0xd730 50 push ax
+0xd731 51 push cx
+0xd732 cb retf 
+0xd733 ff03 inc word ptr [bp + di]
+0xd735 0000 add byte ptr [bx + si], al
+0xd737 0000 add byte ptr [bx + si], al
+0xd739 5b pop bx
+0xd73a 32e4 xor ah, ah
+0xd73c fb sti 
+0xd73d ca0200 retf 2
+0xd740 5b pop bx
+0xd741 32e4 xor ah, ah
+0xd743 cf iret 
+0xd744 8ccb mov bx, cs
+0xd746 8ec3 mov es, bx
+0xd748 bbf5e6 mov bx, 0xe6f5
+0xd74b 32e4 xor ah, ah
+0xd74d fb sti 
+0xd74e ca0200 retf 2
+0xd751 f8 clc 
+0xd752 fb sti 
+0xd753 ca0200 retf 2
+0xd756 0000 add byte ptr [bx + si], al
+0xd758 0000 add byte ptr [bx + si], al
+0xd75a 0000 add byte ptr [bx + si], al
+0xd75c 0000 add byte ptr [bx + si], al
+0xd75e 0000 add byte ptr [bx + si], al
+0xd760 0000 add byte ptr [bx + si], al
+0xd762 0000 add byte ptr [bx + si], al
+0xd764 0000 add byte ptr [bx + si], al
+0xd766 0000 add byte ptr [bx + si], al
+0xd768 0000 add byte ptr [bx + si], al
+0xd76a 0000 add byte ptr [bx + si], al
+0xd76c 0000 add byte ptr [bx + si], al
+0xd76e 0000 add byte ptr [bx + si], al
+0xd770 0000 add byte ptr [bx + si], al
+0xd772 0000 add byte ptr [bx + si], al
+0xd774 0000 add byte ptr [bx + si], al
+0xd776 0000 add byte ptr [bx + si], al
+0xd778 0000 add byte ptr [bx + si], al
+0xd77a 0000 add byte ptr [bx + si], al
+0xd77c 0000 add byte ptr [bx + si], al
+0xd77e 0000 add byte ptr [bx + si], al
+0xd780 0000 add byte ptr [bx + si], al
+0xd782 0000 add byte ptr [bx + si], al
+0xd784 0000 add byte ptr [bx + si], al
+0xd786 0000 add byte ptr [bx + si], al
+0xd788 0000 add byte ptr [bx + si], al
+0xd78a 0000 add byte ptr [bx + si], al
+0xd78c 0000 add byte ptr [bx + si], al
+0xd78e 0000 add byte ptr [bx + si], al
+0xd790 0000 add byte ptr [bx + si], al
+0xd792 0000 add byte ptr [bx + si], al
+0xd794 0000 add byte ptr [bx + si], al
+0xd796 0000 add byte ptr [bx + si], al
+0xd798 0000 add byte ptr [bx + si], al
+0xd79a 0000 add byte ptr [bx + si], al
+0xd79c 0000 add byte ptr [bx + si], al
+0xd79e 0000 add byte ptr [bx + si], al
+0xd7a0 0000 add byte ptr [bx + si], al
+0xd7a2 0000 add byte ptr [bx + si], al
+0xd7a4 0000 add byte ptr [bx + si], al
+0xd7a6 0000 add byte ptr [bx + si], al
+0xd7a8 0000 add byte ptr [bx + si], al
+0xd7aa 0000 add byte ptr [bx + si], al
+0xd7ac 0000 add byte ptr [bx + si], al
+0xd7ae 0000 add byte ptr [bx + si], al
+0xd7b0 0000 add byte ptr [bx + si], al
+0xd7b2 0000 add byte ptr [bx + si], al
+0xd7b4 0000 add byte ptr [bx + si], al
+0xd7b6 0000 add byte ptr [bx + si], al
+0xd7b8 0000 add byte ptr [bx + si], al
+0xd7ba 0000 add byte ptr [bx + si], al
+0xd7bc 0000 add byte ptr [bx + si], al
+0xd7be 0000 add byte ptr [bx + si], al
+C:\Users\user\Downloads\win2000-386-plan\reports\performance-v57\extension\windows-recovery\vm\nvr\486sp3g.nvr 01ff00ff00ff0101019426027f800000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff19ffffffffffffffffffff8aff59ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff checksum 0x1de2 ffff
+C:\Users\user\Downloads\win2000-386-plan\reports\movzx-v47\windows\486\nvr\486sp3g.nvr 01ff00ff00ff0101019426027f800000ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff19ffffffffffffffffffff8aff59ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff checksum 0x1de2 ffff

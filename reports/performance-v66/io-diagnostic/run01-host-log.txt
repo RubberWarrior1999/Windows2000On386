@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 178, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 142, in main
+    base=reader.base(pi.hProcess);last_notice=time.monotonic();previous_hits=0
+  File "v64-host-counter-layout", line 27, in base
+    for name in ['p43_rows','p43_count','p43_overflow','p43_unreadable','p43_dispatches','nt4_p32_targets','nt4_p32_count']:
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

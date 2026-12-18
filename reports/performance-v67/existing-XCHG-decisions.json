@@ -1,0 +1,382 @@
+{
+  "status": "NO_EXISTING_XCHG_SITE_ADMITTED_GLOBAL_CONTRACTS_OPEN",
+  "source_catalog_SHA256": "e2146e97629de8655687b1aa1b7443d25c9d0f9d3dcebfc5a8205ee89d022110",
+  "catalog_source_SHA256": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+  "repaired_reference_custom_kernel_SHA256": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+  "sites": 23,
+  "conditional_contexts": 21,
+  "rows": [
+    {
+      "site_RVA": 717794,
+      "historical_helper_entries": 4255,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 787964,
+      "historical_helper_entries": 2028,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 699211,
+      "historical_helper_entries": 725,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 702288,
+      "historical_helper_entries": 343,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 687723,
+      "historical_helper_entries": 165,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 697065,
+      "historical_helper_entries": 112,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 659365,
+      "historical_helper_entries": 1,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 79019,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 656677,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 688733,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 690861,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 696047,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 698020,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 700943,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 704179,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 705608,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 712656,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 714034,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 787578,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 1072996,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 1084751,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": true,
+      "decision": "CONDITIONAL_RETAIN_ORIGINAL",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 1360913,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": false,
+      "decision": "REJECT_CONTEXT_NOT_CLOSED",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    },
+    {
+      "site_RVA": 1360930,
+      "historical_helper_entries": 0,
+      "entry_count_is_completed_operations": false,
+      "source_window_and_recorded_context_still_match": true,
+      "conditional_register_flag_convergence": false,
+      "decision": "REJECT_CONTEXT_NOT_CLOSED",
+      "mandatory_open_gates": [
+        "Legitimate entries and exact object ownership/lifetime",
+        "Permissions/COW and actual Windows fault recovery",
+        "Atomicity/order/external observers, including failed CAS writes",
+        "Real containing consumer cost and stable integration"
+      ],
+      "integration_approved": false,
+      "real_file_or_page_reduction": 0
+    }
+  ],
+  "new_sites_added": 0,
+  "originals_retained_for_all_CPU_profiles": true,
+  "no_sum_of_overlapping_variant_savings": true,
+  "no_windows_speedup_claim": true
+}

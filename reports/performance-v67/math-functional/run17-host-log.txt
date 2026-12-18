@@ -1,0 +1,36 @@
+V67_HISTORICAL_VM_STARTED 31804
+V67_RUNNING 1 checkpoints [] owner None free_GB 335.91
+V67_RUNNING 62 checkpoints [] owner None free_GB 335.92
+V67_RUNNING 122 checkpoints [] owner None free_GB 335.92
+V67_RUNNING 182 checkpoints [] owner None free_GB 335.9
+V67_RUNNING 243 checkpoints [] owner None free_GB 335.96
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_MSVCRT_CHECKPOINT 1 phase 2 failures 0
+V67_RUNNING 303 checkpoints [1] owner 728 free_GB 335.92
+V67_RUNNING 363 checkpoints [1] owner 728 free_GB 335.93
+V67_MSVCRT_CHECKPOINT 2 phase 4 failures 0
+V67_RUNNING 424 checkpoints [1, 2] owner 728 free_GB 335.79
+V67_MSVCRT_CHECKPOINT 3 phase 5 failures 0
+V67_RUNNING 484 checkpoints [1, 2, 3] owner 728 free_GB 335.32
+V67_RUNNING 544 checkpoints [1, 2, 3] owner 728 free_GB 335.32
+V67_MSVCRT_CHECKPOINT 4 phase 3 failures 0
+V67_RUNNING 605 checkpoints [1, 2, 3, 4] owner 728 free_GB 335.29
+V67_NONRESIDENT_SAMPLE ValueError('PDE nonresident')
+V67_RUNNING 665 checkpoints [1, 2, 3, 4] owner None free_GB 335.29
+{"status": "INCOMPLETE", "checkpoints": [1, 2, 3, 4], "native_shutdown": false, "forced_owned_close": false, "coverage_misses": [], "consumer_failures": 0, "error": "IndexError('list index out of range')", "diagnostic_host_close": {"request": "WM_CLOSE on exact owned hidden desktop windows", "windows": [{"handle": 1050946, "title": "vm - 86Box 5.2 [build 8000]"}], "process_exited": true, "exit_code": 0, "forced": false, "Windows_clean_shutdown": false}, "elapsed_host_seconds": 681.5844652999658}
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import run_msvcrt_v67 as r; r.main(17,build_file='reports/performance-v67/math-functional/active-build.json')
+                                ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 194, in main
+    native.ROOT=OUT/'original-boot';native.HistoricalReader=CampaignReader;native.main(number,R/'reports/performance-v66/original-boot/run06/watch-1796571681.VRAM.gz',allow_workload_errors=build.get('diagnostic_continue_on_error',False));complete=next_expected==len(build['expected_phases']) and not coverage_misses and not result.get('consumer_failures');result.update(status='COMPLETED_NATIVE_SHUTDOWN' if complete else 'DIAGNOSTIC_FAILURE_NATIVE_SHUTDOWN',native_shutdown=True,all_expected_phases_observed=next_expected==len(build['expected_phases']) and not coverage_misses);break
+                                                                           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\qualify_safe_native_stop_v66.py", line 28, in main
+    r=HistoricalReader();layout=bind(r,case);ex,anchor,expected=kernel_binding();device=json.loads(sorted(case.glob('video-*.json'))[-1].read_text())['device'];k=C.WinDLL('kernel32',use_last_error=True);u=C.WinDLL('user32',use_last_error=True);k.OpenProcess.argtypes=[W.DWORD,W.BOOL,W.DWORD];k.OpenProcess.restype=W.HANDLE;k.CloseHandle.argtypes=[W.HANDLE];k.WaitForSingleObject.argtypes=[W.HANDLE,W.DWORD];u.OpenDesktopW.argtypes=[W.LPCWSTR,W.DWORD,W.BOOL,W.DWORD];u.OpenDesktopW.restype=W.HANDLE;u.CloseDesktop.argtypes=[W.HANDLE];h=k.OpenProcess(0x100c10,False,owner['pid']);assert h;paused=False;rows=[]
+                                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+IndexError: list index out of range

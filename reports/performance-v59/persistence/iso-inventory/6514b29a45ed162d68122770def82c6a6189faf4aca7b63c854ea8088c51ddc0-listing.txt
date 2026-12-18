@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6514b29a45ed162d68122770def82c6a6189faf4aca7b63c854ea8088c51ddc0-no09f9~1.cab: d3dx9_40.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6514b29a45ed162d68122770def82c6a6189faf4aca7b63c854ea8088c51ddc0-no09f9~1.cab: d3dx9_40_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6514b29a45ed162d68122770def82c6a6189faf4aca7b63c854ea8088c51ddc0-no09f9~1.cab: d3dx9_40_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6514b29a45ed162d68122770def82c6a6189faf4aca7b63c854ea8088c51ddc0-no09f9~1.cab: d3dx9_40_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6514b29a45ed162d68122770def82c6a6189faf4aca7b63c854ea8088c51ddc0-no09f9~1.cab: Nov2008_d3dx9_40_x86.inf
+
+5 total de archivos.

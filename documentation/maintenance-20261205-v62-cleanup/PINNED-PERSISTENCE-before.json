@@ -1,0 +1,8 @@
+{
+  "user_requested_preservation": true,
+  "disk": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\am386-combined-resume\\vm\\disk.img",
+  "disk_SHA256": "62dafbd11bb16542c6d589bf570399fcd910b24121d9bb93a30aea63e7c8ca8f",
+  "reason": "Investigate exact writer restoring NTOSKRNL v19; persistence, functional and RAM-identity attestations stay separate",
+  "raw_disk_retirement_allowed": false,
+  "CAS_manifest_SHA256": "961c89ae3074d4445fb03a70c157a81df89c22778d9d7815017098267f44eb41"
+}

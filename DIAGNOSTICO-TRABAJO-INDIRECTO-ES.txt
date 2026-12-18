@@ -1,0 +1,46 @@
+Windows 2000 en 386, parche v10: trabajo adicional indirecto
+8 de octubre de 2026
+
+Resultado: no se encontro evidencia de que un error del parche este causando
+la espera observada. No equivale a demostrar la ausencia de todos los errores.
+
+1. Seguimiento adicional durante 120 segundos, 14.157 muestras:
+   29.758 instrucciones atendidas por el parche; cero nuevas derivaciones al
+   manejador nativo de instruccion invalida y cero fallos de pagina sinteticos
+   generados por nuestro manejador. Bugcheck en cero. Los fallos de pagina
+   normales de Windows no estan incluidos en ese contador.
+
+2. Tabla de catalogos: 154, 155 y 166 entradas en tres capturas. Las 154
+   originales siguen presentes; hay 12 nombres nuevos, cero nombres perdidos
+   y cero duplicados. Los archivos temporales tambien siguen cambiando.
+   Esto demuestra progreso de esa estructura, no porcentaje total de Setup.
+
+3. Codigo residente de WINTRUST, MSVCRT, NTDLL, KERNEL32, CRYPT32 y RSAENH:
+   cero diferencias respecto al disco en las secciones ejecutables no
+   escribibles examinadas, aplicando relocaciones y excluyendo el IAT.
+   Las paginas no residentes no se compararon. No es una prueba de integridad
+   de todos los datos del heap ni de todas las paginas compartidas.
+
+4. Nueva prueba diferencial: 848 casos en 106 sitios de NTDLL/KERNEL32.
+   Ejecuta la entrada real #UD del kernel residente (80466480), el parche y
+   el retorno IRETD. Registros, flags, pila y operandos coinciden con ejecutar
+   las instrucciones originales. Incluye valores limite y ambas condiciones
+   de CMPXCHG. Se suministra el marco de hardware; la admision PTE se modela.
+   No es una prueba completa del gestor de memoria ni de entrega hardware.
+
+El aviso de certificado DTCSETUP.CAT permanece en el registro; en las capturas
+comparadas no se multiplicaron sus entradas. No se ha demostrado que ese
+aviso sea consecuencia del parche o que impida completar la instalacion.
+
+La politica de copia privada de paginas COW puede introducir copias tempranas
+por diseno; su coste indirecto completo y otros errores de datos no quedan
+descartados por estas pruebas. Para atribuir causalidad haria falta una
+comparacion controlada desde el mismo estado con una variante equivalente.
+
+No se reinicio, pauso ni modifico la VM para estas comprobaciones.
+
+Evidencias:
+reports/v10-indirect-profile-oct08/profile.json
+reports/iteration10-indirect-integrity.json
+reports/iteration10-indirect-native-trap-tests.json
+reports/v10-indirect-oct08-a/gui-diagnosis.json

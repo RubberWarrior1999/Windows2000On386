@@ -1,0 +1,18 @@
+[
+  {
+    "kernel": "ntkrnlmp.exe",
+    "kernel_sha256": "8f689b5f3bca18ce2e4cb4d07d727a8c20fe82a5160a7e92633185c26c82e788",
+    "sites": 172,
+    "cases": 6708,
+    "passed": true,
+    "identity_header_native_read_fault_retry_tested": true
+  },
+  {
+    "kernel": "ntoskrnl.exe",
+    "kernel_sha256": "9b7c75b093e83391610b4a1743659d7ca9d8da6eed746fcebf6af015ec92614e",
+    "sites": 172,
+    "cases": 6708,
+    "passed": true,
+    "identity_header_native_read_fault_retry_tested": true
+  }
+]

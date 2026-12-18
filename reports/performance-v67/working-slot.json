@@ -1,0 +1,13 @@
+{
+  "SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "logical_bytes": 2265661440,
+  "allocated_bytes": 760754176,
+  "source_manifest_SHA256": "0b3e44c51c71a3eb2f2347057aabf26afb35374f1ea4665291a0c4f0d452afd2",
+  "sparse": true,
+  "readback_verified": true,
+  "source_reference_protected_readonly": true,
+  "original_reference_attributes": 2592,
+  "working_slot": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm",
+  "only_one_new_experimental_RAW": true,
+  "reason": "86Box5.2 RAW backend; one sparse private disk reused for all subsequent candidates, reference never attached"
+}

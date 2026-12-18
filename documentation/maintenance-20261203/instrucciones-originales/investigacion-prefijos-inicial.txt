@@ -1,0 +1,132 @@
+Quiero trasladar una nueva línea de investigación: eliminar prefijos de tamaño de operando mediante instrucciones semánticamente equivalentes, aprovechando las capacidades nativas del 386.
+
+En una investigación anterior se comprobó que, después de poner a cero un registro de 32 bits, determinadas instrucciones MOV de 16 bits pueden sustituirse por MOVZX de 32 bits.
+
+Ejemplo en código de 32 bits:
+
+Original:
+- XOR EAX,EAX
+- MOV AX,BX (66 89 D8)
+
+Optimizado:
+- XOR EAX,EAX
+- MOVZX EAX,BX (0F B7 C3)
+
+Ambas variantes conservan el tamaño de las instrucciones, sus direcciones, los registros completos y EFLAGS bajo las precondiciones correspondientes.
+
+La investigación encontró 1.372 coincidencias, siete candidatos con evidencia de límites de código y 44 formas distintas que superaron las pruebas de depuración paso a paso y fallos de memoria.
+
+La medición del Am386 DX-40 mostró una reducción del 2,25 % en el bloque probado. En DX2, DX4 y Am5x86 no se observó diferencia.
+
+**1. Auditoría de prefijos**
+
+Identifica las instrucciones que utilizan el prefijo 0x66 y clasifícalas según:
+
+- Tamaño predeterminado del operando.
+- Tamaño efectivo del operando.
+- Registros completos y parciales afectados.
+- Dependencias con instrucciones anteriores y posteriores.
+- Estado conocido de los bits superiores.
+- Posibilidad de sustituirlas por instrucciones sin prefijo.
+
+No confundas el prefijo 0x66 de tamaño de operando con el 0x67 de tamaño de direccionamiento.
+
+**2. Generación de alternativas**
+
+Investiga especialmente:
+
+- MOV r16,r16 sustituible por MOVZX r32,r16.
+- MOV r16,mem16 sustituible por MOVZX cuando se preserve el acceso a memoria y sus excepciones.
+- MOVSX cuando exista evidencia de que los bits superiores corresponden a la extensión de signo.
+- Operaciones AND, OR y XOR sobre registros parciales.
+- ADD, SUB, INC y DEC de 16 bits.
+- Desplazamientos y rotaciones.
+- TEST y CMP.
+- Secuencias aritméticas sustituibles por LEA.
+- Combinaciones de instrucciones que permitan eliminar prefijos redundantes.
+- Codificaciones alternativas mediante ModR/M y SIB.
+
+No presupongas que ampliar una operación de 16 a 32 bits es equivalente. Demuestra las condiciones necesarias para cada candidato, especialmente los efectos sobre los bits superiores y las banderas.
+
+**3. Verificación formal con Z3**
+
+Modela los ocho registros generales completos de 32 bits, sus registros parciales y las banderas relevantes.
+
+Utiliza análisis de flujo de datos para demostrar:
+
+- Bits superiores conocidos como cero.
+- Extensiones de signo conocidas.
+- Registros muertos.
+- Máscaras y rangos de valores.
+- Precondiciones válidas en todas las entradas al bloque.
+
+Comprueba que las precondiciones sean satisfacibles y estén justificadas por el código real.
+
+Busca contraejemplos que puedan invalidar cada transformación.
+
+**4. Equivalencia arquitectónica estricta**
+
+Comprueba independientemente:
+
+- Resultados aritméticos y lógicos.
+- Registros completos y parciales.
+- EFLAGS.
+- Direcciones efectivas y segmentos.
+- Tamaño y orden de los accesos a memoria.
+- Fallos de página, COW y excepciones intermedias.
+- EIP y contextos de excepción.
+- Trap Flag y excepciones de depuración #DB.
+- Puntos de ruptura de ejecución y acceso a memoria.
+- Entradas compartidas y destinos de saltos.
+
+Prioriza sustituciones que conserven el número de instrucciones, sus tamaños individuales y sus direcciones originales.
+
+No apruebes una transformación únicamente porque los resultados coincidan al finalizar el bloque.
+
+**5. Rendimiento por procesador**
+
+Utiliza el catálogo experimental de costes y las ROM de prueba con PIT para comparar las variantes en:
+
+- AMD Am386 DX-40.
+- Intel 486DX2.
+- Intel DX4.
+- AMD Am5x86.
+
+Mide específicamente el coste de decodificación de 0x66 frente a las instrucciones alternativas.
+
+No presupongas que eliminar un prefijo siempre mejora el rendimiento, ni que una instrucción con opcode de dos bytes será necesariamente más rápida.
+
+Distingue los ciclos documentados en los manuales, las mediciones del modelo de 86Box y las mejoras observadas dentro de Windows.
+
+**6. Aprovechamiento del espacio**
+
+Cuando una sustitución libere bytes, investiga si pueden utilizarse para:
+
+- Eliminar trampolines.
+- Reintegrar rutinas auxiliares.
+- Compactar selectores de CPU.
+- Eliminar NOP ejecutados.
+- Evitar el crecimiento de los binarios.
+
+No introduzcas saltos, rellenos ni selectores por operación que anulen el ahorro.
+
+**7. Integración y resultados**
+
+Conserva las versiones anteriores y los perfiles independientes de CPU.
+
+Prioriza los componentes gráficos y las rutinas de ejecución frecuente, ampliando posteriormente la búsqueda al resto de los binarios, incluidos los componentes heredados de 16 bits.
+
+Documenta:
+
+- Prefijos auditados.
+- Candidatos encontrados.
+- Precondiciones demostradas mediante Z3.
+- Contraejemplos.
+- Prefijos eliminados.
+- Bytes recuperados.
+- Ciclos ahorrados por procesador.
+- Equivalencia ante fallos de memoria.
+- Equivalencia durante la depuración.
+- Candidatos rechazados y sus motivos.
+
+Realiza las pruebas sin ventanas visibles y conserva intacta la ISO activa hasta completar las validaciones.

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\compose_remainder_contracts_v67.py", line 88, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\compose_remainder_contracts_v67.py", line 52, in main
+    solve(f'div{divisor}-thread-local-commutation',z.And(*domains,z.Or(*differences)),'unsat')]
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\compose_remainder_contracts_v67.py", line 24, in solve
+    actual=solver.check();assert str(actual)==expected,(name,actual)
+                                 ^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('div10-thread-local-commutation', unknown)

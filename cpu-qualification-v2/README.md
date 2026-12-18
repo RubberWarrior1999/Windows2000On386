@@ -1,0 +1,3 @@
+# Effective CPU qualification v2
+
+Use this gate before accepting new 86Box timings. Preserve requested/effective CPU, complete before/after configs, executable identity and PIT/model calibration. In addition, observe the actual CPU family, speed, multiplier and bus from the owned emulator with a local symbol/ABI binding. Do not copy NT4 RVAs. Missing observations are UNKNOWN. The helper is read-only and never faults guest pages in. Previous v1 and historical evidence remain intact. Existing historical launchers are not automatically rewritten; integrate the local gate at the local acceptance step.

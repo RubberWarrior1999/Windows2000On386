@@ -1,0 +1,16 @@
+{
+  "unix": 1796884446.3022034,
+  "status": "RUN19_NATIVE_CONFIRMATION_ACTIVE_BOTH_OBSERVERS_VALID",
+  "current_state_SHA256": "7958beeca25041ea979517254ba8bd60301e89f2018fc5052bd2763e5b0fb651",
+  "prior_archive_SHA256": "96b2ec650a17267ea3e80392afd75da2aa0db11291b267e4076ce73ed7a74c45",
+  "sources": {
+    "slot-archives/v67-native-followup-observer-name-collision.json": "2fa77867863526e92f011c135821729172f89b2b9df89a1db3b1c4d972508bd3",
+    "original-boot/run18/result.json": "5acad7b053a836486822daf92649c182d346109559fcdee3ad14f1f468cf6268",
+    "original-boot/run18/observer-namespace-regression-check.json": "5577ca5cb4b34c4e4b89434b4bb20dd70df4bd68f646389b14e80fb97409d90e",
+    "original-boot/run19/owner.json": "b42d885522be2ed639bc680c24ce4ac7a944c8c9f25bbdc6dd2402321caad173",
+    "original-boot/run19/build.json": "7cd27a8b60023219dd008b06c898b39182fb28842dc2cace280fc9ab5a0e23bf",
+    "original-boot/run19/qualified-video-observer-preflight.json": "aa7d2ce6de6a6028fea265feb6399ff897da4110b61df931667cf21d27c59329",
+    "original-boot/run19/watcher-initialization-preflight.json": "56a08a0042f1bbe5f4d66d0c75bd44c6ae3db8637243eb5021c4e5449b6e0098"
+  },
+  "live_WORK_not_copied_or_hashed": true
+}

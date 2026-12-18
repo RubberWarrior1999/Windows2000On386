@@ -1,0 +1,20 @@
+[
+  {
+    "path": "/B67R002.BIN",
+    "SHA256": "2877a706ddfd4c114da2a8c04b8f6452408f33616447840d66c548ede17ed561",
+    "expected_SHA256": "2877a706ddfd4c114da2a8c04b8f6452408f33616447840d66c548ede17ed561",
+    "matches": true
+  },
+  {
+    "path": "/B67R003.BIN",
+    "SHA256": "b9db106b7f5f2eb6148750ccbd8ef3fc3ef73f83af9761090195426b1e005107",
+    "expected_SHA256": "b9db106b7f5f2eb6148750ccbd8ef3fc3ef73f83af9761090195426b1e005107",
+    "matches": true
+  },
+  {
+    "path": "/B67SIO.BIN",
+    "SHA256": "3f9df8c3c784ac7330ba7d0e999a337dbe94afdeb4f0cc91961d708e143426b7",
+    "expected_SHA256": "3f9df8c3c784ac7330ba7d0e999a337dbe94afdeb4f0cc91961d708e143426b7",
+    "matches": true
+  }
+]

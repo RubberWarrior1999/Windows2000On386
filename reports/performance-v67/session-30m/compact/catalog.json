@@ -1,0 +1,47 @@
+[
+  {
+    "authorized_free_bytes": 0,
+    "bytes": 49,
+    "cycles": null,
+    "delta_vs_source": 0,
+    "hex": "741d8b068b56040fc80fcac1e808c1ea08890789570483c60883c7084975e3f745100100000074098b060fc8c1e8088907",
+    "integrated": false,
+    "label": "reference",
+    "profile": "experimental isolated",
+    "real_reduction": 0,
+    "reused_in_image": 0,
+    "scope": "Requires BSWAP or #UD handling",
+    "sha256": "0ac8ba69920197a22a2822ce86d7d22cbfcf52eb9ebac528647b2c20ec9baadf",
+    "vs_naive_expansion": null
+  },
+  {
+    "authorized_free_bytes": 0,
+    "bytes": 49,
+    "cycles": null,
+    "delta_vs_source": 0,
+    "hex": "7424ad92ad86c4c1c01086c4c1e8089286c4c1c01086c4c1e8088907e31389570483c708e2dc41234d107405498b06ebdf",
+    "integrated": false,
+    "label": "compact",
+    "profile": "experimental isolated",
+    "real_reduction": 0,
+    "reused_in_image": 0,
+    "scope": "DF=0 for pairs. Fault observers and callers open.",
+    "sha256": "cb260cc3e951e31a828c45cc5cf9c158d90e119767e23e5026125fc15cc29ae5",
+    "vs_naive_expansion": 15
+  },
+  {
+    "authorized_free_bytes": 0,
+    "bytes": 53,
+    "cycles": null,
+    "delta_vs_source": 4,
+    "hex": "74288b068b560486d6c1c21086d6c1ea0886c4c1c01086c4c1e8088907e31689570483c60883c708e2d841234d107405498b06ebdc",
+    "integrated": false,
+    "label": "explicit",
+    "profile": "experimental isolated",
+    "real_reduction": 0,
+    "reused_in_image": 0,
+    "scope": "DF-independent, four bytes too long.",
+    "sha256": "87c4eaf4325975821f547f5424bdc36ac566101d51cbc4d78196fbdfd9c777c1",
+    "vs_naive_expansion": 11
+  }
+]

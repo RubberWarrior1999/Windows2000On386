@@ -1,0 +1,14 @@
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.64
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.62
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.6
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.57
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.56
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.53
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 198, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 165, in main
+    assert k.WaitForSingleObject(pi.hProcess,2000)==258,'Owned emulator exited before both checkpoints'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Owned emulator exited before both checkpoints

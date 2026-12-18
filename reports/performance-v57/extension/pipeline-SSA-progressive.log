@@ -1,0 +1,71 @@
+{
+  "status": "CHECKPOINTED_BY_STOP_REQUEST",
+  "states": {
+    "DEFERRED": 60,
+    "DONE": 212,
+    "PENDING": 19364
+  },
+  "dispositions": {
+    "READ_ONLY_SCAN_COMPLETE": 212,
+    "BUDGET_TIMEOUT_NOT_CERTIFIED": 12,
+    "BUDGET_TIMEOUT_OR_WORKER_EXIT_NOT_CERTIFIED": 48
+  },
+  "divisions": 12249,
+  "division_discoveries": 381,
+  "permutation_discoveries": 39,
+  "SSA_discoveries": 43,
+  "persistent_cache_hits": 0,
+  "seconds": 2011.6072357000085,
+  "worker_cap": 4,
+  "shared_host_leases": true,
+  "progressive_profiles": {
+    "fast": {
+      "depth": 4,
+      "states": 16000,
+      "beam": 256,
+      "candidates": 128,
+      "paths_per_value": 4,
+      "family_minimum": 2,
+      "family_quota": 32,
+      "solver_ms": 1500
+    },
+    "expanded": {
+      "depth": 6,
+      "states": 128000,
+      "beam": 1024,
+      "candidates": 512,
+      "paths_per_value": 8,
+      "family_minimum": 4,
+      "family_quota": 128,
+      "solver_ms": 5000
+    },
+    "intensive": {
+      "depth": 8,
+      "states": 512000,
+      "beam": 4096,
+      "candidates": 2048,
+      "paths_per_value": 16,
+      "family_minimum": 8,
+      "family_quota": 512,
+      "solver_ms": 15000
+    },
+    "deep": {
+      "depth": 12,
+      "states": 2000000,
+      "beam": 8192,
+      "candidates": 2048,
+      "paths_per_value": 32,
+      "family_minimum": 16,
+      "family_quota": 1024,
+      "solver_ms": 30000
+    }
+  },
+  "scan_budgets_seconds": [
+    45,
+    180,
+    600
+  ],
+  "all_entries_certified": false,
+  "integrations": 0,
+  "ISO_changes": 0
+}

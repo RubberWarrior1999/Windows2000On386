@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\828934bb3e6c83654518352ca6ae440c8ae030a43c58a6b4004a52dc1f03f8c6-au5da8~1.cab: xactengine3_5.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\828934bb3e6c83654518352ca6ae440c8ae030a43c58a6b4004a52dc1f03f8c6-au5da8~1.cab: XACT3_5_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\828934bb3e6c83654518352ca6ae440c8ae030a43c58a6b4004a52dc1f03f8c6-au5da8~1.cab: XACT3_5_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\828934bb3e6c83654518352ca6ae440c8ae030a43c58a6b4004a52dc1f03f8c6-au5da8~1.cab: XACT3_5_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\828934bb3e6c83654518352ca6ae440c8ae030a43c58a6b4004a52dc1f03f8c6-au5da8~1.cab: AUG2009_XACT_x86.inf
+
+5 total de archivos.

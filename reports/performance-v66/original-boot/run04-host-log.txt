@@ -1,0 +1,38 @@
+HISTORICAL_52_STARTED 320
+ORIGINAL_BOOT_PROGRESS 31 [] phase None
+ORIGINAL_BOOT_PROGRESS 64 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 95 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 126 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 156 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 187 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 217 ['System', 'smss.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 248 ['System', 'smss.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 278 ['System', 'smss.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 309 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 339 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 360 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 391 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 421 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 451 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 482 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 513 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 543 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 573 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 604 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 635 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 665 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE'] phase None
+ORIGINAL_BOOT_PROGRESS 695 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 726 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 756 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 786 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 817 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'userinit.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_WORKLOAD 1 failures 0
+ORIGINAL_BOOT_PROGRESS 848 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 877 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 905 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 962 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 994 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 1022 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'Explorer.EXE', 'svchost.exe', 'B43PROBE.EXE'] phase 1
+ORIGINAL_BOOT_PROGRESS 1054 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'svchost.exe', 'mobsync.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 1088 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'svchost.exe'] phase None
+{"status": "EMULATOR_EXITED", "checkpoints": [1], "before_disk": {"FAT_entry1": 65535, "boot25": 0, "latest6005": 51, "latest6006": 52, "events_complete": true}, "halt_layout_unavailable": "KeyError('opHLT')", "elapsed_host_seconds": 1116.8774367000442}

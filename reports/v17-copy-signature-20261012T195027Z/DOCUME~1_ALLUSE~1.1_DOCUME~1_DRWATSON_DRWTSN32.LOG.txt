@@ -1,0 +1,1681 @@
+
+Microsoft (R) Windows 2000 (TM) Version 5.00 DrWtsn32
+Copyright (C) 1985-1999 Microsoft Corp. All rights reserved.
+
+
+
+
+Application exception occurred:
+        App: dllhost.exe (pid=348)
+        When: 1/1/1992 @ 12:02:52.450
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 svchost.exe
+ 348 dllhost.exe
+ 628 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 01004000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(7CE20000 - 7CF0F000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(78000000 - 78045000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(7C950000 - 7C9DF000) 
+(779B0000 - 77A4C000) 
+(78740000 - 788B0000) 
+(7CDC0000 - 7CE10000) 
+(7C340000 - 7C34E000) 
+(77BF0000 - 77C01000) 
+(77980000 - 779A5000) 
+(75050000 - 75058000) 
+(75030000 - 75044000) 
+(75020000 - 75028000) 
+(77950000 - 77979000) 
+(751C0000 - 751C6000) 
+(75150000 - 75160000) 
+(6DE80000 - 6DEE4000) 
+(6DF80000 - 6E03B000) 
+(6A7A0000 - 6A7B0000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(73930000 - 73940000) 
+(689D0000 - 689DD000) 
+(7C0F0000 - 7C153000) 
+
+State Dump for Thread Id 0x244
+
+eax=00000000 ebx=7886dda0 ecx=6dedc81c edx=00000244 esi=7c59a2c1 edi=00088e60
+eip=6de8c060 esp=0006fc5c ebp=0006fc74 iopl=0         nv up ei pl nz ac pe nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000212
+
+
+function: WorkerQueueItem::QueueTo
+        6de8c038 57               push    edi
+        6de8c039 894df4           mov     [ebp+0xf4],ecx         ss:00af9b5a=????????
+        6de8c03c c745f81cc8ed6d                                  ss:00af9b5a=????????
+                                  mov     dword ptr [ebp+0xf8],0x6dedc81c
+        6de8c043 64a118000000     mov     eax,fs:[00000018]      fs:00000018=????????
+        6de8c049 8b4024           mov     eax,[eax+0x24]         ds:00a89ee6=????????
+        6de8c04c 8b356c10e86d     mov     esi,[6de8106c]         ds:6de8106c=7c59a2c1
+        6de8c052 8945fc           mov     [ebp+0xfc],eax         ss:00af9b5a=????????
+        6de8c055 b800000000       mov     eax,0x0
+        6de8c05a 8b4df8           mov     ecx,[ebp+0xf8]         ss:00af9b5a=????????
+        6de8c05d 8b55fc           mov     edx,[ebp+0xfc]         ss:00af9b5a=????????
+FAULT ->6de8c060 f00fb1           lock    ???
+        6de8c063 1185c074066a     adc     [ebp+0x6a0674c0],eax   ss:6a0d7134=????????
+        6de8c069 00ff             add     bh,bh
+        6de8c06b d6               ???
+        6de8c06c ebe7             jmp     CoGetInterceptorForOle32+0x5505 (6de94c55)
+        6de8c06e 8b5508           mov     edx,[ebp+0x8]          ss:00af9b5a=????????
+        6de8c071 8b349510c8ed6d   mov     esi,[6dedc810+edx*4]   ds:00000244=????????
+        6de8c078 8d3c9510c8ed6d   lea     edi,[6dedc810+edx*4]   ds:00000244=????????
+        6de8c07f 85f6             test    esi,esi
+        6de8c081 7413             jz      CoGetInterceptorForOle32+0x5646 (6de94d96)
+        6de8c083 8d463c           lea     eax,[esi+0x3c]         ds:7d0241a7=????????
+        6de8c086 894508           mov     [ebp+0x8],eax          ss:00af9b5a=????????
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006FC74 787C4939 00000001 00088E60 78757911 787EBD2A txfaux!WorkerQueueItem::QueueTo 
+7886DDAC 02D4B3F1 11D1FD88 80000D96 3592C75F 0008C270 comsvcs!Ordinal7 
+000799C8 00000005 00000120 00000050 00000000 00000000 <nosymbols> 
+
+*----> Raw Stack Dump <----*
+0006fc5c  60 8e 08 00 78 8e 08 00 - a0 dd 86 78 78 8e 08 00  `...x......xx...
+0006fc6c  1c c8 ed 6d 44 02 00 00 - ac dd 86 78 39 49 7c 78  ...mD......x9I|x
+0006fc7c  01 00 00 00 60 8e 08 00 - 11 79 75 78 2a bd 7e 78  ....`....yux*.~x
+0006fc8c  60 8e 08 00 11 79 75 78 - b1 dd 86 78 58 b3 7e 78  `....yux...xX.~x
+0006fc9c  01 00 00 00 c8 99 07 00 - 9c fd 06 00 ec 99 07 00  ................
+0006fcac  01 00 00 00 e0 dd 86 78 - 20 00 00 00 5d 00 00 00  .......x ...]...
+0006fcbc  00 f0 f4 01 00 10 21 00 - 00 90 d8 06 00 10 16 03  ......!.........
+0006fccc  00 00 fe 7f 00 d0 c8 7e - 03 08 59 7c 00 00 07 00  .......~..Y|....
+0006fcdc  00 00 00 00 30 86 08 00 - bc 99 07 00 20 ff 06 00  ....0....... ...
+0006fcec  01 00 00 00 00 00 00 00 - 68 0e 07 00 b0 ff 06 00  ........h.......
+0006fcfc  18 79 85 78 00 00 00 00 - 41 b0 7e 78 10 ff 06 00  .y.x....A.~x....
+0006fd0c  c8 99 07 00 c0 34 e3 7c - ec 99 07 00 a8 99 07 00  .....4.|........
+0006fd1c  70 13 f8 77 ff ff ff ff - 64 fd 06 00 85 d9 f8 77  p..w....d......w
+0006fd2c  00 00 74 78 5c fd 06 00 - 00 00 00 00 70 fd 06 00  ..tx\.......p...
+0006fd3c  01 00 00 00 38 0d 59 7c - 64 fd 06 00 46 0d 59 7c  ....8.Y|d...F.Y|
+0006fd4c  00 00 74 78 00 00 00 00 - bc 99 07 00 01 00 00 00  ..tx............
+0006fd5c  0e 00 0f 00 b1 af e7 7c - 10 ff 06 00 c8 99 07 00  .......|........
+0006fd6c  c0 34 e3 7c ec 99 07 00 - bc 99 07 00 20 ff 06 00  .4.|........ ...
+0006fd7c  01 00 00 00 74 a9 e7 7c - a8 99 07 00 10 ff 06 00  ....t..|........
+0006fd8c  68 0e 07 00 bf fd 06 00 - 00 00 00 00 00 00 00 00  h...............
+
+State Dump for Thread Id 0x220
+
+eax=77d37dd0 ebx=00081e60 ecx=0006f984 edx=00000000 esi=000813f8 edi=00000100
+eip=77f88b37 esp=0087fe28 ebp=0087ff74 iopl=0         nv up ei pl nz na pe nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000202
+
+
+function: ZwReplyWaitReceivePortEx
+        77f88b2c b8ac000000       mov     eax,0xac
+        77f88b31 8d542404         lea     edx,[esp+0x4]          ss:01309d0f=????????
+        77f88b35 cd2e             int     2e
+        77f88b37 c21400           ret     0x14
+        77f88b3a 8bff             mov     edi,edi
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0087FF74 77D58E4A 77D3AEED 000813F8 000820B0 0006FA60 ntdll!ZwReplyWaitReceivePortEx 
+0087FFA8 77D37DE8 00081E38 0087FFEC 7C57B3BC 00081E60 rpcrt4!TowerConstruct 
+0087FFB4 7C57B3BC 00081E60 000820B0 0006FA60 00081E60 rpcrt4!I_RpcConnectionInqSockBuffSize2 
+0087FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+State Dump for Thread Id 0x24c
+
+eax=00085000 ebx=00000102 ecx=008bfc18 edx=00000000 esi=77f88398 edi=008bff74
+eip=77f883a3 esp=008bff60 ebp=008bff7c iopl=0         nv up ei pl nz na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000206
+
+
+function: NtDelayExecution
+        77f88398 b832000000       mov     eax,0x32
+        77f8839d 8d542404         lea     edx,[esp+0x4]          ss:01349e47=????????
+        77f883a1 cd2e             int     2e
+        77f883a3 c20800           ret     0x8
+        77f883a6 8bff             mov     edi,edi
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+008BFF7C 7C59A2CC 0000EA60 00000000 7CE89AEA 0000EA60 ntdll!NtDelayExecution 
+00007530 00000000 00000000 00000000 00000000 00000000 kernel32!Sleep 
+
+State Dump for Thread Id 0x268
+
+eax=00000003 ebx=000b0168 ecx=00084cfc edx=00000000 esi=008fff54 edi=00000000
+eip=77e585c7 esp=008fff18 ebp=008fff30 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01389dff=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01389dff=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+008FFF30 7CE8C5E1 008FFF54 00000000 00000000 00000000 user32!GetMenuItemRect 
+008FFF70 7CE8C52F 7C59A031 00084BC8 00000102 00000108 ole32!CoInstall 
+008FFF8C 7CE8C46A 7CE85BC5 7CEFF280 7CE20000 00084BC8 ole32!CoInstall 
+00007530 00000000 00000000 00000000 00000000 00000000 ole32!CoInstall 
+
+State Dump for Thread Id 0x26c
+
+eax=7ce7ac78 ebx=0093ff80 ecx=0006f97c edx=00000000 esi=77f88f08 edi=00000050
+eip=77f88f13 esp=0093ff64 ebp=0093ff88 iopl=0         nv up ei ng nz ac po cy
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000297
+
+
+function: ZwWaitForSingleObject
+        77f88f08 b8ea000000       mov     eax,0xea
+        77f88f0d 8d542404         lea     edx,[esp+0x4]          ss:013c9e4b=????????
+        77f88f11 cd2e             int     2e
+        77f88f13 c20c00           ret     0xc
+        77f88f16 8bff             mov     edi,edi
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0093FF88 7C57B40F 00000050 00007530 00000000 7CE7AC91 ntdll!ZwWaitForSingleObject 
+00007530 00000000 00000000 00000000 00000000 00000000 kernel32!WaitForSingleObject 
+
+*----> Raw Stack Dump <----*
+0093ff64  a2 a0 59 7c 50 00 00 00 - 00 00 00 00 80 ff 93 00  ..Y|P...........
+0093ff74  00 b4 57 7c a8 99 07 00 - a8 99 07 00 00 5d 1e ee  ..W|.........]..
+0093ff84  ff ff ff ff 30 75 00 00 - 0f b4 57 7c 50 00 00 00  ....0u....W|P...
+0093ff94  30 75 00 00 00 00 00 00 - 91 ac e7 7c 50 00 00 00  0u.........|P...
+0093ffa4  30 75 00 00 c0 7f f8 77 - 40 0d 08 00 ec ff 93 00  0u.....w@.......
+0093ffb4  a8 99 07 00 bc b3 57 7c - a8 99 07 00 c0 7f f8 77  ......W|.......w
+0093ffc4  40 0d 08 00 a8 99 07 00 - 00 a0 fd 7f 7c f9 06 00  @...........|...
+0093ffd4  c0 ff 93 00 7c f9 06 00 - ff ff ff ff 60 21 5c 7c  ....|.......`!\|
+0093ffe4  08 2b 57 7c 00 00 00 00 - 00 00 00 00 00 00 00 00  .+W|............
+0093fff4  78 ac e7 7c a8 99 07 00 - 00 00 00 00 c8 00 00 00  x..|............
+00940004  00 01 00 00 ff ee ff ee - 02 10 00 00 00 00 00 00  ................
+00940014  00 fe 00 00 00 00 10 00 - 00 20 00 00 00 02 00 00  ......... ......
+00940024  00 20 00 00 25 04 00 00 - ff ef fd 7f 06 00 08 06  . ..%...........
+00940034  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+00940044  98 05 94 00 0f 00 00 00 - f8 ff ff ff 50 00 94 00  ............P...
+00940054  50 00 94 00 40 06 94 00 - 00 00 00 00 00 00 00 00  P...@...........
+00940064  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+00940074  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+00940084  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+00940094  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+
+
+
+Application exception occurred:
+        App:  (pid=644)
+        When: 1/1/1992 @ 14:31:18.114
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 544 SETUPUSP.exe
+ 644 update.exe
+ 680 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 010CE000) 
+(77F80000 - 77FFD000) 
+(7C570000 - 7C624000) 
+(7CF30000 - 7D176000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C2D0000 - 7C335000) 
+(77D30000 - 77D9F000) 
+(70A70000 - 70AD6000) 
+(78000000 - 78045000) 
+(71710000 - 71794000) 
+(76620000 - 76631000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(690A0000 - 690AB000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(77800000 - 7781E000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(7C0F0000 - 7C153000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(77920000 - 77943000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+
+State Dump for Thread Id 0x2c0
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=010b0b60 esi=00000001 edi=00000002
+eip=01072f51 esp=0006addc ebp=0006ae70 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        01072f27 393d600b0b01     cmp     [010b0b60],edi         ds:010b0b60=00000000
+        01072f2d 7516             jnz     0107f645
+        01072f2f c705540b0b01b9080000                            ds:010b0b54=00000000
+                                  mov     dword ptr [010b0b54],0x8b9
+        01072f39 c745e0100000c0                                  ss:00af4d56=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        01072f40 e9a8040000       jmp     010733ed
+        01072f45 33f6             xor     esi,esi
+        01072f47 46               inc     esi
+        01072f48 8bce             mov     ecx,esi
+        01072f4a ba600b0b01       mov     edx,0x10b0b60
+        01072f4f 33c0             xor     eax,eax
+FAULT ->01072f51 f00fb1           lock    ???
+        01072f54 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        01072f5a 0f859f040000     jne     010733ff
+        01072f60 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af4d56=??
+        01072f64 53               push    ebx
+        01072f65 53               push    ebx
+        01072f66 53               push    ebx
+        01072f67 53               push    ebx
+        01072f68 53               push    ebx
+        01072f69 6a04             push    0x4
+        01072f6b ff1584140001     call    dword ptr [01001484]   ds:01001484=77fca03d
+        01072f71 a3580b0b01       mov     [010b0b58],eax         ds:010b0b58=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006AE70 0104BA64 00000001 0108AA00 00000000 00000000 !<nosymbols> 
+0006F5B8 0104227C 00000000 0108AA00 00072E78 FFFFFFFF !<nosymbols> 
+7C597013 565320EC E0458D57 500875FF 132415FF 458D7C57 !<nosymbols> 
+83EC8B55 00000000 00000000 00000000 00000000 00000000 <nosymbols> 
+
+*----> Raw Stack Dump <----*
+0006addc  04 01 00 00 00 00 00 00 - 00 0a 0a 01 28 ae 06 00  ............(...
+0006adec  32 15 00 78 00 00 69 00 - 00 00 00 00 20 00 00 00  2..x..i..... ...
+0006adfc  dc 48 08 01 68 a9 08 01 - 18 00 00 00 60 ae 06 00  .H..h.......`...
+0006ae0c  68 a9 08 01 dc 48 08 01 - 58 ae 06 00 83 7c f9 77  h....H..X....|.w
+0006ae1c  b8 4e 69 00 b8 38 08 00 - 10 00 00 00 8b 68 2e 7c  .Ni..8.......h.|
+0006ae2c  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006ae3c  00 00 00 00 00 00 00 00 - b8 38 08 00 04 01 00 00  .........8......
+0006ae4c  00 00 00 00 00 0a 0a 01 - 13 00 00 00 dc ad 06 00  ................
+0006ae5c  30 aa 06 00 a8 f5 06 00 - 5c cd 05 01 d8 86 02 01  0.......\.......
+0006ae6c  00 00 00 00 b8 f5 06 00 - 64 ba 04 01 01 00 00 00  ........d.......
+0006ae7c  00 aa 08 01 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006ae8c  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006ae9c  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006aeac  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006aebc  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006aecc  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006aedc  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006aeec  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006aefc  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006af0c  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x27c
+
+eax=00c5fed8 ebx=0006b418 ecx=00c5fec4 edx=00000000 esi=00c5ff94 edi=77e16911
+eip=77e585c7 esp=00c5ff28 ebp=00c5ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:016e9e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:016e9e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+00C5FF48 01067173 00C5FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+00C5FFB4 7C57B3BC 0006B418 00000000 00000000 0006B418 !<nosymbols> 
+00C5FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+
+
+
+Application exception occurred:
+        App:  (pid=588)
+        When: 1/1/1992 @ 14:34:12.839
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 680 drwtsn32.exe
+ 612 KB917008.exe
+ 588 UPDATE.exe
+ 636 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 0112B000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(71710000 - 71794000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(78000000 - 78045000) 
+(77920000 - 77943000) 
+(76620000 - 76631000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(690A0000 - 690AB000) 
+(7CF30000 - 7D176000) 
+(70A70000 - 70AD6000) 
+(00400000 - 0045C000) 
+(77800000 - 7781E000) 
+(7C0F0000 - 7C153000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+
+State Dump for Thread Id 0x2b4
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=0110d7a0 esi=00000001 edi=00000002
+eip=0107fa41 esp=0006bd98 ebp=0006be2c iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        0107fa17 393da0d71001     cmp     [0110d7a0],edi         ds:0110d7a0=00000000
+        0107fa1d 7516             jnz     0108c135
+        0107fa1f c70594d71001490a0000                            ds:0110d794=00000000
+                                  mov     dword ptr [0110d794],0xa49
+        0107fa29 c745e0100000c0                                  ss:00af5d12=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        0107fa30 e9a8040000       jmp     0107fedd
+        0107fa35 33f6             xor     esi,esi
+        0107fa37 46               inc     esi
+        0107fa38 8bce             mov     ecx,esi
+        0107fa3a baa0d71001       mov     edx,0x110d7a0
+        0107fa3f 33c0             xor     eax,eax
+FAULT ->0107fa41 f00fb1           lock    ???
+        0107fa44 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        0107fa4a 0f859f040000     jne     0107feef
+        0107fa50 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af5d12=??
+        0107fa54 53               push    ebx
+        0107fa55 53               push    ebx
+        0107fa56 53               push    ebx
+        0107fa57 53               push    ebx
+        0107fa58 53               push    ebx
+        0107fa59 6a04             push    0x4
+        0107fa5b ff1520160001     call    dword ptr [01001620]   ds:01001620=77fca03d
+        0107fa61 a398d71001       mov     [0110d798],eax         ds:0110d798=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006BE2C 01051E22 7C590D9A 7C597013 00000000 00000000 !<nosymbols> 
+0006F4B4 0104707F 00000000 010B7E60 00073034 FFFFFFFF !<nosymbols> 
+00000001 00000000 00000000 00000000 00000000 00000000 !<nosymbols> 
+
+*----> Raw Stack Dump <----*
+0006bd98  00 00 00 00 01 00 00 00 - 40 d6 0f 01 e4 bd 06 00  ........@.......
+0006bda8  32 15 00 78 00 00 79 00 - 00 00 00 00 20 00 00 00  2..x..y..... ...
+0006bdb8  5c 07 09 01 c8 7d 0b 01 - 18 00 00 00 1c be 06 00  \....}..........
+0006bdc8  c8 7d 0b 01 5c 07 09 01 - 14 be 06 00 83 7c f9 77  .}..\........|.w
+0006bdd8  50 4b 79 00 28 63 09 00 - 10 00 00 00 8b 68 2e 7c  PKy.(c.......h.|
+0006bde8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bdf8  00 00 00 00 00 00 00 00 - 28 63 09 00 00 00 00 00  ........(c......
+0006be08  00 00 00 00 40 d6 0f 01 - 13 00 00 00 98 bd 06 00  ....@...........
+0006be18  ec b9 06 00 a4 f4 06 00 - 99 60 06 01 b0 9a 02 01  .........`......
+0006be28  00 00 00 00 b4 f4 06 00 - 22 1e 05 01 9a 0d 59 7c  ........".....Y|
+0006be38  13 70 59 7c 00 00 00 00 - 00 00 00 00 fa ff 00 00  .pY|............
+0006be48  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be58  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be68  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be78  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be88  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be98  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bea8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006beb8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bec8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x2c4
+
+eax=0116fed8 ebx=0006c3ec ecx=0116fec4 edx=00000000 esi=0116ff94 edi=77e16911
+eip=77e585c7 esp=0116ff28 ebp=0116ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0116FF48 0106FBEF 0116FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+0116FFB4 7C57B3BC 0006C3EC FFB6BE00 00000246 0006C3EC !<nosymbols> 
+0116FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+
+
+
+Application exception occurred:
+        App:  (pid=584)
+        When: 1/1/1992 @ 14:36:57.126
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 636 drwtsn32.exe
+ 612 KB954600_WM41.E.exe
+ 584 update.exe
+ 692 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 01134000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(71710000 - 71794000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(78000000 - 78045000) 
+(77920000 - 77943000) 
+(76620000 - 76631000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(690A0000 - 690AB000) 
+(7CF30000 - 7D176000) 
+(70A70000 - 70AD6000) 
+(00400000 - 0045E000) 
+(77800000 - 7781E000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(7C0F0000 - 7C153000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+
+State Dump for Thread Id 0x284
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=01116ac0 esi=00000001 edi=00000002
+eip=01087fa1 esp=0006bc84 ebp=0006bd18 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        01087f77 393dc06a1101     cmp     [01116ac0],edi         ds:01116ac0=00000000
+        01087f7d 7516             jnz     01094695
+        01087f7f c705b46a11010c0b0000                            ds:01116ab4=00000000
+                                  mov     dword ptr [01116ab4],0xb0c
+        01087f89 c745e0100000c0                                  ss:00af5bfe=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        01087f90 e9a8040000       jmp     0108843d
+        01087f95 33f6             xor     esi,esi
+        01087f97 46               inc     esi
+        01087f98 8bce             mov     ecx,esi
+        01087f9a bac06a1101       mov     edx,0x1116ac0
+        01087f9f 33c0             xor     eax,eax
+FAULT ->01087fa1 f00fb1           lock    ???
+        01087fa4 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        01087faa 0f859f040000     jne     0108844f
+        01087fb0 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af5bfe=??
+        01087fb4 53               push    ebx
+        01087fb5 53               push    ebx
+        01087fb6 53               push    ebx
+        01087fb7 53               push    ebx
+        01087fb8 53               push    ebx
+        01087fb9 6a04             push    0x4
+        01087fbb ff1530160001     call    dword ptr [01001630]   ds:01001630=77fca03d
+        01087fc1 a3b86a1101       mov     [01116ab8],eax         ds:01116ab8=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006BD18 01055D60 7C597013 00000001 00000000 00000000 !<nosymbols> 
+0006F3AC 0104A895 00000000 010C1180 00072F60 FFFFFFFF !<nosymbols> 
+0006FF1C 0106BECC 01000000 00000000 00072F60 00000001 !<nosymbols> 
+0006FFC0 7C5989D5 0000021A 00000000 7FFDF000 C000001E !<nosymbols> 
+0006FFF0 00000000 0106BD41 00000000 000000C8 00000100 kernel32!ProcessIdToSessionId 
+
+*----> Raw Stack Dump <----*
+0006bc84  00 00 00 00 01 00 00 00 - 60 69 10 01 d0 bc 06 00  ........`i......
+0006bc94  32 15 00 78 00 00 79 00 - 00 00 00 00 20 00 00 00  2..x..y..... ...
+0006bca4  54 97 09 01 e8 10 0c 01 - 18 00 00 00 08 bd 06 00  T...............
+0006bcb4  e8 10 0c 01 54 97 09 01 - 00 bd 06 00 83 7c f9 77  ....T........|.w
+0006bcc4  b8 59 79 00 e0 dd 07 00 - 10 00 00 00 8b 68 2e 7c  .Yy..........h.|
+0006bcd4  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bce4  00 00 00 00 00 00 00 00 - e0 dd 07 00 00 00 00 00  ................
+0006bcf4  00 00 00 00 60 69 10 01 - 13 00 00 00 84 bc 06 00  ....`i..........
+0006bd04  d8 b8 06 00 9c f3 06 00 - ae bf 06 01 78 b4 02 01  ............x...
+0006bd14  00 00 00 00 ac f3 06 00 - 60 5d 05 01 13 70 59 7c  ........`]...pY|
+0006bd24  01 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd34  00 00 00 00 00 00 00 00 - fa ff 00 00 00 00 00 00  ................
+0006bd44  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd54  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd64  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd74  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd84  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd94  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bda4  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bdb4  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x24c
+
+eax=0117fed8 ebx=0006c2e4 ecx=0117fec4 edx=00000000 esi=0117ff94 edi=77e16911
+eip=77e585c7 esp=0117ff28 ebp=0117ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01c09e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01c09e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0117FF48 01076226 0117FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+0117FFB4 7C57B3BC 0006C2E4 00000000 000701F0 0006C2E4 !<nosymbols> 
+0117FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+
+
+
+Application exception occurred:
+        App:  (pid=544)
+        When: 1/1/1992 @ 14:40:13.068
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 692 drwtsn32.exe
+ 632 KB923561.exe
+ 544 UPDATE.exe
+ 608 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 0112B000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(71710000 - 71794000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(78000000 - 78045000) 
+(77920000 - 77943000) 
+(76620000 - 76631000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(690A0000 - 690AB000) 
+(7CF30000 - 7D176000) 
+(70A70000 - 70AD6000) 
+(00400000 - 0045C000) 
+(77800000 - 7781E000) 
+(7C0F0000 - 7C153000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+
+State Dump for Thread Id 0x2c8
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=0110d7a0 esi=00000001 edi=00000002
+eip=0107fa41 esp=0006bd98 ebp=0006be2c iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        0107fa17 393da0d71001     cmp     [0110d7a0],edi         ds:0110d7a0=00000000
+        0107fa1d 7516             jnz     0108c135
+        0107fa1f c70594d71001490a0000                            ds:0110d794=00000000
+                                  mov     dword ptr [0110d794],0xa49
+        0107fa29 c745e0100000c0                                  ss:00af5d12=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        0107fa30 e9a8040000       jmp     0107fedd
+        0107fa35 33f6             xor     esi,esi
+        0107fa37 46               inc     esi
+        0107fa38 8bce             mov     ecx,esi
+        0107fa3a baa0d71001       mov     edx,0x110d7a0
+        0107fa3f 33c0             xor     eax,eax
+FAULT ->0107fa41 f00fb1           lock    ???
+        0107fa44 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        0107fa4a 0f859f040000     jne     0107feef
+        0107fa50 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af5d12=??
+        0107fa54 53               push    ebx
+        0107fa55 53               push    ebx
+        0107fa56 53               push    ebx
+        0107fa57 53               push    ebx
+        0107fa58 53               push    ebx
+        0107fa59 6a04             push    0x4
+        0107fa5b ff1520160001     call    dword ptr [01001620]   ds:01001620=77fca03d
+        0107fa61 a398d71001       mov     [0110d798],eax         ds:0110d798=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006BE2C 01051E22 7C590D9A 7C597013 00000000 00000000 !<nosymbols> 
+0006F4B4 0104707F 00000000 010B7E60 00073040 FFFFFFFF !<nosymbols> 
+00000001 00000000 00000000 00000000 00000000 00000000 !<nosymbols> 
+
+*----> Raw Stack Dump <----*
+0006bd98  00 00 00 00 01 00 00 00 - 40 d6 0f 01 e4 bd 06 00  ........@.......
+0006bda8  32 15 00 78 00 00 79 00 - 00 00 00 00 20 00 00 00  2..x..y..... ...
+0006bdb8  5c 07 09 01 c8 7d 0b 01 - 18 00 00 00 1c be 06 00  \....}..........
+0006bdc8  c8 7d 0b 01 5c 07 09 01 - 14 be 06 00 83 7c f9 77  .}..\........|.w
+0006bdd8  70 4b 79 00 00 ef 0b 00 - 10 00 00 00 8b 68 2e 7c  pKy..........h.|
+0006bde8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bdf8  00 00 00 00 00 00 00 00 - 00 ef 0b 00 00 00 00 00  ................
+0006be08  00 00 00 00 40 d6 0f 01 - 13 00 00 00 98 bd 06 00  ....@...........
+0006be18  ec b9 06 00 a4 f4 06 00 - 99 60 06 01 b0 9a 02 01  .........`......
+0006be28  00 00 00 00 b4 f4 06 00 - 22 1e 05 01 9a 0d 59 7c  ........".....Y|
+0006be38  13 70 59 7c 00 00 00 00 - 00 00 00 00 fa ff 00 00  .pY|............
+0006be48  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be58  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be68  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be78  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be88  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be98  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bea8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006beb8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bec8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x27c
+
+eax=0116fed8 ebx=0006c3ec ecx=0116fec4 edx=00000000 esi=0116ff94 edi=77e16911
+eip=77e585c7 esp=0116ff28 ebp=0116ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0116FF48 0106FBEF 0116FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+0116FFB4 7C57B3BC 0006C3EC FFB6F600 00000246 0006C3EC !<nosymbols> 
+0116FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+
+
+
+Application exception occurred:
+        App:  (pid=712)
+        When: 1/1/1992 @ 14:42:58.360
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 608 drwtsn32.exe
+ 612 KB971032.exe
+ 712 update.exe
+ 696 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 0112B000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(71710000 - 71794000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(78000000 - 78045000) 
+(77920000 - 77943000) 
+(76620000 - 76631000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(690A0000 - 690AB000) 
+(7CF30000 - 7D176000) 
+(70A70000 - 70AD6000) 
+(00400000 - 0045C000) 
+(77800000 - 7781E000) 
+(7C0F0000 - 7C153000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+
+State Dump for Thread Id 0x2a8
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=0110d7a0 esi=00000001 edi=00000002
+eip=0107fa41 esp=0006bd98 ebp=0006be2c iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        0107fa17 393da0d71001     cmp     [0110d7a0],edi         ds:0110d7a0=00000000
+        0107fa1d 7516             jnz     0108c135
+        0107fa1f c70594d71001490a0000                            ds:0110d794=00000000
+                                  mov     dword ptr [0110d794],0xa49
+        0107fa29 c745e0100000c0                                  ss:00af5d12=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        0107fa30 e9a8040000       jmp     0107fedd
+        0107fa35 33f6             xor     esi,esi
+        0107fa37 46               inc     esi
+        0107fa38 8bce             mov     ecx,esi
+        0107fa3a baa0d71001       mov     edx,0x110d7a0
+        0107fa3f 33c0             xor     eax,eax
+FAULT ->0107fa41 f00fb1           lock    ???
+        0107fa44 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        0107fa4a 0f859f040000     jne     0107feef
+        0107fa50 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af5d12=??
+        0107fa54 53               push    ebx
+        0107fa55 53               push    ebx
+        0107fa56 53               push    ebx
+        0107fa57 53               push    ebx
+        0107fa58 53               push    ebx
+        0107fa59 6a04             push    0x4
+        0107fa5b ff1520160001     call    dword ptr [01001620]   ds:01001620=77fca03d
+        0107fa61 a398d71001       mov     [0110d798],eax         ds:0110d798=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006BE2C 01051E22 7C590D9A 7C597013 00000000 00000000 !<nosymbols> 
+0006F4B4 0104707F 00000000 010B7E60 00073034 FFFFFFFF !<nosymbols> 
+00000001 00000000 00000000 00000000 00000000 00000000 !<nosymbols> 
+
+*----> Raw Stack Dump <----*
+0006bd98  00 00 00 00 01 00 00 00 - 40 d6 0f 01 e4 bd 06 00  ........@.......
+0006bda8  32 15 00 78 00 00 79 00 - 00 00 00 00 20 00 00 00  2..x..y..... ...
+0006bdb8  5c 07 09 01 c8 7d 0b 01 - 18 00 00 00 1c be 06 00  \....}..........
+0006bdc8  c8 7d 0b 01 5c 07 09 01 - 14 be 06 00 83 7c f9 77  .}..\........|.w
+0006bdd8  50 4b 79 00 10 73 09 00 - 10 00 00 00 8b 68 2e 7c  PKy..s.......h.|
+0006bde8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bdf8  00 00 00 00 00 00 00 00 - 10 73 09 00 00 00 00 00  .........s......
+0006be08  00 00 00 00 40 d6 0f 01 - 13 00 00 00 98 bd 06 00  ....@...........
+0006be18  ec b9 06 00 a4 f4 06 00 - 99 60 06 01 b0 9a 02 01  .........`......
+0006be28  00 00 00 00 b4 f4 06 00 - 22 1e 05 01 9a 0d 59 7c  ........".....Y|
+0006be38  13 70 59 7c 00 00 00 00 - 00 00 00 00 fa ff 00 00  .pY|............
+0006be48  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be58  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be68  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be78  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be88  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be98  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bea8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006beb8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bec8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x27c
+
+eax=0116fed8 ebx=0006c3ec ecx=0116fec4 edx=00000000 esi=0116ff94 edi=77e16911
+eip=77e585c7 esp=0116ff28 ebp=0116ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0116FF48 0106FBEF 0116FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+0116FFB4 7C57B3BC 0006C3EC FFB3BC00 00000246 0006C3EC !<nosymbols> 
+0116FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+
+
+
+Application exception occurred:
+        App:  (pid=620)
+        When: 1/1/1992 @ 14:49:42.901
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 632 KB958470.exe
+ 620 UPDATE.exe
+ 608 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 0112B000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(71710000 - 71794000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(78000000 - 78045000) 
+(77920000 - 77943000) 
+(76620000 - 76631000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(690A0000 - 690AB000) 
+(7CF30000 - 7D176000) 
+(70A70000 - 70AD6000) 
+(00400000 - 0045C000) 
+(77800000 - 7781E000) 
+(7C0F0000 - 7C153000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+(00D20000 - 00D27000) 
+
+State Dump for Thread Id 0x2b8
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=0110d7a0 esi=00000001 edi=00000002
+eip=0107fa41 esp=0006bd98 ebp=0006be2c iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        0107fa17 393da0d71001     cmp     [0110d7a0],edi         ds:0110d7a0=00000000
+        0107fa1d 7516             jnz     0108c135
+        0107fa1f c70594d71001490a0000                            ds:0110d794=00000000
+                                  mov     dword ptr [0110d794],0xa49
+        0107fa29 c745e0100000c0                                  ss:00af5d12=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        0107fa30 e9a8040000       jmp     0107fedd
+        0107fa35 33f6             xor     esi,esi
+        0107fa37 46               inc     esi
+        0107fa38 8bce             mov     ecx,esi
+        0107fa3a baa0d71001       mov     edx,0x110d7a0
+        0107fa3f 33c0             xor     eax,eax
+FAULT ->0107fa41 f00fb1           lock    ???
+        0107fa44 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        0107fa4a 0f859f040000     jne     0107feef
+        0107fa50 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af5d12=??
+        0107fa54 53               push    ebx
+        0107fa55 53               push    ebx
+        0107fa56 53               push    ebx
+        0107fa57 53               push    ebx
+        0107fa58 53               push    ebx
+        0107fa59 6a04             push    0x4
+        0107fa5b ff1520160001     call    dword ptr [01001620]   ds:01001620=77fca03d
+        0107fa61 a398d71001       mov     [0110d798],eax         ds:0110d798=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006BE2C 01051E22 7C590D9A 7C597013 00000000 00000000 !<nosymbols> 
+0006F4B4 0104707F 00000000 010B7E60 00073036 FFFFFFFF !<nosymbols> 
+00000001 00000000 00000000 00000000 00000000 00000000 !<nosymbols> 
+
+*----> Raw Stack Dump <----*
+0006bd98  00 00 00 00 01 00 00 00 - 40 d6 0f 01 e4 bd 06 00  ........@.......
+0006bda8  32 15 00 78 00 00 79 00 - 00 00 00 00 20 00 00 00  2..x..y..... ...
+0006bdb8  5c 07 09 01 c8 7d 0b 01 - 18 00 00 00 1c be 06 00  \....}..........
+0006bdc8  c8 7d 0b 01 5c 07 09 01 - 14 be 06 00 83 7c f9 77  .}..\........|.w
+0006bdd8  60 4b 79 00 e8 00 0b 00 - 10 00 00 00 8b 68 2e 7c  `Ky..........h.|
+0006bde8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bdf8  00 00 00 00 00 00 00 00 - e8 00 0b 00 00 00 00 00  ................
+0006be08  00 00 00 00 40 d6 0f 01 - 13 00 00 00 98 bd 06 00  ....@...........
+0006be18  ec b9 06 00 a4 f4 06 00 - 99 60 06 01 b0 9a 02 01  .........`......
+0006be28  00 00 00 00 b4 f4 06 00 - 22 1e 05 01 9a 0d 59 7c  ........".....Y|
+0006be38  13 70 59 7c 00 00 00 00 - 00 00 00 00 fa ff 00 00  .pY|............
+0006be48  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be58  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be68  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be78  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be88  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be98  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bea8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006beb8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bec8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x29c
+
+eax=0116fed8 ebx=0006c3ec ecx=0116fec4 edx=00000000 esi=0116ff94 edi=77e16911
+eip=77e585c7 esp=0116ff28 ebp=0116ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0116FF48 0106FBEF 0116FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+0116FFB4 7C57B3BC 0006C3EC FFB3BC00 00000246 0006C3EC !<nosymbols> 
+0116FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+
+
+
+Application exception occurred:
+        App:  (pid=704)
+        When: 1/1/1992 @ 14:51:21.179
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 608 drwtsn32.exe
+ 612 KB974112_WM41.E.exe
+ 704 update.exe
+ 680 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 01134000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(71710000 - 71794000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(78000000 - 78045000) 
+(77920000 - 77943000) 
+(76620000 - 76631000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(690A0000 - 690AB000) 
+(7CF30000 - 7D176000) 
+(70A70000 - 70AD6000) 
+(00400000 - 0045E000) 
+(77800000 - 7781E000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(7C0F0000 - 7C153000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+
+State Dump for Thread Id 0x2c8
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=01116ac0 esi=00000001 edi=00000002
+eip=01087fa1 esp=0006bc84 ebp=0006bd18 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        01087f77 393dc06a1101     cmp     [01116ac0],edi         ds:01116ac0=00000000
+        01087f7d 7516             jnz     01094695
+        01087f7f c705b46a11010c0b0000                            ds:01116ab4=00000000
+                                  mov     dword ptr [01116ab4],0xb0c
+        01087f89 c745e0100000c0                                  ss:00af5bfe=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        01087f90 e9a8040000       jmp     0108843d
+        01087f95 33f6             xor     esi,esi
+        01087f97 46               inc     esi
+        01087f98 8bce             mov     ecx,esi
+        01087f9a bac06a1101       mov     edx,0x1116ac0
+        01087f9f 33c0             xor     eax,eax
+FAULT ->01087fa1 f00fb1           lock    ???
+        01087fa4 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        01087faa 0f859f040000     jne     0108844f
+        01087fb0 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af5bfe=??
+        01087fb4 53               push    ebx
+        01087fb5 53               push    ebx
+        01087fb6 53               push    ebx
+        01087fb7 53               push    ebx
+        01087fb8 53               push    ebx
+        01087fb9 6a04             push    0x4
+        01087fbb ff1530160001     call    dword ptr [01001630]   ds:01001630=77fca03d
+        01087fc1 a3b86a1101       mov     [01116ab8],eax         ds:01116ab8=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006BD18 01055D60 7C597013 00000001 00000000 00000000 !<nosymbols> 
+0006F3AC 0104A895 00000000 010C1180 00072F60 FFFFFFFF !<nosymbols> 
+0006FF1C 0106BECC 01000000 00000000 00072F60 00000001 !<nosymbols> 
+0006FFC0 7C5989D5 0000021A 00000000 7FFDF000 C000001E !<nosymbols> 
+0006FFF0 00000000 0106BD41 00000000 000000C8 00000100 kernel32!ProcessIdToSessionId 
+
+*----> Raw Stack Dump <----*
+0006bc84  00 00 00 00 01 00 00 00 - 60 69 10 01 d0 bc 06 00  ........`i......
+0006bc94  32 15 00 78 00 00 79 00 - 00 00 00 00 20 00 00 00  2..x..y..... ...
+0006bca4  54 97 09 01 e8 10 0c 01 - 18 00 00 00 08 bd 06 00  T...............
+0006bcb4  e8 10 0c 01 54 97 09 01 - 00 bd 06 00 83 7c f9 77  ....T........|.w
+0006bcc4  b0 54 79 00 d8 55 08 00 - 10 00 00 00 8b 68 2e 7c  .Ty..U.......h.|
+0006bcd4  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bce4  00 00 00 00 00 00 00 00 - d8 55 08 00 00 00 00 00  .........U......
+0006bcf4  00 00 00 00 60 69 10 01 - 13 00 00 00 84 bc 06 00  ....`i..........
+0006bd04  d8 b8 06 00 9c f3 06 00 - ae bf 06 01 78 b4 02 01  ............x...
+0006bd14  00 00 00 00 ac f3 06 00 - 60 5d 05 01 13 70 59 7c  ........`]...pY|
+0006bd24  01 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd34  00 00 00 00 00 00 00 00 - fa ff 00 00 00 00 00 00  ................
+0006bd44  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd54  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd64  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd74  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd84  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bd94  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bda4  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bdb4  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x2b8
+
+eax=0117fed8 ebx=0006c2e4 ecx=0117fec4 edx=00000000 esi=0117ff94 edi=77e16911
+eip=77e585c7 esp=0117ff28 ebp=0117ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01c09e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01c09e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0117FF48 01076226 0117FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+0117FFB4 7C57B3BC 0006C2E4 00000000 000701A0 0006C2E4 !<nosymbols> 
+0117FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+
+
+
+Application exception occurred:
+        App:  (pid=712)
+        When: 1/1/1992 @ 14:53:59.574
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 608 drwtsn32.exe
+ 680 drwtsn32.exe
+ 632 KB976323.exe
+ 712 update.exe
+ 660 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 0112B000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(71710000 - 71794000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(78000000 - 78045000) 
+(77920000 - 77943000) 
+(76620000 - 76631000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(690A0000 - 690AB000) 
+(7CF30000 - 7D176000) 
+(70A70000 - 70AD6000) 
+(00400000 - 0045C000) 
+(77800000 - 7781E000) 
+(7C0F0000 - 7C153000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+
+State Dump for Thread Id 0x26c
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=0110d7a0 esi=00000001 edi=00000002
+eip=0107fa41 esp=0006bd98 ebp=0006be2c iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        0107fa17 393da0d71001     cmp     [0110d7a0],edi         ds:0110d7a0=00000000
+        0107fa1d 7516             jnz     0108c135
+        0107fa1f c70594d71001490a0000                            ds:0110d794=00000000
+                                  mov     dword ptr [0110d794],0xa49
+        0107fa29 c745e0100000c0                                  ss:00af5d12=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        0107fa30 e9a8040000       jmp     0107fedd
+        0107fa35 33f6             xor     esi,esi
+        0107fa37 46               inc     esi
+        0107fa38 8bce             mov     ecx,esi
+        0107fa3a baa0d71001       mov     edx,0x110d7a0
+        0107fa3f 33c0             xor     eax,eax
+FAULT ->0107fa41 f00fb1           lock    ???
+        0107fa44 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        0107fa4a 0f859f040000     jne     0107feef
+        0107fa50 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af5d12=??
+        0107fa54 53               push    ebx
+        0107fa55 53               push    ebx
+        0107fa56 53               push    ebx
+        0107fa57 53               push    ebx
+        0107fa58 53               push    ebx
+        0107fa59 6a04             push    0x4
+        0107fa5b ff1520160001     call    dword ptr [01001620]   ds:01001620=77fca03d
+        0107fa61 a398d71001       mov     [0110d798],eax         ds:0110d798=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006BE2C 01051E22 7C590D9A 7C597013 00000000 00000000 !<nosymbols> 
+0006F4B4 0104707F 00000000 010B7E60 00073028 FFFFFFFF !<nosymbols> 
+00000001 00000000 00000000 00000000 00000000 00000000 !<nosymbols> 
+
+*----> Raw Stack Dump <----*
+0006bd98  00 00 00 00 01 00 00 00 - 40 d6 0f 01 e4 bd 06 00  ........@.......
+0006bda8  32 15 00 78 00 00 79 00 - 00 00 00 00 20 00 00 00  2..x..y..... ...
+0006bdb8  5c 07 09 01 c8 7d 0b 01 - 18 00 00 00 1c be 06 00  \....}..........
+0006bdc8  c8 7d 0b 01 5c 07 09 01 - 14 be 06 00 83 7c f9 77  .}..\........|.w
+0006bdd8  40 4b 79 00 a8 eb 07 00 - 10 00 00 00 8b 68 2e 7c  @Ky..........h.|
+0006bde8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bdf8  00 00 00 00 00 00 00 00 - a8 eb 07 00 00 00 00 00  ................
+0006be08  00 00 00 00 40 d6 0f 01 - 13 00 00 00 98 bd 06 00  ....@...........
+0006be18  ec b9 06 00 a4 f4 06 00 - 99 60 06 01 b0 9a 02 01  .........`......
+0006be28  00 00 00 00 b4 f4 06 00 - 22 1e 05 01 9a 0d 59 7c  ........".....Y|
+0006be38  13 70 59 7c 00 00 00 00 - 00 00 00 00 fa ff 00 00  .pY|............
+0006be48  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be58  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be68  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be78  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be88  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be98  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bea8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006beb8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bec8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x2b8
+
+eax=0116fed8 ebx=0006c3ec ecx=0116fec4 edx=00000000 esi=0116ff94 edi=77e16911
+eip=77e585c7 esp=0116ff28 ebp=0116ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0116FF48 0106FBEF 0116FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+0116FFB4 7C57B3BC 0006C3EC FFB6BE00 00000246 0006C3EC !<nosymbols> 
+0116FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+
+
+
+
+Application exception occurred:
+        App:  (pid=620)
+        When: 1/1/1992 @ 14:56:45.076
+        Exception number: c000001e 
+()
+
+*----> System Information <----*
+        Computer Name: WIN2000
+        User Name: SYSTEM
+        Number of Processors: 1
+        Processor Type: 80386-D1
+        Windows 2000 Version: 5.0
+        Current Build: 2195
+        Service Pack: 4
+        Current Type: Uniprocessor Free
+        Registered Organization: 
+        Registered Owner: Microsoft
+
+*----> Task List <----*
+   0 Idle.exe
+   8 System.exe
+ 104 smss.exe
+ 132 csrss.exe
+ 152 winlogon.exe
+ 176 services.exe
+ 188 lsass.exe
+ 328 svchost.exe
+ 336 setup.exe
+ 292 svchost.exe
+ 448 spoolsv.exe
+ 360 SCardSvr.exe
+ 664 WinMgmt.exe
+ 680 drwtsn32.exe
+ 660 drwtsn32.exe
+ 612 KB980195.exe
+ 620 update.exe
+ 708 drwtsn32.exe
+   0 _Total.exe
+
+(01000000 - 0112B000) 
+(77F80000 - 77FFD000) 
+(7C2D0000 - 7C335000) 
+(7C570000 - 7C624000) 
+(77D30000 - 77D9F000) 
+(71710000 - 71794000) 
+(77F40000 - 77F7D000) 
+(77E10000 - 77E6F000) 
+(7C740000 - 7C7CC000) 
+(77430000 - 77441000) 
+(78000000 - 78045000) 
+(77920000 - 77943000) 
+(76620000 - 76631000) 
+(7CE20000 - 7CF0F000) 
+(779B0000 - 77A4C000) 
+(690A0000 - 690AB000) 
+(7CF30000 - 7D176000) 
+(70A70000 - 70AD6000) 
+(00400000 - 0045C000) 
+(77800000 - 7781E000) 
+(7C0F0000 - 7C153000) 
+(77820000 - 77827000) 
+(759B0000 - 759B6000) 
+(6CA60000 - 6CA69000) 
+(66650000 - 666A4000) 
+(732E0000 - 73305000) 
+(77880000 - 7790E000) 
+(75A00000 - 75A12000) 
+(76930000 - 7695B000) 
+(6A3A0000 - 6A3BF000) 
+(73930000 - 73940000) 
+
+State Dump for Thread Id 0x2c0
+
+eax=00000000 ebx=00000000 ecx=00000001 edx=0110d7a0 esi=00000001 edi=00000002
+eip=0107fa41 esp=0006bd98 ebp=0006be2c iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: <nosymbols>
+        0107fa17 393da0d71001     cmp     [0110d7a0],edi         ds:0110d7a0=00000000
+        0107fa1d 7516             jnz     0108c135
+        0107fa1f c70594d71001490a0000                            ds:0110d794=00000000
+                                  mov     dword ptr [0110d794],0xa49
+        0107fa29 c745e0100000c0                                  ss:00af5d12=????????
+                                  mov     dword ptr [ebp+0xe0],0xc0000010
+        0107fa30 e9a8040000       jmp     0107fedd
+        0107fa35 33f6             xor     esi,esi
+        0107fa37 46               inc     esi
+        0107fa38 8bce             mov     ecx,esi
+        0107fa3a baa0d71001       mov     edx,0x110d7a0
+        0107fa3f 33c0             xor     eax,eax
+FAULT ->0107fa41 f00fb1           lock    ???
+        0107fa44 0a8945ac3bc3     or      cl,[ecx+0xc33bac45]          ds:c33bac46=??
+        0107fa4a 0f859f040000     jne     0107feef
+        0107fa50 c645e601         mov     byte ptr [ebp+0xe6],0x1      ss:00af5d12=??
+        0107fa54 53               push    ebx
+        0107fa55 53               push    ebx
+        0107fa56 53               push    ebx
+        0107fa57 53               push    ebx
+        0107fa58 53               push    ebx
+        0107fa59 6a04             push    0x4
+        0107fa5b ff1520160001     call    dword ptr [01001620]   ds:01001620=77fca03d
+        0107fa61 a398d71001       mov     [0110d798],eax         ds:0110d798=00000000
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0006BE2C 01051E22 7C590D9A 7C597013 00000000 00000000 !<nosymbols> 
+0006F4B4 0104707F 00000000 010B7E60 00073042 FFFFFFFF !<nosymbols> 
+00000001 00000000 00000000 00000000 00000000 00000000 !<nosymbols> 
+
+*----> Raw Stack Dump <----*
+0006bd98  00 00 00 00 01 00 00 00 - 40 d6 0f 01 e4 bd 06 00  ........@.......
+0006bda8  32 15 00 78 00 00 79 00 - 00 00 00 00 20 00 00 00  2..x..y..... ...
+0006bdb8  5c 07 09 01 c8 7d 0b 01 - 18 00 00 00 1c be 06 00  \....}..........
+0006bdc8  c8 7d 0b 01 5c 07 09 01 - 14 be 06 00 83 7c f9 77  .}..\........|.w
+0006bdd8  80 4b 79 00 00 ec 07 00 - 10 00 00 00 8b 68 2e 7c  .Ky..........h.|
+0006bde8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bdf8  00 00 00 00 00 00 00 00 - 00 ec 07 00 00 00 00 00  ................
+0006be08  00 00 00 00 40 d6 0f 01 - 13 00 00 00 98 bd 06 00  ....@...........
+0006be18  ec b9 06 00 a4 f4 06 00 - 99 60 06 01 b0 9a 02 01  .........`......
+0006be28  00 00 00 00 b4 f4 06 00 - 22 1e 05 01 9a 0d 59 7c  ........".....Y|
+0006be38  13 70 59 7c 00 00 00 00 - 00 00 00 00 fa ff 00 00  .pY|............
+0006be48  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be58  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be68  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be78  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be88  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006be98  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bea8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006beb8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0006bec8  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+
+State Dump for Thread Id 0x2b8
+
+eax=0116fed8 ebx=0006c3ec ecx=0116fec4 edx=00000000 esi=0116ff94 edi=77e16911
+eip=77e585c7 esp=0116ff28 ebp=0116ff48 iopl=0         nv up ei pl zr na po nc
+cs=001b  ss=0023  ds=0023  es=0023  fs=0038  gs=0000             efl=00000246
+
+
+function: GetMenuItemRect
+        77e585ae b899110000       mov     eax,0x1199
+        77e585b3 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585b7 cd2e             int     2e
+        77e585b9 c21000           ret     0x10
+        77e585bc b89a110000       mov     eax,0x119a
+        77e585c1 8d542404         lea     edx,[esp+0x4]          ss:01bf9e0f=????????
+        77e585c5 cd2e             int     2e
+        77e585c7 c21000           ret     0x10
+
+*----> Stack Back Trace <----*
+
+FramePtr ReturnAd Param#1  Param#2  Param#3  Param#4  Function Name
+0116FF48 0106FBEF 0116FF94 00000000 00000000 00000000 user32!GetMenuItemRect 
+0116FFB4 7C57B3BC 0006C3EC FFB3BC00 00000246 0006C3EC !<nosymbols> 
+0116FFEC 00000000 00000000 00000000 00000000 00000000 kernel32!lstrcmpiW 
+

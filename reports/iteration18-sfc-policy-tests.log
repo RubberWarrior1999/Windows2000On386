@@ -1,0 +1,34 @@
+SHA-256 native-byte vectors PASS
+{"name": "ntoskrnl.exe", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": true, "passed": true, "bytes_read": 3854592}
+{"name": "ntkrnlmp.exe", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 3800384}
+{"name": "lsasrv.dll", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 513808}
+{"name": "syssetup.dll", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 509712}
+{"name": "sfc.dll", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 111104}
+{"name": "LSASRV.DLL", "mode": "whitelist_accept", "load_base": "0x60000", "catalog": false, "passed": true, "bytes_read": 513808}
+{"name": "sfc.dll", "mode": "whitelist_accept", "load_base": "0x65000000", "catalog": true, "passed": true, "bytes_read": 111104}
+{"name": "lsasrv.dll", "mode": "wrong_size", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "open_failure", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "short_read", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 4095}
+{"name": "lsasrv.dll", "mode": "read_failure", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "wrong_action", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "native_success", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\test_sfc_policy_v18.py", line 84, in <module>
+    changed=bytearray(lsasrv);changed[1024]^=1;trial('lsasrv.dll',changed,mode='tampered_file')
+                                               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\test_sfc_policy_v18.py", line 65, in trial
+    u.emu_start(base+manifest['policy_rva'],0x50000f00,count=2_000_000_000)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\xp486-cpuid\tools\python\unicorn\unicorn_py3\unicorn.py", line 769, in emu_start
+    raise self._hook_exception
+  File "C:\Users\user\Downloads\xp486-cpuid\tools\python\unicorn\unicorn_py3\unicorn.py", line 363, in wrapper
+    return func(uc, *args, **kwargs)
+  File "C:\Users\user\Downloads\xp486-cpuid\tools\python\unicorn\unicorn_py3\unicorn.py", line 1063, in __hook_code_cb
+    callback(uc, address, size, user_data)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\test_sfc_policy_v18.py", line 53, in api
+    cpu.mem_write(args[1],chunk);put(cpu,args[3],len(chunk));state['cursor']+=len(chunk)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\xp486-cpuid\tools\python\unicorn\unicorn_py3\unicorn.py", line 995, in mem_write
+    status = uclib.uc_mem_write(self._uch, address, data, size)
+ctypes.ArgumentError: argument 3: TypeError: 'bytearray' object cannot be interpreted as ctypes.c_char_p

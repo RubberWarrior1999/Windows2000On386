@@ -1,0 +1,72 @@
+{
+  "owner": {
+    "pid": 26032,
+    "desktop": "W2KV67MSVCRTf7e771185cb6465598d4dc0dd5350646",
+    "executable": "C:\\Users\\user\\Downloads\\nt4-386-audit\\emulator52\\86Box.exe",
+    "slot": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm"
+  },
+  "exe_SHA256": "3ad763a69d9bd190266c3c9cc33e67e7e0683dafb4f19a32fb30fce466b9c1f9",
+  "video_SHA256": "d2028a0b6cf323725fa0cf162f49bba4554985c92b6b627eb2de3b736d8a6ec3",
+  "VRAM_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run14\\video-1796875995.VRAM.gz",
+  "device": {
+    "object": 2647147140416,
+    "vram": 2647216806800,
+    "max": 262144,
+    "mask": 262143,
+    "backpointer_offsets": [
+      104
+    ],
+    "callbacks": [
+      [
+        40,
+        140695887854704
+      ],
+      [
+        64,
+        140695887863776
+      ]
+    ],
+    "field_offsets": {
+      "max": 392,
+      "mask": 396,
+      "vram": 4784
+    }
+  },
+  "planes": [
+    {
+      "stride": 8,
+      "start": 0,
+      "lines": [
+        "",
+        " \u00b7\u221aAward Modular BIOS v4.51G, An Energy Star Ally",
+        "\u207f\u00b2\u25a0Copyright (C) 1984-94, Award Software, Inc.",
+        "",
+        "#401A0-0306-1",
+        "",
+        "80486DX2 CPU at 66MHz",
+        "Memory Test :    640K OK",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Press DEL to enter SETUP",
+        "04/21/99-SATURN-II-P/I-SP3GC-00"
+      ]
+    }
+  ],
+  "CPU_prefix": "000000009b380080de00000018000000d80d0000000e000018e00000901d00000303030303030404d4d13354f67f00001fe000000200000000000000de000000000800004fd300004fd300000001000000000000070307000000000072ffffff0000000004017f03000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f0ff000000000000f07f00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e00ffff00009f00080000000000ffff00000000000000000000ffff00009300100000000000ffff0000000000000000de00ffff00009300180000000000ffff00000000000000000000ffff00009300100000000000ffff00000000000000000000ffff00009300100000000000ffff00000000000000000000ffff00009300100000000000ffff000000000000110000600200000000000300e00700000000000000000000000000000000000000000000",
+  "guest_memory_written": false,
+  "GUI_activated": false,
+  "layout_scope": "Runtime structural qualification; geometry and palette remain diagnostic pending exact binary derivation"
+}

@@ -1,0 +1,257 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_crypto_public_v67.c",
+  "source_sha256": "ff62eb81f42420346b144091cd7e0c605207242ea7667ca9c49507b2c462417d",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\crypto-public\\probe-cached-aligned-r6.exe",
+  "exe_sha256": "18502a953e04d8927b9e5cfcd5e747443f0b3d98b73c45902732beb5e3942d6d",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\crypto-public\\probe-cached-aligned-r6.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_crypto_public_v67.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-lcrypt32",
+    "-Xlinker",
+    "--stack",
+    "-Xlinker",
+    "2097152,65536"
+  ],
+  "imports": {
+    "ADVAPI32.dll": [
+      "AdjustTokenPrivileges",
+      "CloseEventLog",
+      "LookupPrivilegeValueA",
+      "OpenEventLogA",
+      "OpenProcessToken",
+      "ReadEventLogA"
+    ],
+    "CRYPT32.dll": [
+      "CertAddCertificateContextToStore",
+      "CertCloseStore",
+      "CertCreateCertificateContext",
+      "CertDeleteCertificateFromStore",
+      "CertDuplicateCertificateContext",
+      "CertDuplicateStore",
+      "CertEnumCertificatesInStore",
+      "CertFreeCertificateContext",
+      "CertOpenStore"
+    ],
+    "KERNEL32.dll": [
+      "CloseHandle",
+      "CreateFileA",
+      "CreateThread",
+      "ExitProcess",
+      "FlushFileBuffers",
+      "FlushInstructionCache",
+      "GetCurrentProcess",
+      "GetCurrentProcessId",
+      "GetCurrentThreadId",
+      "GetExitCodeThread",
+      "GetLastError",
+      "GetModuleHandleA",
+      "GetProcessTimes",
+      "GetWindowsDirectoryA",
+      "ReadFile",
+      "SetErrorMode",
+      "SetLastError",
+      "Sleep",
+      "VirtualLock",
+      "VirtualProtect",
+      "WaitForMultipleObjects",
+      "WriteFile"
+    ],
+    "USER32.dll": [
+      "ExitWindowsEx"
+    ]
+  },
+  "phase_VA": 4231200,
+  "rows_VA": 4225024,
+  "ready_PC": 4198555,
+  "ready_bytes": "c70500904000eeffc067ff0504904000891d08904000c7050c90400001000000",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "final_native_shutdown_required": true,
+  "system_DLLs_modified": false,
+  "private_process_COW_only": true,
+  "production_promoted": false,
+  "admission": "Conditional diagnostic only; global stack/exception-observer/provider gates remain open",
+  "certificate_source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cab-chains-v43\\full-extraction\\me\\before\\WIN_9\\wfc.cer",
+  "certificate_SHA256": "635b36c837f7647ae366916c23780c6c57b21d2b69dffc4be930e39bf8f7181d",
+  "certificate_header_SHA256": "5d443c1cd05444b1a248733c7bf1c595bfaf5e2698780a708419641da08d8108",
+  "original_CRYPT32_SHA256": "a2c3201f1d6a04ef3e7ad39935c236d84fdd0e27b3aa71fa68224efdd6e1c6e8",
+  "profile_targets": [
+    {
+      "VA": 2088031594,
+      "bytes": "8d460c50ffd7",
+      "id": 66
+    }
+  ],
+  "additional_live_windows": [
+    {
+      "VA": 2088031580,
+      "phase_bytes": {
+        "2": "8bc0568b742408578b3d1012747c8d460c50ffd78b4614f6400c040f85fa5f00005f5ec20400",
+        "3": "8bc0568b742408578b3d1012747c8d4e0cf0ff018b4614f6400c040f85fa5f00005f5ec20400",
+        "4": "8bc0568b742408578b3d1012747c8d4e0cf0ff018b4614f6400c040f85fa5f00005f5ec20400",
+        "6": "8bc0568b742408578b3d1012747c8d4e0cf0ff018b4614f6400c040f85fa5f00005f5ec20400"
+      },
+      "name": "CRYPT32-owned-function"
+    },
+    {
+      "VA": 2088056183,
+      "phase_bytes": {
+        "2": "83c04050ffd7e9fb9fffff",
+        "3": "83c04050ffd7e9fb9fffff",
+        "4": "83c04050ffd7e9fb9fffff",
+        "6": "83c04050ffd7e9fb9fffff"
+      },
+      "name": "CRYPT32-unchanged-cold-tail"
+    },
+    {
+      "name": "installed-KERNEL32-InterlockedIncrement",
+      "VA": 2086122944,
+      "phase_bytes": {
+        "2": "8b4c2404b801000000900fc10140c204",
+        "6": "8b4c2404b801000000900fc10140c204",
+        "4": "8b4c2404b801000000900fc10140c204",
+        "3": "8b4c2404b801000000900fc10140c204"
+      }
+    },
+    {
+      "name": "installed-KERNEL32-InterlockedDecrement",
+      "VA": 2086122964,
+      "phase_bytes": {
+        "2": "8b4c2404b8ffffffff900fc10148c204",
+        "6": "8b4c2404b8ffffffff900fc10148c204",
+        "4": "8b4c2404b8ffffffff900fc10148c204",
+        "3": "8b4c2404b8ffffffff900fc10148c204"
+      }
+    },
+    {
+      "name": "CRYPT32-InterlockedIncrement-IAT",
+      "VA": 2087981584,
+      "phase_bytes": {
+        "2": "c0b5577c",
+        "6": "c0b5577c",
+        "4": "c0b5577c",
+        "3": "c0b5577c"
+      }
+    }
+  ],
+  "source_API_documentation": [
+    "https://learn.microsoft.com/en-us/windows/win32/api/wincrypt/nf-wincrypt-certduplicatecertificatecontext",
+    "https://learn.microsoft.com/en-us/windows/win32/api/wincrypt/nf-wincrypt-certclosestore"
+  ],
+  "family": "crypto-public",
+  "ready_VA": 4231168,
+  "extra_files": [],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    2,
+    6,
+    4,
+    2,
+    6,
+    3
+  ],
+  "has_timed_work": true,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 10800,
+  "checkpoint_guest_ms": 90000,
+  "reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "four_retry_cases": [
+    "primary RO",
+    "primary NOACCESS",
+    "child RO",
+    "child NOACCESS"
+  ],
+  "unsupported_layout_marked_explicitly": true,
+  "all_old_evidence_preserved": true,
+  "source_headers": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\certificate_bytes_v66.h",
+      "SHA256": "5d443c1cd05444b1a248733c7bf1c595bfaf5e2698780a708419641da08d8108"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\crypto_recovery_v67.h",
+      "SHA256": "751ddaa11a6a679b84f094eabce3bf8c9a720d816c53f02f4aad9e2744c7bf7c"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\crypto_api_timing_v67.h",
+      "SHA256": "880257a877835a8b75b3c3a149a400a27c774aebe8205609c37606ac45d0859f"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\crypto_historical_repairs_v67.h",
+      "SHA256": "b2476df452e8d7bf2617d48f3671adeb79cf91303b1dba5dbd21ddea4a95f33b"
+    }
+  ],
+  "additional_record_tables": [
+    {
+      "key": "crypto_timing_records",
+      "symbol": "_v67_crypto_timing",
+      "VA": 4218880,
+      "count": 48
+    }
+  ],
+  "timed_subject": "CertDuplicateCertificateContext + CertFreeCertificateContext on one held real DER certificate; composite API cost, not exclusive cycles or whole-system savings",
+  "stack_contract": "This consumer and its workers commit64KiB; record current TEB stack-limit margin >=4096 before workload. No arbitrary overflow/other caller claim.",
+  "legacy_preparation_source_SHA256": "bae29bfb5eccf9e7c4578796f992a9791dd09a24576763b3e07cdd2c90867f1a",
+  "incompatible_instruction_counting": "Live source instructions and logical completed API operations recorded; no new #UD-delivery count inferred from entry counts or sampling",
+  "historical_component_retry_rows": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "actual_API_debug_rows": [
+    28,
+    29
+  ],
+  "historical_retries_scope": "Same four MOV/TEST following-read repair cases over owned synthetic structures; separate from legitimate public certificate/store objects"
+}

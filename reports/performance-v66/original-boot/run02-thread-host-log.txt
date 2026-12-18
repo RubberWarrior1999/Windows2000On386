@@ -1,0 +1,351 @@
+{
+  "threads": [
+    {
+      "thread": "0xff0e3da0",
+      "state": 2,
+      "stack_top": "0xfc81c000",
+      "kernel_stack": "0xfc81bdd4",
+      "stack_words": [
+        "0x804065a8",
+        "0x0",
+        "0x0",
+        "0x804692e2",
+        "0x805484ce",
+        "0x80088000",
+        "0x0",
+        "0x27f",
+        "0x0",
+        "0xffff",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ],
+      "module_hints": [
+        {
+          "offset": 0,
+          "value": "0x804065a8",
+          "module": "ntoskrnl.exe",
+          "RVA": "0x65a8"
+        },
+        {
+          "offset": 12,
+          "value": "0x804692e2",
+          "module": "ntoskrnl.exe",
+          "RVA": "0x692e2"
+        },
+        {
+          "offset": 16,
+          "value": "0x805484ce",
+          "module": "ntoskrnl.exe",
+          "RVA": "0x1484ce"
+        }
+      ]
+    }
+  ],
+  "active_stack_hints": {
+    "ESP": "0xfc81fdc4",
+    "module_hints": [
+      {
+        "offset": 4,
+        "value": "0x804760a0",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x760a0"
+      },
+      {
+        "offset": 128,
+        "value": "0x8047676a",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x7676a"
+      },
+      {
+        "offset": 140,
+        "value": "0xfc8116cc",
+        "module": "BOOTVID.dll",
+        "RVA": "0x16cc"
+      },
+      {
+        "offset": 148,
+        "value": "0x804767d1",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x767d1"
+      },
+      {
+        "offset": 176,
+        "value": "0x8041cce2",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x1cce2"
+      },
+      {
+        "offset": 180,
+        "value": "0x8047612a",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x7612a"
+      },
+      {
+        "offset": 208,
+        "value": "0x8041cfc5",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x1cfc5"
+      },
+      {
+        "offset": 212,
+        "value": "0x8047612a",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x7612a"
+      },
+      {
+        "offset": 244,
+        "value": "0x8043186f",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x3186f"
+      },
+      {
+        "offset": 248,
+        "value": "0x80475f60",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x75f60"
+      },
+      {
+        "offset": 268,
+        "value": "0x80476058",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x76058"
+      },
+      {
+        "offset": 276,
+        "value": "0x80475f60",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x75f60"
+      },
+      {
+        "offset": 280,
+        "value": "0x8041cf4a",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x1cf4a"
+      },
+      {
+        "offset": 288,
+        "value": "0xfc8111ad",
+        "module": "BOOTVID.dll",
+        "RVA": "0x11ad"
+      },
+      {
+        "offset": 304,
+        "value": "0x804760a0",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x760a0"
+      },
+      {
+        "offset": 364,
+        "value": "0x8006a29a",
+        "module": "hal.dll",
+        "RVA": "0x829a"
+      },
+      {
+        "offset": 372,
+        "value": "0x804687a3",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x687a3"
+      },
+      {
+        "offset": 376,
+        "value": "0x804687aa",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x687aa"
+      },
+      {
+        "offset": 404,
+        "value": "0x8046890b",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x6890b"
+      },
+      {
+        "offset": 412,
+        "value": "0x804687a3",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x687a3"
+      },
+      {
+        "offset": 416,
+        "value": "0x804687aa",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x687aa"
+      },
+      {
+        "offset": 428,
+        "value": "0x80476820",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x76820"
+      },
+      {
+        "offset": 440,
+        "value": "0xfc8116cc",
+        "module": "BOOTVID.dll",
+        "RVA": "0x16cc"
+      },
+      {
+        "offset": 448,
+        "value": "0x80481060",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x81060"
+      },
+      {
+        "offset": 500,
+        "value": "0x80431780",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x31780"
+      },
+      {
+        "offset": 508,
+        "value": "0x80476040",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x76040"
+      },
+      {
+        "offset": 544,
+        "value": "0x804644e8",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x644e8"
+      },
+      {
+        "offset": 548,
+        "value": "0x80481060",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x81060"
+      },
+      {
+        "offset": 564,
+        "value": "0x80468eea",
+        "module": "ntoskrnl.exe",
+        "RVA": "0x68eea"
+      }
+    ]
+  },
+  "scope": "Raw stack hints, not a certified unwind"
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "iteration": 1,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v1 experimental.iso",
+    "sha256": "06eb84c9bb525a2bfad3382c40c23111c48d4926f20fa88fb607ce1275d4ad0f",
+    "bytes": 594280448,
+    "source_report": "reports\\iteration1-iso.json",
+    "hash_origin": "recorded build manifest"
+  },
+  {
+    "iteration": 2,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v2 experimental.iso",
+    "sha256": "c04ce5d8011e2d7d5a92c4e63a4cf01548a7c240554e9a941f767340bbbba447",
+    "bytes": 594280448,
+    "source_report": "reports\\iteration2-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 3,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v3 experimental.iso",
+    "sha256": "1645bc99388fb5169d77a8d65e7c5a2cf619d0b997c6feee3c2e962d396a23fe",
+    "bytes": 595812352,
+    "source_report": "reports\\iteration3-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 4,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v4 experimental.iso",
+    "sha256": "d4d97b7e88724975b0688101434231099735457d994b5cd475479cd01a15a1d7",
+    "bytes": 595836928,
+    "source_report": "reports\\iteration4-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 5,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v5 experimental.iso",
+    "sha256": "5a71278112e60342b68405360f205179c2bfa1b64fd62720fdc6cedf5e71c81a",
+    "bytes": 595843072,
+    "source_report": "reports\\iteration5-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 6,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v6 experimental.iso",
+    "sha256": "b4105bb0049f6b0e4f59a29f7302a7a974ce002bbb8fdf518e3513adc08b00a3",
+    "bytes": 595849216,
+    "source_report": "reports\\iteration6-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 7,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v7 experimental.iso",
+    "sha256": "ecd8b2b9ecff0cb5f3a595ab5593eb55ee7e40731e77504ab1b577ac18c9bdcc",
+    "bytes": 595853312,
+    "source_report": "reports\\iteration7-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 8,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v8 experimental.iso",
+    "sha256": "1b20433942215f7d83ed4aa901dff69186e791a7bc6bac91b16694e5af05588f",
+    "bytes": 595853312,
+    "source_report": "reports\\iteration8-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 9,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v9 experimental.iso",
+    "sha256": "6b2f992fa7ea5f6e267c1ec204996c7bdf22038c514522362b840d697d08bd70",
+    "bytes": 595855360,
+    "source_report": "reports\\iteration9-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 10,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v10 experimental.iso",
+    "sha256": "6350c620a905ccf3276e895f9fe50303b04eed559b2db70f12d1d3b32cdf6741",
+    "bytes": 595861504,
+    "source_report": "reports\\iteration10-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 11,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v11 experimental.iso",
+    "sha256": "8027edb04aa8e9344fad53d34f4089223980c562f7f7920bda14ae5766971a29",
+    "bytes": 595855360,
+    "source_report": "reports\\iteration11-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 12,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v12 experimental.iso",
+    "sha256": "3c1803dec499af127d1024f3a43f60edd91f0539694b1d4a14fc3a71ba5838cf",
+    "bytes": "",
+    "source_report": "reports\\iteration12-lfh-off.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 13,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v13 experimental.iso",
+    "sha256": "fde5a026194559ebffb8839721b1b8f0364bc35408a94b6fafa0112cf8519947",
+    "bytes": 595855360,
+    "source_report": "reports\\iteration13-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 14,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v14 experimental.iso",
+    "sha256": "4b8021a600eceadbcd6d16141c0a54d72a75e243f32e69b406615ae9e7544a57",
+    "bytes": 597547008,
+    "source_report": "reports\\iteration14-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 15,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v15 experimental.iso",
+    "sha256": "caf8b98527da1db5b46e1079a41b9f2d9e9965d0cc3db94cf518080bb931a3f2",
+    "bytes": 599410688,
+    "source_report": "reports\\iteration15-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 16,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v16 experimental.iso",
+    "sha256": "c47fa0dd49689064ebd959e876660b4cd446c46640182e8ca3ff15f78a29882c",
+    "bytes": 601284608,
+    "source_report": "reports\\iteration16-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 17,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v17 experimental.iso",
+    "sha256": "2d74057d489acb51ce9a49b19f7345b8f33b103d9b27f4320da5d7f8c42f03cb",
+    "bytes": 603162624,
+    "source_report": "reports\\iteration17-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 18,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v18 experimental.iso",
+    "sha256": "a146f0530d8125bf4731af684a6e9bb21d625369668e46a2cd814a5ab28468e7",
+    "bytes": 612311040,
+    "source_report": "reports\\iteration18-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 19,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v19 experimental.iso",
+    "sha256": "824b5d7e8bf19baa68c3eb4f18433bcef285470e414ea49fb21ac3d838e87420",
+    "bytes": 612304896,
+    "source_report": "reports\\iteration19-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 20,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v20 experimental.iso",
+    "sha256": "4d6944248d0c8e9b7951f4768fc33dfc105f70d74ad3a86a3861ec19deac4513",
+    "bytes": 612343808,
+    "source_report": "reports\\iteration20-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 21,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v21 experimental.iso",
+    "sha256": "3d5fb3cb22f47a64903c15764baa4680c65ae592d6af59b6ff835ed954727362",
+    "bytes": 612364288,
+    "source_report": "reports\\iteration21-summary.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 22,
+    "artifact_type": "disk/VM variant, ISO21 reused",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v21 experimental.iso",
+    "sha256": "3d5fb3cb22f47a64903c15764baa4680c65ae592d6af59b6ff835ed954727362",
+    "bytes": "",
+    "source_report": "reports\\iteration22-portable-boot.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 23,
+    "artifact_type": "disk/VM variant, ISO21 reused",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v21 experimental.iso",
+    "sha256": "3d5fb3cb22f47a64903c15764baa4680c65ae592d6af59b6ff835ed954727362",
+    "bytes": "",
+    "source_report": "reports\\iteration23-self-boot.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 24,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v24 experimental.iso",
+    "sha256": "cf9bbe36670fbbd832cebf138d5e33183fe881d8d1e4527bf8fbba34d568b101",
+    "bytes": "",
+    "source_report": "reports\\iteration24-pci-iso.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 25,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v25 experimental.iso",
+    "sha256": "b80031d883c9fdd77b12b02ccd47bdb39adcee7e5fb7dc60e46d8b202f6f22bb",
+    "bytes": "",
+    "source_report": "reports\\iteration25-summary.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  },
+  {
+    "iteration": 26,
+    "artifact_type": "ISO",
+    "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v26 experimental.iso",
+    "sha256": "87e841028cc58c2f98ea6458f18edc0d28c363998102dfa5b6916a42daa4d460",
+    "bytes": 612364288,
+    "source_report": "reports\\iteration26-summary.json",
+    "hash_origin": "recorded build manifest; not a new historical ISO hash measurement"
+  }
+]

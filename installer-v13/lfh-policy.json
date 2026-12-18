@@ -1,0 +1,1312 @@
+{
+  "original_sha256": "497931847406605c12f3df1e0a7fc8497a8d0ca222bcd2d1586dec51d7237f19",
+  "patched_sha256": "3ed3daa112dc19515c65d978bdc73b07340662a1dd0564ec8de9916006da10e6",
+  "hook_rva": "0x359c3",
+  "thunk_rva": "0x6e560",
+  "thunk_bytes": "9c803d7602fe7f0074179d50e800000000588d80b748000083082058e94974fcff9de94374fcff",
+  "thunk_asm": "pushfd; cmp byte ptr [0x7ffe0276],0; je absent; popfd; push eax; call anchor; anchor: pop eax; lea eax,[eax+0x48b7]; or dword ptr [eax],0x20; pop eax; jmp 219594; absent: popfd; jmp 219594",
+  "removed_relocation_rva": "0x359c5",
+  "same_file_length": true,
+  "cpuid_instruction_used": false,
+  "policy": "Registry opt-in AND SharedUserData.ProcessorFeatures[PF_COMPARE_EXCHANGE_DOUBLE]",
+  "test_cases": 144,
+  "tests": [
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x78540000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x60000000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": false,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 514,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 582,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": null,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": 0,
+      "hardware_cx8": 1,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 0,
+      "lfh_requested": false,
+      "passed": true
+    },
+    {
+      "patched": true,
+      "base": "0x79000000",
+      "flags": 2263,
+      "registry": 1,
+      "hardware_cx8": 1,
+      "lfh_requested": true,
+      "passed": true
+    }
+  ],
+  "test_scope": "Original and patched LSASRV policy instructions and call arguments; mocked external APIs; three image bases and four flag states. No full Pentium/486 installation claimed."
+}

@@ -1,0 +1,7 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8fd8d8f42326fc3610820d07d703408db00c83107883b0ba9bb52087cd1004f-winsys32.cab: mwave.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\f8fd8d8f42326fc3610820d07d703408db00c83107883b0ba9bb52087cd1004f-winsys32.cab: mwwdm.sys
+
+2 total de archivos.

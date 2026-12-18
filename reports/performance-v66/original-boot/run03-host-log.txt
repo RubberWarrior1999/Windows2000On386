@@ -1,0 +1,27 @@
+HISTORICAL_52_STARTED 26896
+ORIGINAL_BOOT_PROGRESS 39 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 61 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 94 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 127 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 158 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 180 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 212 ['System', 'smss.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 243 ['System', 'smss.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 275 ['System', 'smss.exe'] phase None
+ORIGINAL_BOOT_PROGRESS 307 [] phase None
+ORIGINAL_BOOT_PROGRESS 339 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 360 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 392 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 424 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 456 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 489 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 510 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 544 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 577 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 609 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 632 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 664 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 699 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 722 ['System'] phase None
+ORIGINAL_BOOT_PROGRESS 755 ['System'] phase None
+{"status": "EMULATOR_EXITED", "checkpoints": [], "before_disk": {"FAT_entry1": 65535, "boot25": 0, "latest6005": 51, "latest6006": 52, "events_complete": true}, "halt_layout_unavailable": "KeyError('opHLT')", "elapsed_host_seconds": 757.9676349000074}

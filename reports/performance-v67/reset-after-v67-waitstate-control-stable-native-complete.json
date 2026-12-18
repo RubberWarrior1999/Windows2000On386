@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-waitstate-control-stable-native-complete",
+  "prior_SHA256": "1bd02f5cb51c2bd218ac538970d030ba7eaca70642e2bbb740b6e230c8977d50",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

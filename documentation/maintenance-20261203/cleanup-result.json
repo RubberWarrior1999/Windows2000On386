@@ -1,0 +1,633 @@
+{
+  "status": "PASS",
+  "scope": "C:\\Users\\user\\Downloads\\win2000-386-plan",
+  "deleted": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v26.iso",
+      "bytes": 612364288,
+      "sha256": "87e841028cc58c2f98ea6458f18edc0d28c363998102dfa5b6916a42daa4d460",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v31 experimental.iso",
+      "bytes": 613646336,
+      "sha256": "3eedddb9ef07a3cf176c966399bf68a8ff446c2f10ab04111630ce07bb722eb8",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v32 experimental.iso",
+      "bytes": 613662720,
+      "sha256": "c305dd00b49e26e83fcb931b688f52525d779be4a8f99783592f5f8268473bf0",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v33 experimental.iso",
+      "bytes": 613664768,
+      "sha256": "483b6a79dea7c89f3b42815b3b61d9923dc9d4ff6202458b7dfeea9dc29e4b25",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v34 experimental.iso",
+      "bytes": 613679104,
+      "sha256": "06e1898546daec319e45a159aafc30d55002594c4f0da3dd235d222bbe994320",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v35 experimental.iso",
+      "bytes": 613890048,
+      "sha256": "06cf09cae9f933670c6bca834f42857860febe4e71b557ba8806ebfc0710b6cd",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v38 experimental.iso",
+      "bytes": 613890048,
+      "sha256": "5ed56727b76d7ab0928502271b3fcdf21e323e6710c74b505bf3f0e05dbdb4c0",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v39 experimental.iso",
+      "bytes": 613890048,
+      "sha256": "8b82e0adddc1a0cbe160c8ceefc235df4b3eb079da55f5f6df1a75517904b21f",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v40 experimental.iso",
+      "bytes": 613890048,
+      "sha256": "619fd51c8d78ccc30b56c078aaa754b3a4a8076674c026d79b1afdbaf4b1d909",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v41 experimental.iso",
+      "bytes": 613881856,
+      "sha256": "7ee56fdcf12dfc762bd4e27d43c7fe61adf6a49899e62aa3a634574cdc74fc82",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v42 experimental.iso",
+      "bytes": 613885952,
+      "sha256": "8779508449dd9ca4f900bd83b3731dc0257941cb58d0d37b7b15c73b548c11ff",
+      "reason": "OLD_PROJECT_ISO_EXACT_RECOVERY_ARCHIVED",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\__pycache__\\prepare_superopt_windows_v55.cpython-314.pyc",
+      "bytes": 11918,
+      "sha256": "4d3b27f9b14f95177ceb1c0059e3f359692fdb4161c7bfe269d588560fd8d176",
+      "reason": "RETIRED_QEMU_BYTECODE",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\control_windows_hive_v55.py",
+      "bytes": 2748,
+      "sha256": "7ce17414ea3189d148abf568c6d26da316f3a8d6057c84fc8727714c1764f70b",
+      "reason": "RETIRED_QEMU_RUNNER_OR_PREPARATION",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\movzx_skip_lab_autochk_v47.py",
+      "bytes": 2864,
+      "sha256": "e6d0c7a93b44756b386282aacc5af58fefae708ce9c0535604493ae246f1bf8d",
+      "reason": "RETIRED_QEMU_RUNNER_OR_PREPARATION",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_superopt_windows_v55.py",
+      "bytes": 6078,
+      "sha256": "c13b62ec4ec87c1cbf0d7f2fb8e40e84e2a4c0922bb33a28fcf8299a2b072d02",
+      "reason": "RETIRED_QEMU_RUNNER_OR_PREPARATION",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\qemu_superopt_exceptions_v55.py",
+      "bytes": 3396,
+      "sha256": "3935b4fad003e25e6c81e9de045272579d8c0a64dae94e69f1cee075e06b73c3",
+      "reason": "RETIRED_QEMU_RUNNER_OR_PREPARATION",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\boolean-v43\\benchmarks\\am386dx40\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "eb165ce977fd97a83cdce0261c384e7dd47ab722b65f1cd096ec9116a183604f",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\boolean-v43\\benchmarks\\amd5x86\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "2adde175e7e099d2a9a7073e8da21437aca387c4ad1317243e7c410c2998971b",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\boolean-v43\\benchmarks\\intel486dx2\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "2adde175e7e099d2a9a7073e8da21437aca387c4ad1317243e7c410c2998971b",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\boolean-v43\\benchmarks\\intel486dx4\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "2adde175e7e099d2a9a7073e8da21437aca387c4ad1317243e7c410c2998971b",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\386\\boot.img",
+      "bytes": 10653696,
+      "sha256": "3c1efaafe2745d51c60627f4cf8ffb3240434e8fb52a2bfe8b490c82ab671c72",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\386\\disk.img",
+      "bytes": 2265661440,
+      "sha256": "aaab51505d0b7f00b202fd72af7c7daa95f2df4f0e490efcbf7b7e3357405898",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\486\\boot.img",
+      "bytes": 10653696,
+      "sha256": "3c1efaafe2745d51c60627f4cf8ffb3240434e8fb52a2bfe8b490c82ab671c72",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-diagnostic\\monitor.txt",
+      "bytes": 78466,
+      "sha256": "5fc9cfc94e8902d9fc96230e6584d955335c1efc2905e117c9656f12fa688b59",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-diagnostic\\ram.bin",
+      "bytes": 33554432,
+      "sha256": "b71b2f85cb806f1e2ce63140031c5f469523460c8a7cb97701cc4f24a62f19ce",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-diagnostic\\result.json",
+      "bytes": 772,
+      "sha256": "d86d72f91815b30557c3a8c6e0190a16172e37cccbdcb638c77551eba53e628e",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-diagnostic\\screen.png",
+      "bytes": 9209,
+      "sha256": "aac0bf13c011c0d1a0a6330ef8fd8ac5002463295b6c23cc5d9888af1ac24ec5",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-diagnostic\\screen.ppm",
+      "bytes": 921615,
+      "sha256": "2f1d325ece16e4bb81c9aad6e1ab8031f1f6bf2a4f3c8d7b8769e91ba37a9d44",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-diagnostic\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-noautochk\\monitor.txt",
+      "bytes": 51759,
+      "sha256": "9611b69b12d81d37d2fd47b1141af36b9537e291a5196c047c632f7dc7f4b54e",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-noautochk\\ram.bin",
+      "bytes": 33554432,
+      "sha256": "b4c2fab87f01850dbb095e88b1917a2bdf42b83b3b4f7c28bfb7f0bcfab16657",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-noautochk\\result.json",
+      "bytes": 771,
+      "sha256": "098b843f2c558bff9e1ed7fa5836751c04b41875bcce51f26d466d6bf55f0b9c",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-noautochk\\screen.png",
+      "bytes": 14176,
+      "sha256": "d9de657247892ef29a2054947490b8c779339e85d20d414b2eccf67c6a7360b9",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-noautochk\\screen.ppm",
+      "bytes": 921615,
+      "sha256": "5f14d2fb9bfcaa3e2908bf2f5f0e5887c02b66ca81897fae4b9b52f5fd3590aa",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-noautochk\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-writeback\\monitor.txt",
+      "bytes": 51759,
+      "sha256": "81c4789d7c06a0d0a67235495236d99663837d1fc2230c060c168f83f29dfbb2",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-writeback\\ram.bin",
+      "bytes": 33554432,
+      "sha256": "8d89031446666fbcff4e03f97908d5cf782c63dba87f0e1062861e0cf8075369",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-writeback\\result.json",
+      "bytes": 771,
+      "sha256": "fd0e951e7557428872a3611ec8cd5c9b922384cc076f6b1521b856926ec1252d",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-writeback\\screen.ppm",
+      "bytes": 921615,
+      "sha256": "cf4eaa4085b3ffed70614c9fe099ba1cfdbd8d43bdf34bf88a08f034e0eabfc9",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486-writeback\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486\\monitor.txt",
+      "bytes": 22004,
+      "sha256": "1201f894daa804261372cb7745c0ab7768ccfcea7d1453294edd1b690f96a380",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486\\ram.bin",
+      "bytes": 33554432,
+      "sha256": "00423eb98e11aacc14d8e7ef6f96f8716db66c62364f23c45cb3f0d43cf3d536",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486\\result.json",
+      "bytes": 772,
+      "sha256": "64315969da11f3448d36db2adcfed2fe07ee9bdd774a9ead9ea1eb55b57ecc59",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\qemu486\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\reuse-v43\\windows-boot\\vm\\disk.img",
+      "bytes": 2265661440,
+      "sha256": "ef0f64b6f1be371752732675a0cfc73624d5ed4ea57c354b072032162ed5e81e",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\microbench-call\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "75fc0ecd2edf4085a491dc4c74d82f36404106ae46a1dee82b62bb4068f6c446",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\microbench-encoding\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "4951bcf29544808d4bb3ecd9003a1ce2692fdef499f3bc8c5dea6fb500ee7358",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\microbench-exchange\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "34cb493cf25e24f290a8ff61ce729be1acb342606a071f5b3e73297bc74ac941",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\microbench-inline\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "c0e2b7e8e71b6f7087a69e6a96c3658fac77f366a01da5a4f75f3e1369fb29b1",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\microbench-rom\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "aabc719a801c8dbdf123cef48685c92e18bfbfc885c1d7e2b6ab0ec4b1d50157",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\microbench-wide\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "e821b7ee3597070b597254b09f021bf0cf1a1cdebc37fcc11d1ccb31aab94558",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\strength-v42\\microbench\\vm\\bench.img",
+      "bytes": 1474560,
+      "sha256": "aabc719a801c8dbdf123cef48685c92e18bfbfc885c1d7e2b6ab0ec4b1d50157",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\RF\\monitor.txt",
+      "bytes": 24584,
+      "sha256": "dfa1509cc931a6fa938058eccd6916059e465544a6ef66ecdfbb3ce95791fbd0",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\RF\\ram.bin",
+      "bytes": 33554432,
+      "sha256": "7dc622b3761217107b9ef6b1364e665bac8b7bee30180fc0ae1afd32a45f8362",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\RF\\result.json",
+      "bytes": 19940,
+      "sha256": "cab3c90f219ce4af71c3b3414f0496f7255df23fc6e81e2c7e987cf37af71a51",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\RF\\rom.bin",
+      "bytes": 65536,
+      "sha256": "4fac23e00e73f693ae310a61571ca1accb77d9b5574858f5615a601e6499f5b5",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\RF\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\whole-function\\monitor.txt",
+      "bytes": 30176,
+      "sha256": "ac9c1cc4378c7878aa7dd8ef152f1cedf7684f1532b67203b093b6192cf10f7d",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\whole-function\\ram.bin",
+      "bytes": 33554432,
+      "sha256": "b43070096ca6ee77b0114d9c124f9c7bfb65587f27fe33918a04d9e60050a6e3",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\whole-function\\result.json",
+      "bytes": 173250,
+      "sha256": "b5ef4f68cfe534595f521babdede649eb853eb1fcf53ab3e0206efeafa015442",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\whole-function\\rom.bin",
+      "bytes": 65536,
+      "sha256": "c7fc32356d3bc46a23e1d9c3d04f601fdb058749966e27b6f49238634fd59361",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\qemu-exceptions\\whole-function\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\B55PROBE.EXE",
+      "bytes": 9294,
+      "sha256": "b2ed909cae6cdb856faf5a01fb17926daaf813763415c98c48aa39ae83f11273",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\SYSTEM.original",
+      "bytes": 32768,
+      "sha256": "1fcb3112485a01faf853f6234d0ab1beafe42a8c5c8c36edebb64e163284ef08",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\disk.img",
+      "bytes": 2265661440,
+      "sha256": "18ca9396559aa840cf3b264d90ef58db56fe7f4606daa980ab106a0350abc830",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\plan.json",
+      "bytes": 657,
+      "sha256": "b8616ae0a445c9d5104efe132435925bb0f73c74cc3c6d5a564ea7dddf3fa09a",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\probe.c",
+      "bytes": 2604,
+      "sha256": "a5fcc9d51022b0816353c2d3a085c60747cfe56b7de1963d6e1797d90ed208d7",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-native-control\\boot-screen.txt",
+      "bytes": 580,
+      "sha256": "f04afa6eda94b670006ef8f0256bf6d72431e5e4a6011ba0e664713d32f39378",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-native-control\\monitor.txt",
+      "bytes": 58317,
+      "sha256": "ace393f47f26cd102ccafa0a5cf7ddaac736b1fddd66daa6fa2d69247b15ceda",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-native-control\\result.json",
+      "bytes": 944,
+      "sha256": "3c4e483ae67efd2fec627d5ec7894d002eeadf1680633f0473823af3930e7c1b",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-native-control\\screen.ppm",
+      "bytes": 864015,
+      "sha256": "cea9af4f14e0b1717dd56158021c47e5d5991729b9ad70d52331d22367fd682a",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-native-control\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-native-control\\vga.bin",
+      "bytes": 4000,
+      "sha256": "990e3efdafa6fa7c24a89188d8d492749f6163d8df33d1b55afa1f6038e9bafe",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-pentium\\monitor.txt",
+      "bytes": 514234,
+      "sha256": "96559561eed33a86b463a12dc934d4f8f4dc2fc607cc007d5c58edca8e151dec",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-pentium\\result.json",
+      "bytes": 365,
+      "sha256": "a7a7c42d445b994db58fd1a5e55586cb39480904386a6aae7995eb3329899689",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-pentium\\screen.png",
+      "bytes": 7895,
+      "sha256": "795d7e374a93bef3910dfc55f5df1d198b269e7c2ff8b463e8ba51970e5c5cd6",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-pentium\\screen.ppm",
+      "bytes": 864015,
+      "sha256": "cea9af4f14e0b1717dd56158021c47e5d5991729b9ad70d52331d22367fd682a",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\qemu-pentium\\stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\strict-reference.dll",
+      "bytes": 267536,
+      "sha256": "0b4d4d90013df850e22f984432bf1149327e6419a2ca391b1f85d2e19954d865",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\superopt-v55\\windows-v0\\winlogon-original.exe",
+      "bytes": 184592,
+      "sha256": "a272f6a7bd37298368d10760dc35cb98cbe949ee4ecb44dcc7550121f5c42d7e",
+      "reason": "RETIRED_QEMU_ARTIFACT",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\v16-boot-logo-20261011T195327Z\\boot-cd-386.logo-enabled.img",
+      "bytes": 10653696,
+      "sha256": "8cabd01f6cdd6ca37622cb12ed5cfc2325b84384c0167dc9fea1013b90506e21",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\v16-boot-logo-20261011T195327Z\\boot-cd-386.original.img",
+      "bytes": 10653696,
+      "sha256": "fa251af030e20c243c7aa4615514112b8db6429cdbebe1d21dd95d05b4277079",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\v18-resume-20261013T051036Z\\boot-cd-386.img",
+      "bytes": 10653696,
+      "sha256": "f571f8fd4886259974408118b2523dc856b9ff4432300a30d5dc0f5a54f3b303",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\v7-installed-boot-correction\\boot-cd-386.before.img",
+      "bytes": 10653696,
+      "sha256": "39e8619510391bfb1c696cb97e5060838e6a102a28f07aaab50ae6af34a654aa",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_movzx_qemu486_v47.py",
+      "bytes": 3373,
+      "sha256": "708e179bf73d1e3ae7efb1769fd822e2ba7180d7064c045ac67cff93c33bccab",
+      "reason": "RETIRED_QEMU_RUNNER_OR_PREPARATION",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_superopt_windows_v55.py",
+      "bytes": 2825,
+      "sha256": "04d4be0ce3e9ada5042c64c953ade6d382e3637e240f571bd632adb45af54513",
+      "reason": "RETIRED_QEMU_RUNNER_OR_PREPARATION",
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\vm\\windows2000-386-v26\\windows2000-v26-2gb.img",
+      "bytes": 2265661440,
+      "sha256": "aff2f97f7317c39ae4da33ea4f544916ae8333ba0b3d91f3411bd4ec5b41cd4a",
+      "reason": "OLDER_TEST_OR_BOOT_DISK",
+      "removed": true
+    }
+  ],
+  "preserved": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso",
+      "bytes": 613883904,
+      "sha256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+      "role": "LATEST_PROJECT_ISO"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\movzx-v47\\windows\\486\\disk.img",
+      "bytes": 2265661440,
+      "sha256": "caf6108903b3c49f6f79aa94e13e3187895699a667f7591990482c098969eb8c",
+      "role": "LATEST_86BOX_TEST_DISK"
+    }
+  ],
+  "logical_bytes_removed": 16100679248,
+  "failed": null,
+  "recursive_deletions": 0,
+  "qemu_shared_installation_removed": false
+}

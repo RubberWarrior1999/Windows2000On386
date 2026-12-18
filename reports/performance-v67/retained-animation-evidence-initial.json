@@ -1,0 +1,934 @@
+{
+  "status": "RETAINED_FRAME_ANALYSIS_NO_NEW_VM_CAPTURE",
+  "new_runtime_instrumentation": false,
+  "cases": [
+    {
+      "case": 8,
+      "watch_SHA256": "3b20041ddf1f00b76ee37b9c59fa0a8cc9fecef320f9bbe71d63058faa45014c",
+      "cold": {
+        "original_Windows2000_logo_header_matches_reference": true,
+        "distinct_progress_bar_states": 30,
+        "frames": [
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766940.VRAM.gz",
+            "SHA256": "4ec221eb8a1646e6d72ef27c67fddc7fdbdc4e000b3c46e50a06df3129aff56b",
+            "unix": 1796766940.4555626
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766943.VRAM.gz",
+            "SHA256": "125ccbba6778782260de13a633d8101c434014aab89401dc66dc9cc916bc81e0",
+            "unix": 1796766943.476634
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766946.VRAM.gz",
+            "SHA256": "b7f796dcfff2684e3724c8cdc6a660d13cb06522211428b792cd4a8f43dec522",
+            "unix": 1796766946.505881
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766949.VRAM.gz",
+            "SHA256": "8e99531ebc705b2180ede1b634744a6903d83dd280944d540224dbc3153341db",
+            "unix": 1796766949.5496814
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766952.VRAM.gz",
+            "SHA256": "e73785f9a6e403d9ed8a83f5bcad2d1d6b390af0a5812a6852b6f1d30ff6db3f",
+            "unix": 1796766952.5806198
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766955.VRAM.gz",
+            "SHA256": "90c4f7d2442ae2adf34b71896a98e656ebbf97de19e84856bb4714da18686f25",
+            "unix": 1796766955.604265
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766958.VRAM.gz",
+            "SHA256": "c1484fb382351ba32a00a4ec601d97f83706a8590e71aa8a243d4cd32925a5ae",
+            "unix": 1796766958.6362264
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766961.VRAM.gz",
+            "SHA256": "eff3dd2ad7f7fea951c670e9f03ba2ae38cf0fbf93b5bf045e6d07b8e71247bc",
+            "unix": 1796766961.6838112
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766964.VRAM.gz",
+            "SHA256": "bbfc8da61e97195f433185e9ce8e898618d9312e5a09eae5a8f8adc8a02b94bd",
+            "unix": 1796766964.7412567
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766967.VRAM.gz",
+            "SHA256": "e0894ed26f5ac945734404ec6c072f181f0b29f0573bdd5d0a2550036e95f662",
+            "unix": 1796766967.8084009
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766970.VRAM.gz",
+            "SHA256": "18106c2516dac89f9bd383f453e885fd1fab4c0196518d7945da42461477dbb7",
+            "unix": 1796766970.843607
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766973.VRAM.gz",
+            "SHA256": "40c3fb1495d7219091b2279a9e3cdd3409fd09e331588cfd76762e9df1f7d103",
+            "unix": 1796766973.9400854
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766980.VRAM.gz",
+            "SHA256": "aae2d596b00662d1739a9295d60b114d99fd72668728e4d3a084115214f7aa58",
+            "unix": 1796766980.674551
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766983.VRAM.gz",
+            "SHA256": "8e51cb053dbe28b70b1a16d0179dc83223a84d4a2186ef54f4b0ee5d008bf74d",
+            "unix": 1796766983.71697
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766989.VRAM.gz",
+            "SHA256": "0cac46fea9b9d36e195226ae377e6609b518255d3116800d25b61153dfa71553",
+            "unix": 1796766989.1415915
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766992.VRAM.gz",
+            "SHA256": "d663954d2a9314170de8f239aad2717e2ae1b75630989b5e0455e0153522bce3",
+            "unix": 1796766992.1812992
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766995.VRAM.gz",
+            "SHA256": "bf7a6dfc971544c0e547a6e77ae6e083d1027227c239407eed45591acb104579",
+            "unix": 1796766995.2259483
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796766998.VRAM.gz",
+            "SHA256": "849e42b50ab24e7dec8f7a821d61fea0c9a491e9db32f635a8d570dec34c9573",
+            "unix": 1796766998.391537
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767001.VRAM.gz",
+            "SHA256": "c021461e5992b1365e90b3e99eff3ee0fa002879a5478d80d4fb3baf96eb665b",
+            "unix": 1796767001.4327602
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767004.VRAM.gz",
+            "SHA256": "5ab021aee2b01f1a08e3defbd9b6e967f242ffb621f556717c60de836f85094c",
+            "unix": 1796767004.4747486
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767007.VRAM.gz",
+            "SHA256": "9ce8e290df2a55894f6eb666197905d5d76b2e484aa92fabca884e3ea4fd0bff",
+            "unix": 1796767007.5043087
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767010.VRAM.gz",
+            "SHA256": "24c412bcda88e8bb573bec30e2ddaf173830df10d4bfbd6a0ab5068be3dead6f",
+            "unix": 1796767010.523735
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767013.VRAM.gz",
+            "SHA256": "822dd66845e3d0c1fbf485c1a3cd0af9c7c603fec53c9983dd60b52f0083f39b",
+            "unix": 1796767013.5453973
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767016.VRAM.gz",
+            "SHA256": "a8b63624d92796054034ce84b28168bca9167392298bbb1230a6fe603778cfc9",
+            "unix": 1796767016.5656433
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767019.VRAM.gz",
+            "SHA256": "131443526c5ad68db998f27a4a6440440742d642a870e6a5f3a439fece5f9dd7",
+            "unix": 1796767019.58265
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767023.VRAM.gz",
+            "SHA256": "dbb36c05df55e37dfb86bdb937fdf9a963d1c3ee210ca07cb1c9fc9a444a3117",
+            "unix": 1796767023.9256015
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767028.VRAM.gz",
+            "SHA256": "7977a4c1bec89d0f1f19fb27ccf6c9265672056b370631c09da971f79541b335",
+            "unix": 1796767028.5962226
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767031.VRAM.gz",
+            "SHA256": "754e8dcfa5f401d053a56bdaf8d9bdcd47d9f41ef2de2f2fcd3aec7e3c83a14d",
+            "unix": 1796767031.616837
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767034.VRAM.gz",
+            "SHA256": "fe7e798e9ec2f98171cccff12f1b8fdc1ac3be165b49e4e753e9234fc168d590",
+            "unix": 1796767034.636285
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767038.VRAM.gz",
+            "SHA256": "d8909036c7f167135a1c01017e578892d5567457cfd96594e45424291eba27e7",
+            "unix": 1796767038.6115766
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767041.VRAM.gz",
+            "SHA256": "4e154a9706fc92a523085ebf97b33b18acae382725a3de0c23970f2871c05204",
+            "unix": 1796767041.6337526
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796767045.VRAM.gz",
+            "SHA256": "bac6c7bb0ccc255e36f4b6633dbf6a7fff6685141707d314d6ae387f638ac0e1",
+            "unix": 1796767045.7197375
+          }
+        ],
+        "scope": "Owned device VRAM, conventional640x480 interleaved planes; precise DAC colors not inferred"
+      },
+      "warm": {
+        "original_Windows2000_logo_header_matches_reference": true,
+        "distinct_progress_bar_states": 42,
+        "frames": [
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768381.VRAM.gz",
+            "SHA256": "73f0421c96de980df1c2458efe946bc46709c30fdd3c3f7a4375cf51e664967c",
+            "unix": 1796768381.6385117
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768384.VRAM.gz",
+            "SHA256": "771e5672f9e06e274ab7ca356bf69ec873eabba66fc005824f893c3e55bbdfc9",
+            "unix": 1796768384.6653497
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768387.VRAM.gz",
+            "SHA256": "4347bc488509f2e89a7a067835361e846da24306e635272bf2e1737b07d838aa",
+            "unix": 1796768387.690429
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768390.VRAM.gz",
+            "SHA256": "bbfc8da61e97195f433185e9ce8e898618d9312e5a09eae5a8f8adc8a02b94bd",
+            "unix": 1796768390.711916
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768393.VRAM.gz",
+            "SHA256": "2ac1ad0c624a6ae4eb2a1d5d7b73772612fbfb74e16273196366c4353abd895a",
+            "unix": 1796768393.7351117
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768396.VRAM.gz",
+            "SHA256": "7660e49e9f1d0fd547feb7cf68cd39aaa15223fab32f99110866591fd78f3447",
+            "unix": 1796768396.7554812
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768399.VRAM.gz",
+            "SHA256": "f82cfc255977beb7b44f5f5bd09096965eb5bf536a28f58a762a160c3baab4bb",
+            "unix": 1796768399.776927
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768402.VRAM.gz",
+            "SHA256": "b19db72b10b807b3fc9dc743ca76ef7ab984492933ff87e28c85e7473c8c54aa",
+            "unix": 1796768402.797947
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768405.VRAM.gz",
+            "SHA256": "82bfa86a36a4c22eca40f51e3afbe3cf03aa820412948e489e3346d43f9ae4b6",
+            "unix": 1796768405.8546278
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768408.VRAM.gz",
+            "SHA256": "ace24976e67565b63c65e4afb3c0cf4048a95f4988a7783b7b99f9fad8f00841",
+            "unix": 1796768408.9210794
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768411.VRAM.gz",
+            "SHA256": "f1b3365dad665be4632be5ecdc2211676603b882ca254f9145f8f87b12e2695e",
+            "unix": 1796768411.95225
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768414.VRAM.gz",
+            "SHA256": "b525e935f5ada22c8f1cfaafab463e8f0a308b8b5e5601b3627319cc35550609",
+            "unix": 1796768414.9775395
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768417.VRAM.gz",
+            "SHA256": "90790746528afa451df83706d6f28ee944f14dfcd0cbf4beb49e4fb353994f84",
+            "unix": 1796768417.9943614
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768421.VRAM.gz",
+            "SHA256": "a3acb90b551a4374b9ccbb1264beddbf033d94e5c092da6e8c379ea52842a6bb",
+            "unix": 1796768421.0190775
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768424.VRAM.gz",
+            "SHA256": "e850fd91d152b6cdb3880342f210244baaf5db0db294f81b2c996353d340715a",
+            "unix": 1796768424.0641613
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768427.VRAM.gz",
+            "SHA256": "d9fdedb42282d5ef7013ca6343fc48fb468cd6a31a0850620e49cb06f69e5616",
+            "unix": 1796768427.0844877
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768430.VRAM.gz",
+            "SHA256": "16da8127fa98b9fe01d4e2dd9889aaf1287b13b0b1cdce8af5781acaf5ec42d1",
+            "unix": 1796768430.1068625
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768433.VRAM.gz",
+            "SHA256": "bbf69418bf3e20f32192b751c9448fa648e53c6e377ce652ca1c13ad8dce8859",
+            "unix": 1796768433.1447573
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768436.VRAM.gz",
+            "SHA256": "646d8ae6d3e7e9d93e82c869460d4f86a6ad805e335d268b3f5dedb0af292cba",
+            "unix": 1796768436.175905
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768439.VRAM.gz",
+            "SHA256": "e0b5f538345406665c511edc9d21e30dc6e2dc4d963355c6915422446b52a56a",
+            "unix": 1796768439.1919413
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768442.VRAM.gz",
+            "SHA256": "95e36c70eece8f98c1eb7bf0ebc3b3efefc8fd9169aa7dd082c68d174cf544b4",
+            "unix": 1796768442.211112
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768445.VRAM.gz",
+            "SHA256": "883f2d0af04b1d40cfe54aecfebb02dde97cf03b6d1b9041a659e622af027cbe",
+            "unix": 1796768445.2358167
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768448.VRAM.gz",
+            "SHA256": "745d12010048c4452b3bc545774896debcd12dc473e5219be96241588420bd22",
+            "unix": 1796768448.2560174
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768451.VRAM.gz",
+            "SHA256": "e19832b45c0552f00179d63305f9e15001d302135a269788cdd16d3651eeb67a",
+            "unix": 1796768451.274955
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768454.VRAM.gz",
+            "SHA256": "27ff60c238b52d504b655a7e761c63f467d23fcb7fa196b747a9f931730b7a11",
+            "unix": 1796768454.2942603
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768457.VRAM.gz",
+            "SHA256": "bb52b88f4a07456af7e15616a76049016e5f9e784c6029c29dc8ca134c8c2b8b",
+            "unix": 1796768457.3146265
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768460.VRAM.gz",
+            "SHA256": "c36c523f2e4f5f3eb1c678995ce9e89629c75bb6e5b033b950413d9dff5ceb62",
+            "unix": 1796768460.3352325
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768463.VRAM.gz",
+            "SHA256": "0fce4119bd53254cef81f7d9419a6278c27545f44e11704912476021ef8f1d5b",
+            "unix": 1796768463.3578365
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768466.VRAM.gz",
+            "SHA256": "2b7206399c927393e41ce61ad33b4f51548e6a603e18077883d75aa974ccc0bc",
+            "unix": 1796768466.3748636
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768469.VRAM.gz",
+            "SHA256": "ea3ac8c97d5704243c3d05f46c2540dec20fda935d897ad0a664008668d85b9c",
+            "unix": 1796768469.39229
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768472.VRAM.gz",
+            "SHA256": "92a4ba7756e26ace681c328eafd4a52e0b176f911866c425067470a3ea800e83",
+            "unix": 1796768472.4153357
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768476.VRAM.gz",
+            "SHA256": "8ec1f4ffaef40b2136583ba145ddce0e555ba097a0ddbc1debfc3cb3137fcfe2",
+            "unix": 1796768476.4872296
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768479.VRAM.gz",
+            "SHA256": "a1ab0e9792823ed5d39f24de4020532eeaa80874c608e320ccbb7a888facc308",
+            "unix": 1796768479.5080647
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768482.VRAM.gz",
+            "SHA256": "c707ce4a023fe14ab37770cca6c64ec5fcb0f5615f42a8ed11bca3091e5989fa",
+            "unix": 1796768482.5284488
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768485.VRAM.gz",
+            "SHA256": "5b2f9a89b2eb8285d3d4611717913d57396f9392f390c39296f2515e31b76f49",
+            "unix": 1796768485.5457768
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768488.VRAM.gz",
+            "SHA256": "bd0263a589bb6c2e19e6eac0bb66701f091567cf6c68fb3ca970c72e868c4e15",
+            "unix": 1796768488.5662878
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768491.VRAM.gz",
+            "SHA256": "b25f3ef687ab178243af4e000aa501097cf5eedec22d5b999ae3e02c41822eff",
+            "unix": 1796768491.5875874
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768494.VRAM.gz",
+            "SHA256": "510568cb956e6eb5a4627db2362c9fee2ddaf40e3cdb7412c4fec5eec257a7be",
+            "unix": 1796768494.6085212
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768497.VRAM.gz",
+            "SHA256": "35cc46e8ad9a58bfbd7f7a7869f8b9548b0f8541af08b128aeb1039fee5483c2",
+            "unix": 1796768497.6287186
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768500.VRAM.gz",
+            "SHA256": "0b5830edce81376804b4c00eb6ccd10d919b7a84fbdd409ad8ba012526e1647a",
+            "unix": 1796768500.6458013
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768504.VRAM.gz",
+            "SHA256": "ad9797a23e0f9e039c646de57bf83180a593cf7fb32432b6d2b6ae19bddbc738",
+            "unix": 1796768504.7533505
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768507.VRAM.gz",
+            "SHA256": "3dae274f65dd8a751247bd7ee2aa0157180aa6c8750ae56ced8f653ef1eaabb1",
+            "unix": 1796768507.7746053
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run08\\watch-1796768510.VRAM.gz",
+            "SHA256": "8ec1f4ffaef40b2136583ba145ddce0e555ba097a0ddbc1debfc3cb3137fcfe2",
+            "unix": 1796768510.7980092
+          }
+        ],
+        "scope": "Owned device VRAM, conventional640x480 interleaved planes; precise DAC colors not inferred"
+      }
+    },
+    {
+      "case": 9,
+      "watch_SHA256": "44f8bb00f9370dd526ec80d4eed8264c00e9c948d3307eaa6a3caa1107ada41c",
+      "cold": {
+        "original_Windows2000_logo_header_matches_reference": true,
+        "distinct_progress_bar_states": 21,
+        "frames": [
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771226.VRAM.gz",
+            "SHA256": "425efa7118150621ddc17bdfd09aa2db8549b1a07ae26fa1402dcb9b334b8270",
+            "unix": 1796771226.9591978
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771229.VRAM.gz",
+            "SHA256": "b7f796dcfff2684e3724c8cdc6a660d13cb06522211428b792cd4a8f43dec522",
+            "unix": 1796771229.984098
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771233.VRAM.gz",
+            "SHA256": "e73785f9a6e403d9ed8a83f5bcad2d1d6b390af0a5812a6852b6f1d30ff6db3f",
+            "unix": 1796771233.0040023
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771236.VRAM.gz",
+            "SHA256": "f060bc60eefcc9fb7c35d6411973ac0b708308238b5f3da60f8b80f144049925",
+            "unix": 1796771236.019125
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771239.VRAM.gz",
+            "SHA256": "bbfc8da61e97195f433185e9ce8e898618d9312e5a09eae5a8f8adc8a02b94bd",
+            "unix": 1796771239.0432096
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771242.VRAM.gz",
+            "SHA256": "983eb7f0b2c09270413f0d3d8f0b8c1982169c489a301bfdfa7d22fa2792015f",
+            "unix": 1796771242.054475
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771245.VRAM.gz",
+            "SHA256": "d7a58ee8cda3e135e02c211a0b9c6fd985e7616550f7ac0ee4dad15dbde4c540",
+            "unix": 1796771245.1152735
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771248.VRAM.gz",
+            "SHA256": "1436b7de386412dc437e1addbb56280dfbfabd19f7fdc2a0ccbd37f94dd11955",
+            "unix": 1796771248.1394694
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771251.VRAM.gz",
+            "SHA256": "482cebe382d65dfd5e0e270e6aa3adc94daa48f72b1b2a25c178fdb1858d1de7",
+            "unix": 1796771251.1559336
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771254.VRAM.gz",
+            "SHA256": "82ba77c1be6436c0ae3c976dc0495814a1e3669af0c2f7359373281f6e8c0ae0",
+            "unix": 1796771254.1809845
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771257.VRAM.gz",
+            "SHA256": "a45078a53a3fc93cdfc2a45f5188daef5b7338e75ce84c93a219ab390d601c43",
+            "unix": 1796771257.2037814
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771260.VRAM.gz",
+            "SHA256": "5cdb33aed161d3f1ae461a485c588f062208d6437a1cd0c4b1852897002e9935",
+            "unix": 1796771260.2267463
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771263.VRAM.gz",
+            "SHA256": "a4b6754b4e4f75bdd036b758c9e81b2130733516280909b24796ac5717f28268",
+            "unix": 1796771263.2507803
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771266.VRAM.gz",
+            "SHA256": "7d527eb1774af67d2f9ce0ca4de834e24001a5392451478e9bf2edc0c7040c4f",
+            "unix": 1796771266.267452
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771269.VRAM.gz",
+            "SHA256": "822dd66845e3d0c1fbf485c1a3cd0af9c7c603fec53c9983dd60b52f0083f39b",
+            "unix": 1796771269.2932763
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771272.VRAM.gz",
+            "SHA256": "6b11772c1bff999e3de6c1a034cfd84bf56eaa7e878834253ab219a46ce7774b",
+            "unix": 1796771272.312674
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771275.VRAM.gz",
+            "SHA256": "510568cb956e6eb5a4627db2362c9fee2ddaf40e3cdb7412c4fec5eec257a7be",
+            "unix": 1796771275.3388093
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771279.VRAM.gz",
+            "SHA256": "6c3db938b917710df96327b58eae51018b3c3f39f3bfd907db9757c2b3014fd5",
+            "unix": 1796771279.675928
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771283.VRAM.gz",
+            "SHA256": "7a079f4fff129aeaf9221c9408a48e80e4ad0b4f360d49eb9185deb507002835",
+            "unix": 1796771283.6985106
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771286.VRAM.gz",
+            "SHA256": "23453dae2a268782015e5988713e7d067bf15980650e822355a232a80ec4964f",
+            "unix": 1796771286.7235978
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771291.VRAM.gz",
+            "SHA256": "78131d0b75d5d9e3950ccb9f28b83a0a2662252dc28fe8c209386d179e5691af",
+            "unix": 1796771291.0921445
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771294.VRAM.gz",
+            "SHA256": "fc224fedcdc3e8ebca0890cd57aa90dd176ec5de842a4a50d73ebd9c1ca20a9e",
+            "unix": 1796771294.1124034
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771298.VRAM.gz",
+            "SHA256": "bac6c7bb0ccc255e36f4b6633dbf6a7fff6685141707d314d6ae387f638ac0e1",
+            "unix": 1796771298.1321933
+          }
+        ],
+        "scope": "Owned device VRAM, conventional640x480 interleaved planes; precise DAC colors not inferred"
+      },
+      "warm": {
+        "original_Windows2000_logo_header_matches_reference": true,
+        "distinct_progress_bar_states": 38,
+        "frames": [
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771906.VRAM.gz",
+            "SHA256": "d49b902d61845a8f3444636fe7317d18e30ee7dcd9fe662c778d90745377c01f",
+            "unix": 1796771906.830835
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771909.VRAM.gz",
+            "SHA256": "306dc71a158affa8d7cc711dc4ae6bad44fd933803f477eb2c26a61d766429ac",
+            "unix": 1796771909.8597407
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771912.VRAM.gz",
+            "SHA256": "d6f5da88d36ac4ee854bf90d58429438b34e3162ce46b90abf58359ea7009568",
+            "unix": 1796771912.8810003
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771915.VRAM.gz",
+            "SHA256": "3fe5b56b3ce8fa1856471386db5a752bcf9758864165699a10b2cbea9451d9df",
+            "unix": 1796771915.9019325
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771918.VRAM.gz",
+            "SHA256": "d6b560449754f246548a4c2588c4dbfeed1b2cb28f39027a37b688825fab89ec",
+            "unix": 1796771918.922317
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771921.VRAM.gz",
+            "SHA256": "27e5285c047d579caffcf8d93b61e746e0010c593ec7ca40f3e76bc83523a7d2",
+            "unix": 1796771921.945625
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771924.VRAM.gz",
+            "SHA256": "fc954b4c116408c12eb84b517631a3cdea459b2f4ceb5c21cd13e3a76b2ee57d",
+            "unix": 1796771924.9750261
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771928.VRAM.gz",
+            "SHA256": "41d740527a270dae5a1affdd10a0c30ef9b8335eb85757014ab21b1a029854d3",
+            "unix": 1796771928.0047624
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771931.VRAM.gz",
+            "SHA256": "2fbea0793702094520078829c6a87f5e726b4b3d1c1fcef7f86a8e42756adc6a",
+            "unix": 1796771931.0342743
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771934.VRAM.gz",
+            "SHA256": "1e7af389c74078c0db51d8a37a59d21b17914eaa3cd89acf3d0c48800c1ca335",
+            "unix": 1796771934.0542812
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771937.VRAM.gz",
+            "SHA256": "e06146432a8914b3a2b02c800d7ea9f1e277eea1f341b4e25418efde57818311",
+            "unix": 1796771937.0795674
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771940.VRAM.gz",
+            "SHA256": "43514c218b76596455f7330970f5910b3d72fce91dcef5c90b9369999e857eb2",
+            "unix": 1796771940.1038835
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771943.VRAM.gz",
+            "SHA256": "64f8ef605141db7129c835396b45c2a742b89c27b47dce7318bc7cae5efe6131",
+            "unix": 1796771943.1285746
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771946.VRAM.gz",
+            "SHA256": "dd4f65b50a1618878edfb87b23aa3162c783027235e9ebca68880df3035006fc",
+            "unix": 1796771946.1521454
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771949.VRAM.gz",
+            "SHA256": "e7f2563e7fc3418e6b83cca41fe4a3f01b8000f5fa1e9bf94ea097dd701cd515",
+            "unix": 1796771949.1759894
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771952.VRAM.gz",
+            "SHA256": "bbf69418bf3e20f32192b751c9448fa648e53c6e377ce652ca1c13ad8dce8859",
+            "unix": 1796771952.1993597
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771955.VRAM.gz",
+            "SHA256": "d2fff681a069ac82c557d08298dd6deb48eef3976ac24ed556faa18df907c400",
+            "unix": 1796771955.220126
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771958.VRAM.gz",
+            "SHA256": "d968ca0b9984d25ba10da7e8bc17a7e2c7cf7bd1358341b3f4d4fbb99c91bfd4",
+            "unix": 1796771958.2404177
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771961.VRAM.gz",
+            "SHA256": "b1214b78e41bc091fc4d7f7969b3bafbb11440da0c0d2a8fb1601b640d9153b3",
+            "unix": 1796771961.2590134
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771964.VRAM.gz",
+            "SHA256": "d5e4088523ea3aa079b72828a2015812bdbfa7806f42bb3b444e5a207ce2d58a",
+            "unix": 1796771964.2769806
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771967.VRAM.gz",
+            "SHA256": "39d1846ed7f56559d0c526f72eab0b20d25bee800314c68b3f31bab1c6c005be",
+            "unix": 1796771967.3065827
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771970.VRAM.gz",
+            "SHA256": "9fc62c6af16a63d64f8407ce06fb7f966c77b120c854ef880a7a50b22bea605a",
+            "unix": 1796771970.3300328
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771973.VRAM.gz",
+            "SHA256": "2b5ccd1e47a60a1d6f063d2e731b76d0c3f842a797bcdf9f1d06627dcaa1e238",
+            "unix": 1796771973.3557045
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771976.VRAM.gz",
+            "SHA256": "d3e5c2c59238467d0aa8a720aa7f02bc3f6973fb01ecbb6c63f4cf2ef4fe68a6",
+            "unix": 1796771976.4454658
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771979.VRAM.gz",
+            "SHA256": "b7b4232f6a319c4a51d259c04db6ee3a455dc3ba9f4bad4cabc875a7fbf76866",
+            "unix": 1796771979.5101724
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771982.VRAM.gz",
+            "SHA256": "46324d8f4484361176ef747690e8cf1eb92a50f5fb825172ec93bc8049cdb794",
+            "unix": 1796771982.7296388
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771985.VRAM.gz",
+            "SHA256": "850de4ca1217d62adda6acc31c00463baf61c4bfddb5a2b0f628a855a4052980",
+            "unix": 1796771985.7549348
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771988.VRAM.gz",
+            "SHA256": "b0753333a865029ff3852d50d5fb014a98468227cefc2eccc26e614429a73f8b",
+            "unix": 1796771988.7793164
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771991.VRAM.gz",
+            "SHA256": "debbee35e519def41e28b5a402a431806c4d469e5c7d5696ed28644fb75ef5cb",
+            "unix": 1796771991.797152
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796771994.VRAM.gz",
+            "SHA256": "7253f50789123e33aaf57d779398c2c98fba1645ce943f75958790f621824bb2",
+            "unix": 1796771994.819547
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772000.VRAM.gz",
+            "SHA256": "423842ea9195d7255286fe84549cf3628d92bcc658d678fa1c242d8c2266c3aa",
+            "unix": 1796772000.0128841
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772003.VRAM.gz",
+            "SHA256": "e2fd723148e9acb608e5116550006459402f5d72488572ec4b1e83a6f13168a8",
+            "unix": 1796772003.0413468
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772006.VRAM.gz",
+            "SHA256": "5b2f9a89b2eb8285d3d4611717913d57396f9392f390c39296f2515e31b76f49",
+            "unix": 1796772006.064953
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772009.VRAM.gz",
+            "SHA256": "e2f2650777e28cc6c5c7987694518de6f3f73702aa8c71fc247deff0138a0c47",
+            "unix": 1796772009.0758793
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772012.VRAM.gz",
+            "SHA256": "a73f51e6a609c799a69fe0db48346eb90672d9bbc28f14273562e138b9fdeb45",
+            "unix": 1796772012.103364
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772015.VRAM.gz",
+            "SHA256": "131443526c5ad68db998f27a4a6440440742d642a870e6a5f3a439fece5f9dd7",
+            "unix": 1796772015.1274877
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772018.VRAM.gz",
+            "SHA256": "af2f082e0ec0b476f26a0c4b882726cc3fb32972fbce375c2e69b7fb0eab21b2",
+            "unix": 1796772018.1578174
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772021.VRAM.gz",
+            "SHA256": "cdae75bd27fc0eae2fb934fd4a9406d9594b3c39c116cb9c8d7389b6a51a5cc4",
+            "unix": 1796772021.1830168
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772024.VRAM.gz",
+            "SHA256": "fa41d342354773274373c9f2b7fbd80883d09a46119cf7e95dd4e610c5acd713",
+            "unix": 1796772024.2047503
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772028.VRAM.gz",
+            "SHA256": "07ee5f80446536959233c916d2d490f9f202643ca8564d0a1519eb0fb1dc8e3b",
+            "unix": 1796772028.325234
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\watch-1796772031.VRAM.gz",
+            "SHA256": "8ec1f4ffaef40b2136583ba145ddce0e555ba097a0ddbc1debfc3cb3137fcfe2",
+            "unix": 1796772031.3524067
+          }
+        ],
+        "scope": "Owned device VRAM, conventional640x480 interleaved planes; precise DAC colors not inferred"
+      }
+    },
+    {
+      "case": 10,
+      "watch_SHA256": "752e993151d61cf0ab379d5d2cce117de5edcfc43765fe67c7ff855151fc8894",
+      "cold": {
+        "original_Windows2000_logo_header_matches_reference": true,
+        "distinct_progress_bar_states": 36,
+        "frames": [
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859381.VRAM.gz",
+            "SHA256": "73f0421c96de980df1c2458efe946bc46709c30fdd3c3f7a4375cf51e664967c",
+            "unix": 1796859381.9584959
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859385.VRAM.gz",
+            "SHA256": "20b7210f4462ee6120ce0776b918e0a2cbcea140b4fd29b0d41596d8cd695b79",
+            "unix": 1796859385.1493642
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859388.VRAM.gz",
+            "SHA256": "da91a1b3c51690010a89a934a0b225cdf21b0cc6aea51cd9d92be03c7b2268aa",
+            "unix": 1796859388.548968
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859391.VRAM.gz",
+            "SHA256": "57f9f9f2d381fd5224457487be2de7751b32eb2b44d4c3fdadddd0925377bea3",
+            "unix": 1796859391.890869
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859394.VRAM.gz",
+            "SHA256": "c41269ceefdcdab34d2d3a473b77a71b9a235e821c2e861d1a63a28ee1aa78f0",
+            "unix": 1796859394.9945538
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859398.VRAM.gz",
+            "SHA256": "67797b812b0b87288292614f361ec8fce8e36162803c896739ccb7e877772f17",
+            "unix": 1796859398.4750993
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859401.VRAM.gz",
+            "SHA256": "8ef65dcd1feb11c2c78f642986972377108a0ab31b8e620188facf9589fdfbc1",
+            "unix": 1796859401.4964907
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859404.VRAM.gz",
+            "SHA256": "99d0ffade299aee4f07c78feb983f8f160bcabba0074ba1623de6ce830dce454",
+            "unix": 1796859404.5202253
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859407.VRAM.gz",
+            "SHA256": "0dca2eb1e0261ab76ecccf07c466c0764a72dd6241c95c16f0febebfbf351e4c",
+            "unix": 1796859407.5405347
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859410.VRAM.gz",
+            "SHA256": "1ba961eaf8fa9c27d0f569abde2d3d5135309fe5311052f6b2e8785b95a7ea37",
+            "unix": 1796859410.7031987
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859414.VRAM.gz",
+            "SHA256": "983eb7f0b2c09270413f0d3d8f0b8c1982169c489a301bfdfa7d22fa2792015f",
+            "unix": 1796859414.0409334
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859417.VRAM.gz",
+            "SHA256": "40c3fb1495d7219091b2279a9e3cdd3409fd09e331588cfd76762e9df1f7d103",
+            "unix": 1796859417.128818
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859420.VRAM.gz",
+            "SHA256": "54745c998c4dd91009d2bc66e566bc56dc55e8e35ae1e2ad56db58b6d07127c1",
+            "unix": 1796859420.2852063
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859423.VRAM.gz",
+            "SHA256": "29a5fbcb99a41a7f5e611cba3ed9725c29ec4d73d5560fb2833bd4c094b3bafc",
+            "unix": 1796859423.3882148
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859426.VRAM.gz",
+            "SHA256": "82c6e58f243da2e749ef3d5147dad573869acfb81d8808359f32e03e4c8b2da3",
+            "unix": 1796859426.6202915
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859429.VRAM.gz",
+            "SHA256": "15360335ad0077974edeb98e32548775d63a79e7b249b9622f757b0e0f7a4cb2",
+            "unix": 1796859429.875727
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859433.VRAM.gz",
+            "SHA256": "82ba77c1be6436c0ae3c976dc0495814a1e3669af0c2f7359373281f6e8c0ae0",
+            "unix": 1796859433.138112
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859436.VRAM.gz",
+            "SHA256": "f7fbfa1a16a1cbc98744e031e626b2df6a8dd24ed603143f1431ecd2c96f5836",
+            "unix": 1796859436.2196214
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859439.VRAM.gz",
+            "SHA256": "b8a2d935f97bab44672c7fa4377eeca5b532fa246fc3a938ba78d920e36ab66b",
+            "unix": 1796859439.2926052
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859442.VRAM.gz",
+            "SHA256": "94e5925480b5bfa1abb2e2062978b907690d67eecbe3acc4d8af37480ca40199",
+            "unix": 1796859442.475126
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859445.VRAM.gz",
+            "SHA256": "c021461e5992b1365e90b3e99eff3ee0fa002879a5478d80d4fb3baf96eb665b",
+            "unix": 1796859445.618266
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859448.VRAM.gz",
+            "SHA256": "019750a78bd0b9dda5d2862fed5beef88ff55e2b8b8950e73a9bb56444f4b545",
+            "unix": 1796859448.7675772
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859451.VRAM.gz",
+            "SHA256": "a4b6754b4e4f75bdd036b758c9e81b2130733516280909b24796ac5717f28268",
+            "unix": 1796859451.9522438
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859455.VRAM.gz",
+            "SHA256": "f8c7685f0f493851190800c6151a22cb781c5dce66d928906cd56a7748423c8b",
+            "unix": 1796859455.0487087
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859458.VRAM.gz",
+            "SHA256": "e78a0ce93e11985146030e2f62ba657143f04742f8f9a047698be11989009a8b",
+            "unix": 1796859458.1019335
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859461.VRAM.gz",
+            "SHA256": "0a4d204f4a43c5cca78f8f9b8ebf362a09265604d524209d1bf6e5cf82ad285f",
+            "unix": 1796859461.1394277
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859464.VRAM.gz",
+            "SHA256": "1d16c2e5601a70df7f131592519c0faad171c9bc88da0641aaee94d32f91fabd",
+            "unix": 1796859464.1671133
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859467.VRAM.gz",
+            "SHA256": "a8b63624d92796054034ce84b28168bca9167392298bbb1230a6fe603778cfc9",
+            "unix": 1796859467.2014885
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859470.VRAM.gz",
+            "SHA256": "68b2eb42f4120b377ce5437347aeb8c9b0d5f4bd59dbe5ba836193afbcf1d7b5",
+            "unix": 1796859470.2528865
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859473.VRAM.gz",
+            "SHA256": "510568cb956e6eb5a4627db2362c9fee2ddaf40e3cdb7412c4fec5eec257a7be",
+            "unix": 1796859473.340346
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859479.VRAM.gz",
+            "SHA256": "89896b7ba29dd7c6ccc4738d5210a5384e66c56438c5a86905baf9ff609389a9",
+            "unix": 1796859479.0342844
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859487.VRAM.gz",
+            "SHA256": "0b5830edce81376804b4c00eb6ccd10d919b7a84fbdd409ad8ba012526e1647a",
+            "unix": 1796859487.2634406
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859490.VRAM.gz",
+            "SHA256": "61049fb63474f18eb84232beae9350dfdb86c861fb71ceafc0738998b6e3eae7",
+            "unix": 1796859490.404583
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859493.VRAM.gz",
+            "SHA256": "ea3ac8c97d5704243c3d05f46c2540dec20fda935d897ad0a664008668d85b9c",
+            "unix": 1796859493.456031
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859498.VRAM.gz",
+            "SHA256": "c4ad838d9fcb6fa3b61f0785b9c165395e97e81fa1a773c8a76020d9aa9776e7",
+            "unix": 1796859498.603423
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859501.VRAM.gz",
+            "SHA256": "5323cdb20c45d72f221c3123b88cef1b7e7f7ab9e1765cbf91efb292efb9065f",
+            "unix": 1796859501.6445658
+          },
+          {
+            "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run10\\watch-1796859504.VRAM.gz",
+            "SHA256": "07ee5f80446536959233c916d2d490f9f202643ca8564d0a1519eb0fb1dc8e3b",
+            "unix": 1796859504.6843297
+          }
+        ],
+        "scope": "Owned device VRAM, conventional640x480 interleaved planes; precise DAC colors not inferred"
+      }
+    }
+  ],
+  "interpretation": "Distinct saved animation-strip states establish visible changes and the original logo; sparse host-time samples do not estimate effective guest update frequency, DPC cost or CPU saving."
+}

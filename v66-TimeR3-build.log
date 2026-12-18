@@ -1,0 +1,4 @@
+Register-window conditional concurrency composition retained; six negative regressions; no OS certificate
+Native API fixture compiled 41210
+Compiled native capture ABI PASS 8 calls
+NativeR3 TF fix and orderly nonforced shutdown controller built; ABI8 passed

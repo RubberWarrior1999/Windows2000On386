@@ -1,0 +1,7 @@
+{
+  "name": "div10-two-thread-domain",
+  "result": "sat",
+  "expected": "sat",
+  "SHA256": "0ee0353c955b9035b77d783e443f5c23ff2129428c9f71bbc6c922ae098c4b0d",
+  "model": "[thread_regs_edx = K(BitVec(32), 0),\n thread_regs_eax = K(BitVec(32), 0),\n thread_regs_ebx = K(BitVec(32), 0)]"
+}

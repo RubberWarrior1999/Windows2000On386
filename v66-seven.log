@@ -1,0 +1,18 @@
+NTKRNLMP.EXE 0x2953e function None speed rejected; space blocked
+NTKRNLMP.EXE 0x381e0 function 0x3811b speed rejected; space blocked
+NTKRNLMP.EXE 0x3a024 function 0x3a018 speed rejected; space blocked
+win32k.sys 0x2bdb1 function None speed rejected; space blocked
+win32k.sys 0x2bdbc function None speed rejected; space blocked
+win32k.sys 0x39ca0 function 0x39c7b speed rejected; space blocked
+win32k.sys 0xd20be function None speed rejected; space blocked
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\seven_decisions_v66.py", line 68, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\seven_decisions_v66.py", line 67, in main
+    decision('seven-server','partial',['seven/decisions.json'],['No closed indirect/code-reader/fetch applicability contracts'],next_action='Prioritize profitable exact-length arithmetic instead of these 486-slower permutations')
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\v66_common.py", line 24, in decision
+    data=read(O/'decisions.json');row=next(r for r in data['tasks'] if r['id']==task);row.update(state=state,evidence=evidence,blocked_by=list(blocked),next_action=next_action);save('decisions.json',data)
+                                                      ~~~~^^^^^^^^^
+KeyError: 'tasks'

@@ -1,0 +1,12 @@
+{
+  "unix": 1796881919.561423,
+  "status": "RUN17_FUNCTIONAL_ACTIVE_ONE_VM",
+  "prior_archive_SHA256": "e9b5d1bbc22c4472d05fd385c38fe891edd00bd253e5e2994a4c6376f434a5d8",
+  "current_state_SHA256": "c1ea10322f450952d1c920368b0edbbb1bffa3c19a08d283805ca61f588ee47b",
+  "evidence": {
+    "original-boot/run17/owner.json": "bf26ec240d1efc126211230a06a92712561009e36859b5db15ff5d2f0df57620",
+    "original-boot/run17/build.json": "de21be8e154bb2aa4befbae7d8ca5b01b3f5c98cbdd6e0c7e575ff2dedd8587b",
+    "slot-archives/v67-waitstate-control-stable-native-complete.json": "dba4b6bfe4e0316d8d49de55d3129c74ce4fc21a7ff01c273ffcab469d295705"
+  },
+  "live_WORK_not_copied_or_hashed": true
+}

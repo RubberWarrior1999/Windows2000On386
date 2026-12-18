@@ -1,0 +1,73 @@
+{
+  "utc": "2026-12-02T14:54:33.934715+00:00",
+  "iteration": 28,
+  "changes": [
+    {
+      "module": "nwlnkspx.sys",
+      "before_sha256": "2a56638b7b44e86915044e981868854e1b75f8f592e6210767956f1b32bbd20d",
+      "sha256": "c6c15cb90ef3bdb7bc8d70e6d8bda6c7d2c6f2b1322e2ce49894f223587e8254",
+      "sites": [
+        {
+          "rva": "0x152d",
+          "proof": {
+            "source_register": "eax",
+            "kill_rva": 5425,
+            "end_rva": 5427,
+            "kill_bytes": "8bc2",
+            "kill_asm": "mov eax, edx",
+            "guarded_bytes": "f00fc1018bc2",
+            "reason": "Immediate full MOV overwrite without a source read, branch, or memory access"
+          },
+          "old_thunk_sha256": "62eb2a51b427575786f2da52ce8eecddb1e5b175db0323d36053576eb6f72987",
+          "new_thunk_sha256": "22a5cdf0dbca17ac272bd88d0b162c84b46616691101b7a5a930e13a07f5af08"
+        }
+      ]
+    },
+    {
+      "module": "tcpip.sys",
+      "before_sha256": "1b8022d3682bdd7ab994f3aadfe4e9c6961c2270290376c4edba28bafc9c67c0",
+      "sha256": "8d2736be7856d469c11df63dd7b260695c3140c8971f49f806564c2b19bdcfee",
+      "sites": [
+        {
+          "rva": "0x30ed5",
+          "proof": {
+            "source_register": "eax",
+            "kill_rva": 200409,
+            "end_rva": 200414,
+            "kill_bytes": "b8f72b0000",
+            "kill_asm": "mov eax, 0x2bf7",
+            "guarded_bytes": "f00fc101b8f72b0000",
+            "reason": "Immediate full MOV overwrite without a source read, branch, or memory access"
+          },
+          "old_thunk_sha256": "419a2c82e175348034b4fae690acc687911f3d1c3d8bffbc335b3a9ce4a0bd3d",
+          "new_thunk_sha256": "508877c7b445d30df9b309144ca426d702b92c55facf401547f4513439ef9ddb"
+        }
+      ]
+    }
+  ],
+  "kernels": [
+    {
+      "kernel": "ntoskrnl.exe",
+      "sha256": "655335d488ff32d471095b4b4214bc6dc1a3e61b9a1e36d5ff9030652caca78f",
+      "base_sha256": "f95482ac3de23f2fbdda148277dab11420c27944cd721eca0953614172ba8435",
+      "changed_identity_offsets": [
+        1653013,
+        1678076
+      ]
+    },
+    {
+      "kernel": "ntkrnlmp.exe",
+      "sha256": "646c2d75f5ba8f26c36bb7c0b66184813b73320037a97f7c18d5ea4aafdd5d69",
+      "base_sha256": "1b9de79dd4fbba91e5588900b18abf68bf5d52c50dfbf135e90cf901b9e6ebe5",
+      "changed_identity_offsets": [
+        1672209,
+        1697272
+      ]
+    }
+  ],
+  "cpu_selection": "Existing module-entry family-3 UP selection; no per-operation CPUID",
+  "preserved": "Existing PTE/COW checks and original-PC cold restoration; LOCK prefix retained",
+  "limits": "Pilot for proven immediate nonfaulting overwrites. Does not establish complete privileged direct coverage.",
+  "iso_modified": false,
+  "vm_modified": false
+}

@@ -1,0 +1,14 @@
+(Wed Jan 01 13:19:14 1992) : 
+(Wed Jan 01 13:19:14 1992) : Parsing MOF file: D:\WINNT.1\system32\WBEM\CimWin32.MOF
+(Wed Jan 01 13:35:44 1992) : 
+(Wed Jan 01 13:35:44 1992) : Parsing MOF file: D:\WINNT.1\system32\WBEM\RegEvent.mof
+(Wed Jan 01 13:36:04 1992) : 
+(Wed Jan 01 13:36:04 1992) : Parsing MOF file: D:\WINNT.1\system32\WBEM\NTEvt.mof
+(Wed Jan 01 13:36:18 1992) : 
+(Wed Jan 01 13:36:18 1992) : Parsing MOF file: D:\WINNT.1\system32\WBEM\WMI.mof
+(Wed Jan 01 13:40:20 1992) : 
+(Wed Jan 01 13:40:21 1992) : Parsing MOF file: D:\WINNT.1\system32\WBEM\secrcw32.mof
+(Wed Jan 01 13:41:01 1992) : 
+(Wed Jan 01 13:41:01 1992) : Parsing MOF file: D:\WINNT.1\system32\WBEM\dsprov.mof
+(Wed Jan 01 13:41:46 1992) : 
+(Wed Jan 01 13:41:46 1992) : Parsing MOF file: D:\WINNT.1\system32\WBEM\msi.mof

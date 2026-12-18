@@ -1,0 +1,7303 @@
+{
+  "name": "ntoskrnl.exe",
+  "config": {
+    "sha": "84172dbd7e148dcf6e87c2e75e0c8716b3afcb6041b39802f63fd7fb67d7a152",
+    "hook": 420186,
+    "original": "f6456c017453",
+    "fallback": 420275,
+    "fallthrough": 420192,
+    "ret": 415452,
+    "pf": 425128,
+    "gate": 1385377
+  },
+  "shim_rva": 1633280,
+  "shim_size": 154214,
+  "stats_rva": 1829888,
+  "stats_fields": [
+    "ud_count",
+    "last_eip",
+    "last_address",
+    "native_fallback",
+    "xadd",
+    "cmpxchg",
+    "bswap",
+    "invlpg",
+    "native_page_fault",
+    "first_native_eip",
+    "first_native_frame"
+  ],
+  "items": [
+    {
+      "rva": 53097,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 65134,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 65554,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 70311,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 70352,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 70995,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 79019,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 90781,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 91286,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 92664,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 92698,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 92732,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 93163,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 93305,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 94030,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 101289,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 105672,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 105696,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 105882,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 106861,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 106929,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 108231,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 108907,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 108998,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 109078,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 109728,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 109788,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 110049,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 110106,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 110429,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 110809,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 111037,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 111419,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 111774,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 112105,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 112282,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 112452,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 112646,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 112829,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 114465,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 115815,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 115855,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 115897,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 116103,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 116579,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 119860,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 119885,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 120339,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 122429,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 122897,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 123430,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 123627,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 124533,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 124772,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 127796,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131167,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131189,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131280,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131385,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131455,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131575,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131615,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131670,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131751,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131930,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131949,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 131967,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 132059,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 133000,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 133264,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 148098,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 148750,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 150578,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 151202,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 151753,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 151774,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 152118,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 161611,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 163195,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 163241,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 166585,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 166612,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 166638,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 166869,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 166947,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 167121,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 176117,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 176709,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 184606,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 201599,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 209503,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 211743,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 212294,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 213769,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 216309,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 216450,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 217212,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 222270,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 222299,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 222314,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 228096,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 228148,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 229621,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 229690,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 230031,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 230681,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 230706,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 241231,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 242647,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 244177,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 245258,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 255418,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 256942,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 256958,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 262246,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 280368,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 284097,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 284116,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 284145,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 284185,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 284289,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 284532,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 284560,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 292033,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 293226,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 298105,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 299992,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 300066,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 309096,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 309130,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 310116,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 310935,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 311299,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 314821,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 315561,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 315625,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 318495,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 320857,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 321083,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 321194,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 321372,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 321529,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 321658,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 321769,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 322016,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 322193,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 322247,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 326531,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 327411,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 327591,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 329796,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 330359,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 330396,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 330832,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 331585,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 336871,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 337256,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 337472,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 337489,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 337587,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 337671,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 339422,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 341246,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 343501,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 343624,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 343765,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 343958,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 344375,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 347347,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 347365,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 347466,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 347566,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 348061,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 375769,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 382565,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 382931,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 384404,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 384800,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 384832,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 384927,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 384942,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 386799,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 390124,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 407036,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 407106,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 407181,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 410162,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 410173,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 410185,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 410196,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 410284,
+      "size": 3,
+      "bytes": "0fc111",
+      "asm": "xadd dword ptr [ecx], edx",
+      "op": "xadd",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 430264,
+      "size": 3,
+      "bytes": "0f013a",
+      "asm": "invlpg byte ptr [edx]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 431362,
+      "size": 2,
+      "bytes": "0fc8",
+      "asm": "bswap eax",
+      "op": "bswap",
+      "dest_register": "eax"
+    },
+    {
+      "rva": 431380,
+      "size": 2,
+      "bytes": "0fca",
+      "asm": "bswap edx",
+      "op": "bswap",
+      "dest_register": "edx"
+    },
+    {
+      "rva": 431382,
+      "size": 2,
+      "bytes": "0fc8",
+      "asm": "bswap eax",
+      "op": "bswap",
+      "dest_register": "eax"
+    },
+    {
+      "rva": 545361,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 545382,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 546292,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 546373,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 550775,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 550797,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 551114,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 553301,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 555975,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 556145,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 556877,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 558745,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 573395,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 576852,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 577013,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 577032,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 577160,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 577179,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 577422,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 584398,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 584519,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 587390,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 603296,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 603361,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 607392,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 611871,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 636888,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 638829,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 652227,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 652867,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 654564,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 654775,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 656077,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 656381,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 656651,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 656677,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 656697,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 657170,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 657591,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 658429,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 658622,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 658637,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 659365,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 659388,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 666207,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 676444,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 685737,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 685760,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 686617,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 686646,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 687723,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 687746,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 688733,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 688756,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 689887,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 689910,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 690861,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 690884,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 691887,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 691922,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 692095,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 692293,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 692905,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 693139,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 693597,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 693626,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 693828,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 693899,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 694148,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 694805,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 695042,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 695309,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 696047,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 696072,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 697065,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 697088,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 697306,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 698020,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 698043,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 699211,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 699238,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 699328,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 699539,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 699666,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 700943,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 700972,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 701104,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 702288,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 702321,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 702432,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 702599,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 702731,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 704179,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 704208,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 704355,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 705608,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 705656,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 705728,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 705753,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 705814,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 705829,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 705848,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 705931,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 706474,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 707050,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 707905,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 708084,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 710923,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 711301,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 712630,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 712656,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 712678,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 713039,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 714034,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 714057,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 714950,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 715418,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 717794,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 717823,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 718096,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 718305,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 721415,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 734692,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 744813,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 745759,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 762957,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 763166,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 769676,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 773081,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 781039,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 781123,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 781734,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 781900,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 782108,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 782226,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 782348,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 783500,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 785828,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 785872,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 787578,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 787601,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 787770,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 787871,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 787964,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 787987,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 788247,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 788422,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 788589,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 788621,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 788647,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 789007,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 790282,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 791187,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 791235,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 791450,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 791851,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 791947,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 796253,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 806406,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 807811,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 810880,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 811199,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 811396,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 811516,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 811597,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 813111,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 813865,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 815162,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 816058,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 818426,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 824542,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 868726,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 879611,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 879662,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 879877,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 880397,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 880445,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 880637,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 880855,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 881560,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 881603,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 881966,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 882009,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 883985,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 884151,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 885475,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 888692,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 888772,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 889840,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 889938,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 890226,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 890349,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 909019,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 909234,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 909312,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 909363,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 917341,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 917447,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 923962,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 925435,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 925465,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 925495,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 928597,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 932418,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 932444,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 932498,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 940848,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 942727,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 947528,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 948080,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1015436,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1047034,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1050963,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1051066,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1054699,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1061887,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1072996,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1077590,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1077604,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1077703,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1077717,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1077870,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1077884,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1078081,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1078095,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1078297,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1078311,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1078417,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1078490,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1078528,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1078889,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1079102,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1079125,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1080077,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1080121,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1080137,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1080163,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1080270,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1080358,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1080385,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1080980,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1081136,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1081160,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1081928,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1081996,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1082036,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1082112,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1082187,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1082253,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1082329,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1082716,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1083223,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1083428,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1083572,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1083909,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1083971,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1084015,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1084061,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1084084,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1084252,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1084350,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1084612,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1084700,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1084751,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1086122,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1086362,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1088594,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1088623,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1089600,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1089643,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1089694,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1089734,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1089773,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1090858,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1097358,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1097631,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1098094,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1098407,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1099759,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1100005,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1100336,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1100679,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1103197,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1109912,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1110482,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1111487,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1217104,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1223490,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1223534,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1232002,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1232084,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1232117,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1232435,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1232504,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1236778,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1236850,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1236882,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1237274,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1240151,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1240170,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1240227,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1254807,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1256038,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1257497,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1257724,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1258923,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1258975,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1265047,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1265707,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1265861,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1266016,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1266463,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1266477,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1266636,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1266650,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1267063,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1267128,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1267478,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1267600,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1267814,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1267908,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1267974,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268459,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268493,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268527,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268589,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268632,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268685,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268723,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268874,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268888,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1268929,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1269060,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1269202,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1269230,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1269337,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1269438,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1356279,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1358513,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1360691,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1360913,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1360930,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1360947,
+      "size": 3,
+      "bytes": "0fb111",
+      "asm": "cmpxchg dword ptr [ecx], edx",
+      "op": "cmpxchg",
+      "source_register": "edx",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1394794,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1402028,
+      "size": 3,
+      "bytes": "0fc101",
+      "asm": "xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      }
+    },
+    {
+      "rva": 1404745,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    },
+    {
+      "rva": 1408537,
+      "size": 3,
+      "bytes": "0f0138",
+      "asm": "invlpg byte ptr [eax]",
+      "op": "invlpg"
+    }
+  ],
+  "rejected": [],
+  "output_sha256": "a98bf8baaf41e00eeab3c6743ad2613b56e61ba968b21bfdf000dd65ecc649de",
+  "instruction_counts": {
+    "xadd": 369,
+    "cmpxchg": 126,
+    "invlpg": 44,
+    "bswap": 3
+  },
+  "relocation_rva": 1829952,
+  "scope": "Exact kernel image, single family-3 CPU, 32-bit arithmetic and BSWAP. Kernel-mode execution; single-page RAM operands. Native #UD fallback and #PF retry."
+}

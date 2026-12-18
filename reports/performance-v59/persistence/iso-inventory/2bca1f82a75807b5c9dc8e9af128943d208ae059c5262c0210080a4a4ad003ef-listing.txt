@@ -1,0 +1,5 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\2bca1f82a75807b5c9dc8e9af128943d208ae059c5262c0210080a4a4ad003ef-data1.cab: 2bca1f82a75807b5c9dc8e9af128943d208ae059c5262c0210080a4a4ad003ef-data1.cab
+

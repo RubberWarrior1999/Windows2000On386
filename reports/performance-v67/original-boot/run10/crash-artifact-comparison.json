@@ -1,0 +1,14 @@
+[
+  {
+    "path": "/DOCUME~1/ALLUSE~1.1/DOCUME~1/DRWATSON/DRWTSN32.LOG",
+    "bytes": 69392,
+    "SHA256": "7d8ec1692a0cf93614213eb25d84146795fc15f3595272d78231c6e1e903f23f",
+    "identical_to_qualified_seed": true
+  },
+  {
+    "path": "/DOCUME~1/ALLUSE~1.1/DOCUME~1/DRWATSON/USER.DMP",
+    "bytes": 15429330,
+    "SHA256": "c1634bbb7a5975df706fe4079058666857d3bb3112f9b52e819656f8f69bfed1",
+    "identical_to_qualified_seed": true
+  }
+]

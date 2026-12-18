@@ -1,0 +1,13 @@
+ATTACHED_PROGRESS 3 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'svchost.exe', 'userinit.exe', 'Explorer.EXE', 'mobsync.exe']
+ATTACHED_PROGRESS 13 ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'svchost.exe', 'userinit.exe', 'Explorer.EXE', 'mobsync.exe']
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\capture_attached_checkpoint_v66.py", line 49, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]))
+                            ~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\capture_attached_checkpoint_v66.py", line 24, in main
+    m=Memory(ram,km.d(int(p['eprocess'],16)+0x18));values=list(struct.unpack('<16I',m.read(build['phase_VA'],64)))
+                                                                                    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\perf_storage_objects_v59.py", line 21, in read
+    if not pt&1:raise ValueError('PTE unavailable; no guessed contents')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: PTE unavailable; no guessed contents

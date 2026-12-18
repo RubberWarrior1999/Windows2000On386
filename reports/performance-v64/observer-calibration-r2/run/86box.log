@@ -1,0 +1,22 @@
+#
+# 86Box v7.0 logfile, created 2026/12/05 21:00:38
+#
+# Emulator path: C:/Users/user/Downloads/win2000-386-plan/reports/performance-v64/profiler-r2/
+# Global configuration file: C:/Users/user/AppData/Local/86Box/86box_global.cfg
+# VM: am386-dx40
+#
+# Configuration file: C:/Users/user/Downloads/win2000-386-plan/reports/performance-v64/observer-calibration-r2/rom/am386-dx40/86box.cfg
+#
+
+# Userfiles path: C:/Users/user/Downloads/win2000-386-plan/reports/performance-v64/observer-calibration-r2/rom/am386-dx40/
+# ROM path: C:/Users/user/Downloads/win2000-386-plan/reports/performance-v64/observer-calibration-r2/rom/am386-dx40/roms/
+# ROM path: C:/Users/user/Downloads/win2000-386-plan/reports/performance-v64/profiler-r2/roms/
+# ROM path: C:/Users/user/AppData/Local/86Box/roms/
+# ROM path: C:/ProgramData/86Box/roms/
+# Asset path: C:/Users/user/Downloads/win2000-386-plan/reports/performance-v64/observer-calibration-r2/rom/am386-dx40/assets/
+# Asset path: C:/Users/user/Downloads/win2000-386-plan/reports/performance-v64/profiler-r2/assets/
+# Asset path: C:/Users/user/AppData/Local/86Box/assets/
+# Asset path: C:/ProgramData/86Box/assets/
+[0008:00010082] Illegal instruction 000010B9 (0B)
+[0008:0001008F] Illegal instruction 00006DE8 (0B)
+[0008:000100DD] Illegal instruction 00004907 (C1)

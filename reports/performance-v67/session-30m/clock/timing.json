@@ -1,0 +1,765 @@
+{
+  "sources": {
+    "win2000-386-plan/cpu_calibration_v67.h": "81918dd7c25baab9cb0b4cb521310b05b22ce69dd074b3db4cf0b60fe24d1fd3",
+    "win2000-386-plan/math_timing_matrix_v67.h": "9fe526fdc5586f66d1fd094156734899a54d2d8a804ddf5dcd5cdf1950b5e07c",
+    "win2000-386-plan/guest_installed_msvcrt_timing_v67.c": "f8fc49ad5f78b64fe811d012cbf1ebbaf7ba79d68d5e82735e61728e036ae1d4",
+    "win2000-386-plan/clock_pit_driver_v63.c": "554439f3109382a524b5f9329f9df0fde7cdf5604eb342ddfa9a055ce377828e",
+    "win2000-386-plan/reports/performance-v62/active/kernel32.dll": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+    "win2000-386-plan/reports/performance-v62/active/ntdll.dll": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+    "win2000-386-plan/reports/performance-v62/active/hal.dll": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+    "win2000-386-plan/reports/performance-v67/original-boot/run13/build.json": "80a802ce1802c8bdc8e28a35f801341e35bb68f8c79e89168de9d8c99a5420cb",
+    "win2000-386-plan/reports/performance-v67/original-boot/run13/checkpoint-1.json": "9bf6ad20636057f91d9268ba9e072b81b0551e9151b02946d3408860474f259a",
+    "win2000-386-plan/reports/performance-v67/original-boot/run13/checkpoint-2.json": "67b44a9b3c1ced8538e8e9d6b40dd67c1b025b155f0594e11ddcd8e253d3a5cb",
+    "win2000-386-plan/reports/performance-v67/original-boot/run13/checkpoint-2-RAM.gz": "90ec941984444469628aa655c85b49d0f74e837a59d7ffc40017cbfc2b7e3d51",
+    "win2000-386-plan/reports/performance-v67/original-boot/run13/checkpoint-3.json": "0204caddacf6f6ed73d0c940509f8df69c55d15fe71796dbb7eb5f61d47d6eaf",
+    "win2000-386-plan/reports/performance-v67/original-boot/run13/checkpoint-4.json": "e5d4b0c55e64cd536a69f1f6ea5dd047a66eea293152685435d66a131c3aa654",
+    "win2000-386-plan/reports/performance-v67/original-boot/run13/checkpoint-4-RAM.gz": "b985dd4b9f0b9c585cf2b8b6523f3690f6bb8217da1058b77659d5dd3e871fec",
+    "win2000-386-plan/reports/performance-v67/original-boot/run15/build.json": "21c4bf71a39e0ad89bebd13c1961eb04973c20410387dd9748a9a012d05d01fb",
+    "win2000-386-plan/reports/performance-v67/original-boot/run15/checkpoint-1.json": "ec7688ccf4ebf11565588897cdc3ba3e18ec9afe00a06f391abe59e2a7872058",
+    "win2000-386-plan/reports/performance-v67/original-boot/run15/checkpoint-2.json": "d30c6216a4fa5e8d3ce5ac607980697585e7e5728cfcc06646fa3d135712b5f4",
+    "win2000-386-plan/reports/performance-v67/original-boot/run15/checkpoint-2-RAM.gz": "9c4c05f24af5da311e05f62212c25bdb5fb3292353b468b2a49d3778f5da0643",
+    "win2000-386-plan/reports/performance-v67/original-boot/run15/checkpoint-3.json": "9bc56815bc92717018217c8a4757072ed6812d6da71ee7aaae60cf397ab5a818",
+    "win2000-386-plan/reports/performance-v67/original-boot/run15/checkpoint-4.json": "0c9e2e517754069e79b5e2ae9a519bc45be5ed514c6bdf0e3d04919661b4005c",
+    "win2000-386-plan/reports/performance-v67/original-boot/run15/checkpoint-4-RAM.gz": "e22948fc122eab194af5dbd6765df0d7d4398104fe169d790905d07e560a114e",
+    "win2000-386-plan/reports/performance-v67/original-boot/run16/build.json": "58302800ada93bd9125933ba9e81ef9c0e6ca08b814e3e1be539c19eff78b880",
+    "win2000-386-plan/reports/performance-v67/original-boot/run16/checkpoint-1.json": "486e7fdb696521f3aba0a30abfbb64a9140b42dde405e97ccc4b1f2b01aea4df",
+    "win2000-386-plan/reports/performance-v67/original-boot/run16/checkpoint-2.json": "fe856cf5cc1ead5cae49055c519345cd5c94278e8887b474957711b2d04b4752",
+    "win2000-386-plan/reports/performance-v67/original-boot/run16/checkpoint-2-RAM.gz": "611248a17c5f24b9146705edf15029173f4b57c84c770a1e936c60b0fa498f13",
+    "win2000-386-plan/reports/performance-v67/original-boot/run16/checkpoint-3.json": "ada35fc791b4d6f198f57aa132b328b032ff863d95447f9b081b3f1b17a8b6c0",
+    "win2000-386-plan/reports/performance-v67/original-boot/run16/checkpoint-4.json": "89d104b984f13fcba7f69aba9d3e771b9516f4f1c8edd5c6c541680dad789bec",
+    "win2000-386-plan/reports/performance-v67/original-boot/run16/checkpoint-4-RAM.gz": "c3ef7df15b8914b4c55c81150429deedafb6391fe9d26b877c17d99b18cfbb37",
+    "win2000-386-plan/reports/performance-v67/original-boot/run20/build.json": "d318d7fe5c846ccbf06da5a6a3271093f8d7324cf64b6dc2690f64eb33e41308",
+    "win2000-386-plan/reports/performance-v67/original-boot/run20/checkpoint-2.json": "bccf3f2652eb64e25e16747dbece197934cbf5538152c37c9b21931fa1e881e6",
+    "win2000-386-plan/reports/performance-v67/original-boot/run20/checkpoint-3.json": "ab0082d4cdd14236fdae9064f3dbb86a2f4250eafe21703d5a95709c9628afac",
+    "win2000-386-plan/reports/performance-v67/original-boot/run20/checkpoint-3-RAM.gz": "00cd9eab1a88e9fec677bd10fb37418afb590ff2e3bd93285e9aff502aefebb4",
+    "win2000-386-plan/reports/performance-v67/original-boot/run20/checkpoint-5.json": "c95f10adf57d4c1b341d3117f840dae7b2a160fb45d0d022619baccbc56f55d4",
+    "win2000-386-plan/reports/performance-v67/original-boot/run20/checkpoint-6.json": "3015dc94340561794e082e078934de4c176b5ca5b06d9ca319ab961b8ad757ad",
+    "win2000-386-plan/reports/performance-v67/original-boot/run20/checkpoint-6-RAM.gz": "4ecc7f801a455d4525bee55f124119a02e5e29c457933210dbf09c3000615216",
+    "win2000-386-plan/reports/performance-v67/original-boot/run22/build.json": "d355f55dafd65a193d7d56e154427a8e5eeb3a4ad518a19951a270196ddd92e7",
+    "win2000-386-plan/reports/performance-v67/original-boot/run22/checkpoint-2.json": "9bd716e7442f55f006483a0105f38c93efafba45fd03ba8021444b3bec70ebcc",
+    "win2000-386-plan/reports/performance-v67/original-boot/run22/checkpoint-3.json": "802df6f90f715fdcea52ffa51883d9fbd1186915cfbac22a368e2d81e3c9d140",
+    "win2000-386-plan/reports/performance-v67/original-boot/run22/checkpoint-3-RAM.gz": "5f905db944a423b144a240c0fb2f274dfaa5fe0f1e712fa8f98b9cd9137f6484",
+    "win2000-386-plan/reports/performance-v59/windows/v63-ring3-high-b4/ring3-result.json": "ee984ad91bd3f030b5d927789f23a2819c12b12eb03f31b1810d9c86713846bb",
+    "win2000-386-plan/reports/performance-v63/PIT-calibration/verified.json": "a207ff0efee8efc0ad72e80518fe63d0d83f67a481cae924e2ed32a5f55495ab"
+  },
+  "windows": [
+    {
+      "address": "0x7c594623",
+      "length": 126,
+      "SHA256": "de634d32ecc2b111d2d672fcac55031dc812d6ecf4c96509a59a1fa4035017b8"
+    },
+    {
+      "address": "0x7c571364",
+      "length": 4,
+      "SHA256": "658e9f5092b1b506c20e909e91e8863f2b0e836366808b9dadd9c7227bef666f"
+    },
+    {
+      "address": "0x77f8896c",
+      "length": 14,
+      "SHA256": "3a971045f22fa86b59a18a09f906c32aa3ecaa62bb11736dcabd4dfa9f9cdd84"
+    },
+    {
+      "address": "0x8006a01c",
+      "length": 259,
+      "SHA256": "65ef2ba6b3c24ebb9ec66c21fe9705d8b2a719167773c5051d1835e01cb09078"
+    }
+  ],
+  "HIGHLOW": [
+    "0x801e",
+    "0x802f",
+    "0x8035",
+    "0x8051",
+    "0x8057",
+    "0x8067",
+    "0x8074",
+    "0x807e",
+    "0x8085",
+    "0x808b",
+    "0x80bf",
+    "0x80d5",
+    "0x80db",
+    "0x80ed",
+    "0x8111",
+    "0x8116"
+  ],
+  "history": [
+    {
+      "run": 13,
+      "checkpoint": 2,
+      "table_SHA256": "cdddc69084b20bcb0f36bf1dc4d3b1310d9adb0781dfb71e86d12627f8a07576",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "cold",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 1132599384,
+        "previous": 310894860,
+        "reload": 17892
+      },
+      "total_QPC_reads": 12,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 11,
+        "min": 396,
+        "median": 319984,
+        "max": 5330068
+      },
+      "ticks_per_leg": {
+        "262144": {
+          "n": 2,
+          "min": 319984,
+          "median": 321577.5,
+          "max": 323171
+        },
+        "1048576": {
+          "n": 2,
+          "min": 1294302,
+          "median": 1296402.0,
+          "max": 1298502
+        },
+        "4194304": {
+          "n": 2,
+          "min": 5326650,
+          "median": 5328359.0,
+          "max": 5330068
+        }
+      },
+      "paired_outer_tickcount": [
+        {
+          "n": 262144,
+          "tickcount_ms": 270,
+          "QPC_ticks": 323171,
+          "tickcount_minus_QPC_ms": -0.848035
+        },
+        {
+          "n": 262144,
+          "tickcount_ms": 270,
+          "QPC_ticks": 319984,
+          "tickcount_minus_QPC_ms": 1.822974
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1080,
+          "QPC_ticks": 1298502,
+          "tickcount_minus_QPC_ms": -8.268177
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1094,
+          "QPC_ticks": 1294302,
+          "tickcount_minus_QPC_ms": 9.251822
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 4454,
+          "QPC_ticks": 5326650,
+          "tickcount_minus_QPC_ms": -10.23932
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 4468,
+          "QPC_ticks": 5330068,
+          "tickcount_minus_QPC_ms": 0.896071
+        }
+      ],
+      "first": 291839281,
+      "last": 305733944
+    },
+    {
+      "run": 13,
+      "checkpoint": 4,
+      "table_SHA256": "5fadaa36e422f96ed226b575f9b96676bc8eecf459277b893bdb242809601ae4",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "warm",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 1509870096,
+        "previous": 679703985,
+        "reload": 17892
+      },
+      "total_QPC_reads": 12,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 11,
+        "min": 899,
+        "median": 474875,
+        "max": 8018454
+      },
+      "ticks_per_leg": {
+        "262144": {
+          "n": 2,
+          "min": 474875,
+          "median": 479523.0,
+          "max": 484171
+        },
+        "1048576": {
+          "n": 2,
+          "min": 1906117,
+          "median": 1912963.5,
+          "max": 1919810
+        },
+        "4194304": {
+          "n": 2,
+          "min": 7866261,
+          "median": 7942357.5,
+          "max": 8018454
+        }
+      },
+      "paired_outer_tickcount": [
+        {
+          "n": 262144,
+          "tickcount_ms": 405,
+          "QPC_ticks": 484171,
+          "tickcount_minus_QPC_ms": -0.781348
+        },
+        {
+          "n": 262144,
+          "tickcount_ms": 404,
+          "QPC_ticks": 474875,
+          "tickcount_minus_QPC_ms": 6.009584
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1605,
+          "QPC_ticks": 1919810,
+          "tickcount_minus_QPC_ms": -3.983374
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1604,
+          "QPC_ticks": 1906117,
+          "tickcount_minus_QPC_ms": 6.492662
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 6718,
+          "QPC_ticks": 8018454,
+          "tickcount_minus_QPC_ms": -2.22709
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 6598,
+          "QPC_ticks": 7866261,
+          "tickcount_minus_QPC_ms": 5.325119
+        }
+      ],
+      "first": 659023391,
+      "last": 679703985
+    },
+    {
+      "run": 15,
+      "checkpoint": 2,
+      "table_SHA256": "2b12387a1095d9247e19edc455c6b82013b0525be5721ccfe85178a7fe6d7fb5",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "cold",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 439481196,
+        "previous": 317310097,
+        "reload": 17892
+      },
+      "total_QPC_reads": 12,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 11,
+        "min": 397,
+        "median": 320308,
+        "max": 5252474
+      },
+      "ticks_per_leg": {
+        "262144": {
+          "n": 2,
+          "min": 320308,
+          "median": 321950.0,
+          "max": 323592
+        },
+        "1048576": {
+          "n": 2,
+          "min": 1293640,
+          "median": 1296194.0,
+          "max": 1298748
+        },
+        "4194304": {
+          "n": 2,
+          "min": 5248038,
+          "median": 5250256.0,
+          "max": 5252474
+        }
+      },
+      "paired_outer_tickcount": [
+        {
+          "n": 262144,
+          "tickcount_ms": 270,
+          "QPC_ticks": 323592,
+          "tickcount_minus_QPC_ms": -1.200873
+        },
+        {
+          "n": 262144,
+          "tickcount_ms": 270,
+          "QPC_ticks": 320308,
+          "tickcount_minus_QPC_ms": 1.551431
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1095,
+          "QPC_ticks": 1298748,
+          "tickcount_minus_QPC_ms": 6.525652
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1079,
+          "QPC_ticks": 1293640,
+          "tickcount_minus_QPC_ms": -5.193359
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 4409,
+          "QPC_ticks": 5252474,
+          "tickcount_minus_QPC_ms": 6.927223
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 4393,
+          "QPC_ticks": 5248038,
+          "tickcount_minus_QPC_ms": -5.354987
+        }
+      ],
+      "first": 303571310,
+      "last": 317310097
+    },
+    {
+      "run": 15,
+      "checkpoint": 4,
+      "table_SHA256": "f406c5d78943d3da7e81328a5969f74a28caf3474ad677451fed099916122719",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "warm",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 789752880,
+        "previous": 664372580,
+        "reload": 17892
+      },
+      "total_QPC_reads": 12,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 11,
+        "min": 899,
+        "median": 474858,
+        "max": 8271722
+      },
+      "ticks_per_leg": {
+        "262144": {
+          "n": 2,
+          "min": 474858,
+          "median": 475413.0,
+          "max": 475968
+        },
+        "1048576": {
+          "n": 2,
+          "min": 1911861,
+          "median": 1912038.0,
+          "max": 1912215
+        },
+        "4194304": {
+          "n": 2,
+          "min": 8019592,
+          "median": 8145657.0,
+          "max": 8271722
+        }
+      },
+      "paired_outer_tickcount": [
+        {
+          "n": 262144,
+          "tickcount_ms": 405,
+          "QPC_ticks": 475968,
+          "tickcount_minus_QPC_ms": 6.093547
+        },
+        {
+          "n": 262144,
+          "tickcount_ms": 390,
+          "QPC_ticks": 474858,
+          "tickcount_minus_QPC_ms": -7.976168
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1604,
+          "QPC_ticks": 1911861,
+          "tickcount_minus_QPC_ms": 1.678644
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1605,
+          "QPC_ticks": 1912215,
+          "tickcount_minus_QPC_ms": 2.381958
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 6942,
+          "QPC_ticks": 8271722,
+          "tickcount_minus_QPC_ms": 9.510237
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 6718,
+          "QPC_ticks": 8019592,
+          "tickcount_minus_QPC_ms": -3.180842
+        }
+      ],
+      "first": 643301859,
+      "last": 664372580
+    },
+    {
+      "run": 16,
+      "checkpoint": 2,
+      "table_SHA256": "bc79bfa1e6979a3d4cbc5dfb7d2cb31708705d2f6c7d4d8b2fc3f24dd9e33de8",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "cold",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 431000388,
+        "previous": 311477596,
+        "reload": 17892
+      },
+      "total_QPC_reads": 12,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 11,
+        "min": 397,
+        "median": 323213,
+        "max": 5421748
+      },
+      "ticks_per_leg": {
+        "262144": {
+          "n": 2,
+          "min": 323213,
+          "median": 326110.5,
+          "max": 329008
+        },
+        "1048576": {
+          "n": 2,
+          "min": 1298402,
+          "median": 1299090.0,
+          "max": 1299778
+        },
+        "4194304": {
+          "n": 2,
+          "min": 5305111,
+          "median": 5363429.5,
+          "max": 5421748
+        }
+      },
+      "paired_outer_tickcount": [
+        {
+          "n": 262144,
+          "tickcount_ms": 269,
+          "QPC_ticks": 323213,
+          "tickcount_minus_QPC_ms": -1.883235
+        },
+        {
+          "n": 262144,
+          "tickcount_ms": 270,
+          "QPC_ticks": 329008,
+          "tickcount_minus_QPC_ms": -5.739996
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1095,
+          "QPC_ticks": 1299778,
+          "tickcount_minus_QPC_ms": 5.662414
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1080,
+          "QPC_ticks": 1298402,
+          "tickcount_minus_QPC_ms": -8.184368
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 4543,
+          "QPC_ticks": 5421748,
+          "tickcount_minus_QPC_ms": -0.940489
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 4454,
+          "QPC_ticks": 5305111,
+          "tickcount_minus_QPC_ms": 7.812411
+        }
+      ],
+      "first": 294362098,
+      "last": 308341345
+    },
+    {
+      "run": 16,
+      "checkpoint": 4,
+      "table_SHA256": "f8ba022ae25fc3551456d5027bae6ae97e82cd680a359220cb4eabf449597259",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "warm",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 433827324,
+        "previous": 314537026,
+        "reload": 17892
+      },
+      "total_QPC_reads": 12,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 11,
+        "min": 396,
+        "median": 320516,
+        "max": 5507268
+      },
+      "ticks_per_leg": {
+        "262144": {
+          "n": 2,
+          "min": 320516,
+          "median": 327610.0,
+          "max": 334704
+        },
+        "1048576": {
+          "n": 2,
+          "min": 1294307,
+          "median": 1297740.0,
+          "max": 1301173
+        },
+        "4194304": {
+          "n": 2,
+          "min": 5299669,
+          "median": 5403468.5,
+          "max": 5507268
+        }
+      },
+      "paired_outer_tickcount": [
+        {
+          "n": 262144,
+          "tickcount_ms": 270,
+          "QPC_ticks": 334704,
+          "tickcount_minus_QPC_ms": -10.513786
+        },
+        {
+          "n": 262144,
+          "tickcount_ms": 270,
+          "QPC_ticks": 320516,
+          "tickcount_minus_QPC_ms": 1.377108
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1094,
+          "QPC_ticks": 1301173,
+          "tickcount_minus_QPC_ms": 3.493271
+        },
+        {
+          "n": 1048576,
+          "tickcount_ms": 1080,
+          "QPC_ticks": 1294307,
+          "tickcount_minus_QPC_ms": -4.752368
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 4618,
+          "QPC_ticks": 5507268,
+          "tickcount_minus_QPC_ms": 2.385618
+        },
+        {
+          "n": 4194304,
+          "tickcount_ms": 4439,
+          "QPC_ticks": 5299669,
+          "tickcount_minus_QPC_ms": -2.626676
+        }
+      ],
+      "first": 297171145,
+      "last": 311230768
+    },
+    {
+      "run": 20,
+      "checkpoint": 3,
+      "table_SHA256": "36d827efeda8af1ad692409503e5f4f0e10d8232cfd203332ff41722e84e19ac",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "cold",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 638261316,
+        "previous": 529775707,
+        "reload": 17892
+      },
+      "total_QPC_reads": 576,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 575,
+        "min": 11501,
+        "median": 81153,
+        "max": 1417090
+      },
+      "ticks_per_leg": {
+        "256": {
+          "n": 96,
+          "min": 81153,
+          "median": 84417.0,
+          "max": 93642
+        },
+        "1024": {
+          "n": 96,
+          "min": 330245,
+          "median": 334958.5,
+          "max": 376018
+        },
+        "4096": {
+          "n": 96,
+          "min": 1334311,
+          "median": 1341078.5,
+          "max": 1417090
+        }
+      },
+      "paired_outer_tickcount": [],
+      "first": 356030868,
+      "last": 529775707
+    },
+    {
+      "run": 20,
+      "checkpoint": 6,
+      "table_SHA256": "e1eae5e5f595b9d21e270a665dd7f3d4b2ae0e2f88fb469d82cdd06e40c5df07",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "warm",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 631193976,
+        "previous": 522453693,
+        "reload": 17892
+      },
+      "total_QPC_reads": 576,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 575,
+        "min": 11501,
+        "median": 81106,
+        "max": 1440374
+      },
+      "ticks_per_leg": {
+        "256": {
+          "n": 96,
+          "min": 81106,
+          "median": 84446.5,
+          "max": 89749
+        },
+        "1024": {
+          "n": 96,
+          "min": 330658,
+          "median": 335017.5,
+          "max": 353347
+        },
+        "4096": {
+          "n": 96,
+          "min": 1333178,
+          "median": 1341044.0,
+          "max": 1440374
+        }
+      },
+      "paired_outer_tickcount": [],
+      "first": 348891834,
+      "last": 522453693
+    },
+    {
+      "run": 22,
+      "checkpoint": 3,
+      "table_SHA256": "3bd15a6aa327158c1a1455dc20cdefa5c8bd5009278d1facb5f9a6d56bfe32d9",
+      "confirmed_against_previous_checkpoint": true,
+      "cold_or_warm": "cold",
+      "QPF": 1193182,
+      "active_HAL": {
+        "base": "0x80062000",
+        "clock_base": 796408704,
+        "previous": 741426054,
+        "reload": 17892
+      },
+      "total_QPC_reads": 576,
+      "strict_backward_steps": 0,
+      "ties": 0,
+      "intra_boot_consecutive_ticks": {
+        "n": 575,
+        "min": 13318,
+        "median": 181731,
+        "max": 3632971
+      },
+      "ticks_per_leg": {
+        "16384": {
+          "n": 96,
+          "min": 181731,
+          "median": 201826.0,
+          "max": 493285
+        },
+        "65536": {
+          "n": 96,
+          "min": 732346,
+          "median": 821433.0,
+          "max": 1020322
+        },
+        "262144": {
+          "n": 96,
+          "min": 2937630,
+          "median": 3269358.5,
+          "max": 3632971
+        }
+      },
+      "paired_outer_tickcount": [],
+      "first": 317569778,
+      "last": 741426054
+    }
+  ],
+  "PIT": {
+    "ring0_intervening_latches": true,
+    "QPF_Hz": 1193182,
+    "nominal_tick_ns": 838.095110385507,
+    "samples": 64,
+    "delta_ticks": {
+      "10": 59,
+      "9": 5
+    },
+    "margin_to_either_boundary": {
+      "n": 64,
+      "min": 7,
+      "median": 8.0,
+      "max": 9
+    },
+    "left": {
+      "n": 64,
+      "min": 7,
+      "median": 9.0,
+      "max": 9
+    },
+    "right": {
+      "n": 64,
+      "min": 8,
+      "median": 8.0,
+      "max": 9
+    },
+    "nonrollovers": 64,
+    "independent_clock": false
+  },
+  "GTC_outer_minus_QPC_ms": {
+    "n": 36,
+    "min": -10.513786,
+    "median": 0.057361499999999954,
+    "max": 9.510237
+  },
+  "QPF_tests": 9,
+  "total_reads": 1800,
+  "adjacent_comparisons": 1791,
+  "backward_steps": 0,
+  "ties": 0,
+  "scope": "One matched pair of checkpoint tables per process. Timing reads ordered only within each process, GTC surrounds QPC. Run22 cold is partial evidence from an interrupted campaign. PIT shares the timebase with QPC. No proof of UTC accuracy, latency, all calls, hardware or MP."
+}

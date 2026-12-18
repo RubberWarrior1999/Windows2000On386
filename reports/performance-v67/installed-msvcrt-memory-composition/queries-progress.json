@@ -1,0 +1,46 @@
+[
+  {
+    "name": "aligned-valid-frame-domain",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "3343c680432f3d90cc89a720bad8795c87d4233eb1ea95264fe30d853d910fa7",
+    "model": "[entry_SP = 2147483648]"
+  },
+  {
+    "name": "private-spills-invisible-outside-owned-frame",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "5d0b40c27b97a5d0ab53602b8d454392fad137d7d6404b87e3589027f7330688"
+  },
+  {
+    "name": "argument-and-return-eight-bytes-not-private",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "12991aa99f71f0464fe635e74932bb99957c6904b1085d21d32aeeb07091523b"
+  },
+  {
+    "name": "retained-DWORD-read-offset-0",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "f87f195da1322737e7ec33556d0d63e62c5387198b4315b19d3259a44057d983"
+  },
+  {
+    "name": "retained-DWORD-read-offset-4",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "a986d1d9a7b3a3c900d70d11d9f02d054c46ca445e287cac2ebb96b93ddb72c8"
+  },
+  {
+    "name": "negative-observer-inside-private-frame",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "686ebaac4ed8490548370bd432c0d2afbdde5e83c2adb8cdc4ef6815f6290f45",
+    "model": "[scratch_final_byte_12 = 0,\n scratch_final_byte_14 = 0,\n scratch_final_byte_7 = 0,\n scratch_final_byte_4 = 0,\n scratch_final_byte_1 = 0,\n scratch_final_byte_3 = 0,\n scratch_final_byte_2 = 0,\n initial_memory = K(BitVec(32), 0),\n scratch_final_byte_8 = 0,\n scratch_final_byte_5 = 0,\n observer_address = 2147483632,\n entry_SP = 2147483648,\n scratch_final_byte_0 = 1,\n scratch_final_byte_13 = 0,\n scratch_final_byte_11 = 0,\n scratch_final_byte_9 = 0,\n scratch_final_byte_15 = 0,\n scratch_final_byte_6 = 0,\n scratch_final_byte_10 = 0]"
+  },
+  {
+    "name": "disjoint-thread-private-byte-writes-commute",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "ecfe63c9197937a263e7028aae76cca25ae823988a96f3df37c95834fbd755c4"
+  }
+]

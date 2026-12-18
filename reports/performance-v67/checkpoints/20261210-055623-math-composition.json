@@ -1,0 +1,13 @@
+{
+  "unix": 1796882183.5832212,
+  "status": "MATH_COMPOSITION_CONDITIONAL_PASS_RUN17_TWO_CHECKPOINTS_ACTIVE",
+  "current_state_SHA256": "8f7fceecf683da9a45549c87d5632ef0564528c6273549b3c0d9a1c5cf3f1983",
+  "prior_archive_SHA256": "ece907baa896c0ddfbe2ca6a790f62e587f26ddae962de12a7715fed49d61d36",
+  "sources": {
+    "remainder-composition-r2/composition.json": "ffb2807d5f699ce91e527ca3ece53d46233c6221986dc3b211bbf609cbc00b09",
+    "remainder-composition/uncertified-attempt.json": "bd7137aadbae1904629e149c283b3c6366e8a2bcdc352f7dbec2b7f23c91d2b1",
+    "original-boot/run17/checkpoint-1.json": "b765b39f287f59c4220eced0ab5ecf1038e27123a17087f9d0b83868d129e3a5",
+    "original-boot/run17/checkpoint-2.json": "f85a534286978f08be5831b800d928746dbac4b5652182b4a835a86acabe3e5d"
+  },
+  "live_WORK_not_copied_or_hashed": true
+}

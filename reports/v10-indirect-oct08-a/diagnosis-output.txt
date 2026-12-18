@@ -1,0 +1,576 @@
+LOGS {
+  "/WINNT.1/REPAIR/SETUP.LOG": {
+    "size": 141337,
+    "sha256": "9b54afc923d6d6109e2d535b58bc8c26a822281e0b3751ffb0ce921265667bbe",
+    "tail": [
+      "\\WINNT.1\\system32\\aaaamon.dll = \"aaaamon.dll\",\"15730\"",
+      "\\WINNT.1\\inf\\1394.inf = \"1394.inf\",\"805b\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0804.csv = \"0804.csv\",\"17777\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0419.csv = \"0419.csv\",\"15c28\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0416.csv = \"0416.csv\",\"1cf9f\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0415.csv = \"0415.csv\",\"16ad3\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0414.csv = \"0414.csv\",\"1a04d\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0413.csv = \"0413.csv\",\"1de96\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0412.csv = \"0412.csv\",\"1657c\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0411.csv = \"0411.csv\",\"178b1\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0410.csv = \"0410.csv\",\"11a5e\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0408.csv = \"0408.csv\",\"14db0\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0407.csv = \"0407.csv\",\"1bf56\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0406.csv = \"0406.csv\",\"1cc1c\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0405.csv = \"0405.csv\",\"1354d\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0404.csv = \"0404.csv\",\"1dc11\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0401.csv = \"0401.csv\",\"111b8\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\041f.csv = \"041f.csv\",\"16172\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\041d.csv = \"041d.csv\",\"1b4c1\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\040e.csv = \"040e.csv\",\"155f6\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\040d.csv = \"040d.csv\",\"184e6\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\040c.csv = \"040c.csv\",\"1c0a7\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\040b.csv = \"040b.csv\",\"1a278\"",
+      "\\WINNT.1\\system32\\mui\\dispspec\\0c0a.csv = \"0c0a.csv\",\"1cc0b\"",
+      "\\WINNT.1\\_default.pif = \"_default.pif\",\"5966\""
+    ]
+  },
+  "/WINNT.1/SETUPACT.LOG": {
+    "size": 171,
+    "sha256": "774c707719551d6d78235ab2543c65ffcd91d7d9f1751f64201424af60f01846",
+    "tail": [
+      "GUI mode Setup has started.",
+      "",
+      "The signature for E:\\I386\\DTCSETUP.CAT is invalid.  The error code is 800b0110.",
+      "",
+      "The certificate is not valid for the requested usage.",
+      ""
+    ]
+  },
+  "/WINNT.1/SETUPERR.LOG": {
+    "size": 159,
+    "sha256": "fa510ec2135d0f3cd22c902b807ff8f249bdbaee229371a7bea3e1469302870a",
+    "tail": [
+      "Error:",
+      "",
+      "The signature for E:\\I386\\DTCSETUP.CAT is invalid.  The error code is 800b0110.",
+      "",
+      "The certificate is not valid for the requested usage.",
+      "",
+      "",
+      "***",
+      ""
+    ]
+  },
+  "/WINNT.1/SETUPAPI.LOG": {
+    "size": 291,
+    "sha256": "ef2b6127d2eba495acac9f6fb2b0a36c8ba93f4b46b0d9624f1f96e1ab13c9b6",
+    "tail": [
+      "[2026/10/05 16:32:10 196.5]",
+      "Munged cmdline: setup -newsetup",
+      "EXE name: D:\\WINNT.1\\system32\\setup.exe",
+      "An unsigned or incorrectly signed driver (E:\\I386\\DTCSETUP.CAT) was installed for Windows 2000 Professional Setup. Error 0x800b0110: The certificate is not valid for the requested usage."
+    ]
+  }
+}
+PC OWNERS (preferred bases) {
+  "0x7694ff36": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x76950103": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x76950104": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x76950117": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x7695011a": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x7695011d": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x7695012e": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x7695013a": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x7695013b": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x76950143": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x7695014b": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x769501de": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x769501df": [
+    "/WINNT.1/SYSTEM32/WINTRUST.DLL"
+  ],
+  "0x77f9d0ee": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcad59": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcb147": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x77fcb487": [
+    "/WINNT.1/SYSTEM32/NTDLL.DLL"
+  ],
+  "0x7801f665": [
+    "/WINNT.1/SYSTEM32/MSVCRT.DLL"
+  ],
+  "0x7801f66b": [
+    "/WINNT.1/SYSTEM32/MSVCRT.DLL"
+  ],
+  "0x7801f66d": [
+    "/WINNT.1/SYSTEM32/MSVCRT.DLL"
+  ],
+  "0x7801f688": [
+    "/WINNT.1/SYSTEM32/MSVCRT.DLL"
+  ],
+  "0x7801f738": [
+    "/WINNT.1/SYSTEM32/MSVCRT.DLL"
+  ]
+}
+PAGE DIRECTORIES ['0x17ce000', '0x18ab000', '0x1991000', '0x1b83000', '0x1c56000']
+Unstable address space 0x17ce000 
+STACK AND CODE {
+  "pd": "0x18ab000",
+  "frames": [
+    {
+      "ebp": "0x6d520",
+      "ret": "0x76950278",
+      "owner": {
+        "name": "WINTRUST.dll",
+        "rva": "0x20278"
+      }
+    },
+    {
+      "ebp": "0x6d5ac",
+      "ret": "0x769505b4",
+      "owner": {
+        "name": "WINTRUST.dll",
+        "rva": "0x205b4"
+      }
+    },
+    {
+      "ebp": "0x6d81c",
+      "ret": "0x76949c6b",
+      "owner": {
+        "name": "WINTRUST.dll",
+        "rva": "0x19c6b"
+      }
+    },
+    {
+      "ebp": "0x6dc70",
+      "ret": "0x778bdf0e",
+      "owner": {
+        "name": "SETUPAPI.dll",
+        "rva": "0x3df0e"
+      }
+    },
+    {
+      "ebp": "0x6deac",
+      "ret": "0x671a13f0",
+      "owner": {
+        "name": "svcpack.dll",
+        "rva": "0x13f0"
+      }
+    },
+    {
+      "ebp": "0x6e2d4",
+      "ret": "0x671a1355",
+      "owner": {
+        "name": "svcpack.dll",
+        "rva": "0x1355"
+      }
+    },
+    {
+      "ebp": "0x6e514",
+      "ret": "0x671a1258",
+      "owner": {
+        "name": "svcpack.dll",
+        "rva": "0x1258"
+      }
+    },
+    {
+      "ebp": "0x6fe18",
+      "ret": "0x670234d7",
+      "owner": {
+        "name": "syssetup.dll",
+        "rva": "0x334d7"
+      }
+    },
+    {
+      "ebp": "0x6fe54",
+      "ret": "0x100166a",
+      "owner": {
+        "name": "setup.exe",
+        "rva": "0x166a"
+      }
+    },
+    {
+      "ebp": "0x6ff80",
+      "ret": "0x1001993",
+      "owner": {
+        "name": "setup.exe",
+        "rva": "0x1993"
+      }
+    },
+    {
+      "ebp": "0x6ffc0",
+      "ret": "0x7c5989d5",
+      "owner": {
+        "name": "KERNEL32.dll",
+        "rva": "0x289d5"
+      }
+    },
+    {
+      "ebp": "0x6fff0",
+      "ret": "0x0",
+      "owner": null
+    }
+  ],
+  "code": {
+    "0x100165a": [
+      "0100165a: cld ",
+      "0100165b: cmp dword ptr [ebp - 4], 0",
+      "0100165f: je 0x100166d",
+      "01001661: push dword ptr [ebp + 0xc]",
+      "01001664: push dword ptr [ebp + 8]",
+      "01001667: call dword ptr [ebp - 4]",
+      "0100166a: mov dword ptr [ebp - 8], eax",
+      "0100166d: test esi, esi",
+      "0100166f: je 0x1001691",
+      "01001671: lea eax, [ebp - 0x110]",
+      "01001677: push 0x104",
+      "0100167c: push eax",
+      "0100167d: push esi",
+      "0100167e: call dword ptr [0x1001004]",
+      "01001684: test eax, eax",
+      "01001686: je 0x1001691",
+      "01001688: push esi",
+      "01001689: call dword ptr [0x1001058]",
+      "0100168f: jmp 0x1001671",
+      "01001691: mov eax, dword ptr [ebp - 8]",
+      "01001694: pop edi",
+      "01001695: pop esi",
+      "01001696: pop ebx",
+      "01001697: leave ",
+      "01001698: ret ",
+      "01001699: push ebp",
+      "0100169a: mov ebp, esp",
+      "0100169c: sub esp, 0x480",
+      "010016a2: push ebx",
+      "010016a3: push esi",
+      "010016a4: mov esi, dword ptr [0x1001008]"
+    ],
+    "0x1001983": [
+      "01001983: je 0x1001985",
+      "01001985: add dword ptr [eax - 0x75], edx",
+      "01001988: or eax, 0x10074d8",
+      "0100198d: push ecx",
+      "0100198e: call 0x10015a0",
+      "01001993: add esp, 0xc",
+      "01001996: mov dword ptr [ebp - 0x1c], eax",
+      "01001999: push eax",
+      "0100199a: call 0x1001b00",
+      "0100199f: jmp 0x10019c2",
+      "010019a1: mov eax, dword ptr [ebp - 0x14]",
+      "010019a4: mov edx, dword ptr [eax]",
+      "010019a6: mov ecx, dword ptr [edx]",
+      "010019a8: mov dword ptr [ebp - 0x20], ecx",
+      "010019ab: push eax",
+      "010019ac: push ecx",
+      "010019ad: call 0x1001c10",
+      "010019b2: add esp, 8",
+      "010019b5: ret ",
+      "010019b6: mov esp, dword ptr [ebp - 0x18]",
+      "010019b9: mov eax, dword ptr [ebp - 0x20]",
+      "010019bc: push eax",
+      "010019bd: call 0x1001b20",
+      "010019c2: add esp, 4",
+      "010019c5: mov dword ptr [ebp - 4], 0xffffffff",
+      "010019cc: mov ecx, dword ptr [ebp - 0x10]"
+    ],
+    "0x670234c7": [
+      "670234c7: cli ",
+      "670234c8: jmp dword ptr [esi - 0x18]",
+      "670234cb: sbb al, 0xbe"
+    ],
+    "0x671a1248": [
+      "671a1248: call 0x4f268750",
+      "671a124d: outsb dx, byte ptr [esi]",
+      "671a124e: add al, byte ptr [eax]",
+      "671a1250: add bl, ch",
+      "671a1252: add eax, 0x21e8",
+      "671a1257: add byte ptr [edx + 1], ch",
+      "671a125a: pop eax",
+      "671a125b: ret 0x10",
+      "671a125e: mov eax, dword ptr [esp + 8]",
+      "671a1262: sub eax, 0",
+      "671a1265: je 0x671a1273",
+      "671a1267: dec eax",
+      "671a1268: jne 0x671a1273",
+      "671a126a: mov eax, dword ptr [esp + 4]",
+      "671a126e: mov dword ptr [0x671a2228], eax",
+      "671a1273: push 1",
+      "671a1275: pop eax",
+      "671a1276: ret 0xc",
+      "671a1279: push ebp",
+      "671a127a: mov ebp, esp",
+      "671a127c: sub esp, 0x224",
+      "671a1282: push ebx",
+      "671a1283: push edi",
+      "671a1284: xor edi, edi",
+      "671a1286: mov dword ptr [ebp - 8], 1",
+      "671a128d: push edi",
+      "671a128e: push 2",
+      "671a1290: push edi",
+      "671a1291: push 0x671a1124"
+    ],
+    "0x671a1345": [
+      "671a1345: add al, byte ptr [eax]",
+      "671a1347: add byte ptr [ebp - 0x2237b], cl",
+      "671a134d: call dword ptr [edi + 0x50]",
+      "671a1350: call 0x671a137b",
+      "671a1355: test eax, eax",
+      "671a1357: jne 0x671a1361",
+      "671a1359: and dword ptr [ebp - 8], eax",
+      "671a135c: jmp 0x671a1361",
+      "671a135e: mov dword ptr [ebp - 8], edi",
+      "671a1361: inc dword ptr [ebp - 4]",
+      "671a1364: mov eax, dword ptr [ebp - 4]",
+      "671a1367: cmp eax, dword ptr [ebp - 0xc]",
+      "671a136a: jb 0x671a12fe",
+      "671a136c: push ebx",
+      "671a136d: call dword ptr [0x671a1070]",
+      "671a1373: mov eax, dword ptr [ebp - 8]",
+      "671a1376: pop esi",
+      "671a1377: pop edi",
+      "671a1378: pop ebx",
+      "671a1379: leave ",
+      "671a137a: ret ",
+      "671a137b: push ebp",
+      "671a137c: mov ebp, esp",
+      "671a137e: sub esp, 0x410",
+      "671a1384: push esi",
+      "671a1385: lea eax, [ebp - 0x410]",
+      "671a138b: push 0x104",
+      "671a1390: push eax",
+      "671a1391: xor esi, esi"
+    ],
+    "0x671a13e0": [
+      "671a13e0: push esi",
+      "671a13e1: lea eax, [ebp - 0x208]",
+      "671a13e7: push dword ptr [ebp + 0xc]",
+      "671a13ea: push eax",
+      "671a13eb: call 0x671a191c",
+      "671a13f0: test eax, eax",
+      "671a13f2: jne 0x671a13f7",
+      "671a13f4: push 1",
+      "671a13f6: pop esi",
+      "671a13f7: lea eax, [ebp - 0x208]",
+      "671a13fd: push eax",
+      "671a13fe: call dword ptr [0x671a1004]",
+      "671a1404: mov eax, esi",
+      "671a1406: pop esi",
+      "671a1407: leave ",
+      "671a1408: ret 8",
+      "671a140b: push ebp",
+      "671a140c: mov ebp, esp",
+      "671a140e: sub esp, 0x420",
+      "671a1414: push esi",
+      "671a1415: push edi",
+      "671a1416: mov edi, dword ptr [ebp + 8]",
+      "671a1419: cmp word ptr [edi], 0",
+      "671a141d: jne 0x671a14b6",
+      "671a1423: mov esi, 0x104",
+      "671a1428: lea eax, [ebp - 0x218]",
+      "671a142e: push esi",
+      "671a142f: push eax"
+    ],
+    "0x76949c5b": [
+      "76949c5b: hlt "
+    ],
+    "0x76950268": [
+      "76950268: mov byte ptr [0x769575a8], al",
+      "7695026d: push dword ptr [esi + 0x10]",
+      "76950270: push dword ptr [esi + 8]",
+      "76950273: call 0x76953806",
+      "76950278: add esp, 0x10",
+      "7695027b: push dword ptr [esi + 0x14]",
+      "7695027e: call dword ptr [0x76931264]",
+      "76950284: mov eax, dword ptr [esi + 0x10]",
+      "76950287: xor ecx, ecx",
+      "76950289: dec eax",
+      "7695028a: test eax, eax",
+      "7695028c: jle 0x769502a4",
+      "7695028e: mov eax, dword ptr [esi + 8]",
+      "76950291: mov edx, dword ptr [eax + ecx*4]",
+      "76950294: mov eax, dword ptr [eax + ecx*4 + 4]",
+      "76950298: inc ecx",
+      "76950299: mov dword ptr [edx + 8], eax",
+      "7695029c: mov eax, dword ptr [esi + 0x10]",
+      "7695029f: dec eax",
+      "769502a0: cmp ecx, eax",
+      "769502a2: jl 0x7695028e",
+      "769502a4: mov eax, dword ptr [esi + 8]",
+      "769502a7: mov eax, dword ptr [eax + ecx*4]",
+      "769502aa: mov ecx, esi",
+      "769502ac: and dword ptr [eax + 8], 0",
+      "769502b0: mov eax, dword ptr [esi + 8]",
+      "769502b3: mov eax, dword ptr [eax]",
+      "769502b5: mov dword ptr [esi + 4], eax"
+    ],
+    "0x769505a4": [
+      "769505a4: jle 0x769505b6",
+      "769505a6: add bh, al",
+      "769505a8: push es",
+      "769505a9: aam 0x61",
+      "769505ab: xchg ebx, eax",
+      "769505ac: jbe 0x76950622",
+      "769505ae: add eax, 0x4eee8",
+      "769505b3: add byte ptr [ebx + 0x3d8b5846], cl",
+      "769505b9: pushfd ",
+      "769505ba: adc dl, byte ptr [ebx + 0x74c08576]",
+      "769505c0: add edx, dword ptr [eax - 1]",
+      "769505c3: xlatb ",
+      "769505c4: mov eax, dword ptr [esi + 0x60]",
+      "769505c7: test eax, eax",
+      "769505c9: je 0x769505ce",
+      "769505cb: push eax",
+      "769505cc: call edi",
+      "769505ce: mov eax, dword ptr [esi + 0x54]",
+      "769505d1: mov edi, dword ptr [0x7693126c]",
+      "769505d7: cmp eax, -1",
+      "769505da: je 0x769505df",
+      "769505dc: push eax",
+      "769505dd: call edi",
+      "769505df: mov eax, dword ptr [esi + 0x50]",
+      "769505e2: cmp eax, -1",
+      "769505e5: je 0x769505ea",
+      "769505e7: push eax",
+      "769505e8: call edi",
+      "769505ea: mov eax, dword ptr [esi + 0x68]",
+      "769505ed: test eax, eax",
+      "769505ef: je 0x769505f4",
+      "769505f1: push eax",
+      "769505f2: call edi"
+    ],
+    "0x778bdefe": [
+      "778bdefe: and al, 0x57",
+      "778bdf00: push dword ptr [ebp - 4]",
+      "778bdf03: push dword ptr [ebp - 8]",
+      "778bdf06: push dword ptr [ebp - 0xc]",
+      "778bdf09: call 0x778dadec",
+      "778bdf0e: mov esi, eax",
+      "778bdf10: cmp esi, edi",
+      "778bdf12: jne 0x778bdf2e",
+      "778bdf14: call dword ptr [0x778811fc]",
+      "778bdf1a: mov ebx, eax",
+      "778bdf1c: cmp ebx, edi",
+      "778bdf1e: jne 0x778bdf23",
+      "778bdf20: push 0xd",
+      "778bdf22: pop ebx",
+      "778bdf23: push edi",
+      "778bdf24: push dword ptr [ebp - 0xc]",
+      "778bdf27: call 0x7788481f",
+      "778bdf2c: jmp 0x778bdeb2",
+      "778bdf2e: cmp dword ptr [ebp + 0x10], edi",
+      "778bdf31: je 0x778bdf5e",
+      "778bdf33: lea eax, [ebp - 0x218]",
+      "778bdf39: push edi",
+      "778bdf3a: push eax",
+      "778bdf3b: push esi",
+      "778bdf3c: mov dword ptr [ebp - 0x218], 0x20c",
+      "778bdf46: call 0x778847fb",
+      "778bdf4b: test eax, eax"
+    ],
+    "0x7801f66d": [
+      "7801f66d: push ebx",
+      "7801f66e: push eax",
+      "7801f66f: call dword ptr [ebp + 0x14]",
+      "7801f672: pop ecx",
+      "7801f673: test eax, eax",
+      "7801f675: pop ecx",
+      "7801f676: jle 0x7801f660",
+      "7801f678: sub edi, dword ptr [ebp + 0x10]",
+      "7801f67b: cmp edi, ebx",
+      "7801f67d: jbe 0x7801f68a",
+      "7801f67f: push ebx",
+      "7801f680: push edi",
+      "7801f681: call dword ptr [ebp + 0x14]",
+      "7801f684: pop ecx",
+      "7801f685: test eax, eax",
+      "7801f687: pop ecx",
+      "7801f688: jge 0x7801f678",
+      "7801f68a: push dword ptr [ebp + 0x10]",
+      "7801f68d: cmp edi, dword ptr [ebp + 8]",
+      "7801f690: push edi",
+      "7801f691: jb 0x7801f6a0",
+      "7801f693: push dword ptr [ebp + 8]",
+      "7801f696: call 0x7801f71c",
+      "7801f69b: add esp, 0xc",
+      "7801f69e: jmp 0x7801f660",
+      "7801f6a0: push ebx",
+      "7801f6a1: call 0x7801f71c",
+      "7801f6a6: mov eax, dword ptr [ebp + 8]",
+      "7801f6a9: mov ecx, edi",
+      "7801f6ab: sub ecx, ebx",
+      "7801f6ad: mov edx, esi",
+      "7801f6af: add esp, 0xc",
+      "7801f6b2: dec ecx",
+      "7801f6b3: sub edx, eax",
+      "7801f6b5: cmp ecx, edx",
+      "7801f6b7: jl 0x7801f6e8",
+      "7801f6b9: mov ecx, dword ptr [ebp + 0x10]"
+    ],
+    "0x7c5989c5": [
+      "7c5989c5: inc ebp",
+      "7c5989c6: or byte ptr [eax + 0x6a], dl",
+      "7c5989c9: or dword ptr [edx - 2], ebp",
+      "7c5989cc: call dword ptr [0x7c57134c]",
+      "7c5989d2: call dword ptr [ebp + 8]",
+      "7c5989d5: push eax",
+      "7c5989d6: jmp 0x7c5989ff",
+      "7c5989d8: mov eax, dword ptr [ebp - 0x14]",
+      "7c5989db: mov ecx, dword ptr [eax]",
+      "7c5989dd: mov ecx, dword ptr [ecx]",
+      "7c5989df: mov dword ptr [ebp - 0x1c], ecx",
+      "7c5989e2: push eax",
+      "7c5989e3: call 0x7c59bea8",
+      "7c5989e8: ret ",
+      "7c5989e9: mov esp, dword ptr [ebp - 0x18]",
+      "7c5989ec: cmp byte ptr [0x7c5cc480], 0",
+      "7c5989f3: push dword ptr [ebp - 0x1c]",
+      "7c5989f6: jne 0x7c5989ff",
+      "7c5989f8: call 0x7c596a0a",
+      "7c5989fd: jmp 0x7c598a04",
+      "7c5989ff: call 0x7c59ba5b",
+      "7c598a04: or dword ptr [ebp - 4], 0xffffffff",
+      "7c598a08: mov ecx, dword ptr [ebp - 0x10]",
+      "7c598a0b: mov dword ptr fs:[0], ecx",
+      "7c598a12: pop edi",
+      "7c598a13: pop esi",
+      "7c598a14: pop ebx"
+    ]
+  }
+}
+Unstable address space 0x1991000 
+Unstable address space 0x1b83000 
+STACK AND CODE {
+  "pd": "0x1c56000",
+  "frames": [
+    {
+      "ebp": "0x6d520",
+      "ret": "0x0",
+      "owner": null
+    }
+  ],
+  "code": {}
+}

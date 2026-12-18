@@ -1,0 +1,1897 @@
+{
+  "scope": "Single-thread flat x86 in Unicorn. Synthetic IAT and committed private stack; starts vary to preserve call return. Stop before INT. No service, TF, MP, restart or kernel proof.",
+  "versions": {
+    "unicorn": "2.1.4",
+    "z3": "5.4.1"
+  },
+  "sources": {
+    "win2000-386-plan/reports/performance-v62/active/kernel32.dll": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+    "win2000-386-plan/reports/performance-v62/active/ntdll.dll": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f"
+  },
+  "offsets": {
+    "query": "0x7c594623",
+    "iat": "0x7c571364",
+    "nt": "0x77f8896c"
+  },
+  "nt_stub": "b8900000008d542404cd2ec20800",
+  "seed": 108152355,
+  "trials": 128,
+  "events_per_trial": 8,
+  "pre_stub_eax_differences": 127,
+  "variants": {
+    "baseline": {
+      "code": "558bec51518d45f850ff7508ff156413577c",
+      "prefix_bytes": 18,
+      "potential_bytes": 0,
+      "instructions_to_INT": 10
+    },
+    "mov": {
+      "code": "558bec51518bc450ff7508ff156413577c",
+      "prefix_bytes": 17,
+      "potential_bytes": 1,
+      "instructions_to_INT": 10
+    },
+    "push": {
+      "code": "558bec515154ff7508ff156413577c",
+      "prefix_bytes": 15,
+      "potential_bytes": 3,
+      "instructions_to_INT": 9
+    }
+  },
+  "proofs": [
+    {
+      "name": "mov-at-call",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "prefix-mov-at-call.smt2",
+      "SHA256": "41f7eba1dce788013669523bd2ef59018af864173d65e65e1c48fdf5de32a503"
+    },
+    {
+      "name": "push-at-service",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "prefix-push-at-service.smt2",
+      "SHA256": "c60cf0b59b0498afa5b168a37cf4037706c41cb702f66484881ab2d7ce1c1906"
+    },
+    {
+      "name": "push-eax-before-stub",
+      "domain": "sat",
+      "status": "sat",
+      "query": "prefix-push-eax-before-stub.smt2",
+      "SHA256": "30821887cc6ba92c4661deb2afc213ea8cac340ce11136f13347101a36ebdbb0",
+      "witness": {
+        "EAX0": "0",
+        "ESP0": "1073741828"
+      }
+    },
+    {
+      "name": "wrong-post-decrement",
+      "domain": "sat",
+      "status": "sat",
+      "query": "prefix-wrong-post-decrement.smt2",
+      "SHA256": "1a67f0de232a32986b5965f8b5c2c0c785cc59bd4089431042ea74fa54e2cfc9",
+      "witness": {
+        "EBP0": "0",
+        "ECX0": "0",
+        "ESP0": "131084",
+        "Ext": "[else -> 131068]",
+        "OutputPointer": "0",
+        "Stack": "Store(K(BitVec(32), 131084), 131068, 0)"
+      }
+    },
+    {
+      "name": "interior-entry",
+      "domain": "sat",
+      "status": "sat",
+      "query": "prefix-interior-entry.smt2",
+      "SHA256": "ea5300d7e7bc0b9087a928cbc1725f3d3bdb9a3ebbf390bf63c6ee0758a935ad",
+      "witness": {
+        "ESP0": "1073684468",
+        "drift": "4"
+      }
+    }
+  ],
+  "first": {
+    "baseline": {
+      "pre": {
+        "EAX": 198788,
+        "EBX": 2802470887,
+        "ECX": 1587656956,
+        "EDX": 3495337332,
+        "ESI": 2279448774,
+        "EDI": 3379770465,
+        "EBP": 198796,
+        "ESP": 198776,
+        "EFLAGS": 514,
+        "EIP": 2012776812
+      },
+      "post": {
+        "EAX": 144,
+        "EBX": 2802470887,
+        "ECX": 1587656956,
+        "EDX": 198780,
+        "ESI": 2279448774,
+        "EDI": 3379770465,
+        "EBP": 198796,
+        "ESP": 198776,
+        "EFLAGS": 514,
+        "EIP": 2012776821
+      },
+      "events": [
+        [
+          "W",
+          198796,
+          4,
+          3014625814
+        ],
+        [
+          "W",
+          198792,
+          4,
+          1587656956
+        ],
+        [
+          "W",
+          198788,
+          4,
+          1587656956
+        ],
+        [
+          "W",
+          198784,
+          4,
+          198788
+        ],
+        [
+          "R",
+          198804,
+          4,
+          229376
+        ],
+        [
+          "W",
+          198780,
+          4,
+          229376
+        ],
+        [
+          "R",
+          2086081380,
+          4,
+          2012776812
+        ],
+        [
+          "W",
+          198776,
+          4,
+          2086225461
+        ]
+      ],
+      "stack": "3546597c0080030084080300fcb8a15efcb8a15e168aafb30040160000800300",
+      "ins": 10
+    },
+    "mov": {
+      "pre": {
+        "EAX": 198788,
+        "EBX": 2802470887,
+        "ECX": 1587656956,
+        "EDX": 3495337332,
+        "ESI": 2279448774,
+        "EDI": 3379770465,
+        "EBP": 198796,
+        "ESP": 198776,
+        "EFLAGS": 514,
+        "EIP": 2012776812
+      },
+      "post": {
+        "EAX": 144,
+        "EBX": 2802470887,
+        "ECX": 1587656956,
+        "EDX": 198780,
+        "ESI": 2279448774,
+        "EDI": 3379770465,
+        "EBP": 198796,
+        "ESP": 198776,
+        "EFLAGS": 514,
+        "EIP": 2012776821
+      },
+      "events": [
+        [
+          "W",
+          198796,
+          4,
+          3014625814
+        ],
+        [
+          "W",
+          198792,
+          4,
+          1587656956
+        ],
+        [
+          "W",
+          198788,
+          4,
+          1587656956
+        ],
+        [
+          "W",
+          198784,
+          4,
+          198788
+        ],
+        [
+          "R",
+          198804,
+          4,
+          229376
+        ],
+        [
+          "W",
+          198780,
+          4,
+          229376
+        ],
+        [
+          "R",
+          2086081380,
+          4,
+          2012776812
+        ],
+        [
+          "W",
+          198776,
+          4,
+          2086225461
+        ]
+      ],
+      "stack": "3546597c0080030084080300fcb8a15efcb8a15e168aafb30040160000800300",
+      "ins": 10
+    },
+    "push": {
+      "pre": {
+        "EAX": 0,
+        "EBX": 2802470887,
+        "ECX": 1587656956,
+        "EDX": 3495337332,
+        "ESI": 2279448774,
+        "EDI": 3379770465,
+        "EBP": 198796,
+        "ESP": 198776,
+        "EFLAGS": 514,
+        "EIP": 2012776812
+      },
+      "post": {
+        "EAX": 144,
+        "EBX": 2802470887,
+        "ECX": 1587656956,
+        "EDX": 198780,
+        "ESI": 2279448774,
+        "EDI": 3379770465,
+        "EBP": 198796,
+        "ESP": 198776,
+        "EFLAGS": 514,
+        "EIP": 2012776821
+      },
+      "events": [
+        [
+          "W",
+          198796,
+          4,
+          3014625814
+        ],
+        [
+          "W",
+          198792,
+          4,
+          1587656956
+        ],
+        [
+          "W",
+          198788,
+          4,
+          1587656956
+        ],
+        [
+          "W",
+          198784,
+          4,
+          198788
+        ],
+        [
+          "R",
+          198804,
+          4,
+          229376
+        ],
+        [
+          "W",
+          198780,
+          4,
+          229376
+        ],
+        [
+          "R",
+          2086081380,
+          4,
+          2012776812
+        ],
+        [
+          "W",
+          198776,
+          4,
+          2086225461
+        ]
+      ],
+      "stack": "3546597c0080030084080300fcb8a15efcb8a15e168aafb30040160000800300",
+      "ins": 9
+    }
+  },
+  "checks": [
+    {
+      "id": 0,
+      "flags": 514,
+      "push_entry_eax_different": true,
+      "digest": "4234d22bfa9ae240b2955c41231d88fc5ee891079788a8b29eb804ed397c0f9c"
+    },
+    {
+      "id": 1,
+      "flags": 515,
+      "push_entry_eax_different": true,
+      "digest": "51897240e8f24ddc8dbced27b494a881e03594ddb1af44fdea4041f310e821ee"
+    },
+    {
+      "id": 2,
+      "flags": 518,
+      "push_entry_eax_different": false,
+      "digest": "7403400528e4c1462ae9c2086f45798f8a69291bec9969c182c11bc389efd24b"
+    },
+    {
+      "id": 3,
+      "flags": 519,
+      "push_entry_eax_different": true,
+      "digest": "d0b16e34542ebf5c8d9e50a42e13bfa6f275a96a5d8a5991600af649cd5afd96"
+    },
+    {
+      "id": 4,
+      "flags": 530,
+      "push_entry_eax_different": true,
+      "digest": "fe7476faaba3e4bcfb78dc8ce90a177f1a0d20af2c996f8fb4c378dc95fae2bb"
+    },
+    {
+      "id": 5,
+      "flags": 531,
+      "push_entry_eax_different": true,
+      "digest": "61ecc9096aef16d4d6c6d903a1ac9f2d1234bc16728665c516e933f73d5f8044"
+    },
+    {
+      "id": 6,
+      "flags": 534,
+      "push_entry_eax_different": true,
+      "digest": "ad8427637bdfc91f38782e9e7269a3812a629b2c4d72608f433e776bb4c6ce22"
+    },
+    {
+      "id": 7,
+      "flags": 535,
+      "push_entry_eax_different": true,
+      "digest": "bc709279bf82788b00276afc6d46f7be124737c9ec595324000d1cb3f2136db8"
+    },
+    {
+      "id": 8,
+      "flags": 578,
+      "push_entry_eax_different": true,
+      "digest": "cd5150e987f65978dfdc474754325e1087c326454674eff13b0ea1c432dfaa39"
+    },
+    {
+      "id": 9,
+      "flags": 579,
+      "push_entry_eax_different": true,
+      "digest": "6dd752c6eef4784f91d452b6d453834ad4f2ab54d1ab599a01b902d00c7ecfc0"
+    },
+    {
+      "id": 10,
+      "flags": 582,
+      "push_entry_eax_different": true,
+      "digest": "2d4c90c839ba3cda96d2782953dd2db83c53bbf2229c843fbc104e25e838a282"
+    },
+    {
+      "id": 11,
+      "flags": 583,
+      "push_entry_eax_different": true,
+      "digest": "3b9200b4d1b94b5cbb937a941538e28d1584c07f481785041ee32b484f96cd17"
+    },
+    {
+      "id": 12,
+      "flags": 594,
+      "push_entry_eax_different": true,
+      "digest": "de0e3053df72c11e3e545b652ea8433cf97d7878c29711c7634dd5cd61f3785c"
+    },
+    {
+      "id": 13,
+      "flags": 595,
+      "push_entry_eax_different": true,
+      "digest": "f9df35780c7b4c111aed8ae02f1cdbb80e1a460dd714fe450d126a21efa7c259"
+    },
+    {
+      "id": 14,
+      "flags": 598,
+      "push_entry_eax_different": true,
+      "digest": "dbc9518261659026187f35476ed2b3f6a32f089f606b5a83fc60d9a6ff2fdabd"
+    },
+    {
+      "id": 15,
+      "flags": 599,
+      "push_entry_eax_different": true,
+      "digest": "ec7e4cffb71cb96910ae0c2f6603d2c1abbe1d91210b78edf2bc2d754100e494"
+    },
+    {
+      "id": 16,
+      "flags": 642,
+      "push_entry_eax_different": true,
+      "digest": "236b8523ab068e13e9b0bd47cc84fb9c6a899b412523df0359c4af89e1861cff"
+    },
+    {
+      "id": 17,
+      "flags": 643,
+      "push_entry_eax_different": true,
+      "digest": "4189496e408b732e142c9322ee79794cbbeb5f1cf68aebef3a52ff6854a1cf8f"
+    },
+    {
+      "id": 18,
+      "flags": 646,
+      "push_entry_eax_different": true,
+      "digest": "313cedf916251a953393d5c64ff75bf88f58ce1f65a5566add95331e5c49285e"
+    },
+    {
+      "id": 19,
+      "flags": 647,
+      "push_entry_eax_different": true,
+      "digest": "fbfb55b818ba0ea65df2f679cfe78119210c59e2569772e2b105efa8648462e3"
+    },
+    {
+      "id": 20,
+      "flags": 658,
+      "push_entry_eax_different": true,
+      "digest": "b2831aaa2220547ce105567c9eb1c9b4af3c7daf8eb7cb93ef3d6b5a0e76b204"
+    },
+    {
+      "id": 21,
+      "flags": 659,
+      "push_entry_eax_different": true,
+      "digest": "62907d230befee030c64ee56e59d38f90384c447435a1109647dc450a982994f"
+    },
+    {
+      "id": 22,
+      "flags": 662,
+      "push_entry_eax_different": true,
+      "digest": "bac0ec7c7c0dfdc7c16d5c74e936870b64c070dfc047b49da76e302ad1d9a190"
+    },
+    {
+      "id": 23,
+      "flags": 663,
+      "push_entry_eax_different": true,
+      "digest": "93c0a7db78c3f9ad6d3b32b13af2a14157a6dabce74dd50b7f681637c4dc36cb"
+    },
+    {
+      "id": 24,
+      "flags": 706,
+      "push_entry_eax_different": true,
+      "digest": "6192bb8df6d96a5a2f61f92778652ea5e89accad99196225753ac9d1504ea277"
+    },
+    {
+      "id": 25,
+      "flags": 707,
+      "push_entry_eax_different": true,
+      "digest": "9480f60e0ad3cecbfcc490b0f1739412d0e5adb6800102a20aff3f059cbcc181"
+    },
+    {
+      "id": 26,
+      "flags": 710,
+      "push_entry_eax_different": true,
+      "digest": "5ca45c585cf51d26250e6ab0aa1deb45e2a67fec4d362c7bb33d9f7ce9881147"
+    },
+    {
+      "id": 27,
+      "flags": 711,
+      "push_entry_eax_different": true,
+      "digest": "9ee2059dc6c23ba1d0b1e38eb834b071a198528df65538cc2528cf6be75a9996"
+    },
+    {
+      "id": 28,
+      "flags": 722,
+      "push_entry_eax_different": true,
+      "digest": "061c36e3a077bf753618cfe3069bcd4524b848d244432771b3de3777650a20e5"
+    },
+    {
+      "id": 29,
+      "flags": 723,
+      "push_entry_eax_different": true,
+      "digest": "46d0246d791457254d14a21fa4976fd90e8026fcbe65e53eef1ee61786aca42e"
+    },
+    {
+      "id": 30,
+      "flags": 726,
+      "push_entry_eax_different": true,
+      "digest": "b6b89e72e7361b3740a045fe8720fd379b5b3c346ed0914239d5471e3ea984fe"
+    },
+    {
+      "id": 31,
+      "flags": 727,
+      "push_entry_eax_different": true,
+      "digest": "68573336cd17f8bbf748ffdd4f38d8183e7758904d4607e1279acfe26cd86ee6"
+    },
+    {
+      "id": 32,
+      "flags": 1538,
+      "push_entry_eax_different": true,
+      "digest": "a1b8a98ac09374c5980fd0bba80d0a86bc2ddfd454f7e4ceed2d48f78bc4d5f2"
+    },
+    {
+      "id": 33,
+      "flags": 1539,
+      "push_entry_eax_different": true,
+      "digest": "2ebb1406cfc28b35f6c35d3291038088b88eec6fc4911752ecceb7edf8fcaec8"
+    },
+    {
+      "id": 34,
+      "flags": 1542,
+      "push_entry_eax_different": true,
+      "digest": "35796155824d3c3bccb98c6d1322db855cbefe3316395b7748bea9038c686bd4"
+    },
+    {
+      "id": 35,
+      "flags": 1543,
+      "push_entry_eax_different": true,
+      "digest": "5da89d07255cee06acb71e1aaf82c4543daebb13fbb0996a8b4a45486ce3d688"
+    },
+    {
+      "id": 36,
+      "flags": 1554,
+      "push_entry_eax_different": true,
+      "digest": "227aa213b6b54697eb2d205091a5708effe5211b026ee506c65febd3a45f86ba"
+    },
+    {
+      "id": 37,
+      "flags": 1555,
+      "push_entry_eax_different": true,
+      "digest": "4bf03af146df020e04c0306dd719dacbd59b4429933c4623efa0e4d99f8e4e0d"
+    },
+    {
+      "id": 38,
+      "flags": 1558,
+      "push_entry_eax_different": true,
+      "digest": "56808e1566fd58601bffb76ccee4d153ad0c80f196fb888fd027403755e8c11f"
+    },
+    {
+      "id": 39,
+      "flags": 1559,
+      "push_entry_eax_different": true,
+      "digest": "02d2bfae5cc9d282055c5d218d15836151a5c40d90f208d9c08cb15b4782b9d6"
+    },
+    {
+      "id": 40,
+      "flags": 1602,
+      "push_entry_eax_different": true,
+      "digest": "ca60536ceb7e86daa0299099a14571be6585b325edf3a4cbd947b6a808f2ad48"
+    },
+    {
+      "id": 41,
+      "flags": 1603,
+      "push_entry_eax_different": true,
+      "digest": "d4a778cde7d7d93fce546d69f57f1e5b8e63119dcac53d8c2bc0937dae7d8478"
+    },
+    {
+      "id": 42,
+      "flags": 1606,
+      "push_entry_eax_different": true,
+      "digest": "5b6c9c30f6079568840889765f27b832dcebe47017d663dc068634d1d46289a8"
+    },
+    {
+      "id": 43,
+      "flags": 1607,
+      "push_entry_eax_different": true,
+      "digest": "aa9d63607b8ff54de3d05fa98914296e4e9afc4ffda155fb23acf16e95fd843b"
+    },
+    {
+      "id": 44,
+      "flags": 1618,
+      "push_entry_eax_different": true,
+      "digest": "9fd9dc6a3aa50e61842f90b54d70f247c56c3e77180d78a307d2b0eb3f89e7ab"
+    },
+    {
+      "id": 45,
+      "flags": 1619,
+      "push_entry_eax_different": true,
+      "digest": "6a7b6796fa68d0eb515c8de704751edcd63bc7bbb382c5182d10ffbf6a928f88"
+    },
+    {
+      "id": 46,
+      "flags": 1622,
+      "push_entry_eax_different": true,
+      "digest": "5459ab35ad26c697686828211e1886051ea02c91c4884544ef5324e7fbdc854a"
+    },
+    {
+      "id": 47,
+      "flags": 1623,
+      "push_entry_eax_different": true,
+      "digest": "f4b00904220012ef8a826f856b3e8cfb41c5142da518a4a1ff15b6c5f01c6540"
+    },
+    {
+      "id": 48,
+      "flags": 1666,
+      "push_entry_eax_different": true,
+      "digest": "7fec32e601af3ae372293351656a76b2080be3f5dfe6a78e0a55226e0cc31a04"
+    },
+    {
+      "id": 49,
+      "flags": 1667,
+      "push_entry_eax_different": true,
+      "digest": "d07c9a2bb8b1153c700a7ace59d31e08fbd9c19111941f21689f2281eaaba2d1"
+    },
+    {
+      "id": 50,
+      "flags": 1670,
+      "push_entry_eax_different": true,
+      "digest": "62cb186d488a78246cd5d2c63ce9a4a2c447227643e2fee16ed43ab12f6a580f"
+    },
+    {
+      "id": 51,
+      "flags": 1671,
+      "push_entry_eax_different": true,
+      "digest": "268f57d7afc2d4701312447212ea46372d11e2d189e2799e5a7901806bdef9db"
+    },
+    {
+      "id": 52,
+      "flags": 1682,
+      "push_entry_eax_different": true,
+      "digest": "4161af40a1685296c9b8d6d62bb75fc35f8ef35e0f25b8359629ad03398523e5"
+    },
+    {
+      "id": 53,
+      "flags": 1683,
+      "push_entry_eax_different": true,
+      "digest": "89fd7ea6877436e751b95f883435f0680074967dc68bcb74e0f81fa949845626"
+    },
+    {
+      "id": 54,
+      "flags": 1686,
+      "push_entry_eax_different": true,
+      "digest": "6ca6d7d27462732ee6dbc0516055709b68486c6bdd26aebfbb11a4888234e7a0"
+    },
+    {
+      "id": 55,
+      "flags": 1687,
+      "push_entry_eax_different": true,
+      "digest": "533ecea4eebe87b693d1e3241dec2fa195a9c6faa6dad667efabf3f6b597f9b3"
+    },
+    {
+      "id": 56,
+      "flags": 1730,
+      "push_entry_eax_different": true,
+      "digest": "4f7f437250065a4acb8ebc3f1d862b947bc69e7dbcf4e0136f0fee1ff3e6f4fb"
+    },
+    {
+      "id": 57,
+      "flags": 1731,
+      "push_entry_eax_different": true,
+      "digest": "ca71b5d9791d7918f0fabdbb357ac7491fa111ec5a6d4fc296c04c4e44a016e8"
+    },
+    {
+      "id": 58,
+      "flags": 1734,
+      "push_entry_eax_different": true,
+      "digest": "9adc6b10776d56f3d04c0b6a2dc758fcbe28ccbf219cf35299c0ef2bbea2e8c2"
+    },
+    {
+      "id": 59,
+      "flags": 1735,
+      "push_entry_eax_different": true,
+      "digest": "b7c7e1c93e9d1b46f35d259f2b732f389af3a6e00255b1984b1929c64fc8f7e2"
+    },
+    {
+      "id": 60,
+      "flags": 1746,
+      "push_entry_eax_different": true,
+      "digest": "f2b64af4537e57edf92d316adb27c74498a23ebd9e0d47f55f4b2e3598abbf43"
+    },
+    {
+      "id": 61,
+      "flags": 1747,
+      "push_entry_eax_different": true,
+      "digest": "0996f2bb66aad5b10824f2187ea970a84f6f1a926476628491d00f90efc42132"
+    },
+    {
+      "id": 62,
+      "flags": 1750,
+      "push_entry_eax_different": true,
+      "digest": "8bd2fae4ff0d0429d582f51935f126dcf92260bb9e45befdbc793faa5550c53a"
+    },
+    {
+      "id": 63,
+      "flags": 1751,
+      "push_entry_eax_different": true,
+      "digest": "76aa793694cbcdcf0ea5722735038f11388c72bcba92cc76afa21b5c4e85d0c0"
+    },
+    {
+      "id": 64,
+      "flags": 2562,
+      "push_entry_eax_different": true,
+      "digest": "8818d80729f6313444079ce25d4a67ba8228838c4fb5c51e8ddf3746a40cfaa5"
+    },
+    {
+      "id": 65,
+      "flags": 2563,
+      "push_entry_eax_different": true,
+      "digest": "26027925165a9ffc14d3cf06c1eece2fa024c55ac7092e7f5287a7a6fc44c1bb"
+    },
+    {
+      "id": 66,
+      "flags": 2566,
+      "push_entry_eax_different": true,
+      "digest": "634a7e8174e30fd31ba560df190023d573086c6ae767aa0f9211967985a8b098"
+    },
+    {
+      "id": 67,
+      "flags": 2567,
+      "push_entry_eax_different": true,
+      "digest": "1f57ad4ae28ce6255440ce881f38db2caf8be7c196bb12fbf200c5a862caf408"
+    },
+    {
+      "id": 68,
+      "flags": 2578,
+      "push_entry_eax_different": true,
+      "digest": "30b81b046b487c54b2fb0f04afbc63b89865d7f197ed2bc42fdb330671301c53"
+    },
+    {
+      "id": 69,
+      "flags": 2579,
+      "push_entry_eax_different": true,
+      "digest": "ed4e0c2b72b4ac0b1bd07267caa65ce59d086badb0438c8b51e027328089c7c0"
+    },
+    {
+      "id": 70,
+      "flags": 2582,
+      "push_entry_eax_different": true,
+      "digest": "cc45a8ccb4f4c653fedd6bd813e9c317d1db6b41ca8478f8c228a75656a83474"
+    },
+    {
+      "id": 71,
+      "flags": 2583,
+      "push_entry_eax_different": true,
+      "digest": "4012d5e88306e332cdf07bae166f98472d17fe331b14ea8a6bcdc4b9281b39d7"
+    },
+    {
+      "id": 72,
+      "flags": 2626,
+      "push_entry_eax_different": true,
+      "digest": "54980f3d188f294b77ac3c05d212fa19dbd438003acb121660a48929dae1a6cf"
+    },
+    {
+      "id": 73,
+      "flags": 2627,
+      "push_entry_eax_different": true,
+      "digest": "2537398c745ce5548e623201788e22d3f539a41b680742bd0bab7e805dc15400"
+    },
+    {
+      "id": 74,
+      "flags": 2630,
+      "push_entry_eax_different": true,
+      "digest": "9502038d617c98ae1f818dda1d3a19b3de59d5942d3d18e5991a4bb572bd9143"
+    },
+    {
+      "id": 75,
+      "flags": 2631,
+      "push_entry_eax_different": true,
+      "digest": "eb9adb550b6ab93c65305664c86418c005fee606944109204fe7801d017230f3"
+    },
+    {
+      "id": 76,
+      "flags": 2642,
+      "push_entry_eax_different": true,
+      "digest": "9cc1d3578ad64a4a65e135c7f7c3cae9a35f336e6700b3c53d8dd7bb72d0d23f"
+    },
+    {
+      "id": 77,
+      "flags": 2643,
+      "push_entry_eax_different": true,
+      "digest": "0bd369f070ced9f386a11a959a7fcba9325018774466e5ea0bc5159333ba00aa"
+    },
+    {
+      "id": 78,
+      "flags": 2646,
+      "push_entry_eax_different": true,
+      "digest": "14d65fd0abcfbabb133d253c2666fc53f11ebbc4cf2a34d88a369a153d7ec4bc"
+    },
+    {
+      "id": 79,
+      "flags": 2647,
+      "push_entry_eax_different": true,
+      "digest": "7963ae541772fc619525be561aef3a657fc85a99efc6ad47fb81508f7f89056b"
+    },
+    {
+      "id": 80,
+      "flags": 2690,
+      "push_entry_eax_different": true,
+      "digest": "342fc4df6bd9af9814b567a2cab5f06ec8c59d6ae8e9df42c5a185e109d21c7e"
+    },
+    {
+      "id": 81,
+      "flags": 2691,
+      "push_entry_eax_different": true,
+      "digest": "5443700acaf2d6489ce00335ddd7b311312c27958074edb3a34ddea8246acbc8"
+    },
+    {
+      "id": 82,
+      "flags": 2694,
+      "push_entry_eax_different": true,
+      "digest": "88441abe54c9aa3ee4c9ad296eecc9285687153a32666243ef9b5ee05d3dd997"
+    },
+    {
+      "id": 83,
+      "flags": 2695,
+      "push_entry_eax_different": true,
+      "digest": "767bb5abe705a988e3142e9eeb2ba8749c9d515c5f9245260fda75bd3339711a"
+    },
+    {
+      "id": 84,
+      "flags": 2706,
+      "push_entry_eax_different": true,
+      "digest": "18911655d0f7bc55fcb80aa9748c382fd84e849ee14844c85744ff19ce341370"
+    },
+    {
+      "id": 85,
+      "flags": 2707,
+      "push_entry_eax_different": true,
+      "digest": "71d06fa41396ee0f94705af9e9549db891363983eb77a63f58a92b259923e5c9"
+    },
+    {
+      "id": 86,
+      "flags": 2710,
+      "push_entry_eax_different": true,
+      "digest": "fdd1139f67fa3fa539cdf5732d1644c84c3e4be7c6bccd9a85fed9a9c6a0f0f6"
+    },
+    {
+      "id": 87,
+      "flags": 2711,
+      "push_entry_eax_different": true,
+      "digest": "3de5f5ff3dc8e12ced4c01860ee7395f49ea29379ecfd2088bf33978b4e3425c"
+    },
+    {
+      "id": 88,
+      "flags": 2754,
+      "push_entry_eax_different": true,
+      "digest": "cef43b71f99df22fa4cf4012a7c621327e9ff266c8e3079c11d541e4e9b34689"
+    },
+    {
+      "id": 89,
+      "flags": 2755,
+      "push_entry_eax_different": true,
+      "digest": "9159f95d78094cac06a43a974aca66e3f366575974462aff701792e1cec9e592"
+    },
+    {
+      "id": 90,
+      "flags": 2758,
+      "push_entry_eax_different": true,
+      "digest": "d2c5c32015c38b19aadbcb922eae3a4d8c6f11f10a2101f1b41b7e57eb6a2c3c"
+    },
+    {
+      "id": 91,
+      "flags": 2759,
+      "push_entry_eax_different": true,
+      "digest": "48e71a1f721e9c9b6f9e60740a9a7e5fb39c51dc2fc26d051c177bddbacb8e16"
+    },
+    {
+      "id": 92,
+      "flags": 2770,
+      "push_entry_eax_different": true,
+      "digest": "12dc9b1f291fa877eb238a200ab231e905c0acf901912fbe1096891c51505fa0"
+    },
+    {
+      "id": 93,
+      "flags": 2771,
+      "push_entry_eax_different": true,
+      "digest": "446fa61606dad4421836f098f8261a040c2a15b7b0a543c896ca05289dc457d8"
+    },
+    {
+      "id": 94,
+      "flags": 2774,
+      "push_entry_eax_different": true,
+      "digest": "f5b9887158da3c2e72ac7c68a53da8e785668445befb45842ba989ab27afafe6"
+    },
+    {
+      "id": 95,
+      "flags": 2775,
+      "push_entry_eax_different": true,
+      "digest": "69732aaff240487abf66e0ac5f853f22fea6159a578ebcf87f69a4bd9c410992"
+    },
+    {
+      "id": 96,
+      "flags": 3586,
+      "push_entry_eax_different": true,
+      "digest": "9c269cd24b41bc62152dcec1e83ccda03b59fb9360e509a79ea99c34b399ab18"
+    },
+    {
+      "id": 97,
+      "flags": 3587,
+      "push_entry_eax_different": true,
+      "digest": "ad1454ff32e370ebaca68599400785d1e05f727fbd837db681b8181726abea5d"
+    },
+    {
+      "id": 98,
+      "flags": 3590,
+      "push_entry_eax_different": true,
+      "digest": "b68d077fb46a9d5ef7cf228929046ebb5061492c0975d89b04488146f4f6bc75"
+    },
+    {
+      "id": 99,
+      "flags": 3591,
+      "push_entry_eax_different": true,
+      "digest": "e1d8af035d592b40fd6f7eeb3f8759999587c6a5922a7b41f5550d8913786792"
+    },
+    {
+      "id": 100,
+      "flags": 3602,
+      "push_entry_eax_different": true,
+      "digest": "3ca51925e9d5340f80323a94a46ae324df62734cf0171897508e0e6ac7039e75"
+    },
+    {
+      "id": 101,
+      "flags": 3603,
+      "push_entry_eax_different": true,
+      "digest": "3f56d5090fa593e12bfd17d3bb8b3670a2b0e25a4b1b18d7a25e88f33ea27b1c"
+    },
+    {
+      "id": 102,
+      "flags": 3606,
+      "push_entry_eax_different": true,
+      "digest": "ac89c9177a96de1620a870eb393507b165e7aeed07537662960ae8df1c980e80"
+    },
+    {
+      "id": 103,
+      "flags": 3607,
+      "push_entry_eax_different": true,
+      "digest": "2e8697091c1e8eaa90f593fb90b4da85d72a20b869ce6afbe287733e762f59f7"
+    },
+    {
+      "id": 104,
+      "flags": 3650,
+      "push_entry_eax_different": true,
+      "digest": "cb03f7315c3c5ea537d6ed4efa17cdfe1acf59fbc43235dd5d042ff8b2667241"
+    },
+    {
+      "id": 105,
+      "flags": 3651,
+      "push_entry_eax_different": true,
+      "digest": "1252c5ef2c5bb79efe282c54ab61ef61da7c8819264b13b46914de06a1fc310f"
+    },
+    {
+      "id": 106,
+      "flags": 3654,
+      "push_entry_eax_different": true,
+      "digest": "beba58f152e1165762bf5772573fd9dcac5c5d88a7fff8992b3ff03d4cd75cf6"
+    },
+    {
+      "id": 107,
+      "flags": 3655,
+      "push_entry_eax_different": true,
+      "digest": "a00fc817b07ad396f8452f7d676e5c8f3c93abd5ecfd61769ff3045779d58b8d"
+    },
+    {
+      "id": 108,
+      "flags": 3666,
+      "push_entry_eax_different": true,
+      "digest": "12e7a6afb1eb37ad05ab8f46cce0fa3be53b51d9dcdd31015599aaa54fb7ecd5"
+    },
+    {
+      "id": 109,
+      "flags": 3667,
+      "push_entry_eax_different": true,
+      "digest": "a0bae84e154be71bfb8d0a9566eaf60461bc0447c9753c788a6a020dca3853f0"
+    },
+    {
+      "id": 110,
+      "flags": 3670,
+      "push_entry_eax_different": true,
+      "digest": "8707c5f2eb31b43e248e49b776729a6a98908c789f8809a7d785d5a8aa8623b2"
+    },
+    {
+      "id": 111,
+      "flags": 3671,
+      "push_entry_eax_different": true,
+      "digest": "f1e177cde03619ebeca2e3a0d6650c2acfd2ef8c8533fa04daaf7b98c37b49a5"
+    },
+    {
+      "id": 112,
+      "flags": 3714,
+      "push_entry_eax_different": true,
+      "digest": "08f1bff3c2b573a1eb44b118b65b5b3090915e4b19596e34ee434be8a7f18e8b"
+    },
+    {
+      "id": 113,
+      "flags": 3715,
+      "push_entry_eax_different": true,
+      "digest": "c4e89d49c715f47b3a7bc48c1305bc9929773e537c613597794c4656c52e982e"
+    },
+    {
+      "id": 114,
+      "flags": 3718,
+      "push_entry_eax_different": true,
+      "digest": "22c742eeb4194a111efd411f67bdc6790359eb00c346527f5d66228d309ad9c6"
+    },
+    {
+      "id": 115,
+      "flags": 3719,
+      "push_entry_eax_different": true,
+      "digest": "9cca84f8a5fbcdd84239dbc2e4cdb26b1dce9e5016ffc310909f7a989b08d6cc"
+    },
+    {
+      "id": 116,
+      "flags": 3730,
+      "push_entry_eax_different": true,
+      "digest": "c9932e70ff876d8a629ecf00b4a4bdcc2a638de482fa8fb89a4e24c20a83f785"
+    },
+    {
+      "id": 117,
+      "flags": 3731,
+      "push_entry_eax_different": true,
+      "digest": "cb5794c99a26eafc5bcafdc8be44b94e28d55a0457a5015641ed895cb74f2a02"
+    },
+    {
+      "id": 118,
+      "flags": 3734,
+      "push_entry_eax_different": true,
+      "digest": "5dbf90ac62a776c60be9af621b7ca91dee2bdccf4b2a8f2d478d63f614351747"
+    },
+    {
+      "id": 119,
+      "flags": 3735,
+      "push_entry_eax_different": true,
+      "digest": "f0eec3ccfb9a9302bb17fc340e2958d6f8accc961df4e37e81d73b17e983d027"
+    },
+    {
+      "id": 120,
+      "flags": 3778,
+      "push_entry_eax_different": true,
+      "digest": "d397cf0afba75b0d0115ace3f24c8aa2aac9b906afffbd191f7904b6d5f9650b"
+    },
+    {
+      "id": 121,
+      "flags": 3779,
+      "push_entry_eax_different": true,
+      "digest": "d648498026af378f56076039fea58b9b0c52f105492cccee22a8b9e4e0a47b8a"
+    },
+    {
+      "id": 122,
+      "flags": 3782,
+      "push_entry_eax_different": true,
+      "digest": "4088f1744735494612d1f3bc7cdabb6ca0000dcf8e3a99941020617f798a97ed"
+    },
+    {
+      "id": 123,
+      "flags": 3783,
+      "push_entry_eax_different": true,
+      "digest": "034bcd385bee8d27f2d7fac7c72156037522f2b799637dd489baf6072e3cbd69"
+    },
+    {
+      "id": 124,
+      "flags": 3794,
+      "push_entry_eax_different": true,
+      "digest": "6e5e92061c17f6a45261a1aacea6bbd1336719e50d9179f9ad692e418960373a"
+    },
+    {
+      "id": 125,
+      "flags": 3795,
+      "push_entry_eax_different": true,
+      "digest": "a04c3bb5446da740556aaee136833aa2a16f0dbaf71e9480233aa0c18d2de767"
+    },
+    {
+      "id": 126,
+      "flags": 3798,
+      "push_entry_eax_different": true,
+      "digest": "5b117cdb8a72bcd8e846f2479e2891c999cb94654885fd946178c477607e3cf7"
+    },
+    {
+      "id": 127,
+      "flags": 3799,
+      "push_entry_eax_different": true,
+      "digest": "6c9d43c4440c274cdb6c69a511a10f6c06cb38a3625f3092bf65c629359cf669"
+    }
+  ],
+  "write_faults": [
+    {
+      "gap": 0,
+      "push_fault_eax_differs": false,
+      "examples": {
+        "baseline": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 2782759400,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225443
+          },
+          "hex_offset": "0x0",
+          "events": [
+            [
+              "W",
+              196604,
+              4,
+              2782759400
+            ]
+          ]
+        },
+        "mov": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 2782759400,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225444
+          },
+          "hex_offset": "0x0",
+          "events": [
+            [
+              "W",
+              196604,
+              4,
+              2782759400
+            ]
+          ]
+        },
+        "push": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 2782759400,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225446
+          },
+          "hex_offset": "0x0",
+          "events": [
+            [
+              "W",
+              196604,
+              4,
+              2782759400
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "gap": 4,
+      "push_fault_eax_differs": false,
+      "examples": {
+        "baseline": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196608,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225446
+          },
+          "hex_offset": "0x3",
+          "events": [
+            [
+              "W",
+              196608,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196604,
+              4,
+              706464183
+            ]
+          ]
+        },
+        "mov": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196608,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225447
+          },
+          "hex_offset": "0x3",
+          "events": [
+            [
+              "W",
+              196608,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196604,
+              4,
+              706464183
+            ]
+          ]
+        },
+        "push": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196608,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225449
+          },
+          "hex_offset": "0x3",
+          "events": [
+            [
+              "W",
+              196608,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196604,
+              4,
+              706464183
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "gap": 8,
+      "push_fault_eax_differs": false,
+      "examples": {
+        "baseline": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196612,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225447
+          },
+          "hex_offset": "0x4",
+          "events": [
+            [
+              "W",
+              196612,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196608,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196604,
+              4,
+              706464183
+            ]
+          ]
+        },
+        "mov": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196612,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225448
+          },
+          "hex_offset": "0x4",
+          "events": [
+            [
+              "W",
+              196612,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196608,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196604,
+              4,
+              706464183
+            ]
+          ]
+        },
+        "push": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196612,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225450
+          },
+          "hex_offset": "0x4",
+          "events": [
+            [
+              "W",
+              196612,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196608,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196604,
+              4,
+              706464183
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "gap": 12,
+      "push_fault_eax_differs": true,
+      "examples": {
+        "baseline": {
+          "error": 7,
+          "registers": {
+            "EAX": 196608,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196616,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225451
+          },
+          "hex_offset": "0x8",
+          "events": [
+            [
+              "W",
+              196616,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196612,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196608,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196604,
+              4,
+              196608
+            ]
+          ]
+        },
+        "mov": {
+          "error": 7,
+          "registers": {
+            "EAX": 196608,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196616,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225451
+          },
+          "hex_offset": "0x7",
+          "events": [
+            [
+              "W",
+              196616,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196612,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196608,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196604,
+              4,
+              196608
+            ]
+          ]
+        },
+        "push": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196616,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225451
+          },
+          "hex_offset": "0x5",
+          "events": [
+            [
+              "W",
+              196616,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196612,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196608,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196604,
+              4,
+              196608
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "gap": 16,
+      "push_fault_eax_differs": true,
+      "examples": {
+        "baseline": {
+          "error": 7,
+          "registers": {
+            "EAX": 196612,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196620,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225452
+          },
+          "hex_offset": "0x9",
+          "events": [
+            [
+              "W",
+              196620,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196616,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196612,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196608,
+              4,
+              196612
+            ],
+            [
+              "R",
+              196628,
+              4,
+              229376
+            ],
+            [
+              "W",
+              196604,
+              4,
+              229376
+            ]
+          ]
+        },
+        "mov": {
+          "error": 7,
+          "registers": {
+            "EAX": 196612,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196620,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225452
+          },
+          "hex_offset": "0x8",
+          "events": [
+            [
+              "W",
+              196620,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196616,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196612,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196608,
+              4,
+              196612
+            ],
+            [
+              "R",
+              196628,
+              4,
+              229376
+            ],
+            [
+              "W",
+              196604,
+              4,
+              229376
+            ]
+          ]
+        },
+        "push": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196620,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225452
+          },
+          "hex_offset": "0x6",
+          "events": [
+            [
+              "W",
+              196620,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196616,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196612,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196608,
+              4,
+              196612
+            ],
+            [
+              "R",
+              196628,
+              4,
+              229376
+            ],
+            [
+              "W",
+              196604,
+              4,
+              229376
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "gap": 20,
+      "push_fault_eax_differs": true,
+      "examples": {
+        "baseline": {
+          "error": 7,
+          "registers": {
+            "EAX": 196616,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196624,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225455
+          },
+          "hex_offset": "0xc",
+          "events": [
+            [
+              "W",
+              196624,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196620,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196616,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196612,
+              4,
+              196616
+            ],
+            [
+              "R",
+              196632,
+              4,
+              229376
+            ],
+            [
+              "W",
+              196608,
+              4,
+              229376
+            ],
+            [
+              "R",
+              2086081380,
+              4,
+              2012776812
+            ],
+            [
+              "W",
+              196604,
+              4,
+              2086225461
+            ]
+          ]
+        },
+        "mov": {
+          "error": 7,
+          "registers": {
+            "EAX": 196616,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196624,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225455
+          },
+          "hex_offset": "0xb",
+          "events": [
+            [
+              "W",
+              196624,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196620,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196616,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196612,
+              4,
+              196616
+            ],
+            [
+              "R",
+              196632,
+              4,
+              229376
+            ],
+            [
+              "W",
+              196608,
+              4,
+              229376
+            ],
+            [
+              "R",
+              2086081380,
+              4,
+              2012776812
+            ],
+            [
+              "W",
+              196604,
+              4,
+              2086225461
+            ]
+          ]
+        },
+        "push": {
+          "error": 7,
+          "registers": {
+            "EAX": 2880154539,
+            "EBX": 1646117515,
+            "ECX": 706464183,
+            "EDX": 1071176472,
+            "ESI": 2439018430,
+            "EDI": 663867499,
+            "EBP": 196624,
+            "ESP": 196608,
+            "EFLAGS": 3799,
+            "EIP": 2086225455
+          },
+          "hex_offset": "0x9",
+          "events": [
+            [
+              "W",
+              196624,
+              4,
+              2782759400
+            ],
+            [
+              "W",
+              196620,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196616,
+              4,
+              706464183
+            ],
+            [
+              "W",
+              196612,
+              4,
+              196616
+            ],
+            [
+              "R",
+              196632,
+              4,
+              229376
+            ],
+            [
+              "W",
+              196608,
+              4,
+              229376
+            ],
+            [
+              "R",
+              2086081380,
+              4,
+              2012776812
+            ],
+            [
+              "W",
+              196604,
+              4,
+              2086225461
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "pe_certified_bytes": 0,
+  "cycles_measured_here": null,
+  "integrated": false
+}

@@ -1,0 +1,7 @@
+(Wed Jan 01 13:39:25 1992) : Could not get pointer to binary resource for file:
+(Wed Jan 01 13:39:25 1992) : D:\WINNT.1\system32\Services.exe[MofResourceName](Wed Jan 01 13:39:25 1992) : 
+(Wed Jan 01 13:39:26 1992) : Could not get pointer to binary resource for file:
+(Wed Jan 01 13:39:26 1992) : D:\WINNT.1\System32\Drivers\atapi.SYS[MofResourceName](Wed Jan 01 13:39:26 1992) : 
+(Wed Jan 01 13:39:27 1992) : Could not get pointer to binary resource for file:
+(Wed Jan 01 13:39:27 1992) : D:\WINNT.1\System32\Drivers\Disk.SYS[MofResourceName](Wed Jan 01 13:39:27 1992) : 
+(Wed Jan 01 13:42:31 1992) : Impersonation failed - Access denied

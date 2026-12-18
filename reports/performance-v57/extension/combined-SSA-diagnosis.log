@@ -1,0 +1,1 @@
+[(317712, 'push 0xa', False, True), (317719, 'div ecx', False, True), (317730, 'mov edx, eax', False, True), (317732, 'imul edx, edx, -0xa', False, True), (317735, 'add ebx, edx', False, True)]

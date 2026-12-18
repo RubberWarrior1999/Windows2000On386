@@ -1,0 +1,18 @@
+{
+  "source_kernel_sha256": "0475b4d13494a377af1cbcc6b3a9f20074460424a97c260766b1c8e1effc2c81",
+  "patched_kernel_sha256": "57333f53e7afd5e3ad42d9318d5f4d57c05840b49571e6a8baef128a814731c4",
+  "branch_file_offset": "0x15742e",
+  "branch_before": "75 0F",
+  "branch_after": "EB 0F",
+  "checksum_offset": "0x128",
+  "checksum_before": "0x1a2d9a",
+  "checksum_after": "0x1a2e10",
+  "kernel_changed_offsets": [
+    "0x128",
+    "0x129",
+    "0x15742e"
+  ],
+  "semantic_cases": 2048,
+  "cab_roundtrip_verified": true,
+  "cab_bytes": 746847
+}

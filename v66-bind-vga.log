@@ -1,0 +1,54 @@
+DEVICE 0x2aa2fe0 INIT 0x50b650
+50b650 push rdi
+50b651 push rsi
+50b652 push rbx
+50b653 sub rsp, 0x50
+50b657 mov edx, 0x13f0
+50b65c lea rdi, [rip - 0x263]
+50b663 mov rsi, rcx
+50b666 mov ecx, 1
+50b66b call 0x153c888
+50b670 mov dword ptr [rsp + 0x30], 1
+50b678 mov r9d, 0x8000
+50b67e mov r8d, 0xc0000
+50b684 mov dword ptr [rsp + 0x28], 0x2000
+50b68c lea rcx, [rax + 0x1370]
+50b693 mov rbx, rax
+50b696 lea rdx, [rip + 0x2597823]
+50b69d mov dword ptr [rsp + 0x20], 0x7fff
+50b6a5 call 0x381800
+50b6aa mov rax, qword ptr [rip + 0x373ec0f]
+50b6b1 mov ecx, 2
+50b6b6 lea rdx, [rip + 0x1f29273]
+50b6bd mov r8d, dword ptr [rax]
+50b6c0 call 0x4b8360
+50b6c5 mov qword ptr [rsp + 0x30], rdi
+50b6ca mov r8, rbx
+50b6cd mov rdx, rbx
+50b6d0 lea rax, [rip - 0xf7]
+50b6d7 mov rcx, rsi
+50b6da mov qword ptr [rsp + 0x40], 0
+50b6e3 mov r9d, 0x40000
+50b6e9 mov qword ptr [rsp + 0x38], 0
+50b6f2 mov qword ptr [rsp + 0x28], rax
+50b6f7 mov qword ptr [rsp + 0x20], 0
+50b700 call 0x513530
+50b705 mov byte ptr [rbx + 0x7b], 8
+50b709 xor r9d, r9d
+50b70c lea r8, [rip - 0x133]
+50b713 mov byte ptr [rbx + 0x12c6], 1
+50b71a mov edx, 0x20
+50b71f mov ecx, 0x3c0
+50b724 mov dword ptr [rbx + 0xf78], 0
+50b72e mov qword ptr [rsp + 0x40], rbx
+50b733 mov qword ptr [rsp + 0x38], 0
+50b73c mov qword ptr [rsp + 0x30], 0
+50b745 mov qword ptr [rsp + 0x28], rdi
+50b74a mov qword ptr [rsp + 0x20], 0
+50b753 call 0x6c59d0
+50b758 mov rax, rbx
+50b75b add rsp, 0x50
+50b75f pop rbx
+50b760 pop rsi
+50b761 pop rdi
+50b762 ret 

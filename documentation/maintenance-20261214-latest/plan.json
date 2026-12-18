@@ -1,0 +1,929 @@
+{
+  "unix": 1797298175.5260687,
+  "free": 86176165888,
+  "disks": [
+    {
+      "case": "v62-native-resume",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\disk.img",
+      "SHA256": "71bd4ea06c53a3ea1a15dc2a3d25f5565853a21fe7e484c7ee5938adee266ba3",
+      "bytes": 2265661440,
+      "allocated_bytes": 758218752,
+      "keep": false,
+      "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v62-native-resume-disk-CAS.json",
+      "manifest_SHA256": "3a19ed9c9bd23df546dc2763c93bf02ef9ddb500e96c1764cb00eb7d0c691bb8",
+      "full_CAS_stream_verified": true,
+      "sidecars": [
+        {
+          "name": "v62-native-resume/86box.cfg",
+          "sha": "7505ee269b8eced7451b0bc95415b55631a0988b077e1e2f8ea42d30efe9452a"
+        },
+        {
+          "name": "v62-native-resume/nvr/486sp3g.nvr",
+          "sha": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+        },
+        {
+          "name": "v62-native-resume/nvr/6gxu.bin",
+          "sha": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+        },
+        {
+          "name": "v62-native-resume/nvr/6gxu.nvr",
+          "sha": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+        },
+        {
+          "name": "v62-native-resume/nvr/ami495.nvr",
+          "sha": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+        },
+        {
+          "name": "v62-native-resume/nvr/ap61.bin",
+          "sha": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+        },
+        {
+          "name": "v62-native-resume/nvr/ap61.nvr",
+          "sha": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+        },
+        {
+          "name": "v62-native-resume/nvr/asus386.nvr",
+          "sha": "633c17c73bf3261d850a4668fff1cf759e398e25e3c490be11b815bca8d7c161"
+        },
+        {
+          "name": "v62-native-resume/nvr/atc1762.nvr",
+          "sha": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+        },
+        {
+          "name": "v62-native-resume/nvr/c747.nvr",
+          "sha": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+        },
+        {
+          "name": "v62-native-resume/nvr/exp4349.nvr",
+          "sha": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+        },
+        {
+          "name": "v62-native-resume/nvr/m5ata.nvr",
+          "sha": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+        },
+        {
+          "name": "v62-native-resume/nvr/mb600n.bin",
+          "sha": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+        },
+        {
+          "name": "v62-native-resume/nvr/mb600n.nvr",
+          "sha": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+        },
+        {
+          "name": "v62-native-resume/nvr/mr495.nvr",
+          "sha": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+        },
+        {
+          "name": "v62-native-resume/nvr/p54tp4xe.bin",
+          "sha": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+        },
+        {
+          "name": "v62-native-resume/nvr/p54tp4xe.nvr",
+          "sha": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+        },
+        {
+          "name": "v62-native-resume/nvr/p5a.bin",
+          "sha": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+        },
+        {
+          "name": "v62-native-resume/nvr/p5a.nvr",
+          "sha": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+        },
+        {
+          "name": "v62-native-resume/nvr/p6bat.bin",
+          "sha": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+        },
+        {
+          "name": "v62-native-resume/nvr/p6bat.nvr",
+          "sha": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+        },
+        {
+          "name": "v62-native-resume/nvr/prosignias31x_bx.bin",
+          "sha": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+        },
+        {
+          "name": "v62-native-resume/nvr/prosignias31x_bx.nvr",
+          "sha": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+        },
+        {
+          "name": "v62-native-resume/nvr/s370slm.bin",
+          "sha": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+        },
+        {
+          "name": "v62-native-resume/nvr/s370slm.nvr",
+          "sha": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+        },
+        {
+          "name": "v62-native-resume/nvr/v12p.bin",
+          "sha": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+        },
+        {
+          "name": "v62-native-resume/nvr/v12p.nvr",
+          "sha": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+        },
+        {
+          "name": "v62-native-resume/nvr/vpc2007.bin",
+          "sha": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+        },
+        {
+          "name": "v62-native-resume/nvr/vpc2007.nvr",
+          "sha": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+        }
+      ],
+      "mtime": 1796489111.1833467
+    },
+    {
+      "case": "v64-profile-b1",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v64-profile-b1\\vm\\disk.img",
+      "SHA256": "04ec97360ed7e91c868aa4b90000667a76e0113c294ffb7a6d741d7aff1c62f6",
+      "bytes": 2265661440,
+      "allocated_bytes": 758452224,
+      "keep": false,
+      "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v64-profile-b1-disk-CAS.json",
+      "manifest_SHA256": "8965bcb3c5cbedc9fb008e3e2d01c3bde9fffd3027e332ec240645753aa7db4d",
+      "full_CAS_stream_verified": true,
+      "sidecars": [
+        {
+          "name": "v64-profile-b1/86box.cfg",
+          "sha": "66a09c3e5d89c62bb742365bfe68b4720c906ffbeb3a5304ce032ec19a5ecfde"
+        },
+        {
+          "name": "v64-profile-b1/nvr/486sp3g.nvr",
+          "sha": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+        },
+        {
+          "name": "v64-profile-b1/nvr/6gxu.bin",
+          "sha": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+        },
+        {
+          "name": "v64-profile-b1/nvr/6gxu.nvr",
+          "sha": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+        },
+        {
+          "name": "v64-profile-b1/nvr/ami495.nvr",
+          "sha": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+        },
+        {
+          "name": "v64-profile-b1/nvr/ap61.bin",
+          "sha": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+        },
+        {
+          "name": "v64-profile-b1/nvr/ap61.nvr",
+          "sha": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+        },
+        {
+          "name": "v64-profile-b1/nvr/asus386.nvr",
+          "sha": "cf76c8802a569158e1b00cd451fa702a7e192bfbe0cf9d65d852acb2786479a6"
+        },
+        {
+          "name": "v64-profile-b1/nvr/atc1762.nvr",
+          "sha": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+        },
+        {
+          "name": "v64-profile-b1/nvr/c747.nvr",
+          "sha": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+        },
+        {
+          "name": "v64-profile-b1/nvr/exp4349.nvr",
+          "sha": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+        },
+        {
+          "name": "v64-profile-b1/nvr/m5ata.nvr",
+          "sha": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+        },
+        {
+          "name": "v64-profile-b1/nvr/mb600n.bin",
+          "sha": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+        },
+        {
+          "name": "v64-profile-b1/nvr/mb600n.nvr",
+          "sha": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+        },
+        {
+          "name": "v64-profile-b1/nvr/mr495.nvr",
+          "sha": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+        },
+        {
+          "name": "v64-profile-b1/nvr/p54tp4xe.bin",
+          "sha": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+        },
+        {
+          "name": "v64-profile-b1/nvr/p54tp4xe.nvr",
+          "sha": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+        },
+        {
+          "name": "v64-profile-b1/nvr/p5a.bin",
+          "sha": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+        },
+        {
+          "name": "v64-profile-b1/nvr/p5a.nvr",
+          "sha": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+        },
+        {
+          "name": "v64-profile-b1/nvr/p6bat.bin",
+          "sha": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+        },
+        {
+          "name": "v64-profile-b1/nvr/p6bat.nvr",
+          "sha": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+        },
+        {
+          "name": "v64-profile-b1/nvr/prosignias31x_bx.bin",
+          "sha": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+        },
+        {
+          "name": "v64-profile-b1/nvr/prosignias31x_bx.nvr",
+          "sha": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+        },
+        {
+          "name": "v64-profile-b1/nvr/s370slm.bin",
+          "sha": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+        },
+        {
+          "name": "v64-profile-b1/nvr/s370slm.nvr",
+          "sha": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+        },
+        {
+          "name": "v64-profile-b1/nvr/v12p.bin",
+          "sha": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+        },
+        {
+          "name": "v64-profile-b1/nvr/v12p.nvr",
+          "sha": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+        },
+        {
+          "name": "v64-profile-b1/nvr/vpc2007.bin",
+          "sha": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+        },
+        {
+          "name": "v64-profile-b1/nvr/vpc2007.nvr",
+          "sha": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+        }
+      ],
+      "mtime": 1796518628.4975204
+    },
+    {
+      "case": "v64-profile-b2",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v64-profile-b2\\vm\\disk.img",
+      "SHA256": "a02be3d842bd94617db6f34dc22513fce7abe542d5b13e7d452a100dcb7a0274",
+      "bytes": 2265661440,
+      "allocated_bytes": 758452224,
+      "keep": false,
+      "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v64-profile-b2-disk-CAS.json",
+      "manifest_SHA256": "516ce36f1a61c78a8b2981a9423ab67b724258518e065a9d5659f804df9a36fd",
+      "full_CAS_stream_verified": true,
+      "sidecars": [
+        {
+          "name": "v64-profile-b2/86box.cfg",
+          "sha": "7f0e9d954f278f7d79e0d5f013d0341fc8b0835fe73b3b2eddaca00025c33399"
+        },
+        {
+          "name": "v64-profile-b2/nvr/486sp3g.nvr",
+          "sha": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+        },
+        {
+          "name": "v64-profile-b2/nvr/6gxu.bin",
+          "sha": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+        },
+        {
+          "name": "v64-profile-b2/nvr/6gxu.nvr",
+          "sha": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+        },
+        {
+          "name": "v64-profile-b2/nvr/ami495.nvr",
+          "sha": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+        },
+        {
+          "name": "v64-profile-b2/nvr/ap61.bin",
+          "sha": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+        },
+        {
+          "name": "v64-profile-b2/nvr/ap61.nvr",
+          "sha": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+        },
+        {
+          "name": "v64-profile-b2/nvr/asus386.nvr",
+          "sha": "cf76c8802a569158e1b00cd451fa702a7e192bfbe0cf9d65d852acb2786479a6"
+        },
+        {
+          "name": "v64-profile-b2/nvr/atc1762.nvr",
+          "sha": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+        },
+        {
+          "name": "v64-profile-b2/nvr/c747.nvr",
+          "sha": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+        },
+        {
+          "name": "v64-profile-b2/nvr/exp4349.nvr",
+          "sha": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+        },
+        {
+          "name": "v64-profile-b2/nvr/m5ata.nvr",
+          "sha": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+        },
+        {
+          "name": "v64-profile-b2/nvr/mb600n.bin",
+          "sha": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+        },
+        {
+          "name": "v64-profile-b2/nvr/mb600n.nvr",
+          "sha": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+        },
+        {
+          "name": "v64-profile-b2/nvr/mr495.nvr",
+          "sha": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+        },
+        {
+          "name": "v64-profile-b2/nvr/p54tp4xe.bin",
+          "sha": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+        },
+        {
+          "name": "v64-profile-b2/nvr/p54tp4xe.nvr",
+          "sha": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+        },
+        {
+          "name": "v64-profile-b2/nvr/p5a.bin",
+          "sha": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+        },
+        {
+          "name": "v64-profile-b2/nvr/p5a.nvr",
+          "sha": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+        },
+        {
+          "name": "v64-profile-b2/nvr/p6bat.bin",
+          "sha": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+        },
+        {
+          "name": "v64-profile-b2/nvr/p6bat.nvr",
+          "sha": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+        },
+        {
+          "name": "v64-profile-b2/nvr/prosignias31x_bx.bin",
+          "sha": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+        },
+        {
+          "name": "v64-profile-b2/nvr/prosignias31x_bx.nvr",
+          "sha": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+        },
+        {
+          "name": "v64-profile-b2/nvr/s370slm.bin",
+          "sha": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+        },
+        {
+          "name": "v64-profile-b2/nvr/s370slm.nvr",
+          "sha": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+        },
+        {
+          "name": "v64-profile-b2/nvr/v12p.bin",
+          "sha": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+        },
+        {
+          "name": "v64-profile-b2/nvr/v12p.nvr",
+          "sha": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+        },
+        {
+          "name": "v64-profile-b2/nvr/vpc2007.bin",
+          "sha": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+        },
+        {
+          "name": "v64-profile-b2/nvr/vpc2007.nvr",
+          "sha": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+        }
+      ],
+      "mtime": 1796520835.326903
+    },
+    {
+      "case": "v65-consumer-b1",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65-consumer-b1\\vm\\disk.img",
+      "SHA256": "5118c1fe46f4102b9f6ab8bb27f3043b3456d4f42cf6afc5dd827da5f5677564",
+      "bytes": 2265661440,
+      "allocated_bytes": 758235136,
+      "keep": false,
+      "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v65-consumer-b1-disk-CAS.json",
+      "manifest_SHA256": "22e8b5c62f9d63a34e210fac042439a1e7ca75e2f0144a8a33a18cdb192cf252",
+      "full_CAS_stream_verified": true,
+      "sidecars": [
+        {
+          "name": "v65-consumer-b1/86box.cfg",
+          "sha": "5ce30f6e0c177a291b82ab0ffa7f02f382df02611beec60cb96ce14c41c49262"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/486sp3g.nvr",
+          "sha": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/6gxu.bin",
+          "sha": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/6gxu.nvr",
+          "sha": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/ami495.nvr",
+          "sha": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/ap61.bin",
+          "sha": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/ap61.nvr",
+          "sha": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/asus386.nvr",
+          "sha": "cf76c8802a569158e1b00cd451fa702a7e192bfbe0cf9d65d852acb2786479a6"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/atc1762.nvr",
+          "sha": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/c747.nvr",
+          "sha": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/exp4349.nvr",
+          "sha": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/m5ata.nvr",
+          "sha": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/mb600n.bin",
+          "sha": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/mb600n.nvr",
+          "sha": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/mr495.nvr",
+          "sha": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/p54tp4xe.bin",
+          "sha": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/p54tp4xe.nvr",
+          "sha": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/p5a.bin",
+          "sha": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/p5a.nvr",
+          "sha": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/p6bat.bin",
+          "sha": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/p6bat.nvr",
+          "sha": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/prosignias31x_bx.bin",
+          "sha": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/prosignias31x_bx.nvr",
+          "sha": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/s370slm.bin",
+          "sha": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/s370slm.nvr",
+          "sha": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/v12p.bin",
+          "sha": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/v12p.nvr",
+          "sha": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/vpc2007.bin",
+          "sha": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+        },
+        {
+          "name": "v65-consumer-b1/nvr/vpc2007.nvr",
+          "sha": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+        }
+      ],
+      "mtime": 1796529805.67193
+    },
+    {
+      "case": "v65-consumer-b2",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65-consumer-b2\\vm\\disk.img",
+      "SHA256": "5a2713afb52df02f08b0691bf62881cd803258614998e9ba5a05b92d64bab8d4",
+      "bytes": 2265661440,
+      "allocated_bytes": 758235136,
+      "keep": false,
+      "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v65-consumer-b2-disk-CAS.json",
+      "manifest_SHA256": "2d276a19827c78ca6aedaf9f36f8b8c30083318696194a09a1a0fa7429470d9d",
+      "full_CAS_stream_verified": true,
+      "sidecars": [
+        {
+          "name": "v65-consumer-b2/86box.cfg",
+          "sha": "0d3658417aaadaedfd1e6fd1e70d59207f3fb55b7214a3d2571c7ad3cdd2fa50"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/486sp3g.nvr",
+          "sha": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/6gxu.bin",
+          "sha": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/6gxu.nvr",
+          "sha": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/ami495.nvr",
+          "sha": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/ap61.bin",
+          "sha": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/ap61.nvr",
+          "sha": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/asus386.nvr",
+          "sha": "cf76c8802a569158e1b00cd451fa702a7e192bfbe0cf9d65d852acb2786479a6"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/atc1762.nvr",
+          "sha": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/c747.nvr",
+          "sha": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/exp4349.nvr",
+          "sha": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/m5ata.nvr",
+          "sha": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/mb600n.bin",
+          "sha": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/mb600n.nvr",
+          "sha": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/mr495.nvr",
+          "sha": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/p54tp4xe.bin",
+          "sha": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/p54tp4xe.nvr",
+          "sha": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/p5a.bin",
+          "sha": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/p5a.nvr",
+          "sha": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/p6bat.bin",
+          "sha": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/p6bat.nvr",
+          "sha": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/prosignias31x_bx.bin",
+          "sha": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/prosignias31x_bx.nvr",
+          "sha": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/s370slm.bin",
+          "sha": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/s370slm.nvr",
+          "sha": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/v12p.bin",
+          "sha": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/v12p.nvr",
+          "sha": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/vpc2007.bin",
+          "sha": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+        },
+        {
+          "name": "v65-consumer-b2/nvr/vpc2007.nvr",
+          "sha": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+        }
+      ],
+      "mtime": 1796531407.1122062
+    },
+    {
+      "case": "v65r2-consumer-b2",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65r2-consumer-b2\\vm\\disk.img",
+      "SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+      "bytes": 2265661440,
+      "allocated_bytes": 760754176,
+      "keep": false,
+      "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v66-timer200-native-recovery-final-disk-CAS.json",
+      "manifest_SHA256": "0b3e44c51c71a3eb2f2347057aabf26afb35374f1ea4665291a0c4f0d452afd2",
+      "full_CAS_stream_verified": true,
+      "sidecars": [
+        {
+          "name": "v65r2-consumer-b2/86box.cfg",
+          "sha": "7c32f833f52af929cd6711197137430cd96001567c188e6f9f8dc3ec4043337b"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/486sp3g.nvr",
+          "sha": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/6gxu.bin",
+          "sha": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/6gxu.nvr",
+          "sha": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/ami495.nvr",
+          "sha": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/ap61.bin",
+          "sha": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/ap61.nvr",
+          "sha": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/asus386.nvr",
+          "sha": "89b848ff3ca6a1836e57aa077827c5eaef71b47da601f0ab5fd8a74133c10164"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/atc1762.nvr",
+          "sha": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/c747.nvr",
+          "sha": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/exp4349.nvr",
+          "sha": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/m5ata.nvr",
+          "sha": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/mb600n.bin",
+          "sha": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/mb600n.nvr",
+          "sha": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/mr495.nvr",
+          "sha": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/p54tp4xe.bin",
+          "sha": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/p54tp4xe.nvr",
+          "sha": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/p5a.bin",
+          "sha": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/p5a.nvr",
+          "sha": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/p6bat.bin",
+          "sha": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/p6bat.nvr",
+          "sha": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/prosignias31x_bx.bin",
+          "sha": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/prosignias31x_bx.nvr",
+          "sha": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/s370slm.bin",
+          "sha": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/s370slm.nvr",
+          "sha": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/v12p.bin",
+          "sha": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/v12p.nvr",
+          "sha": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/vpc2007.bin",
+          "sha": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+        },
+        {
+          "name": "v65r2-consumer-b2/nvr/vpc2007.nvr",
+          "sha": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+        }
+      ],
+      "mtime": 1796575830.386099
+    },
+    {
+      "case": "v67-working",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm\\disk.img",
+      "SHA256": "c6e3ad80ceedc6beda50b472ba9902131463cb8fc48e7d7001699e34ae50c7fb",
+      "bytes": 2265661440,
+      "allocated_bytes": 760684544,
+      "keep": true,
+      "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v67-installed-crt-finite-cost-host-reboot-incomplete-disk-CAS.json",
+      "manifest_SHA256": "528712cb7414b843da917acde2bdd64615dac31810085685e43e9edade66ade0",
+      "full_CAS_stream_verified": true,
+      "sidecars": [
+        {
+          "name": "v67-working/86box.cfg",
+          "sha": "a6d56492a89e75ebc0b5ee9b5257925988683c268d0b3689e3b0d0fc8b73cb35"
+        },
+        {
+          "name": "v67-working/nvr/486sp3g.bin",
+          "sha": "63c8a7cbb21c0d9d3e1799ec7453fac3cfbb31feef31140c93c03ef58833fcc6"
+        },
+        {
+          "name": "v67-working/nvr/486sp3g.nvr",
+          "sha": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+        },
+        {
+          "name": "v67-working/nvr/6gxu.bin",
+          "sha": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+        },
+        {
+          "name": "v67-working/nvr/6gxu.nvr",
+          "sha": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+        },
+        {
+          "name": "v67-working/nvr/ami495.nvr",
+          "sha": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+        },
+        {
+          "name": "v67-working/nvr/ap61.bin",
+          "sha": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+        },
+        {
+          "name": "v67-working/nvr/ap61.nvr",
+          "sha": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+        },
+        {
+          "name": "v67-working/nvr/asus386.nvr",
+          "sha": "24fe873d3381eddfc56abe1a92f748265d633d3cadc0afb9d648167ae3262f1f"
+        },
+        {
+          "name": "v67-working/nvr/atc1762.nvr",
+          "sha": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+        },
+        {
+          "name": "v67-working/nvr/c747.nvr",
+          "sha": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+        },
+        {
+          "name": "v67-working/nvr/exp4349.nvr",
+          "sha": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+        },
+        {
+          "name": "v67-working/nvr/m5ata.nvr",
+          "sha": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+        },
+        {
+          "name": "v67-working/nvr/mb600n.bin",
+          "sha": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+        },
+        {
+          "name": "v67-working/nvr/mb600n.nvr",
+          "sha": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+        },
+        {
+          "name": "v67-working/nvr/mr495.nvr",
+          "sha": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+        },
+        {
+          "name": "v67-working/nvr/ncr53c810_0.nvr",
+          "sha": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+        },
+        {
+          "name": "v67-working/nvr/p54tp4xe.bin",
+          "sha": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+        },
+        {
+          "name": "v67-working/nvr/p54tp4xe.nvr",
+          "sha": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+        },
+        {
+          "name": "v67-working/nvr/p5a.bin",
+          "sha": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+        },
+        {
+          "name": "v67-working/nvr/p5a.nvr",
+          "sha": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+        },
+        {
+          "name": "v67-working/nvr/p6bat.bin",
+          "sha": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+        },
+        {
+          "name": "v67-working/nvr/p6bat.nvr",
+          "sha": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+        },
+        {
+          "name": "v67-working/nvr/prosignias31x_bx.bin",
+          "sha": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+        },
+        {
+          "name": "v67-working/nvr/prosignias31x_bx.nvr",
+          "sha": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+        },
+        {
+          "name": "v67-working/nvr/s370slm.bin",
+          "sha": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+        },
+        {
+          "name": "v67-working/nvr/s370slm.nvr",
+          "sha": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+        },
+        {
+          "name": "v67-working/nvr/v12p.bin",
+          "sha": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+        },
+        {
+          "name": "v67-working/nvr/v12p.nvr",
+          "sha": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+        },
+        {
+          "name": "v67-working/nvr/vpc2007.bin",
+          "sha": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+        },
+        {
+          "name": "v67-working/nvr/vpc2007.nvr",
+          "sha": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+        }
+      ],
+      "mtime": 1796893695.0986147
+    }
+  ],
+  "keep": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm\\disk.img",
+  "iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso",
+  "sidecar_sha": "e9cbdd18ba4dbb1dfab50ac901b18264cebbdb841f44831bacd6701961b7018c",
+  "fallback_sha": "cc6648ae8be357c09d3170c44093408170a81fb0cf28a4ccbed93bc38e820c9e",
+  "script_sha": "09951dcec44ed139172f7db3ee9f716cdbba7813ab7193f670128b87d9684d88"
+}

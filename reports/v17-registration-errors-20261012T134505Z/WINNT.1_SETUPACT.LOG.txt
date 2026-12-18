@@ -1,0 +1,1799 @@
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+GUI mode Setup has started.
+GUI mode Setup has started.
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+Setup encountered the following unhandled exception:
+
+Exception c000001e at address 70AAB2DD with the following parameters: 00000000 00000000
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+D:\WINNT.1\Driver Cache\i386\sp4.cab was copied to D:\WINNT.1\system32\storprop.dll.
+E:\i386\SPOOLSV.EX_ was copied to D:\WINNT.1\system32\SPOOLSV.EXE.
+E:\i386\SPOOLSS.DL_ was copied to D:\WINNT.1\system32\SPOOLSS.DLL.
+E:\i386\WINSPOOL.DR_ was copied to D:\WINNT.1\SYSTEM\WINSPOOL.DRV.
+E:\i386\AUTOEXEC.NT_ was copied to D:\WINNT.1\system32\AUTOEXEC.TMP.
+E:\i386\CONFIG.NT_ was copied to D:\WINNT.1\system32\CONFIG.TMP.
+E:\i386\NOTEPAD.EX_ was copied to D:\WINNT.1\NOTEPAD.EXE.
+E:\i386\TASKMAN.EX_ was copied to D:\WINNT.1\TASKMAN.EXE.
+E:\i386\AVICAP.DL_ was copied to D:\WINNT.1\SYSTEM\AVICAP.DLL.
+E:\i386\AVIFILE.DL_ was copied to D:\WINNT.1\SYSTEM\AVIFILE.DLL.
+E:\i386\COMMDLG.DL_ was copied to D:\WINNT.1\SYSTEM\COMMDLG.DLL.
+E:\i386\LZEXPAND.DL_ was copied to D:\WINNT.1\SYSTEM\LZEXPAND.DLL.
+E:\i386\KEYBOARD.DR_ was copied to D:\WINNT.1\SYSTEM\KEYBOARD.DRV.
+E:\i386\MCIAVI.DR_ was copied to D:\WINNT.1\SYSTEM\MCIAVI.DRV.
+E:\i386\MCISEQ.DR_ was copied to D:\WINNT.1\SYSTEM\MCISEQ.DRV.
+E:\i386\MCIWAVE.DR_ was copied to D:\WINNT.1\SYSTEM\MCIWAVE.DRV.
+E:\i386\MMSYSTEM.DL_ was copied to D:\WINNT.1\SYSTEM\MMSYSTEM.DLL.
+E:\i386\MMTASK.TS_ was copied to D:\WINNT.1\SYSTEM\MMTASK.TSK.
+E:\i386\MOUSE.DR_ was copied to D:\WINNT.1\SYSTEM\MOUSE.DRV.
+E:\i386\MSVIDEO.DL_ was copied to D:\WINNT.1\SYSTEM\MSVIDEO.DLL.
+E:\i386\OLECLI.DL_ was copied to D:\WINNT.1\SYSTEM\OLECLI.DLL.
+E:\i386\OLESVR.DL_ was copied to D:\WINNT.1\SYSTEM\OLESVR.DLL.
+E:\i386\SHELL.DL_ was copied to D:\WINNT.1\SYSTEM\SHELL.DLL.
+E:\i386\SOUND.DR_ was copied to D:\WINNT.1\SYSTEM\SOUND.DRV.
+E:\i386\SYSTEM.DR_ was copied to D:\WINNT.1\SYSTEM\SYSTEM.DRV.
+E:\i386\TAPI.DL_ was copied to D:\WINNT.1\SYSTEM\TAPI.DLL.
+E:\i386\TIMER.DR_ was copied to D:\WINNT.1\SYSTEM\TIMER.DRV.
+E:\i386\VER.DL_ was copied to D:\WINNT.1\SYSTEM\VER.DLL.
+E:\i386\VGA.DR_ was copied to D:\WINNT.1\SYSTEM\VGA.DRV.
+E:\i386\WFWNET.DR_ was copied to D:\WINNT.1\SYSTEM\WFWNET.DRV.
+E:\i386\batt.dl_ was copied to D:\WINNT.1\system32\batt.dll.
+E:\i386\EqnClass.Dl_ was copied to D:\WINNT.1\system32\EqnClass.Dll.
+E:\i386\spxcoins.dl_ was copied to D:\WINNT.1\system32\spxcoins.dll.
+E:\i386\dgsetup.dl_ was copied to D:\WINNT.1\system32\dgsetup.dll.
+E:\i386\dgrpsetu.dl_ was copied to D:\WINNT.1\system32\dgrpsetu.dll.
+E:\i386\c_20127.nl_ was copied to D:\WINNT.1\system32\c_20127.nls.
+E:\i386\8514fix.fo_ was copied to D:\WINNT.1\fonts\8514fix.fon.
+E:\i386\8514oem.fo_ was copied to D:\WINNT.1\fonts\8514oem.fon.
+E:\i386\8514sys.fo_ was copied to D:\WINNT.1\fonts\8514sys.fon.
+E:\i386\app850.fo_ was copied to D:\WINNT.1\fonts\app850.fon.
+E:\i386\cga40850.fo_ was copied to D:\WINNT.1\fonts\cga40850.fon.
+E:\i386\cga40woa.fo_ was copied to D:\WINNT.1\fonts\cga40woa.fon.
+E:\i386\cga80850.fo_ was copied to D:\WINNT.1\fonts\cga80850.fon.
+E:\i386\cga80woa.fo_ was copied to D:\WINNT.1\fonts\cga80woa.fon.
+E:\i386\coure.fo_ was copied to D:\WINNT.1\fonts\coure.fon.
+E:\i386\courf.fo_ was copied to D:\WINNT.1\fonts\courf.fon.
+E:\i386\dosapp.fo_ was copied to D:\WINNT.1\fonts\dosapp.fon.
+E:\i386\ega40850.fo_ was copied to D:\WINNT.1\fonts\ega40850.fon.
+E:\i386\ega40woa.fo_ was copied to D:\WINNT.1\fonts\ega40woa.fon.
+E:\i386\ega80850.fo_ was copied to D:\WINNT.1\fonts\ega80850.fon.
+E:\i386\ega80woa.fo_ was copied to D:\WINNT.1\fonts\ega80woa.fon.
+E:\i386\serife.fo_ was copied to D:\WINNT.1\fonts\serife.fon.
+E:\i386\seriff.fo_ was copied to D:\WINNT.1\fonts\seriff.fon.
+E:\i386\smalle.fo_ was copied to D:\WINNT.1\fonts\smalle.fon.
+E:\i386\smallf.fo_ was copied to D:\WINNT.1\fonts\smallf.fon.
+E:\i386\sserife.fo_ was copied to D:\WINNT.1\fonts\sserife.fon.
+E:\i386\sseriff.fo_ was copied to D:\WINNT.1\fonts\sseriff.fon.
+E:\i386\vga850.fo_ was copied to D:\WINNT.1\fonts\vga850.fon.
+E:\i386\vga860.fo_ was copied to D:\WINNT.1\fonts\vga860.fon.
+E:\i386\vga863.fo_ was copied to D:\WINNT.1\fonts\vga863.fon.
+E:\i386\vga865.fo_ was copied to D:\WINNT.1\fonts\vga865.fon.
+E:\i386\vgafix.fo_ was copied to D:\WINNT.1\fonts\vgafix.fon.
+E:\i386\vgasys.fo_ was copied to D:\WINNT.1\fonts\vgasys.fon.
+E:\i386\agt0407.dl_ was copied to D:\WINNT.1\msagent\intl\agt0407.dll.
+E:\i386\agt040c.dl_ was copied to D:\WINNT.1\msagent\intl\agt040c.dll.
+E:\i386\agt0410.dl_ was copied to D:\WINNT.1\msagent\intl\agt0410.dll.
+E:\i386\agt0c0a.dl_ was copied to D:\WINNT.1\msagent\intl\agt0c0a.dll.
+E:\i386\agt0416.dl_ was copied to D:\WINNT.1\msagent\intl\agt0416.dll.
+E:\i386\agt0406.dl_ was copied to D:\WINNT.1\msagent\intl\agt0406.dll.
+E:\i386\agt0413.dl_ was copied to D:\WINNT.1\msagent\intl\agt0413.dll.
+E:\i386\agt040b.dl_ was copied to D:\WINNT.1\msagent\intl\agt040b.dll.
+E:\i386\agt0414.dl_ was copied to D:\WINNT.1\msagent\intl\agt0414.dll.
+E:\i386\agt0816.dl_ was copied to D:\WINNT.1\msagent\intl\agt0816.dll.
+E:\i386\agt041d.dl_ was copied to D:\WINNT.1\msagent\intl\agt041d.dll.
+E:\i386\agt0407.hl_ was copied to D:\WINNT.1\help\agt0407.hlp.
+E:\i386\agt040c.hl_ was copied to D:\WINNT.1\help\agt040c.hlp.
+E:\i386\agt0410.hl_ was copied to D:\WINNT.1\help\agt0410.hlp.
+E:\i386\agt0c0a.hl_ was copied to D:\WINNT.1\help\agt0c0a.hlp.
+E:\i386\agt0416.hl_ was copied to D:\WINNT.1\help\agt0416.hlp.
+E:\i386\agt0406.hl_ was copied to D:\WINNT.1\help\agt0406.hlp.
+E:\i386\agt0413.hl_ was copied to D:\WINNT.1\help\agt0413.hlp.
+E:\i386\agt040b.hl_ was copied to D:\WINNT.1\help\agt040b.hlp.
+E:\i386\agt0414.hl_ was copied to D:\WINNT.1\help\agt0414.hlp.
+E:\i386\agt0816.hl_ was copied to D:\WINNT.1\help\agt0816.hlp.
+E:\i386\agt041d.hl_ was copied to D:\WINNT.1\help\agt041d.hlp.
+E:\i386\dosapp.fo_ was copied to D:\WINNT.1\fonts\dosapp.fon.
+E:\i386\cga40woa.fo_ was copied to D:\WINNT.1\fonts\cga40woa.fon.
+E:\i386\cga80woa.fo_ was copied to D:\WINNT.1\fonts\cga80woa.fon.
+E:\i386\ega40woa.fo_ was copied to D:\WINNT.1\fonts\ega40woa.fon.
+E:\i386\ega80woa.fo_ was copied to D:\WINNT.1\fonts\ega80woa.fon.
+E:\i386\vgaoem.fo_ was copied to D:\WINNT.1\fonts\vgaoem.fon.
+E:\i386\vgafix.fo_ was copied to D:\WINNT.1\fonts\vgafix.fon.
+E:\i386\vgasys.fo_ was copied to D:\WINNT.1\fonts\vgasys.fon.
+E:\i386\coure.fo_ was copied to D:\WINNT.1\fonts\coure.fon.
+E:\i386\serife.fo_ was copied to D:\WINNT.1\fonts\serife.fon.
+E:\i386\smalle.fo_ was copied to D:\WINNT.1\fonts\smalle.fon.
+E:\i386\sserife.fo_ was copied to D:\WINNT.1\fonts\sserife.fon.
+The external program RUNDLL32 shell32,Control_RunDLL intl.cpl,,/f:"D:\WINNT.1\system32\$winnt$.inf" /s:"E:\I386" returned exit code 0.
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\mark.vce was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\melanie.vce was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\mark8.vce was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\melanie8.vce was not deleted because of the following error:
+The system cannot find the path specified.
+
+E:\i386\delttsul.ex_ was copied to D:\WINNT.1\delttsul.exe.
+E:\i386\msttssyn.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\msttssyn.dll.
+E:\i386\sam.vc_ was copied to D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\sam.vce.
+E:\i386\sam.cf_ was copied to D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\sam.cfg.
+E:\i386\wttss22.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\wttss22.dll.
+E:\i386\speech.dl_ was copied to D:\WINNT.1\Speech\speech.dll.
+E:\i386\spchtel.dl_ was copied to D:\WINNT.1\Speech\spchtel.dll.
+E:\i386\vcmd.ex_ was copied to D:\WINNT.1\Speech\vcmd.exe.
+E:\i386\vcauto.tl_ was copied to D:\WINNT.1\Speech\vcauto.tlb.
+E:\i386\vtxtauto.tl_ was copied to D:\WINNT.1\Speech\vtxtauto.tlb.
+E:\i386\vcmshl.dl_ was copied to D:\WINNT.1\Speech\vcmshl.dll.
+E:\i386\speech.hl_ was copied to D:\WINNT.1\Speech\speech.hlp.
+E:\i386\speech.cn_ was copied to D:\WINNT.1\Speech\speech.cnt.
+E:\i386\Xlisten.dl_ was copied to D:\WINNT.1\Speech\Xlisten.dll.
+E:\i386\Xvoice.dl_ was copied to D:\WINNT.1\Speech\Xvoice.dll.
+E:\i386\Xcommand.dl_ was copied to D:\WINNT.1\Speech\Xcommand.dll.
+E:\i386\Vdict.dl_ was copied to D:\WINNT.1\Speech\Vdict.dll.
+E:\i386\VText.dl_ was copied to D:\WINNT.1\Speech\VText.dll.
+E:\i386\XTel.Dl_ was copied to D:\WINNT.1\Speech\XTel.Dll.
+E:\i386\WrapSAPI.dl_ was copied to D:\WINNT.1\Speech\WrapSAPI.dll.
+NetSetup: SetupMode: 0x1, ProductType: 0x0, OperationFlags: 0x8008
+The external program msiexec /regserver /q returned exit code 0.
+The external program export\encinst returned exit code 1.
+The external program Lodctr /c:perfd009.dat /h:perfi009.dat /l:009 returned exit code 0.
+Setup encountered an error while trying to set system security.
+
+An exception occurred in the service when handling the control request.
+
+
+D:\WINNT.1\Driver Cache\i386\sp4.cab was copied to D:\WINNT.1\system32\DRIVERS\redbook.sys.
+NetSetup: HrFreeNetDetLibrary: 0x0
+NetSetup: calling low-level detection routine...
+NetSetup: ...low-level detection routine complete
+NetSetup: Status of InitFromAnswerFile: 0x0
+NetSetup: total 0 cards detected
+NetSetup: Status of net-detection: 0x0
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\DRIVERS\audstub.sys.
+desk.cpl:  Current display device: \\.\DISPLAY1
+desk.cpl:  Using default display settings of 640 x 480, BPP 15, VRefresh 60
+desk.cpl:  DeviceString is VGA, using default display settings
+desk.cpl:  Using default display settings of 640 x 480, BPP 15, VRefresh 60
+desk.cpl:  The color depth of 15 bits is not supported using a resolution of 640 x 480, using 4
+desk.cpl:  The refresh rate of 60 Hz is not supported using a resolution of 640 x 480 and a bit depth of 4, using 1 Hz
+desk.cpl:  Unattended display configured to the following: X 640, Y 480, BPP 4, VRefresh 1
+desk.cpl:  ChangeDisplaySettingsEx returned 0
+NetSetup: Status of InitFromAnswerFile: 0x0
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+E:\i386\c_20127.nl_ was copied to D:\WINNT.1\system32\c_20127.nls.
+E:\i386\8514fix.fo_ was copied to D:\WINNT.1\fonts\8514fix.fon.
+E:\i386\8514oem.fo_ was copied to D:\WINNT.1\fonts\8514oem.fon.
+E:\i386\8514sys.fo_ was copied to D:\WINNT.1\fonts\8514sys.fon.
+E:\i386\app850.fo_ was copied to D:\WINNT.1\fonts\app850.fon.
+E:\i386\cga40850.fo_ was copied to D:\WINNT.1\fonts\cga40850.fon.
+E:\i386\cga40woa.fo_ was copied to D:\WINNT.1\fonts\cga40woa.fon.
+E:\i386\cga80850.fo_ was copied to D:\WINNT.1\fonts\cga80850.fon.
+E:\i386\cga80woa.fo_ was copied to D:\WINNT.1\fonts\cga80woa.fon.
+E:\i386\coure.fo_ was copied to D:\WINNT.1\fonts\coure.fon.
+E:\i386\courf.fo_ was copied to D:\WINNT.1\fonts\courf.fon.
+E:\i386\dosapp.fo_ was copied to D:\WINNT.1\fonts\dosapp.fon.
+E:\i386\ega40850.fo_ was copied to D:\WINNT.1\fonts\ega40850.fon.
+E:\i386\ega40woa.fo_ was copied to D:\WINNT.1\fonts\ega40woa.fon.
+E:\i386\ega80850.fo_ was copied to D:\WINNT.1\fonts\ega80850.fon.
+E:\i386\ega80woa.fo_ was copied to D:\WINNT.1\fonts\ega80woa.fon.
+E:\i386\serife.fo_ was copied to D:\WINNT.1\fonts\serife.fon.
+E:\i386\seriff.fo_ was copied to D:\WINNT.1\fonts\seriff.fon.
+E:\i386\smalle.fo_ was copied to D:\WINNT.1\fonts\smalle.fon.
+E:\i386\smallf.fo_ was copied to D:\WINNT.1\fonts\smallf.fon.
+E:\i386\sserife.fo_ was copied to D:\WINNT.1\fonts\sserife.fon.
+E:\i386\sseriff.fo_ was copied to D:\WINNT.1\fonts\sseriff.fon.
+E:\i386\vga850.fo_ was copied to D:\WINNT.1\fonts\vga850.fon.
+E:\i386\vga860.fo_ was copied to D:\WINNT.1\fonts\vga860.fon.
+E:\i386\vga863.fo_ was copied to D:\WINNT.1\fonts\vga863.fon.
+E:\i386\vga865.fo_ was copied to D:\WINNT.1\fonts\vga865.fon.
+E:\i386\vgafix.fo_ was copied to D:\WINNT.1\fonts\vgafix.fon.
+E:\i386\vgasys.fo_ was copied to D:\WINNT.1\fonts\vgasys.fon.
+E:\i386\agt0407.dl_ was copied to D:\WINNT.1\msagent\intl\agt0407.dll.
+E:\i386\agt040c.dl_ was copied to D:\WINNT.1\msagent\intl\agt040c.dll.
+E:\i386\agt0410.dl_ was copied to D:\WINNT.1\msagent\intl\agt0410.dll.
+E:\i386\agt0c0a.dl_ was copied to D:\WINNT.1\msagent\intl\agt0c0a.dll.
+E:\i386\agt0416.dl_ was copied to D:\WINNT.1\msagent\intl\agt0416.dll.
+E:\i386\agt0406.dl_ was copied to D:\WINNT.1\msagent\intl\agt0406.dll.
+E:\i386\agt0413.dl_ was copied to D:\WINNT.1\msagent\intl\agt0413.dll.
+E:\i386\agt040b.dl_ was copied to D:\WINNT.1\msagent\intl\agt040b.dll.
+E:\i386\agt0414.dl_ was copied to D:\WINNT.1\msagent\intl\agt0414.dll.
+E:\i386\agt0816.dl_ was copied to D:\WINNT.1\msagent\intl\agt0816.dll.
+E:\i386\agt041d.dl_ was copied to D:\WINNT.1\msagent\intl\agt041d.dll.
+E:\i386\agt0407.hl_ was copied to D:\WINNT.1\help\agt0407.hlp.
+E:\i386\agt040c.hl_ was copied to D:\WINNT.1\help\agt040c.hlp.
+E:\i386\agt0410.hl_ was copied to D:\WINNT.1\help\agt0410.hlp.
+E:\i386\agt0c0a.hl_ was copied to D:\WINNT.1\help\agt0c0a.hlp.
+E:\i386\agt0416.hl_ was copied to D:\WINNT.1\help\agt0416.hlp.
+E:\i386\agt0406.hl_ was copied to D:\WINNT.1\help\agt0406.hlp.
+E:\i386\agt0413.hl_ was copied to D:\WINNT.1\help\agt0413.hlp.
+E:\i386\agt040b.hl_ was copied to D:\WINNT.1\help\agt040b.hlp.
+E:\i386\agt0414.hl_ was copied to D:\WINNT.1\help\agt0414.hlp.
+E:\i386\agt0816.hl_ was copied to D:\WINNT.1\help\agt0816.hlp.
+E:\i386\agt041d.hl_ was copied to D:\WINNT.1\help\agt041d.hlp.
+E:\i386\dosapp.fo_ was copied to D:\WINNT.1\fonts\dosapp.fon.
+E:\i386\cga40woa.fo_ was copied to D:\WINNT.1\fonts\cga40woa.fon.
+E:\i386\cga80woa.fo_ was copied to D:\WINNT.1\fonts\cga80woa.fon.
+E:\i386\ega40woa.fo_ was copied to D:\WINNT.1\fonts\ega40woa.fon.
+E:\i386\ega80woa.fo_ was copied to D:\WINNT.1\fonts\ega80woa.fon.
+E:\i386\vgaoem.fo_ was copied to D:\WINNT.1\fonts\vgaoem.fon.
+E:\i386\vgafix.fo_ was copied to D:\WINNT.1\fonts\vgafix.fon.
+E:\i386\vgasys.fo_ was copied to D:\WINNT.1\fonts\vgasys.fon.
+E:\i386\coure.fo_ was copied to D:\WINNT.1\fonts\coure.fon.
+E:\i386\serife.fo_ was copied to D:\WINNT.1\fonts\serife.fon.
+E:\i386\smalle.fo_ was copied to D:\WINNT.1\fonts\smalle.fon.
+E:\i386\sserife.fo_ was copied to D:\WINNT.1\fonts\sserife.fon.
+The external program RUNDLL32 shell32,Control_RunDLL intl.cpl,,/f:"D:\WINNT.1\system32\$winnt$.inf" /s:"E:\I386" returned exit code 0.
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\mark.vce was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\melanie.vce was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\mark8.vce was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\melanie8.vce was not deleted because of the following error:
+The system cannot find the file specified.
+
+NetSetup: SetupMode: 0x1, ProductType: 0x0, OperationFlags: 0x8008
+The external program msiexec /regserver /q returned exit code 0.
+The external program export\encinst returned exit code 1.
+The external program Lodctr /c:perfd009.dat /h:perfi009.dat /l:009 returned exit code 0.
+NetSetup: HrFreeNetDetLibrary: 0x0
+NetSetup: calling low-level detection routine...
+NetSetup: ...low-level detection routine complete
+NetSetup: Status of InitFromAnswerFile: 0x0
+NetSetup: total 0 cards detected
+NetSetup: Status of net-detection: 0x0
+desk.cpl:  Current display device: \\.\DISPLAY1
+desk.cpl:  Using default display settings of 640 x 480, BPP 15, VRefresh 60
+desk.cpl:  DeviceString is VGA, using default display settings
+desk.cpl:  Using default display settings of 640 x 480, BPP 15, VRefresh 60
+desk.cpl:  The color depth of 15 bits is not supported using a resolution of 640 x 480, using 4
+desk.cpl:  The refresh rate of 60 Hz is not supported using a resolution of 640 x 480 and a bit depth of 4, using 1 Hz
+desk.cpl:  Unattended display configured to the following: X 640, Y 480, BPP 4, VRefresh 1
+desk.cpl:  ChangeDisplaySettingsEx returned 0
+NetSetup: Status of InitFromAnswerFile: 0x0
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+E:\i386\c_20127.nl_ was copied to D:\WINNT.1\system32\c_20127.nls.
+E:\i386\8514fix.fo_ was copied to D:\WINNT.1\fonts\8514fix.fon.
+E:\i386\8514oem.fo_ was copied to D:\WINNT.1\fonts\8514oem.fon.
+E:\i386\8514sys.fo_ was copied to D:\WINNT.1\fonts\8514sys.fon.
+E:\i386\app850.fo_ was copied to D:\WINNT.1\fonts\app850.fon.
+E:\i386\cga40850.fo_ was copied to D:\WINNT.1\fonts\cga40850.fon.
+E:\i386\cga40woa.fo_ was copied to D:\WINNT.1\fonts\cga40woa.fon.
+E:\i386\cga80850.fo_ was copied to D:\WINNT.1\fonts\cga80850.fon.
+E:\i386\cga80woa.fo_ was copied to D:\WINNT.1\fonts\cga80woa.fon.
+E:\i386\coure.fo_ was copied to D:\WINNT.1\fonts\coure.fon.
+E:\i386\courf.fo_ was copied to D:\WINNT.1\fonts\courf.fon.
+E:\i386\dosapp.fo_ was copied to D:\WINNT.1\fonts\dosapp.fon.
+E:\i386\ega40850.fo_ was copied to D:\WINNT.1\fonts\ega40850.fon.
+E:\i386\ega40woa.fo_ was copied to D:\WINNT.1\fonts\ega40woa.fon.
+E:\i386\ega80850.fo_ was copied to D:\WINNT.1\fonts\ega80850.fon.
+E:\i386\ega80woa.fo_ was copied to D:\WINNT.1\fonts\ega80woa.fon.
+E:\i386\serife.fo_ was copied to D:\WINNT.1\fonts\serife.fon.
+E:\i386\seriff.fo_ was copied to D:\WINNT.1\fonts\seriff.fon.
+E:\i386\smalle.fo_ was copied to D:\WINNT.1\fonts\smalle.fon.
+E:\i386\smallf.fo_ was copied to D:\WINNT.1\fonts\smallf.fon.
+E:\i386\sserife.fo_ was copied to D:\WINNT.1\fonts\sserife.fon.
+E:\i386\sseriff.fo_ was copied to D:\WINNT.1\fonts\sseriff.fon.
+E:\i386\vga850.fo_ was copied to D:\WINNT.1\fonts\vga850.fon.
+E:\i386\vga860.fo_ was copied to D:\WINNT.1\fonts\vga860.fon.
+E:\i386\vga863.fo_ was copied to D:\WINNT.1\fonts\vga863.fon.
+E:\i386\vga865.fo_ was copied to D:\WINNT.1\fonts\vga865.fon.
+E:\i386\vgafix.fo_ was copied to D:\WINNT.1\fonts\vgafix.fon.
+E:\i386\vgasys.fo_ was copied to D:\WINNT.1\fonts\vgasys.fon.
+E:\i386\agt0407.dl_ was copied to D:\WINNT.1\msagent\intl\agt0407.dll.
+E:\i386\agt040c.dl_ was copied to D:\WINNT.1\msagent\intl\agt040c.dll.
+E:\i386\agt0410.dl_ was copied to D:\WINNT.1\msagent\intl\agt0410.dll.
+E:\i386\agt0c0a.dl_ was copied to D:\WINNT.1\msagent\intl\agt0c0a.dll.
+E:\i386\agt0416.dl_ was copied to D:\WINNT.1\msagent\intl\agt0416.dll.
+E:\i386\agt0406.dl_ was copied to D:\WINNT.1\msagent\intl\agt0406.dll.
+E:\i386\agt0413.dl_ was copied to D:\WINNT.1\msagent\intl\agt0413.dll.
+E:\i386\agt040b.dl_ was copied to D:\WINNT.1\msagent\intl\agt040b.dll.
+E:\i386\agt0414.dl_ was copied to D:\WINNT.1\msagent\intl\agt0414.dll.
+E:\i386\agt0816.dl_ was copied to D:\WINNT.1\msagent\intl\agt0816.dll.
+E:\i386\agt041d.dl_ was copied to D:\WINNT.1\msagent\intl\agt041d.dll.
+E:\i386\agt0407.hl_ was copied to D:\WINNT.1\help\agt0407.hlp.
+E:\i386\agt040c.hl_ was copied to D:\WINNT.1\help\agt040c.hlp.
+E:\i386\agt0410.hl_ was copied to D:\WINNT.1\help\agt0410.hlp.
+E:\i386\agt0c0a.hl_ was copied to D:\WINNT.1\help\agt0c0a.hlp.
+E:\i386\agt0416.hl_ was copied to D:\WINNT.1\help\agt0416.hlp.
+E:\i386\agt0406.hl_ was copied to D:\WINNT.1\help\agt0406.hlp.
+E:\i386\agt0413.hl_ was copied to D:\WINNT.1\help\agt0413.hlp.
+E:\i386\agt040b.hl_ was copied to D:\WINNT.1\help\agt040b.hlp.
+E:\i386\agt0414.hl_ was copied to D:\WINNT.1\help\agt0414.hlp.
+E:\i386\agt0816.hl_ was copied to D:\WINNT.1\help\agt0816.hlp.
+E:\i386\agt041d.hl_ was copied to D:\WINNT.1\help\agt041d.hlp.
+E:\i386\dosapp.fo_ was copied to D:\WINNT.1\fonts\dosapp.fon.
+E:\i386\cga40woa.fo_ was copied to D:\WINNT.1\fonts\cga40woa.fon.
+E:\i386\cga80woa.fo_ was copied to D:\WINNT.1\fonts\cga80woa.fon.
+E:\i386\ega40woa.fo_ was copied to D:\WINNT.1\fonts\ega40woa.fon.
+E:\i386\ega80woa.fo_ was copied to D:\WINNT.1\fonts\ega80woa.fon.
+E:\i386\vgaoem.fo_ was copied to D:\WINNT.1\fonts\vgaoem.fon.
+E:\i386\vgafix.fo_ was copied to D:\WINNT.1\fonts\vgafix.fon.
+E:\i386\vgasys.fo_ was copied to D:\WINNT.1\fonts\vgasys.fon.
+E:\i386\coure.fo_ was copied to D:\WINNT.1\fonts\coure.fon.
+E:\i386\serife.fo_ was copied to D:\WINNT.1\fonts\serife.fon.
+E:\i386\smalle.fo_ was copied to D:\WINNT.1\fonts\smalle.fon.
+E:\i386\sserife.fo_ was copied to D:\WINNT.1\fonts\sserife.fon.
+The external program RUNDLL32 shell32,Control_RunDLL intl.cpl,,/f:"D:\WINNT.1\system32\$winnt$.inf" /s:"E:\I386" returned exit code 0.
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\mark.vce was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\melanie.vce was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\mark8.vce was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\melanie8.vce was not deleted because of the following error:
+The system cannot find the file specified.
+
+NetSetup: SetupMode: 0x1, ProductType: 0x0, OperationFlags: 0x8008
+The external program msiexec /regserver /q returned exit code 0.
+The external program export\encinst returned exit code 1.
+The external program Lodctr /c:perfd009.dat /h:perfi009.dat /l:009 returned exit code 0.
+NetSetup: HrFreeNetDetLibrary: 0x0
+NetSetup: calling low-level detection routine...
+NetSetup: ...low-level detection routine complete
+NetSetup: Status of InitFromAnswerFile: 0x0
+NetSetup: total 0 cards detected
+NetSetup: Status of net-detection: 0x0
+desk.cpl:  Current display device: \\.\DISPLAY1
+desk.cpl:  Using default display settings of 640 x 480, BPP 15, VRefresh 60
+desk.cpl:  DeviceString is VGA, using default display settings
+desk.cpl:  Using default display settings of 640 x 480, BPP 15, VRefresh 60
+desk.cpl:  The color depth of 15 bits is not supported using a resolution of 640 x 480, using 4
+desk.cpl:  The refresh rate of 60 Hz is not supported using a resolution of 640 x 480 and a bit depth of 4, using 1 Hz
+desk.cpl:  Unattended display configured to the following: X 640, Y 480, BPP 4, VRefresh 1
+desk.cpl:  ChangeDisplaySettingsEx returned 0
+NetSetup: Status of InitFromAnswerFile: 0x0
+NetSetup: Status of installing 'ms_tcpip': 0x0
+NetSetup: Status of installing 'ms_ndisuio': 0x0
+NetSetup: Status of installing 'ms_msclient': 0x0
+NetSetup: Status of installing 'ms_gpc': 0x0
+NetSetup: Status of installing 'ms_server': 0x0
+NetSetup: Status of installing 'ms_rascli': 0x0
+NetSetup: Status of installing 'ms_rassrv': 0x0
+NetSetup: Status of installing 'ms_wzcsvc': 0x0
+E:\i386\clbcatq.dl_ was copied to D:\WINNT.1\system32\clbcatq.dll.
+E:\i386\comuid.dl_ was copied to D:\WINNT.1\system32\comuid.dll.
+E:\i386\comsvcs.dl_ was copied to D:\WINNT.1\system32\comsvcs.dll.
+E:\i386\catsrv.dl_ was copied to D:\WINNT.1\system32\catsrv.dll.
+E:\i386\catsrvut.dl_ was copied to D:\WINNT.1\system32\catsrvut.dll.
+E:\i386\clbcatex.dl_ was copied to D:\WINNT.1\system32\clbcatex.dll.
+E:\i386\comrepl.dl_ was copied to D:\WINNT.1\system32\comrepl.dll.
+E:\i386\comadmin.dl_ was copied to D:\WINNT.1\system32\Com\comadmin.dll.
+E:\i386\mtxdm.dl_ was copied to D:\WINNT.1\system32\mtxdm.dll.
+E:\i386\colbact.dl_ was copied to D:\WINNT.1\system32\colbact.dll.
+E:\i386\comempty.da_ was copied to D:\WINNT.1\system32\Com\comempty.dat.
+E:\i386\dtcsetup.exe was copied to D:\WINNT.1\system32\dtcsetup.exe.
+E:\i386\msdtclog.dl_ was copied to D:\WINNT.1\system32\msdtclog.dll.
+E:\i386\txfaux.dl_ was copied to D:\WINNT.1\system32\txfaux.dll.
+E:\i386\msdtcui.dl_ was copied to D:\WINNT.1\system32\msdtcui.dll.
+E:\i386\msdtctm.dl_ was copied to D:\WINNT.1\system32\msdtctm.dll.
+E:\i386\msdtcprx.dl_ was copied to D:\WINNT.1\system32\msdtcprx.dll.
+E:\i386\mtxoci.dl_ was copied to D:\WINNT.1\system32\mtxoci.dll.
+E:\i386\oieng400.dl_ was copied to D:\WINNT.1\system32\oieng400.dll.
+E:\i386\oiui400.dl_ was copied to D:\WINNT.1\system32\oiui400.dll.
+E:\i386\imgedit.oc_ was copied to D:\WINNT.1\system32\imgedit.ocx.
+E:\i386\wuauserv.dl_ was copied to D:\WINNT.1\system32\wuauserv.dll.
+E:\i386\wuaueng.dl_ was copied to D:\WINNT.1\system32\wuaueng.dll.
+E:\i386\wuauclt.ex_ was copied to D:\WINNT.1\system32\wuauclt.exe.
+E:\i386\wuaucpl.cp_ was copied to D:\WINNT.1\system32\wuaucpl.cpl.
+E:\i386\wuauhelp.ch_ was copied to D:\WINNT.1\help\wuauhelp.chm.
+E:\i386\wuau.ad_ was copied to D:\WINNT.1\INF\wuau.adm.
+E:\i386\packager.ex_ was copied to D:\WINNT.1\system32\packager.exe.
+E:\i386\mspaint.ex_ was copied to D:\WINNT.1\system32\mspaint.exe.
+E:\i386\avtapi.dl_ was copied to D:\WINNT.1\system32\avtapi.dll.
+E:\i386\hypertrm.ex_ was copied to D:\Program Files\Windows NT\hypertrm.exe.
+E:\i386\htrn_jis.dl_ was copied to D:\Program Files\Windows NT\htrn_jis.dll.
+E:\i386\hticons.dl_ was copied to D:\WINNT.1\system32\hticons.dll.
+E:\i386\hypertrm.dl_ was copied to D:\WINNT.1\system32\hypertrm.dll.
+E:\i386\sndrec32.ex_ was copied to D:\WINNT.1\system32\sndrec32.exe.
+E:\i386\accwiz.ex_ was copied to D:\WINNT.1\system32\accwiz.exe.
+E:\i386\confdent.co_ was copied to D:\Documents and Settings\All Users.WINNT.1\Documents\My Faxes\Common Coverpages\confdent.cov.
+E:\i386\fyi.co_ was copied to D:\Documents and Settings\All Users.WINNT.1\Documents\My Faxes\Common Coverpages\fyi.cov.
+E:\i386\generic.co_ was copied to D:\Documents and Settings\All Users.WINNT.1\Documents\My Faxes\Common Coverpages\generic.cov.
+E:\i386\urgent.co_ was copied to D:\Documents and Settings\All Users.WINNT.1\Documents\My Faxes\Common Coverpages\urgent.cov.
+E:\i386\comsnap.dl_ was copied to D:\WINNT.1\system32\comsnap.dll.
+E:\i386\txflog.dl_ was copied to D:\WINNT.1\system32\txflog.dll.
+E:\i386\catsrvps.dl_ was copied to D:\WINNT.1\system32\catsrvps.dll.
+E:\i386\stclient.dl_ was copied to D:\WINNT.1\system32\stclient.dll.
+E:\i386\comaddin.dl_ was copied to D:\WINNT.1\system32\comaddin.dll.
+E:\i386\DComExt.dl_ was copied to D:\WINNT.1\system32\DComExt.dll.
+E:\i386\mtxex.dl_ was copied to D:\WINNT.1\system32\mtxex.dll.
+E:\i386\mtxlegih.dl_ was copied to D:\WINNT.1\system32\mtxlegih.dll.
+E:\i386\comclust.ex_ was copied to D:\WINNT.1\system32\comclust.exe.
+E:\i386\comexp.ms_ was copied to D:\WINNT.1\system32\Com\comexp.msc.
+E:\i386\comrepl.ex_ was copied to D:\WINNT.1\system32\Com\comrepl.exe.
+E:\i386\comrereg.ex_ was copied to D:\WINNT.1\system32\Com\comrereg.exe.
+E:\i386\migregdb.ex_ was copied to D:\WINNT.1\system32\Com\migregdb.exe.
+E:\i386\mtsadmin.tl_ was copied to D:\WINNT.1\system32\Com\mtsadmin.tlb.
+E:\i386\comexp.hl_ was copied to D:\WINNT.1\help\comexp.hlp.
+E:\i386\comexp.ch_ was copied to D:\WINNT.1\help\comexp.chm.
+E:\i386\msdtc.ex_ was copied to D:\WINNT.1\system32\msdtc.exe.
+E:\i386\msdtcprf.h_ was copied to D:\WINNT.1\system32\msdtcprf.h.
+E:\i386\msdtcprf.in_ was copied to D:\WINNT.1\system32\msdtcprf.ini.
+E:\i386\xolehlp.dl_ was copied to D:\WINNT.1\system32\xolehlp.dll.
+E:\i386\kodakimg.ex_ was copied to D:\Program Files\Windows NT\Accessories\ImageVue\kodakimg.exe.
+E:\i386\kodakprv.ex_ was copied to D:\Program Files\Windows NT\Accessories\ImageVue\kodakprv.exe.
+E:\i386\wangimg.ex_ was copied to D:\Program Files\Windows NT\Accessories\ImageVue\wangimg.exe.
+E:\i386\imgcmn.dl_ was copied to D:\WINNT.1\system32\imgcmn.dll.
+E:\i386\imgshl.dl_ was copied to D:\WINNT.1\system32\imgshl.dll.
+E:\i386\jpeg1x32.dl_ was copied to D:\WINNT.1\system32\jpeg1x32.dll.
+E:\i386\jpeg2x32.dl_ was copied to D:\WINNT.1\system32\jpeg2x32.dll.
+E:\i386\oiprt400.dl_ was copied to D:\WINNT.1\system32\oiprt400.dll.
+E:\i386\oissq400.dl_ was copied to D:\WINNT.1\system32\oissq400.dll.
+E:\i386\oitwa400.dl_ was copied to D:\WINNT.1\system32\oitwa400.dll.
+E:\i386\oislb400.dl_ was copied to D:\WINNT.1\system32\oislb400.dll.
+E:\i386\xiffr3_0.dl_ was copied to D:\WINNT.1\system32\xiffr3_0.dll.
+E:\i386\tifflt.dl_ was copied to D:\WINNT.1\system32\tifflt.dll.
+E:\i386\imgadmin.oc_ was copied to D:\WINNT.1\system32\imgadmin.ocx.
+E:\i386\imgthumb.oc_ was copied to D:\WINNT.1\system32\imgthumb.ocx.
+E:\i386\imgscan.oc_ was copied to D:\WINNT.1\system32\imgscan.ocx.
+E:\i386\wangimg.ex_ was copied to D:\Program Files\Accessories\Imagevue\wangimg.exe.
+E:\i386\freecell.ex_ was copied to D:\WINNT.1\system32\freecell.exe.
+E:\i386\freecell.ch_ was copied to D:\WINNT.1\help\freecell.chm.
+E:\i386\freecell.hl_ was copied to D:\WINNT.1\help\freecell.hlp.
+E:\i386\winmine.ex_ was copied to D:\WINNT.1\system32\winmine.exe.
+E:\i386\winmine.ch_ was copied to D:\WINNT.1\help\winmine.chm.
+E:\i386\winmine.hl_ was copied to D:\WINNT.1\help\winmine.hlp.
+E:\i386\sol.ex_ was copied to D:\WINNT.1\system32\sol.exe.
+E:\i386\sol.ch_ was copied to D:\WINNT.1\help\sol.chm.
+E:\i386\sol.hl_ was copied to D:\WINNT.1\help\sol.hlp.
+E:\i386\calc.ex_ was copied to D:\WINNT.1\system32\calc.exe.
+E:\i386\calc.ch_ was copied to D:\WINNT.1\help\calc.chm.
+E:\i386\calc.hl_ was copied to D:\WINNT.1\help\calc.hlp.
+E:\i386\charmap.ex_ was copied to D:\WINNT.1\system32\charmap.exe.
+E:\i386\bopomofo.uc_ was copied to D:\WINNT.1\system32\bopomofo.uce.
+E:\i386\gb2312.uc_ was copied to D:\WINNT.1\system32\gb2312.uce.
+E:\i386\getuname.dl_ was copied to D:\WINNT.1\system32\getuname.dll.
+E:\i386\ideograf.uc_ was copied to D:\WINNT.1\system32\ideograf.uce.
+E:\i386\kanji_1.uc_ was copied to D:\WINNT.1\system32\kanji_1.uce.
+E:\i386\kanji_2.uc_ was copied to D:\WINNT.1\system32\kanji_2.uce.
+E:\i386\korean.uc_ was copied to D:\WINNT.1\system32\korean.uce.
+E:\i386\shiftjis.uc_ was copied to D:\WINNT.1\system32\shiftjis.uce.
+E:\i386\subrange.uc_ was copied to D:\WINNT.1\system32\subrange.uce.
+E:\i386\charmap.ch_ was copied to D:\WINNT.1\help\charmap.chm.
+E:\i386\charmap.hl_ was copied to D:\WINNT.1\help\charmap.hlp.
+E:\i386\clipbrd.ex_ was copied to D:\WINNT.1\system32\clipbrd.exe.
+E:\i386\blulac16.bm_ was copied to D:\WINNT.1\Blue Lace 16.bmp.
+E:\i386\bubbles.bm_ was copied to D:\WINNT.1\Soap Bubbles.bmp.
+E:\i386\coffeebn.bm_ was copied to D:\WINNT.1\Coffee Bean.bmp.
+E:\i386\feather.bm_ was copied to D:\WINNT.1\FeatherTexture.bmp.
+E:\i386\gonefish.bm_ was copied to D:\WINNT.1\Gone Fishing.bmp.
+E:\i386\grnstone.bm_ was copied to D:\WINNT.1\Greenstone.bmp.
+E:\i386\prairie.bm_ was copied to D:\WINNT.1\Prairie Wind.bmp.
+E:\i386\rhody.bm_ was copied to D:\WINNT.1\Rhododendron.bmp.
+E:\i386\rvrsumid.bm_ was copied to D:\WINNT.1\River Sumida.bmp.
+E:\i386\santafe.bm_ was copied to D:\WINNT.1\Santa Fe Stucco.bmp.
+E:\i386\zapotec.bm_ was copied to D:\WINNT.1\Zapotec.bmp.
+E:\i386\appstar2.an_ was copied to D:\WINNT.1\Cursors\appstar2.ani.
+E:\i386\appstar3.an_ was copied to D:\WINNT.1\Cursors\appstar3.ani.
+E:\i386\appstart.an_ was copied to D:\WINNT.1\Cursors\appstart.ani.
+E:\i386\banana.an_ was copied to D:\WINNT.1\Cursors\banana.ani.
+E:\i386\barber.an_ was copied to D:\WINNT.1\Cursors\barber.ani.
+E:\i386\coin.an_ was copied to D:\WINNT.1\Cursors\coin.ani.
+E:\i386\counter.an_ was copied to D:\WINNT.1\Cursors\counter.ani.
+E:\i386\dinosau2.an_ was copied to D:\WINNT.1\Cursors\dinosau2.ani.
+E:\i386\dinosaur.an_ was copied to D:\WINNT.1\Cursors\dinosaur.ani.
+E:\i386\drum.an_ was copied to D:\WINNT.1\Cursors\drum.ani.
+E:\i386\fillitup.an_ was copied to D:\WINNT.1\Cursors\fillitup.ani.
+E:\i386\hand.an_ was copied to D:\WINNT.1\Cursors\hand.ani.
+E:\i386\handapst.an_ was copied to D:\WINNT.1\Cursors\handapst.ani.
+E:\i386\handnesw.an_ was copied to D:\WINNT.1\Cursors\handnesw.ani.
+E:\i386\handno.an_ was copied to D:\WINNT.1\Cursors\handno.ani.
+E:\i386\handns.an_ was copied to D:\WINNT.1\Cursors\handns.ani.
+E:\i386\handnwse.an_ was copied to D:\WINNT.1\Cursors\handnwse.ani.
+E:\i386\handwait.an_ was copied to D:\WINNT.1\Cursors\handwait.ani.
+E:\i386\handwe.an_ was copied to D:\WINNT.1\Cursors\handwe.ani.
+E:\i386\horse.an_ was copied to D:\WINNT.1\Cursors\horse.ani.
+E:\i386\hourgla2.an_ was copied to D:\WINNT.1\Cursors\hourgla2.ani.
+E:\i386\hourgla3.an_ was copied to D:\WINNT.1\Cursors\hourgla3.ani.
+E:\i386\hourglas.an_ was copied to D:\WINNT.1\Cursors\hourglas.ani.
+E:\i386\metronom.an_ was copied to D:\WINNT.1\Cursors\metronom.ani.
+E:\i386\piano.an_ was copied to D:\WINNT.1\Cursors\piano.ani.
+E:\i386\rainbow.an_ was copied to D:\WINNT.1\Cursors\rainbow.ani.
+E:\i386\raindrop.an_ was copied to D:\WINNT.1\Cursors\raindrop.ani.
+E:\i386\sizenesw.an_ was copied to D:\WINNT.1\Cursors\sizenesw.ani.
+E:\i386\sizens.an_ was copied to D:\WINNT.1\Cursors\sizens.ani.
+E:\i386\sizenwse.an_ was copied to D:\WINNT.1\Cursors\sizenwse.ani.
+E:\i386\sizewe.an_ was copied to D:\WINNT.1\Cursors\sizewe.ani.
+E:\i386\stopwtch.an_ was copied to D:\WINNT.1\Cursors\stopwtch.ani.
+E:\i386\vanisher.an_ was copied to D:\WINNT.1\Cursors\vanisher.ani.
+E:\i386\wagtail.an_ was copied to D:\WINNT.1\Cursors\wagtail.ani.
+E:\i386\3dgarro.cu_ was copied to D:\WINNT.1\Cursors\3dgarro.cur.
+E:\i386\3dgmove.cu_ was copied to D:\WINNT.1\Cursors\3dgmove.cur.
+E:\i386\3dgnesw.cu_ was copied to D:\WINNT.1\Cursors\3dgnesw.cur.
+E:\i386\3dgno.cu_ was copied to D:\WINNT.1\Cursors\3dgno.cur.
+E:\i386\3dgns.cu_ was copied to D:\WINNT.1\Cursors\3dgns.cur.
+E:\i386\3dgnwse.cu_ was copied to D:\WINNT.1\Cursors\3dgnwse.cur.
+E:\i386\3dgwe.cu_ was copied to D:\WINNT.1\Cursors\3dgwe.cur.
+E:\i386\3dsmove.cu_ was copied to D:\WINNT.1\Cursors\3dsmove.cur.
+E:\i386\3dsns.cu_ was copied to D:\WINNT.1\Cursors\3dsns.cur.
+E:\i386\3dsnwse.cu_ was copied to D:\WINNT.1\Cursors\3dsnwse.cur.
+E:\i386\3dwarro.cu_ was copied to D:\WINNT.1\Cursors\3dwarro.cur.
+E:\i386\3dwmove.cu_ was copied to D:\WINNT.1\Cursors\3dwmove.cur.
+E:\i386\3dwnesw.cu_ was copied to D:\WINNT.1\Cursors\3dwnesw.cur.
+E:\i386\3dwno.cu_ was copied to D:\WINNT.1\Cursors\3dwno.cur.
+E:\i386\3dwns.cu_ was copied to D:\WINNT.1\Cursors\3dwns.cur.
+E:\i386\3dwnwse.cu_ was copied to D:\WINNT.1\Cursors\3dwnwse.cur.
+E:\i386\3dwwe.cu_ was copied to D:\WINNT.1\Cursors\3dwwe.cur.
+E:\i386\cross.cu_ was copied to D:\WINNT.1\Cursors\cross.cur.
+E:\i386\harrow.cu_ was copied to D:\WINNT.1\Cursors\harrow.cur.
+E:\i386\hcross.cu_ was copied to D:\WINNT.1\Cursors\hcross.cur.
+E:\i386\hibeam.cu_ was copied to D:\WINNT.1\Cursors\hibeam.cur.
+E:\i386\hmove.cu_ was copied to D:\WINNT.1\Cursors\hmove.cur.
+E:\i386\hnesw.cu_ was copied to D:\WINNT.1\Cursors\hnesw.cur.
+E:\i386\hnodrop.cu_ was copied to D:\WINNT.1\Cursors\hnodrop.cur.
+E:\i386\hns.cu_ was copied to D:\WINNT.1\Cursors\hns.cur.
+E:\i386\hnwse.cu_ was copied to D:\WINNT.1\Cursors\hnwse.cur.
+E:\i386\hwe.cu_ was copied to D:\WINNT.1\Cursors\hwe.cur.
+E:\i386\lappstrt.cu_ was copied to D:\WINNT.1\Cursors\lappstrt.cur.
+E:\i386\larrow.cu_ was copied to D:\WINNT.1\Cursors\larrow.cur.
+E:\i386\lcross.cu_ was copied to D:\WINNT.1\Cursors\lcross.cur.
+E:\i386\libeam.cu_ was copied to D:\WINNT.1\Cursors\libeam.cur.
+E:\i386\lmove.cu_ was copied to D:\WINNT.1\Cursors\lmove.cur.
+E:\i386\lnesw.cu_ was copied to D:\WINNT.1\Cursors\lnesw.cur.
+E:\i386\lnodrop.cu_ was copied to D:\WINNT.1\Cursors\lnodrop.cur.
+E:\i386\lns.cu_ was copied to D:\WINNT.1\Cursors\lns.cur.
+E:\i386\lnwse.cu_ was copied to D:\WINNT.1\Cursors\lnwse.cur.
+E:\i386\lwait.cu_ was copied to D:\WINNT.1\Cursors\lwait.cur.
+E:\i386\lwe.cu_ was copied to D:\WINNT.1\Cursors\lwe.cur.
+E:\i386\packager.ch_ was copied to D:\WINNT.1\help\packager.chm.
+E:\i386\mspaint.ch_ was copied to D:\WINNT.1\help\mspaint.chm.
+E:\i386\mspaint.hl_ was copied to D:\WINNT.1\help\mspaint.hlp.
+E:\i386\amipro.sa_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\amipro.sam.
+E:\i386\excel.xl_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\excel.xls.
+E:\i386\excel4.xl_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\excel4.xls.
+E:\i386\lotus.wk_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\lotus.wk4.
+E:\i386\powerpnt.pp_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\powerpnt.ppt.
+E:\i386\presenta.sh_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\presenta.shw.
+E:\i386\quattro.wb_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\quattro.wb2.
+E:\i386\sndrec.wa_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\sndrec.wav.
+E:\i386\winword.do_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\winword.doc.
+E:\i386\winword2.do_ was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\winword2.doc.
+E:\i386\wordpfct.wpd was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\wordpfct.wpd.
+E:\i386\wordpfct.wpg was copied to D:\Documents and Settings\Default User.WINNT.1\Templates\wordpfct.wpg.
+E:\i386\winchat.ex_ was copied to D:\WINNT.1\system32\winchat.exe.
+E:\i386\winchat.ch_ was copied to D:\WINNT.1\help\winchat.chm.
+E:\i386\winchat.hl_ was copied to D:\WINNT.1\help\winchat.hlp.
+E:\i386\dialer.ex_ was copied to D:\Program Files\Windows NT\dialer.exe.
+E:\i386\dialer.ch_ was copied to D:\WINNT.1\help\dialer.chm.
+E:\i386\dialer.hl_ was copied to D:\WINNT.1\help\dialer.hlp.
+E:\i386\avmeter.dl_ was copied to D:\WINNT.1\system32\avmeter.dll.
+E:\i386\avwav.dl_ was copied to D:\WINNT.1\system32\avwav.dll.
+E:\i386\hypertrm.ch_ was copied to D:\WINNT.1\help\hypertrm.chm.
+E:\i386\hypertrm.hl_ was copied to D:\WINNT.1\help\hypertrm.hlp.
+E:\i386\canyon.mi_ was copied to D:\WINNT.1\Media\canyon.mid.
+E:\i386\passport.mi_ was copied to D:\WINNT.1\Media\passport.mid.
+E:\i386\chimes.wa_ was copied to D:\WINNT.1\Media\chimes.wav.
+E:\i386\chord.wa_ was copied to D:\WINNT.1\Media\chord.wav.
+E:\i386\ding.wa_ was copied to D:\WINNT.1\Media\ding.wav.
+E:\i386\tada.wa_ was copied to D:\WINNT.1\Media\tada.wav.
+E:\i386\notify.wa_ was copied to D:\WINNT.1\Media\notify.wav.
+E:\i386\recycle.wa_ was copied to D:\WINNT.1\Media\recycle.wav.
+E:\i386\BACHSB~1.RM_ was copied to D:\WINNT.1\Media\Bach's Brandenburg Concerto No. 3.RMI.
+E:\i386\BEETHO~2.RM_ was copied to D:\WINNT.1\Media\Beethoven's 5th Symphony.RMI.
+E:\i386\CLAIRE~1.RM_ was copied to D:\WINNT.1\Media\Debussy's Claire de Lune.RMI.
+E:\i386\DANCEO~2.RM_ was copied to D:\WINNT.1\Media\Dance of the Sugar-Plum Fairy.RMI.
+E:\i386\FURELI~1.RM_ was copied to D:\WINNT.1\Media\Beethoven's Fur Elise.RMI.
+E:\i386\HALLOF~2.RM_ was copied to D:\WINNT.1\Media\In the Hall of the Mountain King.RMI.
+E:\i386\MOZART~2.RM_ was copied to D:\WINNT.1\Media\Mozart's Symphony No. 40.RMI.
+E:\i386\utopiare.wa_ was copied to D:\WINNT.1\Media\Utopia Recycle.WAV.
+E:\i386\utopiade.wa_ was copied to D:\WINNT.1\Media\Utopia Default.WAV.
+E:\i386\utopiawi.wa_ was copied to D:\WINNT.1\Media\Utopia Windows Start.WAV.
+E:\i386\utopia~1.wa_ was copied to D:\WINNT.1\Media\Utopia Windows Exit.WAV.
+E:\i386\utopiacr.wa_ was copied to D:\WINNT.1\Media\Utopia Critical Stop.WAV.
+E:\i386\utopiaqu.wa_ was copied to D:\WINNT.1\Media\Utopia Question.WAV.
+E:\i386\utopiaex.wa_ was copied to D:\WINNT.1\Media\Utopia Exclamation.WAV.
+E:\i386\utopiaas.wa_ was copied to D:\WINNT.1\Media\Utopia Asterisk.WAV.
+E:\i386\utopiaop.wa_ was copied to D:\WINNT.1\Media\Utopia Open.WAV.
+E:\i386\utopiacl.wa_ was copied to D:\WINNT.1\Media\Utopia Close.WAV.
+E:\i386\utopiama.wa_ was copied to D:\WINNT.1\Media\Utopia Maximize.WAV.
+E:\i386\utopiami.wa_ was copied to D:\WINNT.1\Media\Utopia Minimize.WAV.
+E:\i386\utopia~3.wa_ was copied to D:\WINNT.1\Media\Utopia Restore Down.WAV.
+E:\i386\utopia~4.wa_ was copied to D:\WINNT.1\Media\Utopia Restore Up.WAV.
+E:\i386\utopiaer.wa_ was copied to D:\WINNT.1\Media\Utopia Error.WAV.
+E:\i386\utopiame.wa_ was copied to D:\WINNT.1\Media\Utopia Menu Command.WAV.
+E:\i386\utopia~2.wa_ was copied to D:\WINNT.1\Media\Utopia Menu Popup.WAV.
+E:\i386\cdplayer.ex_ was copied to D:\WINNT.1\system32\cdplayer.exe.
+E:\i386\n2k.bm_ was copied to D:\WINNT.1\system32\n2k.bmp.
+E:\i386\tunes.bm_ was copied to D:\WINNT.1\system32\tunes.bmp.
+E:\i386\deluxcd.ch_ was copied to D:\WINNT.1\help\deluxcd.chm.
+E:\i386\deluxcd.hl_ was copied to D:\WINNT.1\help\deluxcd.hlp.
+E:\i386\mplay32.ex_ was copied to D:\WINNT.1\system32\mplay32.exe.
+E:\i386\mplayer.ch_ was copied to D:\WINNT.1\help\mplayer.chm.
+E:\i386\mplayer.hl_ was copied to D:\WINNT.1\help\mplayer.hlp.
+E:\i386\sndvol32.ex_ was copied to D:\WINNT.1\system32\sndvol32.exe.
+E:\i386\sndvol32.ch_ was copied to D:\WINNT.1\help\sndvol32.chm.
+E:\i386\sndvol32.hl_ was copied to D:\WINNT.1\help\sndvol32.hlp.
+E:\i386\access.cp_ was copied to D:\WINNT.1\system32\access.cpl.
+E:\i386\access.hl_ was copied to D:\WINNT.1\help\access.hlp.
+E:\i386\arrow_r.cu_ was copied to D:\WINNT.1\Cursors\arrow_r.cur.
+E:\i386\arrow_rl.cu_ was copied to D:\WINNT.1\Cursors\arrow_rl.cur.
+E:\i386\arrow_rm.cu_ was copied to D:\WINNT.1\Cursors\arrow_rm.cur.
+E:\i386\beam_r.cu_ was copied to D:\WINNT.1\Cursors\beam_r.cur.
+E:\i386\beam_rl.cu_ was copied to D:\WINNT.1\Cursors\beam_rl.cur.
+E:\i386\beam_rm.cu_ was copied to D:\WINNT.1\Cursors\beam_rm.cur.
+E:\i386\busy_r.cu_ was copied to D:\WINNT.1\Cursors\busy_r.cur.
+E:\i386\busy_rl.cu_ was copied to D:\WINNT.1\Cursors\busy_rl.cur.
+E:\i386\busy_rm.cu_ was copied to D:\WINNT.1\Cursors\busy_rm.cur.
+E:\i386\cross_r.cu_ was copied to D:\WINNT.1\Cursors\cross_r.cur.
+E:\i386\cross_rl.cu_ was copied to D:\WINNT.1\Cursors\cross_rl.cur.
+E:\i386\cross_rm.cu_ was copied to D:\WINNT.1\Cursors\cross_rm.cur.
+E:\i386\help_r.cu_ was copied to D:\WINNT.1\Cursors\help_r.cur.
+E:\i386\help_rl.cu_ was copied to D:\WINNT.1\Cursors\help_rl.cur.
+E:\i386\help_rm.cu_ was copied to D:\WINNT.1\Cursors\help_rm.cur.
+E:\i386\move_r.cu_ was copied to D:\WINNT.1\Cursors\move_r.cur.
+E:\i386\move_rl.cu_ was copied to D:\WINNT.1\Cursors\move_rl.cur.
+E:\i386\move_rm.cu_ was copied to D:\WINNT.1\Cursors\move_rm.cur.
+E:\i386\no_r.cu_ was copied to D:\WINNT.1\Cursors\no_r.cur.
+E:\i386\no_rl.cu_ was copied to D:\WINNT.1\Cursors\no_rl.cur.
+E:\i386\no_rm.cu_ was copied to D:\WINNT.1\Cursors\no_rm.cur.
+E:\i386\pen_r.cu_ was copied to D:\WINNT.1\Cursors\pen_r.cur.
+E:\i386\pen_rl.cu_ was copied to D:\WINNT.1\Cursors\pen_rl.cur.
+E:\i386\pen_rm.cu_ was copied to D:\WINNT.1\Cursors\pen_rm.cur.
+E:\i386\size1_r.cu_ was copied to D:\WINNT.1\Cursors\size1_r.cur.
+E:\i386\size1_rl.cu_ was copied to D:\WINNT.1\Cursors\size1_rl.cur.
+E:\i386\size1_rm.cu_ was copied to D:\WINNT.1\Cursors\size1_rm.cur.
+E:\i386\size2_r.cu_ was copied to D:\WINNT.1\Cursors\size2_r.cur.
+E:\i386\size2_rl.cu_ was copied to D:\WINNT.1\Cursors\size2_rl.cur.
+E:\i386\size2_rm.cu_ was copied to D:\WINNT.1\Cursors\size2_rm.cur.
+E:\i386\size3_r.cu_ was copied to D:\WINNT.1\Cursors\size3_r.cur.
+E:\i386\size3_rl.cu_ was copied to D:\WINNT.1\Cursors\size3_rl.cur.
+E:\i386\size3_rm.cu_ was copied to D:\WINNT.1\Cursors\size3_rm.cur.
+E:\i386\size4_r.cu_ was copied to D:\WINNT.1\Cursors\size4_r.cur.
+E:\i386\size4_rl.cu_ was copied to D:\WINNT.1\Cursors\size4_rl.cur.
+E:\i386\size4_rm.cu_ was copied to D:\WINNT.1\Cursors\size4_rm.cur.
+E:\i386\up_r.cu_ was copied to D:\WINNT.1\Cursors\up_r.cur.
+E:\i386\up_rl.cu_ was copied to D:\WINNT.1\Cursors\up_rl.cur.
+E:\i386\up_rm.cu_ was copied to D:\WINNT.1\Cursors\up_rm.cur.
+E:\i386\wait_r.cu_ was copied to D:\WINNT.1\Cursors\wait_r.cur.
+E:\i386\wait_rl.cu_ was copied to D:\WINNT.1\Cursors\wait_rl.cur.
+E:\i386\wait_rm.cu_ was copied to D:\WINNT.1\Cursors\wait_rm.cur.
+E:\i386\arrow_i.cu_ was copied to D:\WINNT.1\Cursors\arrow_i.cur.
+E:\i386\arrow_il.cu_ was copied to D:\WINNT.1\Cursors\arrow_il.cur.
+E:\i386\arrow_im.cu_ was copied to D:\WINNT.1\Cursors\arrow_im.cur.
+E:\i386\beam_i.cu_ was copied to D:\WINNT.1\Cursors\beam_i.cur.
+E:\i386\beam_il.cu_ was copied to D:\WINNT.1\Cursors\beam_il.cur.
+E:\i386\beam_im.cu_ was copied to D:\WINNT.1\Cursors\beam_im.cur.
+E:\i386\busy_i.cu_ was copied to D:\WINNT.1\Cursors\busy_i.cur.
+E:\i386\busy_il.cu_ was copied to D:\WINNT.1\Cursors\busy_il.cur.
+E:\i386\busy_im.cu_ was copied to D:\WINNT.1\Cursors\busy_im.cur.
+E:\i386\cross_i.cu_ was copied to D:\WINNT.1\Cursors\cross_i.cur.
+E:\i386\cross_il.cu_ was copied to D:\WINNT.1\Cursors\cross_il.cur.
+E:\i386\cross_im.cu_ was copied to D:\WINNT.1\Cursors\cross_im.cur.
+E:\i386\help_i.cu_ was copied to D:\WINNT.1\Cursors\help_i.cur.
+E:\i386\help_il.cu_ was copied to D:\WINNT.1\Cursors\help_il.cur.
+E:\i386\help_im.cu_ was copied to D:\WINNT.1\Cursors\help_im.cur.
+E:\i386\move_i.cu_ was copied to D:\WINNT.1\Cursors\move_i.cur.
+E:\i386\move_il.cu_ was copied to D:\WINNT.1\Cursors\move_il.cur.
+E:\i386\move_im.cu_ was copied to D:\WINNT.1\Cursors\move_im.cur.
+E:\i386\no_i.cu_ was copied to D:\WINNT.1\Cursors\no_i.cur.
+E:\i386\no_il.cu_ was copied to D:\WINNT.1\Cursors\no_il.cur.
+E:\i386\no_im.cu_ was copied to D:\WINNT.1\Cursors\no_im.cur.
+E:\i386\pen_i.cu_ was copied to D:\WINNT.1\Cursors\pen_i.cur.
+E:\i386\pen_il.cu_ was copied to D:\WINNT.1\Cursors\pen_il.cur.
+E:\i386\pen_im.cu_ was copied to D:\WINNT.1\Cursors\pen_im.cur.
+E:\i386\size1_i.cu_ was copied to D:\WINNT.1\Cursors\size1_i.cur.
+E:\i386\size1_il.cu_ was copied to D:\WINNT.1\Cursors\size1_il.cur.
+E:\i386\size1_im.cu_ was copied to D:\WINNT.1\Cursors\size1_im.cur.
+E:\i386\size2_i.cu_ was copied to D:\WINNT.1\Cursors\size2_i.cur.
+E:\i386\size2_il.cu_ was copied to D:\WINNT.1\Cursors\size2_il.cur.
+E:\i386\size2_im.cu_ was copied to D:\WINNT.1\Cursors\size2_im.cur.
+E:\i386\size3_i.cu_ was copied to D:\WINNT.1\Cursors\size3_i.cur.
+E:\i386\size3_il.cu_ was copied to D:\WINNT.1\Cursors\size3_il.cur.
+E:\i386\size3_im.cu_ was copied to D:\WINNT.1\Cursors\size3_im.cur.
+E:\i386\size4_i.cu_ was copied to D:\WINNT.1\Cursors\size4_i.cur.
+E:\i386\size4_il.cu_ was copied to D:\WINNT.1\Cursors\size4_il.cur.
+E:\i386\size4_im.cu_ was copied to D:\WINNT.1\Cursors\size4_im.cur.
+E:\i386\up_i.cu_ was copied to D:\WINNT.1\Cursors\up_i.cur.
+E:\i386\up_il.cu_ was copied to D:\WINNT.1\Cursors\up_il.cur.
+E:\i386\up_im.cu_ was copied to D:\WINNT.1\Cursors\up_im.cur.
+E:\i386\wait_i.cu_ was copied to D:\WINNT.1\Cursors\wait_i.cur.
+E:\i386\wait_il.cu_ was copied to D:\WINNT.1\Cursors\wait_il.cur.
+E:\i386\wait_im.cu_ was copied to D:\WINNT.1\Cursors\wait_im.cur.
+E:\i386\arrow_l.cu_ was copied to D:\WINNT.1\Cursors\arrow_l.cur.
+E:\i386\arrow_m.cu_ was copied to D:\WINNT.1\Cursors\arrow_m.cur.
+E:\i386\beam_l.cu_ was copied to D:\WINNT.1\Cursors\beam_l.cur.
+E:\i386\beam_m.cu_ was copied to D:\WINNT.1\Cursors\beam_m.cur.
+E:\i386\busy_l.cu_ was copied to D:\WINNT.1\Cursors\busy_l.cur.
+E:\i386\busy_m.cu_ was copied to D:\WINNT.1\Cursors\busy_m.cur.
+E:\i386\cross_l.cu_ was copied to D:\WINNT.1\Cursors\cross_l.cur.
+E:\i386\cross_m.cu_ was copied to D:\WINNT.1\Cursors\cross_m.cur.
+E:\i386\help_l.cu_ was copied to D:\WINNT.1\Cursors\help_l.cur.
+E:\i386\help_m.cu_ was copied to D:\WINNT.1\Cursors\help_m.cur.
+E:\i386\move_l.cu_ was copied to D:\WINNT.1\Cursors\move_l.cur.
+E:\i386\move_m.cu_ was copied to D:\WINNT.1\Cursors\move_m.cur.
+E:\i386\no_l.cu_ was copied to D:\WINNT.1\Cursors\no_l.cur.
+E:\i386\no_m.cu_ was copied to D:\WINNT.1\Cursors\no_m.cur.
+E:\i386\pen_l.cu_ was copied to D:\WINNT.1\Cursors\pen_l.cur.
+E:\i386\pen_m.cu_ was copied to D:\WINNT.1\Cursors\pen_m.cur.
+E:\i386\size1_l.cu_ was copied to D:\WINNT.1\Cursors\size1_l.cur.
+E:\i386\size1_m.cu_ was copied to D:\WINNT.1\Cursors\size1_m.cur.
+E:\i386\size2_l.cu_ was copied to D:\WINNT.1\Cursors\size2_l.cur.
+E:\i386\size2_m.cu_ was copied to D:\WINNT.1\Cursors\size2_m.cur.
+E:\i386\size3_l.cu_ was copied to D:\WINNT.1\Cursors\size3_l.cur.
+E:\i386\size3_m.cu_ was copied to D:\WINNT.1\Cursors\size3_m.cur.
+E:\i386\size4_l.cu_ was copied to D:\WINNT.1\Cursors\size4_l.cur.
+E:\i386\size4_m.cu_ was copied to D:\WINNT.1\Cursors\size4_m.cur.
+E:\i386\up_l.cu_ was copied to D:\WINNT.1\Cursors\up_l.cur.
+E:\i386\up_m.cu_ was copied to D:\WINNT.1\Cursors\up_m.cur.
+E:\i386\wait_l.cu_ was copied to D:\WINNT.1\Cursors\wait_l.cur.
+E:\i386\wait_m.cu_ was copied to D:\WINNT.1\Cursors\wait_m.cur.
+E:\i386\FONT.DA_ was copied to D:\Program Files\Windows NT\Pinball\FONT.DAT.
+E:\i386\PINBALL.DA_ was copied to D:\Program Files\Windows NT\Pinball\PINBALL.DAT.
+E:\i386\PINBALL.EX_ was copied to D:\Program Files\Windows NT\Pinball\PINBALL.EXE.
+E:\i386\PINBALL.MI_ was copied to D:\Program Files\Windows NT\Pinball\PINBALL.MID.
+E:\i386\PINBALL2.MI_ was copied to D:\Program Files\Windows NT\Pinball\PINBALL2.MID.
+E:\i386\SOUND1.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND1.WAV.
+E:\i386\SOUND104.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND104.WAV.
+E:\i386\SOUND105.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND105.WAV.
+E:\i386\SOUND108.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND108.WAV.
+E:\i386\SOUND111.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND111.WAV.
+E:\i386\SOUND112.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND112.WAV.
+E:\i386\SOUND12.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND12.WAV.
+E:\i386\SOUND13.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND13.WAV.
+E:\i386\SOUND131.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND131.WAV.
+E:\i386\SOUND136.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND136.WAV.
+E:\i386\SOUND14.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND14.WAV.
+E:\i386\SOUND16.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND16.WAV.
+E:\i386\SOUND17.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND17.WAV.
+E:\i386\SOUND18.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND18.WAV.
+E:\i386\SOUND181.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND181.WAV.
+E:\i386\SOUND19.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND19.WAV.
+E:\i386\SOUND20.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND20.WAV.
+E:\i386\SOUND21.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND21.WAV.
+E:\i386\SOUND22.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND22.WAV.
+E:\i386\SOUND24.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND24.WAV.
+E:\i386\SOUND240.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND240.WAV.
+E:\i386\SOUND243.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND243.WAV.
+E:\i386\SOUND25.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND25.WAV.
+E:\i386\SOUND26.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND26.WAV.
+E:\i386\SOUND27.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND27.WAV.
+E:\i386\SOUND28.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND28.WAV.
+E:\i386\SOUND29.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND29.WAV.
+E:\i386\SOUND3.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND3.WAV.
+E:\i386\SOUND30.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND30.WAV.
+E:\i386\SOUND34.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND34.WAV.
+E:\i386\SOUND35.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND35.WAV.
+E:\i386\SOUND36.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND36.WAV.
+E:\i386\SOUND38.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND38.WAV.
+E:\i386\SOUND39.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND39.WAV.
+E:\i386\SOUND4.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND4.WAV.
+E:\i386\SOUND42.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND42.WAV.
+E:\i386\SOUND43.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND43.WAV.
+E:\i386\SOUND45.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND45.WAV.
+E:\i386\SOUND49.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND49.WAV.
+E:\i386\SOUND49D.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND49D.WAV.
+E:\i386\SOUND5.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND5.WAV.
+E:\i386\SOUND50.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND50.WAV.
+E:\i386\SOUND528.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND528.WAV.
+E:\i386\SOUND53.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND53.WAV.
+E:\i386\SOUND54.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND54.WAV.
+E:\i386\SOUND55.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND55.WAV.
+E:\i386\SOUND560.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND560.WAV.
+E:\i386\SOUND563.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND563.WAV.
+E:\i386\SOUND57.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND57.WAV.
+E:\i386\SOUND58.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND58.WAV.
+E:\i386\SOUND6.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND6.WAV.
+E:\i386\SOUND65.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND65.WAV.
+E:\i386\SOUND68.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND68.WAV.
+E:\i386\SOUND7.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND7.WAV.
+E:\i386\SOUND713.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND713.WAV.
+E:\i386\SOUND735.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND735.WAV.
+E:\i386\SOUND8.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND8.WAV.
+E:\i386\SOUND827.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND827.WAV.
+E:\i386\SOUND9.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND9.WAV.
+E:\i386\SOUND999.WA_ was copied to D:\Program Files\Windows NT\Pinball\SOUND999.WAV.
+E:\i386\table.bm_ was copied to D:\Program Files\Windows NT\Pinball\table.bmp.
+E:\i386\wavemix.inf was copied to D:\Program Files\Windows NT\Pinball\wavemix.inf.
+E:\i386\pinball.ch_ was copied to D:\WINNT.1\help\pinball.chm.
+E:\i386\pinball.hl_ was copied to D:\WINNT.1\help\pinball.hlp.
+E:\i386\wordpad.exe was copied to D:\Program Files\Windows NT\Accessories\wordpad.exe.
+E:\i386\wordpad.ch_ was copied to D:\WINNT.1\help\wordpad.chm.
+E:\i386\wordpad.hl_ was copied to D:\WINNT.1\help\wordpad.hlp.
+E:\i386\write.ex_ was copied to D:\WINNT.1\system32\write.exe.
+Setup has completed copying component files.
+Sub-component Distributed Transaction Coordinator raised an exception while processing the OC_COMPLETE_INSTALLATION setup message. 
+..\cdtccore.cpp (line 611) 
+Error Code = 0xc000001e 
+
+The DTC service could not be installed.
+Sub-component COM+ raised an exception while processing the OC_COMPLETE_INSTALLATION setup message. 
+..\csetuputil.cpp (line 5468) 
+Error Code = 0x80080005 
+
+Server execution failed
+Setup was unable to populate the 'LocalComputer' collection.
+D:\WINNT.1\system32\secbasic.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\urlcache.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\vbs.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\js.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\htmlctl.ocx was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\shdisp.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\hlinkprx.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\shdocvw.bad was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Internet Explorer\mailnews.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\README.TXT was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\BROWSEUI.DLL was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\IECONT.DLL was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\IECONTLC.DLL was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\WINNT.1\ie4regun was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\ie4bak.dat was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\ie4bak.ini was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\ie4unin.log was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\ie4 error log.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\ie4 setup log.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\ie4 setup log.bak was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\active setup log.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\active setup log.bak was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\ie4 uninstall log.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\bind list log.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\runonceex log.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\soft boot log.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\INF\ie3fix.inf was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Common Files\System\msadc\adcjavas.inc was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\ado\ADOMDreadme.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\ado\ADOreadme.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\ado\adoxreadme.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\ado\JroReadme.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\dbrstprx.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\msdaerr.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\msdasc.cnt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\msdasc.hlp was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\oledbpr.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\msdasc.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\MSDASQLReadme.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\MSOrclOLEDBreadme.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\System\Ole DB\sqloledb.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\WINNT.1\system32\cliconf.cnt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\cliconfg.cpl was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\dbmsshrn.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\msrpjt40.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\odbctl32.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\msorcloledbreadme.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\msoracle32readme.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\odbcinst.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\odbcjet.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\sqlsrdme.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\vfpodbc.txt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\Profiles\All Users\Desktop\Connec~1.lnk was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\icwconn1.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\icwconn2.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\inetwiz.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\isignup.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\icwdl.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\icwx25a.dun was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\icwx25b.dun was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\icwx25c.dun was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\icwip.dun was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\phone.icw was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\state.icw was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\msicw.isp was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\ICW-Internet Connection Wizard\msn.isp was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\icwconn1.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\icwconn2.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\inetwiz.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\isignup.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\icwdl.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\icwx25a.dun was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\icwx25b.dun was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\icwx25c.dun was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\icwip.dun was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\phone.icw was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\state.icw was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\msicw.isp was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\msn.isp was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\support.icw was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\cns.gif was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\nocns.gif was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\progress.gif was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\sidebar.gif was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\connwiz.htm was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\cwizfram.htm was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Internet Explorer\Connection Wizard\cwizintr.htm was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\WINNT.1\system32\WBEM\cimom.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmom.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\cimommc.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmomess.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\server2.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmomcore.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmmcli.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmmsvc.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmmsvc.tlb was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\frahmmo.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmmwin32.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmmdeftr.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\hmmwin32.mof was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\cimwin33.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\wbemuser.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\wbemstop.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\snmpcl.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\snmpthrd.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\ntperf.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\wbemclean.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\wbemdiag.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\Smidpmi.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\Cim16net.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\Cim32net.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\Wcdmi.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\wcdmidce.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\wdmiutil.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\wbemperm.exe was deleted.
+D:\WINNT.1\system32\WBEM\wmimofck.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\wbemcntl.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\WBEM\LOGS\wbem.tmp was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\WINNT.1\system32\WBEM\MOF\wbem.tmp was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\Profiles\All Users\Start Menu\Programs\Administrative Tools\WMI Config Manager.lnk was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\WINNT.1\Tasks\Maintenance-Scandisk.job was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\WINNT.1\help\msimn.cnt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\msimn.hlp was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\msimn.chm was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\msimn.gid was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Outlook Express\_isetup.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Outlook Express\msimnui.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Outlook Express\msimn.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Outlook Express\mnlicens.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Outlook Express\msimnimp.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Outlook Express\junkmail.lko was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Outlook Express\oejunk.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\WINNT.1\INF\msimn.inf was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\INF\msimn.pnf was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\thor.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\imnacct.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\msoemapi.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\INTERN~1.{89 was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\INTERN~2.{89 was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\msoert.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\wab.cnt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\wab.gid was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\inetcomm.hlp was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\inetcomm.cnt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\inetcomm.gid was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\conn_oe.hlp was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\conn_oe.cnt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\wabfind.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\wabimp.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\wabmig.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\Program Files\Common Files\Microsoft Shared\MSInfo\imgwalk.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\Microsoft Shared\MSInfo\msinf16h.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\soedber.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\Type.wav was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmccl_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmhlp_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmclpm_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmcpi_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmgdc_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtdd_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtph16.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtph32.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmcmg_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmmg_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\obscure.bmp was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\netmtgrm.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\msconfft.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\msmcstcp.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\ossapi.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\ossmem.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\soedper.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\ft32.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmal_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmalp.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmclp_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmdump_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmft_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmmsg_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmnet.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmnet_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmom.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmom_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmshco.exe was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmshco_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtapm_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmthk16.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtrc32.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmut_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmvdd.386 was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmwb_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtddm_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtddn_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtdds_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmtrc_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mcatipx.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\gccnc.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mcsnc.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\NULLMDM.DLL was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mcatpstn.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\nmoss.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmcrsp_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\msgccmcs.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mcs32.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\gcc32.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\gki.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\h245.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\h245ws.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\ulsulp.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\msica.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\msicares.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\wbres.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\cbres.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\nmres.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\netmeet.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmcpi32.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmhook_.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmas16.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\nmexchex.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\msconfft.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\nmmkcert.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\nmmigrat.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmdd.dll was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmdd.inf was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\mnmdd.sys was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\NetMeeting\license.txt was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\WINNT.1\system32\ConfLnk.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\imsconf.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\nac.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\msiprt.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\rrcm.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\Confcp.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\ulclient.dll was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\ulsvc.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\ft32.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\xmsconf.ocx was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\system32\nmpgmgrp.exe was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\msica.hlp was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\help\msica.cnt was not deleted because of the following error:
+The system cannot find the file specified.
+
+D:\WINNT.1\Driver Cache\i386\sp4.cab was copied to D:\WINNT.1\system32\drivers\ks.sys.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksclockf.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksdata.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksinterf.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksproxy.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksuser.dll.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\ksvpintf.ax.
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\msh263.drv.
+E:\i386\IEINFO5.OC_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\IEINFO5.OCX.
+E:\i386\IEFILES5.IN_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\IEFILES5.INF.
+E:\i386\adcjavas.in_ was copied to D:\Program Files\Common Files\System\msadc\adcjavas.inc.
+E:\i386\adcvbs.in_ was copied to D:\Program Files\Common Files\System\msadc\adcvbs.inc.
+E:\i386\handler.re_ was copied to D:\Program Files\Common Files\System\msadc\handler.reg.
+E:\i386\handsafe.re_ was copied to D:\Program Files\Common Files\System\msadc\handsafe.reg.
+E:\i386\handunsf.re_ was copied to D:\Program Files\Common Files\System\msadc\handunsf.reg.
+E:\i386\msadce.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadce.dll.
+E:\i386\msadcer.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcer.dll.
+E:\i386\msadcf.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcf.dll.
+E:\i386\msadcfr.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcfr.dll.
+E:\i386\msadco.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadco.dll.
+E:\i386\msadcor.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcor.dll.
+E:\i386\msadcs.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadcs.dll.
+E:\i386\msadds.dl_ was copied to D:\Program Files\Common Files\System\msadc\msadds.dll.
+E:\i386\msaddsr.dl_ was copied to D:\Program Files\Common Files\System\msadc\msaddsr.dll.
+E:\i386\msdaprsr.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdaprsr.dll.
+E:\i386\msdaprst.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdaprst.dll.
+E:\i386\msdfmap.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdfmap.dll.
+E:\i386\msdaremr.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdaremr.dll.
+E:\i386\msdarem.dl_ was copied to D:\Program Files\Common Files\System\msadc\msdarem.dll.
+E:\i386\adojavas.in_ was copied to D:\Program Files\Common Files\System\ado\adojavas.inc.
+E:\i386\adovbs.in_ was copied to D:\Program Files\Common Files\System\ado\adovbs.inc.
+E:\i386\msader15.dl_ was copied to D:\Program Files\Common Files\System\ado\msader15.dll.
+E:\i386\msado15.dl_ was copied to D:\Program Files\Common Files\System\ado\msado15.dll.
+E:\i386\msado20.tl_ was copied to D:\Program Files\Common Files\System\ado\msado20.tlb.
+E:\i386\msado21.tl_ was copied to D:\Program Files\Common Files\System\ado\msado21.tlb.
+E:\i386\msadomd.dl_ was copied to D:\Program Files\Common Files\System\ado\msadomd.dll.
+E:\i386\msador15.dl_ was copied to D:\Program Files\Common Files\System\ado\msador15.dll.
+E:\i386\msadox.dl_ was copied to D:\Program Files\Common Files\System\ado\msadox.dll.
+E:\i386\msadrh15.dl_ was copied to D:\Program Files\Common Files\System\ado\msadrh15.dll.
+E:\i386\msjro.dl_ was copied to D:\Program Files\Common Files\System\ado\msjro.dll.
+E:\i386\msdadc.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdadc.dll.
+E:\i386\msdaenum.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaenum.dll.
+E:\i386\msdaer.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaer.dll.
+E:\i386\msdaora.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaora.dll.
+E:\i386\msdaosp.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaosp.dll.
+E:\i386\msdaps.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaps.dll.
+E:\i386\msdasc.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdasc.dll.
+E:\i386\msdasql.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdasql.dll.
+E:\i386\msdasqlr.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdasqlr.dll.
+E:\i386\msdatl2.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdatl2.dll.
+E:\i386\msdatt.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdatt.dll.
+E:\i386\msdaurl.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msdaurl.dll.
+E:\i386\msxactps.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\msxactps.dll.
+E:\i386\oledb32.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\oledb32.dll.
+E:\i386\oledb32r.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\oledb32r.dll.
+E:\i386\oledb32x.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\oledb32x.dll.
+E:\i386\oledbjvs.in_ was copied to D:\Program Files\Common Files\System\Ole DB\oledbjvs.inc.
+E:\i386\oledbvbs.in_ was copied to D:\Program Files\Common Files\System\Ole DB\oledbvbs.inc.
+E:\i386\sqloledb.dl_ was copied to D:\Program Files\Common Files\System\Ole DB\sqloledb.dll.
+E:\i386\dao360.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\DAO\dao360.dll.
+E:\i386\icwconn1.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwconn1.exe.
+E:\i386\phone.ic_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\phone.icw.
+E:\i386\phone.ve_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\phone.ver.
+E:\i386\isign32.dl_ was copied to D:\WINNT.1\system32\isign32.dll.
+E:\i386\mstask.ex_ was copied to D:\WINNT.1\system32\mstask.exe.
+E:\i386\mstask.dl_ was copied to D:\WINNT.1\system32\mstask.dll.
+E:\i386\setup50.ex_ was copied to D:\Program Files\Outlook Express\setup50.exe.
+E:\i386\oemig50.ex_ was copied to D:\Program Files\Outlook Express\oemig50.exe.
+E:\i386\oemiglib.dl_ was copied to D:\Program Files\Outlook Express\oemiglib.dll.
+E:\i386\msoe.hl_ was copied to D:\WINNT.1\help\msoe.hlp.
+E:\i386\msoe.ch_ was copied to D:\WINNT.1\help\msoe.chm.
+E:\i386\msoeres.dl_ was copied to D:\Program Files\Outlook Express\msoeres.dll.
+E:\i386\msoe.dl_ was copied to D:\Program Files\Outlook Express\msoe.dll.
+E:\i386\oeimport.dl_ was copied to D:\Program Files\Outlook Express\oeimport.dll.
+E:\i386\msoe.tx_ was copied to D:\Program Files\Outlook Express\msoe.txt.
+E:\i386\msimn.ex_ was copied to D:\Program Files\Outlook Express\msimn.exe.
+E:\i386\inetcomm.dl_ was copied to D:\WINNT.1\system32\inetcomm.dll.
+E:\i386\inetres.dl_ was copied to D:\WINNT.1\system32\inetres.dll.
+E:\i386\directdb.dl_ was copied to D:\Program Files\Common Files\System\directdb.dll.
+E:\i386\wab.hl_ was copied to D:\WINNT.1\help\wab.hlp.
+E:\i386\wab.ch_ was copied to D:\WINNT.1\help\wab.chm.
+E:\i386\msoeacct.hl_ was copied to D:\WINNT.1\help\msoeacct.hlp.
+E:\i386\wab32res.dl_ was copied to D:\Program Files\Common Files\System\wab32res.dll.
+E:\i386\wab32.dl_ was copied to D:\Program Files\Common Files\System\wab32.dll.
+E:\i386\wabimp.dl_ was copied to D:\Program Files\Outlook Express\wabimp.dll.
+E:\i386\wabfind.dl_ was copied to D:\Program Files\Outlook Express\wabfind.dll.
+E:\i386\wabmig.ex_ was copied to D:\Program Files\Outlook Express\wabmig.exe.
+E:\i386\wab.ex_ was copied to D:\Program Files\Outlook Express\wab.exe.
+E:\i386\msoeacct.dl_ was copied to D:\WINNT.1\system32\msoeacct.dll.
+E:\i386\acctres.dl_ was copied to D:\WINNT.1\system32\acctres.dll.
+E:\i386\msoert2.dl_ was copied to D:\WINNT.1\system32\msoert2.dll.
+E:\i386\msinfo32.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\msinfo32.dll.
+E:\i386\msinfo32.ex_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\msinfo32.exe.
+E:\i386\conf.ex_ was copied to D:\Program Files\NetMeeting\conf.exe.
+E:\i386\nmft.dl_ was copied to D:\Program Files\NetMeeting\nmft.dll.
+E:\i386\nmwb.dl_ was copied to D:\Program Files\NetMeeting\nmwb.dll.
+E:\i386\MST120.DL_ was copied to D:\Program Files\NetMeeting\MST120.DLL.
+E:\i386\MST123.DL_ was copied to D:\Program Files\NetMeeting\MST123.DLL.
+E:\i386\nmcom.dl_ was copied to D:\Program Files\NetMeeting\nmcom.dll.
+E:\i386\callcont.dl_ was copied to D:\Program Files\NetMeeting\callcont.dll.
+E:\i386\nmas.dl_ was copied to D:\Program Files\NetMeeting\nmas.dll.
+E:\i386\mplayer2.ex_ was copied to D:\Program Files\Windows Media Player\mplayer2.exe.
+E:\i386\logagent.ex_ was copied to D:\Program Files\Windows Media Player\logagent.exe.
+E:\i386\laprxy.dl_ was copied to D:\Program Files\Windows Media Player\laprxy.dll.
+E:\i386\npdsplay.dl_ was copied to D:\Program Files\Windows Media Player\npdsplay.dll.
+E:\i386\IEXPLORE.EX_ was copied to D:\Program Files\Internet Explorer\IEXPLORE.EXE.
+E:\i386\HMMAPI.DL_ was copied to D:\Program Files\Internet Explorer\HMMAPI.DLL.
+E:\i386\html32.cn_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\html32.cnv.
+E:\i386\msconv97.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\msconv97.dll.
+E:\i386\mswrd632.wp_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\mswrd632.wpc.
+E:\i386\mswrd832.cn_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\mswrd832.cnv.
+E:\i386\write32.wp_ was copied to D:\Program Files\Common Files\Microsoft Shared\TextConv\write32.wpc.
+E:\i386\INSTALL.IN_ was copied to D:\Program Files\Internet Explorer\SIGNUP\INSTALL.INS.
+E:\i386\DHTMLED.OC_ was copied to D:\Program Files\Common Files\Microsoft Shared\Triedit\DHTMLED.OCX.
+E:\i386\TRIEDIT.DL_ was copied to D:\Program Files\Common Files\Microsoft Shared\Triedit\TRIEDIT.DLL.
+E:\i386\IEINFO5.MO_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\IEINFO5.MOF.
+E:\i386\vgx.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\VGX\vgx.dll.
+E:\i386\adoapt15.re_ was copied to D:\Program Files\Common Files\System\ado\adoapt15.reg.
+E:\i386\adofre15.re_ was copied to D:\Program Files\Common Files\System\ado\adofre15.reg.
+E:\i386\makapt15.ba_ was copied to D:\Program Files\Common Files\System\ado\makapt15.bat.
+E:\i386\makfre15.ba_ was copied to D:\Program Files\Common Files\System\ado\makfre15.bat.
+E:\i386\MDACRdMe.ht_ was copied to D:\Program Files\Common Files\System\ado\MDACReadme.htm.
+E:\i386\sqlsoldb.hl_ was copied to D:\Program Files\Common Files\System\Ole DB\sqlsoldb.hlp.
+E:\i386\icwconn2.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwconn2.exe.
+E:\i386\inetwiz.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\inetwiz.exe.
+E:\i386\isignup.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\isignup.exe.
+E:\i386\icwtutor.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwtutor.exe.
+E:\i386\icwhelp.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwhelp.dll.
+E:\i386\icwconn.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwconn.dll.
+E:\i386\icwutil.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwutil.dll.
+E:\i386\icwres.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwres.dll.
+E:\i386\icwrmind.ex_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwrmind.exe.
+E:\i386\trialoc.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\trialoc.dll.
+E:\i386\icwdl.dl_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwdl.dll.
+E:\i386\icwx25a.du_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwx25a.dun.
+E:\i386\icwx25b.du_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwx25b.dun.
+E:\i386\icwx25c.du_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwx25c.dun.
+E:\i386\icwip.du_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\icwip.dun.
+E:\i386\state.ic_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\state.icw.
+E:\i386\msicw.is_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\msicw.isp.
+E:\i386\msn.is_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\msn.isp.
+E:\i386\support.ic_ was copied to D:\Program Files\Internet Explorer\Connection Wizard\support.icw.
+E:\i386\icfgnt5.dl_ was copied to D:\WINNT.1\system32\icfgnt5.dll.
+E:\i386\inetcfg.dl_ was copied to D:\WINNT.1\system32\inetcfg.dll.
+E:\i386\icwdial.dl_ was copied to D:\WINNT.1\system32\icwdial.dll.
+E:\i386\icwphbk.dl_ was copied to D:\WINNT.1\system32\icwphbk.dll.
+E:\i386\connect.hl_ was copied to D:\WINNT.1\help\connect.hlp.
+E:\i386\connect.cn_ was copied to D:\WINNT.1\help\connect.cnt.
+E:\i386\icwdial.ch_ was copied to D:\WINNT.1\help\icwdial.chm.
+E:\i386\provthrd.dl_ was copied to D:\WINNT.1\system32\WBEM\provthrd.dll.
+E:\i386\viewprov.dl_ was copied to D:\WINNT.1\system32\WBEM\viewprov.dll.
+E:\i386\dsprov.dl_ was copied to D:\WINNT.1\system32\WBEM\dsprov.dll.
+E:\i386\dsprov.mo_ was copied to D:\WINNT.1\system32\WBEM\dsprov.mof.
+E:\i386\msiprov.dl_ was copied to D:\WINNT.1\system32\WBEM\msiprov.dll.
+E:\i386\mstinit.ex_ was copied to D:\WINNT.1\system32\mstinit.exe.
+E:\i386\mstask.ini was copied to D:\WINNT.1\Tasks\desktop.ini.
+E:\i386\mstask.hl_ was copied to D:\WINNT.1\help\mstask.hlp.
+E:\i386\aleabanr.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\aleabanr.gif.
+E:\i386\amaizrul.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\amaizrul.gif.
+E:\i386\anabnr2.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\anabnr2.gif.
+E:\i386\aswrule.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\aswrule.gif.
+E:\i386\blank.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Blank.htm.
+E:\i386\blankbkg.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Blank Bkgrd.gif.
+E:\i386\btzhsepa.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Btzhsepa.gif.
+E:\i386\citbanna.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\citbannA.gif.
+E:\i386\citrbkg.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Citrus Punch Bkgrd.gif.
+E:\i386\citrpun.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Citrus Punch.htm.
+E:\i386\clearday.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Clear Day.htm.
+E:\i386\clrdaybg.jp_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Clear Day Bkgrd.jpg.
+E:\i386\fieruld.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\fieruled.gif.
+E:\i386\fiesta.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Fiesta.htm.
+E:\i386\fiestabg.jp_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Fiesta Bkgrd.jpg.
+E:\i386\glacier.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Glacier.htm.
+E:\i386\glacrbkg.jp_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Glacier Bkgrd.jpg.
+E:\i386\ivy.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Ivy.gif.
+E:\i386\ivy.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Ivy.htm.
+E:\i386\leaves.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Leaves.htm.
+E:\i386\leavesbg.jp_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Leaves Bkgrd.jpg.
+E:\i386\maize.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Maize.htm.
+E:\i386\maizebkg.jp_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Maize Bkgrd.jpg.
+E:\i386\nature.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Nature.htm.
+E:\i386\naturebg.jp_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Nature Bkgrd.jpg.
+E:\i386\netblitz.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Network Blitz.htm.
+E:\i386\netblzbg.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Network Blitz Bkgrd.gif.
+E:\i386\piechtbg.jp_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Pie Charts Bkgrd.jpg.
+E:\i386\piechts.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Pie Charts.htm.
+E:\i386\sunbanna.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\sunbannA.gif.
+E:\i386\sunfbkg.jp_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Sunflower Bkgrd.jpg.
+E:\i386\sunflowr.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Sunflower.htm.
+E:\i386\sweets.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Sweets.htm.
+E:\i386\sweetsbg.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Sweets Bkgrd.gif.
+E:\i386\tech.gi_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\tech.gif.
+E:\i386\tech.ht_ was copied to D:\Program Files\Common Files\Microsoft Shared\Stationery\Technical.htm.
+E:\i386\verisign.bm_ was copied to D:\Program Files\Common Files\Services\verisign.bmp.
+E:\i386\bigfoot.bm_ was copied to D:\Program Files\Common Files\Services\bigfoot.bmp.
+E:\i386\whowhere.bm_ was copied to D:\Program Files\Common Files\Services\whowhere.bmp.
+E:\i386\msinfo32.ms_ was copied to D:\Program Files\Common Files\Microsoft Shared\MSInfo\msinfo32.msc.
+E:\i386\cb32.ex_ was copied to D:\Program Files\NetMeeting\cb32.exe.
+E:\i386\nmoldwb.dl_ was copied to D:\Program Files\NetMeeting\nmoldwb.dll.
+E:\i386\wb32.ex_ was copied to D:\Program Files\NetMeeting\wb32.exe.
+E:\i386\nmchat.dl_ was copied to D:\Program Files\NetMeeting\nmchat.dll.
+E:\i386\netmeet.ht_ was copied to D:\Program Files\NetMeeting\netmeet.htm.
+E:\i386\TestSnd.wa_ was copied to D:\Program Files\NetMeeting\TestSnd.wav.
+E:\i386\Blip.wa_ was copied to D:\Program Files\NetMeeting\Blip.wav.
+E:\i386\confmrsl.dl_ was copied to D:\Program Files\NetMeeting\confmrsl.dll.
+E:\i386\nac.dl_ was copied to D:\Program Files\NetMeeting\nac.dll.
+E:\i386\h323cc.dl_ was copied to D:\Program Files\NetMeeting\h323cc.dll.
+E:\i386\rrcm.dl_ was copied to D:\Program Files\NetMeeting\rrcm.dll.
+E:\i386\nmasnt.dl_ was copied to D:\Program Files\NetMeeting\nmasnt.dll.
+E:\i386\dcap32.dl_ was copied to D:\Program Files\NetMeeting\dcap32.dll.
+E:\i386\msconf.dl_ was copied to D:\WINNT.1\system32\msconf.dll.
+E:\i386\msg723.ac_ was copied to D:\WINNT.1\system32\msg723.acm.
+E:\i386\mnmsrvc.ex_ was copied to D:\WINNT.1\system32\mnmsrvc.exe.
+E:\i386\nmmkcert.dl_ was copied to D:\WINNT.1\system32\nmmkcert.dll.
+E:\i386\msh261.dr_ was copied to D:\WINNT.1\system32\msh261.drv.
+E:\i386\mnmdd.dl_ was copied to D:\WINNT.1\system32\mnmdd.dll.
+E:\i386\nmevtmsg.dl_ was copied to D:\WINNT.1\system32\nmevtmsg.dll.
+E:\i386\lhacm.ac_ was copied to D:\WINNT.1\system32\lhacm.acm.
+E:\i386\ils.dl_ was copied to D:\WINNT.1\system32\ils.dll.
+E:\i386\conf.hl_ was copied to D:\WINNT.1\help\conf.hlp.
+E:\i386\conf.cn_ was copied to D:\WINNT.1\help\conf.cnt.
+E:\i386\conf.ch_ was copied to D:\WINNT.1\help\conf.chm.
+E:\i386\nmchat.ch_ was copied to D:\WINNT.1\help\nmchat.chm.
+E:\i386\nmwhiteb.ch_ was copied to D:\WINNT.1\help\nmwhiteb.chm.
+E:\i386\npds.zi_ was copied to D:\Program Files\Windows Media Player\npds.zip.
+E:\i386\npwmsdrm.dl_ was copied to D:\Program Files\Windows Media Player\npwmsdrm.dll.
+E:\i386\vgx.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\VGX\vgx.dll.
+Setup could not register the OLE Control D:\WINNT.1\system32\ir41_32.ax because of the following error:
+DllRegisterServer returned error 2147942414 (8007000e).
+

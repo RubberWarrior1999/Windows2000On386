@@ -1,0 +1,39 @@
+Windows 2000 / 386 — segunda iteración experimental
+
+ISO: C:\Users\user\Downloads\Windows 2000 - 386 installer v2 experimental.iso
+SHA256: c04ce5d8011e2d7d5a92c4e63a4cf01548a7c240554e9a941f767340bbbba447
+
+Conserva el cambio de SETUPLDR de v1 y modifica NTKRNLMP.EXE:
+ offset/RVA 0x15742E, 75 0F -> EB 0F.
+ Checksum PE: 0x1A2D9A -> 0x1A2E10, campo en 0x128.
+El kernel expandido solo difiere en el opcode y en dos bytes de ese checksum.
+El CAB LZX se descomprimió y comparó byte por byte con el kernel modificado.
+La rama se verificó en 2.048 casos modelados, preservando tipo de CPU y pila.
+
+La ISO tiene el mismo tamaño, extents y arranque El Torito que v1. La comparación
+completa limita los cambios al CAB del kernel y a sus dos campos de longitud en
+ISO9660 y Joliet. Ambos árboles extraen el mismo CAB y SETUPLDR parcheado.
+Las fuentes originales y la ISO v1 conservan sus hashes.
+
+VM: win2000-386-plan\vm\windows2000-386-v2
+Acceso directo: C:\Users\user\Downloads\Windows 2000 - 386 v2.lnk
+Am386DX40 + 387, 32 MiB, una CPU, ASUS ISA-386C, VGA ISA, IDE ISA.
+Disco de instalación propio de 2016 MiB; arranque auxiliar GRUB4DOS con corrección
+ATAPI para 386. El esquema BIOS de disco grande sigue pendiente de validación.
+
+RESULTADO REAL
+
+La v2 cargó su kernel modificado y superó el rechazo explícito al 386.
+El siguiente fallo recuperado es LOCK XADD en VA 0x804DC69B, seguido de
+PHASE0_EXCEPTION (0x78). Otro XADD en KeBugCheckEx provoca excepciones anidadas
+y la pantalla queda en "Setup is starting Windows 2000".
+Detalles: DIAGNOSTICO-V2-XADD-ES.txt y reports/iteration2-diagnosis.json.
+No se ha completado la instalación ni se han adaptado aún las instrucciones del kernel.
+
+REPRODUCCIÓN
+
+build_iteration2_iso.py: creación de kernel/CAB y creación de ISO en dos etapas.
+prepare_iteration2_vm.py: VM nueva; rechaza sobrescribir una VM existente.
+reports/iteration2-iso.json y reports/iteration2-vm.json: manifiestos de creación.
+Los flags de recuperación del constructor se usaron solo para salidas propias de
+intentos fallidos; una salida completa con manifiesto no se sobrescribe.

@@ -1,0 +1,201 @@
+V67_CAMPAIGN_ACTIVATED msvcrt-r2
+V67_HISTORICAL_VM_STARTED 12924
+V67_RUNNING 1 checkpoints [] owner None free_GB 375.79
+V67_RUNNING 62 checkpoints [] owner None free_GB 375.73
+V67_RUNNING 122 checkpoints [] owner None free_GB 375.68
+V67_RUNNING 183 checkpoints [] owner None free_GB 375.79
+V67_RUNNING 243 checkpoints [] owner None free_GB 375.79
+V67_RUNNING 303 checkpoints [] owner None free_GB 375.79
+V67_RUNNING 363 checkpoints [] owner None free_GB 375.79
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_RUNNING 423 checkpoints [] owner 756 free_GB 375.78
+V67_MSVCRT_CHECKPOINT 1 phase 2 failures 0
+V67_RUNNING 483 checkpoints [1] owner 756 free_GB 375.59
+V67_RUNNING 543 checkpoints [1] owner 756 free_GB 375.53
+V67_RUNNING 604 checkpoints [1] owner 756 free_GB 375.53
+V67_RUNNING 664 checkpoints [1] owner 756 free_GB 375.53
+V67_RUNNING 724 checkpoints [1] owner 756 free_GB 375.53
+V67_RUNNING 785 checkpoints [1] owner 756 free_GB 375.48
+V67_RUNNING 845 checkpoints [1] owner 756 free_GB 375.48
+V67_MSVCRT_CHECKPOINT 2 phase 6 failures 0
+V67_RUNNING 906 checkpoints [1, 2] owner 756 free_GB 375.45
+V67_RUNNING 966 checkpoints [1, 2] owner 756 free_GB 375.44
+V67_RUNNING 1026 checkpoints [1, 2] owner 756 free_GB 375.44
+V67_RUNNING 1086 checkpoints [1, 2] owner 756 free_GB 375.44
+V67_RUNNING 1146 checkpoints [1, 2] owner 756 free_GB 375.43
+V67_RUNNING 1207 checkpoints [1, 2] owner 756 free_GB 375.42
+V67_RUNNING 1267 checkpoints [1, 2] owner 756 free_GB 375.42
+V67_RUNNING 1327 checkpoints [1, 2] owner 756 free_GB 375.39
+V67_MSVCRT_CHECKPOINT 3 phase 4 failures 0
+V67_RUNNING 1387 checkpoints [1, 2, 3] owner 756 free_GB 375.24
+V67_NONRESIDENT_SAMPLE ValueError('PDE nonresident')
+V67_RUNNING 1448 checkpoints [1, 2, 3] owner None free_GB 375.23
+V67_RUNNING 1508 checkpoints [1, 2, 3] owner None free_GB 375.23
+V67_RUNNING 1568 checkpoints [1, 2, 3] owner None free_GB 375.17
+V67_RUNNING 1628 checkpoints [1, 2, 3] owner None free_GB 375.18
+V67_RUNNING 1688 checkpoints [1, 2, 3] owner None free_GB 375.17
+V67_RUNNING 1749 checkpoints [1, 2, 3] owner None free_GB 375.17
+V67_RUNNING 1809 checkpoints [1, 2, 3] owner None free_GB 374.98
+V67_RUNNING 1870 checkpoints [1, 2, 3] owner None free_GB 374.96
+V67_RUNNING 1930 checkpoints [1, 2, 3] owner None free_GB 374.94
+V67_RUNNING 1990 checkpoints [1, 2, 3] owner None free_GB 374.54
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_RUNNING 2050 checkpoints [1, 2, 3] owner 744 free_GB 374.53
+V67_MSVCRT_CHECKPOINT 4 phase 2 failures 0
+V67_RUNNING 2111 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.47
+V67_RUNNING 2171 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.47
+V67_RUNNING 2232 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.46
+V67_RUNNING 2293 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.47
+V67_RUNNING 2353 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.47
+V67_RUNNING 2414 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.47
+V67_RUNNING 2474 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.44
+V67_RUNNING 2535 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.44
+V67_RUNNING 2596 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.43
+V67_RUNNING 2656 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.41
+V67_RUNNING 2716 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.41
+V67_RUNNING 2777 checkpoints [1, 2, 3, 4] owner 744 free_GB 374.37
+V67_MSVCRT_CHECKPOINT 5 phase 6 failures 0
+V67_RUNNING 2838 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.35
+V67_RUNNING 2898 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.35
+V67_RUNNING 2958 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.34
+V67_RUNNING 3018 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.34
+V67_RUNNING 3079 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.34
+V67_RUNNING 3139 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.34
+V67_RUNNING 3199 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.34
+V67_RUNNING 3259 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.95
+V67_RUNNING 3319 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.95
+V67_RUNNING 3379 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.95
+V67_RUNNING 3439 checkpoints [1, 2, 3, 4, 5] owner 744 free_GB 374.95
+V67_MSVCRT_CHECKPOINT 6 phase 3 failures 0
+V67_RUNNING 3500 checkpoints [1, 2, 3, 4, 5, 6] owner 744 free_GB 374.92
+V67_RUNNING 3560 checkpoints [1, 2, 3, 4, 5, 6] owner None free_GB 374.92
+{
+  "observed": true,
+  "kernel_shutdown_observed": true,
+  "filesystem_clean_mark": true,
+  "source": "Three coherent HAL HLT/IF0/paging/ring0 samples; zero bugcheck; visually qualified native safe-poweroff text; clean FAT and BPB; fresh functional checkpoints",
+  "Event6006_required": false,
+  "Event6006_present_before_emulator_close": true,
+  "reference": {
+    "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\run06\\watch-1796571681.VRAM.gz",
+    "source_SHA256": "d8ddb582c5750924f198a6bae48b5db183874470d253be2725da9700340ecee0",
+    "VRAM_SHA256": "2767ce987556ab0151eb13ca850125c1ee5df6b767e9cad75bc8bef65f80c2aa",
+    "region": {
+      "x": 200,
+      "y": 278,
+      "width": 248,
+      "height": 18
+    },
+    "phrase_region_SHA256": "724399caf17e8aeff7148a198f5954524c26570a03031da4483e0256198ab543",
+    "qualification": "Visually reviewed native Windows2000 It is now safe to turn off your computer screen; same fixed640x480 VGA profile"
+  },
+  "evidence": [
+    {
+      "unix": 1796770503.9317539,
+      "CPU_PC": 2147904397,
+      "CR3": 520192,
+      "CR0": 4294705137,
+      "IF_enabled": false,
+      "HAL_HLT": true,
+      "bugcheck": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_safe_shutdown_phrase_region_matches": true,
+      "disk": {
+        "FAT_entry1": 65535,
+        "boot25": 0,
+        "latest6005": 80,
+        "latest6006": 81,
+        "events_complete": true
+      }
+    },
+    {
+      "unix": 1796770504.9982808,
+      "CPU_PC": 2147904397,
+      "CR3": 520192,
+      "CR0": 4294705137,
+      "IF_enabled": false,
+      "HAL_HLT": true,
+      "bugcheck": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_safe_shutdown_phrase_region_matches": true,
+      "disk": {
+        "FAT_entry1": 65535,
+        "boot25": 0,
+        "latest6005": 80,
+        "latest6006": 81,
+        "events_complete": true
+      }
+    },
+    {
+      "unix": 1796770506.0918453,
+      "CPU_PC": 2147904397,
+      "CR3": 520192,
+      "CR0": 4294705137,
+      "IF_enabled": false,
+      "HAL_HLT": true,
+      "bugcheck": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "native_safe_shutdown_phrase_region_matches": true,
+      "disk": {
+        "FAT_entry1": 65535,
+        "boot25": 0,
+        "latest6005": 80,
+        "latest6006": 81,
+        "events_complete": true
+      }
+    }
+  ],
+  "guest_memory_written": false,
+  "scope": "Native Windows AT safe-poweroff state, not automatic physical ATX power removal",
+  "workload_results": [
+    {
+      "checkpoint": 1,
+      "failures": 0
+    },
+    {
+      "checkpoint": 2,
+      "failures": 0
+    },
+    {
+      "checkpoint": 3,
+      "failures": 0
+    },
+    {
+      "checkpoint": 4,
+      "failures": 0
+    },
+    {
+      "checkpoint": 5,
+      "failures": 0
+    },
+    {
+      "checkpoint": 6,
+      "failures": 0
+    }
+  ],
+  "workload_errors_allowed_for_power_state_only": false,
+  "disk_after_emulator_close": {
+    "FAT_entry1": 65535,
+    "boot25": 0,
+    "latest6005": 80,
+    "latest6006": 81,
+    "events_complete": true
+  },
+  "Event6006_present_after_emulator_close": true
+}
+{"status": "COMPLETED_NATIVE_SHUTDOWN", "checkpoints": [1, 2, 3, 4, 5, 6], "native_shutdown": true, "forced_owned_close": false, "coverage_misses": [], "consumer_failures": 0, "all_expected_phases_observed": true, "elapsed_host_seconds": 3588.795580899925}

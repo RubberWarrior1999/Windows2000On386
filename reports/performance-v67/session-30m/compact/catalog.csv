@@ -1,0 +1,4 @@
+label,bytes,sha256,hex,vs_naive_expansion,profile,delta_vs_source,cycles,authorized_free_bytes,reused_in_image,real_reduction,integrated,scope
+reference,49,0ac8ba69920197a22a2822ce86d7d22cbfcf52eb9ebac528647b2c20ec9baadf,741d8b068b56040fc80fcac1e808c1ea08890789570483c60883c7084975e3f745100100000074098b060fc8c1e8088907,,experimental isolated,0,,0,0,0,False,Requires BSWAP or #UD handling
+compact,49,cb260cc3e951e31a828c45cc5cf9c158d90e119767e23e5026125fc15cc29ae5,7424ad92ad86c4c1c01086c4c1e8089286c4c1c01086c4c1e8088907e31389570483c708e2dc41234d107405498b06ebdf,15,experimental isolated,0,,0,0,0,False,DF=0 for pairs. Fault observers and callers open.
+explicit,53,87c4eaf4325975821f547f5424bdc36ac566101d51cbc4d78196fbdfd9c777c1,74288b068b560486d6c1c21086d6c1ea0886c4c1c01086c4c1e8088907e31689570483c60883c708e2d841234d107405498b06ebdc,11,experimental isolated,4,,0,0,0,False,"DF-independent, four bytes too long."

@@ -1,0 +1,2 @@
+Private invisible 86Box process 6072
+{'engine': '86Box', 'invisible': True, 'started': True, 'error': "('No unique guest RAM allocation', [])"}

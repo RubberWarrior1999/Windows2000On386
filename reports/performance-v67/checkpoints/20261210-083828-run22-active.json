@@ -1,0 +1,15 @@
+{
+  "unix": 1796891908.269995,
+  "status": "RUN22_SINGLE_VM_FINITE_COST_ACTIVE_FROZEN_POLICY",
+  "current_state_SHA256": "e01caf510a5c4687729c107435b2572dbdd877c899c6cad68fee12ce11e52e26",
+  "prior_archive_SHA256": "ba9bc6cf2c1d69caa8ebabfca1e6624a6a31a03e5a4f7c46c5307fd90f57a83e",
+  "sources": {
+    "original-boot/run22/owner.json": "000d04f1faa8460011acbbed962214c5064733207e25a11ed181387ec8d10104",
+    "original-boot/run22/build.json": "d355f55dafd65a193d7d56e154427a8e5eeb3a4ad518a19951a270196ddd92e7",
+    "installed-msvcrt-timing/active-build.json": "d355f55dafd65a193d7d56e154427a8e5eeb3a4ad518a19951a270196ddd92e7",
+    "installed-msvcrt-timing/prelaunch-freeze.json": "96fe021eae0fefc79e464cd9c390407c31ddf9f5f4eba0e4d25c8435e3801709",
+    "installed-msvcrt-timing/analysis-source-r2.py": "55f4d0544b4205842cac337ba53a36c9390d1bc6efddeaaedede7bf48c581139",
+    "storage-current-report.json": "24aea40ec738afb86a6832ab7e9e9f81270a04eb18fa1acc16c038d57f909577"
+  },
+  "canonical_seed_not_modified": true
+}

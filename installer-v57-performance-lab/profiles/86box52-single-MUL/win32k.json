@@ -1,0 +1,2795 @@
+{
+  "module": "win32k.sys",
+  "source_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v32\\drivers\\414cc2568ba7f11f-win32k.sys",
+  "original_sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+  "original_checksum": 1679705,
+  "original_size": 1650176,
+  "sha256": "7519ea1d8de360381ab4d84d1968824085770e5bf5bed49395971aff360d7447",
+  "checksum": 1721386,
+  "image_size": 1717760,
+  "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v57-performance-lab\\profiles\\86box52-single-MUL\\win32k.sys",
+  "selected": [
+    {
+      "rva": 81024,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1650176,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb0a2e1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783803c0100f00fc101c683843c010040619de97b0de8ff40e97a0de8ff"
+    },
+    {
+      "rva": 218642,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1650448,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb1a2f1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78312560300f00fc101c6831656030040619de9fd25eaff40e9fc25eaff"
+    },
+    {
+      "rva": 298120,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1650720,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb2a301900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783888c0400f00fc101c6838c8c040040619de9635bebff40e9625bebff"
+    },
+    {
+      "rva": 301244,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1650992,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb3a311900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783bc980400f00fc101c683c098040040619de98766ebff40e98666ebff"
+    },
+    {
+      "rva": 314243,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1651264,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb4a321900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78383cb0400f00fc101c68387cb040040619de93e98ebff40e93d98ebff"
+    },
+    {
+      "rva": 349987,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1651536,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb5a331900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78323570500f00fc101c6832757050040619de9ce22ecff40e9cd22ecff"
+    },
+    {
+      "rva": 350295,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1651808,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb6a341900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78357580500f00fc101c6835b58050040619de9f222ecff40e9f122ecff"
+    },
+    {
+      "rva": 351139,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1652080,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb7a351900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783a35b0500f00fc101c683a75b050040619de92e25ecff40e92d25ecff"
+    },
+    {
+      "rva": 403563,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1652352,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb8a361900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c7836b280600f00fc101c6836f28060040619de9e6f0ecff40e9e5f0ecff"
+    },
+    {
+      "rva": 403603,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1652624,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb9a371900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78393280600f00fc101c6839728060040619de9feefecff40e9fdefecff"
+    },
+    {
+      "rva": 424736,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1652896,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebaa381900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783207b0600f00fc101c683247b060040619de97b41edff40e97a41edff"
+    },
+    {
+      "rva": 430727,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1653168,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebba391900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78387920600f00fc101c6838b92060040619de9d257edff40e9d157edff"
+    },
+    {
+      "rva": 461515,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1653440,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebca3a1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783cb0a0700f00fc101c683cf0a070040619de906cfedff40e905cfedff"
+    },
+    {
+      "rva": 471417,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1653712,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebda3b1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78379310700f00fc101c6837d31070040619de9a4f4edff40e9a3f4edff"
+    },
+    {
+      "rva": 471457,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1653984,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebea3c1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783a1310700f00fc101c683a531070040619de9bcf3edff40e9bbf3edff"
+    },
+    {
+      "rva": 474211,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10148",
+      "window_size": 5,
+      "suffix_bytes": "48",
+      "suffix_asm": [
+        "dec eax"
+      ],
+      "thunk_rva": 1654256,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebfa3d1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783633c0700f00fc101c683673c070048619de96efdedff48e96dfdedff"
+    },
+    {
+      "rva": 474297,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1654528,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb0a3f1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783b93c0700f00fc101c683bd3c070040619de9b4fcedff40e9b3fcedff"
+    },
+    {
+      "rva": 474316,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1654800,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb1a401900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783cc3c0700f00fc101c683d03c070040619de9b7fbedff40e9b6fbedff"
+    },
+    {
+      "rva": 474467,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1655072,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb2a411900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783633d0700f00fc101c683673d070040619de93efbedff40e93dfbedff"
+    },
+    {
+      "rva": 474486,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1655344,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb3a421900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783763d0700f00fc101c6837a3d070040619de941faedff40e940faedff"
+    },
+    {
+      "rva": 474601,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10148",
+      "window_size": 5,
+      "suffix_bytes": "48",
+      "suffix_asm": [
+        "dec eax"
+      ],
+      "thunk_rva": 1655616,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb4a431900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783e93d0700f00fc101c683ed3d070048619de9a4f9edff48e9a3f9edff"
+    },
+    {
+      "rva": 474687,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1655888,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb5a441900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c7833f3e0700f00fc101c683433e070040619de9eaf8edff40e9e9f8edff"
+    },
+    {
+      "rva": 474706,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1656160,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb6a451900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783523e0700f00fc101c683563e070040619de9edf7edff40e9ecf7edff"
+    },
+    {
+      "rva": 474742,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1656432,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb7a461900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783763e0700f00fc101c6837a3e070040619de901f7edff40e900f7edff"
+    },
+    {
+      "rva": 474761,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1656704,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb8a471900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783893e0700f00fc101c6838d3e070040619de904f6edff40e903f6edff"
+    },
+    {
+      "rva": 474883,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1656976,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb9a481900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783033f0700f00fc101c683073f070040619de96ef5edff40e96df5edff"
+    },
+    {
+      "rva": 474902,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1657248,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebaa491900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783163f0700f00fc101c6831a3f070040619de971f4edff40e970f4edff"
+    },
+    {
+      "rva": 513590,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1657520,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebba4a1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78336d60700f00fc101c6833ad6070040619de9818aeeff40e9808aeeff"
+    },
+    {
+      "rva": 517247,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1657792,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebca4b1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c7837fe40700f00fc101c68383e4070040619de9ba97eeff40e9b997eeff"
+    },
+    {
+      "rva": 546963,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1658064,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebda4c1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78393580800f00fc101c6839758080040619de9be0aefff40e9bd0aefff"
+    },
+    {
+      "rva": 547029,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1658336,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebea4d1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783d5580800f00fc101c683d958080040619de9f009efff40e9ef09efff"
+    },
+    {
+      "rva": 547304,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1658608,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebfa4e1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783e8590800f00fc101c683ec59080040619de9f309efff40e9f209efff"
+    },
+    {
+      "rva": 551930,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1658880,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb0a501900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783fa6b0800f00fc101c683fe6b080040619de9f51aefff40e9f41aefff"
+    },
+    {
+      "rva": 569101,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1659152,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb1a511900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c7830daf0800f00fc101c68311af080040619de9f85cefff40e9f75cefff"
+    },
+    {
+      "rva": 569134,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1659424,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb2a521900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c7832eaf0800f00fc101c68332af080040619de9095cefff40e9085cefff"
+    },
+    {
+      "rva": 640650,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1659696,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb3a531900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c7838ac60900f00fc101c6838ec6090040619de95572f0ff40e95472f0ff"
+    },
+    {
+      "rva": 640836,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1659968,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb4a541900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78344c70900f00fc101c68348c7090040619de9ff71f0ff40e9fe71f0ff"
+    },
+    {
+      "rva": 641879,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1660240,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb5a551900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78357cb0900f00fc101c6835bcb090040619de90275f0ff40e90175f0ff"
+    },
+    {
+      "rva": 642611,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1660512,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb6a561900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78333ce0900f00fc101c68337ce090040619de9ce76f0ff40e9cd76f0ff"
+    },
+    {
+      "rva": 662910,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1660784,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb7a571900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c7837e1d0a00f00fc101c683821d0a0040619de909c5f0ff40e908c5f0ff"
+    },
+    {
+      "rva": 709906,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1661056,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb8a581900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78312d50a00f00fc101c68316d50a0040619de98d7bf1ff40e98c7bf1ff"
+    },
+    {
+      "rva": 710008,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10148",
+      "window_size": 5,
+      "suffix_bytes": "48",
+      "suffix_asm": [
+        "dec eax"
+      ],
+      "thunk_rva": 1661328,
+      "thunk_bytes": "9cfa6089e5e8000000005b81eb9a591900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c78378d50a00f00fc101c6837cd50a0048619de9e37af1ff48e9e27af1ff"
+    },
+    {
+      "rva": 723444,
+      "size": 4,
+      "bytes": "f00fc101",
+      "asm": "lock xadd dword ptr [ecx], eax",
+      "op": "xadd",
+      "source_register": "eax",
+      "memory": {
+        "base": "ecx",
+        "index": "",
+        "scale": 1,
+        "displacement": 0
+      },
+      "domain": "driver",
+      "module_name": "win32k.sys",
+      "preferred_base": 2684354560,
+      "instruction_relocations": [],
+      "module": {
+        "checksum": 1679705,
+        "image_size": 1650176,
+        "sha256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92"
+      },
+      "source_path": "win32k.sys",
+      "window_bytes": "f00fc10140",
+      "window_size": 5,
+      "suffix_bytes": "40",
+      "suffix_asm": [
+        "inc eax"
+      ],
+      "thunk_rva": 1661600,
+      "thunk_bytes": "9cfa6089e5e8000000005b81ebaa5a1900f74520000100000f85cf000000bf000000008b451801c781ff000001000f82b900000081ff0000ff7f720c81ff000000800f82a500000089fa81e2ff0f000081fafc0f00000f879100000089fac1ea168b0495000030c089c281e29b00000083fa03757881ff000000807307a904000000746989fac1ea0a81e2fcff3f008b82000000c089c281e21b06000083fa03754b81ff000000807307a904000000743c2500f0ffff3d0000000273303d00000a0072073d0000100072228b0789c203551c9c5989451c891781e1d50800008165202af7ffff094d20619deb18c783f4090b00f00fc101c683f8090b0040619de94faef1ff40e94eaef1ff"
+    },
+    {
+      "rva": 221683,
+      "window_size": 7,
+      "patch_size": 7,
+      "window_bytes": "0fc80fcac1e808",
+      "original_base": 2684354560,
+      "relocations": [],
+      "ir": [
+        {
+          "rva": 221683,
+          "size": 2,
+          "bytes": "0fc8",
+          "op": "bswap",
+          "args": [
+            {
+              "kind": "reg",
+              "name": "eax",
+              "family": "eax",
+              "shift": 0,
+              "width": 4
+            }
+          ],
+          "relocations": [],
+          "locked": false,
+          "imm_offset": 0,
+          "disp_offset": 0
+        },
+        {
+          "rva": 221685,
+          "size": 2,
+          "bytes": "0fca",
+          "op": "bswap",
+          "args": [
+            {
+              "kind": "reg",
+              "name": "edx",
+              "family": "edx",
+              "shift": 0,
+              "width": 4
+            }
+          ],
+          "relocations": [],
+          "locked": false,
+          "imm_offset": 0,
+          "disp_offset": 0
+        },
+        {
+          "rva": 221687,
+          "size": 3,
+          "bytes": "c1e808",
+          "op": "shr",
+          "args": [
+            {
+              "kind": "reg",
+              "name": "eax",
+              "family": "eax",
+              "shift": 0,
+              "width": 4
+            },
+            {
+              "kind": "imm",
+              "value": 8,
+              "width": 1
+            }
+          ],
+          "relocations": [],
+          "locked": false,
+          "imm_offset": 2,
+          "disp_offset": 0
+        }
+      ],
+      "optimized_instruction_rvas": [
+        221683,
+        221685
+      ],
+      "op": "bswap_block",
+      "thunk_rva": 1663984,
+      "thunk_bytes": "86f2c1c21086f286e0c1c01086e0c1e808e9f4fde9ff9090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+      "v41_optimization": "register_only_bswap"
+    },
+    {
+      "rva": 221718,
+      "window_size": 5,
+      "patch_size": 5,
+      "window_bytes": "0fc8c1e808",
+      "original_base": 2684354560,
+      "relocations": [],
+      "ir": [
+        {
+          "rva": 221718,
+          "size": 2,
+          "bytes": "0fc8",
+          "op": "bswap",
+          "args": [
+            {
+              "kind": "reg",
+              "name": "eax",
+              "family": "eax",
+              "shift": 0,
+              "width": 4
+            }
+          ],
+          "relocations": [],
+          "locked": false,
+          "imm_offset": 0,
+          "disp_offset": 0
+        },
+        {
+          "rva": 221720,
+          "size": 3,
+          "bytes": "c1e808",
+          "op": "shr",
+          "args": [
+            {
+              "kind": "reg",
+              "name": "eax",
+              "family": "eax",
+              "shift": 0,
+              "width": 4
+            },
+            {
+              "kind": "imm",
+              "value": 8,
+              "width": 1
+            }
+          ],
+          "relocations": [],
+          "locked": false,
+          "imm_offset": 2,
+          "disp_offset": 0
+        }
+      ],
+      "optimized_instruction_rvas": [
+        221718
+      ],
+      "op": "bswap_block",
+      "thunk_rva": 1664224,
+      "thunk_bytes": "86e0c1c01086e0c1e808e92cfde9ff9090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090909090",
+      "v41_optimization": "register_only_bswap"
+    },
+    {
+      "rva": 518628,
+      "window_size": 9,
+      "patch_size": 5,
+      "window_bytes": "ba00000000f00fb111",
+      "original_base": 2684354560,
+      "relocations": [],
+      "ir": [
+        {
+          "rva": 518628,
+          "size": 5,
+          "bytes": "ba00000000",
+          "op": "mov",
+          "args": [
+            {
+              "kind": "reg",
+              "name": "edx",
+              "family": "edx",
+              "shift": 0,
+              "width": 4
+            },
+            {
+              "kind": "imm",
+              "value": 0,
+              "width": 4
+            }
+          ],
+          "relocations": [],
+          "locked": false,
+          "imm_offset": 1,
+          "disp_offset": 0
+        },
+        {
+          "rva": 518633,
+          "size": 4,
+          "bytes": "f00fb111",
+          "op": "cmpxchg",
+          "args": [
+            {
+              "kind": "mem",
+              "base": "ecx",
+              "index": "",
+              "scale": 1,
+              "disp": 0,
+              "width": 4,
+              "segment": ""
+            },
+            {
+              "kind": "reg",
+              "name": "edx",
+              "family": "edx",
+              "shift": 0,
+              "width": 4
+            }
+          ],
+          "relocations": [],
+          "locked": true,
+          "imm_offset": 0,
+          "disp_offset": 0
+        }
+      ],
+      "optimized_instruction_rvas": [
+        518633
+      ],
+      "op": "bswap_block",
+      "thunk_rva": 1664448,
+      "thunk_bytes": "6a006a009cfa6089e583ec60e8000000005b81ebd1651900f74520000100000f8595020000fc89ee8d7ddcb909000000f3a58345e80cc745c000000000b8000000008945f0bf000000008b45f401c781ff000001000f825f02000081ff0000ff7f720c81ff000000800f824b0200008d45a08d570439c2760b8d452c39c70f823602000089fa81e2ff0f000081fafc0f00000f872202000089fac1ea168b0495000030c0a9010000000f840b020000a9980000000f8500020000a9020000000f84f501000081ff00000080730ba9040000000f84e201000089fac1ea0a81e2fcff3f008b82000000c0a9010000000f84c6010000a9180000000f85bb01000089c281e20306000083fa030f85aa01000081ff00000080730ba9040000000f84970100002500f0ffff3d000000020f83870100003d00000a00720b3d000010000f8275010000897dc4bf000000008b45f401c781ff000001000f825c01000081ff0000ff7f720c81ff000000800f82480100008d45a08d570439c2760b8d452c39c70f823301000089fa81e2ff0f000081fafc0f00000f871f01000089fac1ea168b0495000030c0a9010000000f8408010000a9980000000f85fd00000081ff00000080730ba9040000000f84ea00000089fac1ea0a81e2fcff3f008b82000000c0a9010000000f84ce000000a9180000000f85c300000081ff00000080730ba9040000000f84b00000002500f0ffff3d000000020f83a00000003d00000a00720b3d000010000f828e0000008b078945cc8b45f88b55cc39d09c8f45d875058b45f0eb068b45cc8945f88945c8c745c0010000008b45d825d50800008165fc2af7ffff0945fceb00837dc00074088b7dc48b45c889078b45dc8945008b45e08945048b45e48945088b45ec8945108b45f08945148b45f48945188b45f889451c8b45fc8945208b45e889452889ec619d8d6424045ce97381eeffc783e4e90700ba000000c683e8e907000089ec619d8d642408e94c81eeff"
+    },
+    {
+      "rva": 518751,
+      "window_size": 9,
+      "patch_size": 5,
+      "window_bytes": "ba00000000f00fb111",
+      "original_base": 2684354560,
+      "relocations": [],
+      "ir": [
+        {
+          "rva": 518751,
+          "size": 5,
+          "bytes": "ba00000000",
+          "op": "mov",
+          "args": [
+            {
+              "kind": "reg",
+              "name": "edx",
+              "family": "edx",
+              "shift": 0,
+              "width": 4
+            },
+            {
+              "kind": "imm",
+              "value": 0,
+              "width": 4
+            }
+          ],
+          "relocations": [],
+          "locked": false,
+          "imm_offset": 1,
+          "disp_offset": 0
+        },
+        {
+          "rva": 518756,
+          "size": 4,
+          "bytes": "f00fb111",
+          "op": "cmpxchg",
+          "args": [
+            {
+              "kind": "mem",
+              "base": "ecx",
+              "index": "",
+              "scale": 1,
+              "disp": 0,
+              "width": 4,
+              "segment": ""
+            },
+            {
+              "kind": "reg",
+              "name": "edx",
+              "family": "edx",
+              "shift": 0,
+              "width": 4
+            }
+          ],
+          "relocations": [],
+          "locked": true,
+          "imm_offset": 0,
+          "disp_offset": 0
+        }
+      ],
+      "optimized_instruction_rvas": [
+        518756
+      ],
+      "op": "bswap_block",
+      "thunk_rva": 1665184,
+      "thunk_bytes": "6a006a009cfa6089e583ec60e8000000005b81ebb1681900f74520000100000f8595020000fc89ee8d7ddcb909000000f3a58345e80cc745c000000000b8000000008945f0bf000000008b45f401c781ff000001000f825f02000081ff0000ff7f720c81ff000000800f824b0200008d45a08d570439c2760b8d452c39c70f823602000089fa81e2ff0f000081fafc0f00000f872202000089fac1ea168b0495000030c0a9010000000f840b020000a9980000000f8500020000a9020000000f84f501000081ff00000080730ba9040000000f84e201000089fac1ea0a81e2fcff3f008b82000000c0a9010000000f84c6010000a9180000000f85bb01000089c281e20306000083fa030f85aa01000081ff00000080730ba9040000000f84970100002500f0ffff3d000000020f83870100003d00000a00720b3d000010000f8275010000897dc4bf000000008b45f401c781ff000001000f825c01000081ff0000ff7f720c81ff000000800f82480100008d45a08d570439c2760b8d452c39c70f823301000089fa81e2ff0f000081fafc0f00000f871f01000089fac1ea168b0495000030c0a9010000000f8408010000a9980000000f85fd00000081ff00000080730ba9040000000f84ea00000089fac1ea0a81e2fcff3f008b82000000c0a9010000000f84ce000000a9180000000f85c300000081ff00000080730ba9040000000f84b00000002500f0ffff3d000000020f83a00000003d00000a00720b3d000010000f828e0000008b078945cc8b45f88b55cc39d09c8f45d875058b45f0eb068b45cc8945f88945c8c745c0010000008b45d825d50800008165fc2af7ffff0945fceb00837dc00074088b7dc48b45c889078b45dc8945008b45e08945048b45e48945088b45ec8945108b45f08945148b45f48945188b45f889451c8b45fc8945208b45e889452889ec619d8d6424045ce90e7feeffc7835fea0700ba000000c68363ea07000089ec619d8d642408e9e77eeeff"
+    }
+  ],
+  "entry_rva": 1665968,
+  "original_entry_rva": 1574998,
+  "cpu_count_iat": 1661916,
+  "flags_rva": 1665920,
+  "native_ud_aliases": [],
+  "native_add_audit": [
+    {
+      "rva": 81024,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 218642,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 298120,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 301244,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 314243,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 349987,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 350295,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 351139,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 403563,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 403603,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 424736,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 430727,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 461515,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 471417,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 471457,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474211,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474297,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474316,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474467,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474486,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474601,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474687,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474706,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474742,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474761,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474883,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 474902,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 513590,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 517247,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 546963,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 547029,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 547304,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 551930,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 569101,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 569134,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 640650,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 640836,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 641879,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 642611,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 662910,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 709906,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 710008,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    },
+    {
+      "rva": 723444,
+      "bytes": "f00fc101",
+      "proof": {
+        "proved": false,
+        "kind": "all_paths_nonfaulting_full_kill",
+        "source_register": "eax",
+        "kill_rvas": [],
+        "instructions": [],
+        "reasons": [
+          "Old value is read"
+        ]
+      },
+      "applied": false
+    }
+  ],
+  "bswap_total": 3,
+  "bswap_pending": [],
+  "operations_pending": [],
+  "selector": "One family-3 / uniprocessor selection at module entry; exact two-pass byte guards",
+  "overlay_policy": "Preserved at original file offsets",
+  "old_source_sha256": "3ed46c1f72aee63719f50cd04b009c99718726c91fd9d96b3596cddae88bc0ac",
+  "source_sha256": "4153f8d6a709491533dfecdf15f4f586a1cdd799f11398768cf6f7d1699c5bb1",
+  "v41_updates": [
+    {
+      "rva": 221683,
+      "kind": "register_only_bswap",
+      "plan": {
+        "rva": 221683,
+        "window_size": 7,
+        "patch_size": 7,
+        "window_bytes": "0fc80fcac1e808",
+        "original_base": 2684354560,
+        "relocations": [],
+        "ir": [
+          {
+            "rva": 221683,
+            "size": 2,
+            "bytes": "0fc8",
+            "op": "bswap",
+            "args": [
+              {
+                "kind": "reg",
+                "name": "eax",
+                "family": "eax",
+                "shift": 0,
+                "width": 4
+              }
+            ],
+            "relocations": [],
+            "locked": false,
+            "imm_offset": 0,
+            "disp_offset": 0
+          },
+          {
+            "rva": 221685,
+            "size": 2,
+            "bytes": "0fca",
+            "op": "bswap",
+            "args": [
+              {
+                "kind": "reg",
+                "name": "edx",
+                "family": "edx",
+                "shift": 0,
+                "width": 4
+              }
+            ],
+            "relocations": [],
+            "locked": false,
+            "imm_offset": 0,
+            "disp_offset": 0
+          },
+          {
+            "rva": 221687,
+            "size": 3,
+            "bytes": "c1e808",
+            "op": "shr",
+            "args": [
+              {
+                "kind": "reg",
+                "name": "eax",
+                "family": "eax",
+                "shift": 0,
+                "width": 4
+              },
+              {
+                "kind": "imm",
+                "value": 8,
+                "width": 1
+              }
+            ],
+            "relocations": [],
+            "locked": false,
+            "imm_offset": 2,
+            "disp_offset": 0
+          }
+        ],
+        "optimized_instruction_rvas": [
+          221683,
+          221685
+        ],
+        "op": "bswap_block",
+        "thunk_rva": 1663984,
+        "thunk_bytes": "6a006a009cfa6089e583ec50e8000000005b81eb01641900f74520000100000f859b000000fc89ee8d7ddcb909000000f3a58345e80c8b45f886e0c1c01086e08945f88b45f086e0c1c01086e08945f08b45f8ff75fc812424fffcffff9dc1e8089c8f45d88945f88b45d825d50800008165fc2af7ffff0945fceb008b45dc8945008b45e08945048b45e48945088b45ec8945108b45f08945148b45f48945188b45f889451c8b45fc8945208b45e889452889ec619d8d6424045ce94afde9ffc783f36103000fc80fca66c783f7610300c1e8c683f96103000889ec619d8d642408e91cfde9ff"
+      },
+      "thunk_rva": 1663984,
+      "old_thunk_size": 231,
+      "new_code_size": 22,
+      "reserved_size": 231,
+      "code": "86f2c1c21086f286e0c1c01086e0c1e808e9f4fde9ff",
+      "assembly": [
+        "xchg dl,dh",
+        "rol edx,16",
+        "xchg dl,dh",
+        "xchg al,ah",
+        "rol eax,16",
+        "xchg al,ah",
+        "shr eax,8",
+        "jmp 221690"
+      ]
+    },
+    {
+      "rva": 221718,
+      "kind": "register_only_bswap",
+      "plan": {
+        "rva": 221718,
+        "window_size": 5,
+        "patch_size": 5,
+        "window_bytes": "0fc8c1e808",
+        "original_base": 2684354560,
+        "relocations": [],
+        "ir": [
+          {
+            "rva": 221718,
+            "size": 2,
+            "bytes": "0fc8",
+            "op": "bswap",
+            "args": [
+              {
+                "kind": "reg",
+                "name": "eax",
+                "family": "eax",
+                "shift": 0,
+                "width": 4
+              }
+            ],
+            "relocations": [],
+            "locked": false,
+            "imm_offset": 0,
+            "disp_offset": 0
+          },
+          {
+            "rva": 221720,
+            "size": 3,
+            "bytes": "c1e808",
+            "op": "shr",
+            "args": [
+              {
+                "kind": "reg",
+                "name": "eax",
+                "family": "eax",
+                "shift": 0,
+                "width": 4
+              },
+              {
+                "kind": "imm",
+                "value": 8,
+                "width": 1
+              }
+            ],
+            "relocations": [],
+            "locked": false,
+            "imm_offset": 2,
+            "disp_offset": 0
+          }
+        ],
+        "optimized_instruction_rvas": [
+          221718
+        ],
+        "op": "bswap_block",
+        "thunk_rva": 1664224,
+        "thunk_bytes": "6a006a009cfa6089e583ec50e8000000005b81ebf1641900f74520000100000f858e000000fc89ee8d7ddcb909000000f3a58345e80c8b45f886e0c1c01086e08945f88b45f8ff75fc812424fffcffff9dc1e8089c8f45d88945f88b45d825d50800008165fc2af7ffff0945fceb008b45dc8945008b45e08945048b45e48945088b45ec8945108b45f08945148b45f48945188b45f889451c8b45fc8945208b45e889452889ec619d8d6424045ce988fce9ffc783166203000fc8c1e8c6831a6203000889ec619d8d642408e965fce9ff"
+      },
+      "thunk_rva": 1664224,
+      "old_thunk_size": 209,
+      "new_code_size": 15,
+      "reserved_size": 209,
+      "code": "86e0c1c01086e0c1e808e92cfde9ff",
+      "assembly": [
+        "xchg al,ah",
+        "rol eax,16",
+        "xchg al,ah",
+        "shr eax,8",
+        "jmp 221723"
+      ]
+    }
+  ],
+  "allowed_delta_file_ranges": [
+    [
+      1663984,
+      1664215
+    ],
+    [
+      1664224,
+      1664433
+    ],
+    [
+      304,
+      308
+    ]
+  ],
+  "cas_extension": {
+    "entry_rva": 1669600,
+    "original_entry_rva": 1665968,
+    "selector_size": 634,
+    "checksum_pair_rvas": {
+      "ntoskrnl.exe": 1669572,
+      "ntkrnlmp.exe": 1669580
+    },
+    "plans": [
+      {
+        "rva": 42825,
+        "mode": "or_bit0",
+        "helper_rva": 1668976,
+        "helper_bytes": "8b04248d40018904249f0f90c089c289e025ff0f000083f8400f82f000000081f9000000800f82e400000083f9fc0f87db000000f7c1030000000f85cf00000089c829e083c05025ff0f00003d800000000f82b80000008b44240483c80192047f9e8b4424049cfa6089e58b7d18f74520000100000f858c00000081ff000000c0720881ff000040c0727c89fac1ea168b0495000030c0259f00000083f803756689fac1ea0a81e2fcff3f008b82000000c089c281e21f06000083fa0375482500f0ffff3d00000002733c3d00000a0072073d00001000722e8b078b551c39c29c597507f00fba2f00eb04f0830f0089451c81e1d50800008165202af7ffff094d20619dc20400619dff255c4b16a08b44240483c80192047f9e8b442404ff255c4b16a0",
+        "helper_size": 292,
+        "helper_asm": [
+          "mov eax,[esp]",
+          "lea eax,[eax+1]",
+          "mov [esp],eax",
+          "lahf",
+          "seto al",
+          "mov edx,eax",
+          "mov eax,esp",
+          "and eax,0xfff",
+          "cmp eax,64",
+          "jb cold_pre",
+          "cmp ecx,0x80000000",
+          "jb cold_pre",
+          "cmp ecx,0xfffffffc",
+          "ja cold_pre",
+          "test ecx,3",
+          "jnz cold_pre",
+          "mov eax,ecx",
+          "sub eax,esp",
+          "add eax,80",
+          "and eax,0xfff",
+          "cmp eax,128",
+          "jb cold_pre",
+          "mov eax,[esp+4]",
+          "or eax,1",
+          "xchg eax,edx",
+          "add al,0x7f",
+          "sahf",
+          "mov eax,[esp+4]",
+          "pushfd",
+          "cli",
+          "pushad",
+          "mov ebp,esp",
+          "mov edi,[ebp+24]",
+          "test dword ptr [ebp+32],0x100",
+          "jnz cold",
+          "cmp edi,0xc0000000",
+          "jb map_ok",
+          "cmp edi,0xc0400000",
+          "jb cold",
+          "map_ok:",
+          "mov edx,edi",
+          "shr edx,22",
+          "mov eax,[edx*4+0xc0300000]",
+          "and eax,0x9f",
+          "cmp eax,3",
+          "jne cold",
+          "mov edx,edi",
+          "shr edx,10",
+          "and edx,0x3ffffc",
+          "mov eax,[edx+0xc0000000]",
+          "mov edx,eax",
+          "and edx,0x61f",
+          "cmp edx,3",
+          "jne cold",
+          "and eax,0xfffff000",
+          "cmp eax,0x2000000",
+          "jae cold",
+          "cmp eax,0xa0000",
+          "jb ram_ok",
+          "cmp eax,0x100000",
+          "jb cold",
+          "ram_ok:",
+          "mov eax,[edi]",
+          "mov edx,[ebp+28]",
+          "cmp edx,eax",
+          "pushfd",
+          "pop ecx",
+          "jne mismatch",
+          "lock bts dword ptr [edi],0",
+          "jmp commit",
+          "mismatch:",
+          "lock or dword ptr [edi],0",
+          "commit:",
+          "mov [ebp+28],eax",
+          "and ecx,2261",
+          "and dword ptr [ebp+32],4294965034",
+          "or [ebp+32],ecx",
+          "popad",
+          "popfd",
+          "ret 4",
+          "cold:",
+          "popad",
+          "popfd",
+          "jmp dword ptr [2685815644]",
+          "cold_pre:",
+          "mov eax,[esp+4]",
+          "or eax,1",
+          "xchg eax,edx",
+          "add al,0x7f",
+          "sahf",
+          "mov eax,[esp+4]",
+          "jmp dword ptr [2685815644]"
+        ],
+        "flag_rva": 1668960,
+        "guards": [
+          {
+            "rva": 42808,
+            "window_size": 28,
+            "window_bytes": "8b46088b0e8bd05083ca0183c10489560cff155c4b16a03b46087507",
+            "original_base": 2684354560,
+            "relocations": [
+              42827
+            ]
+          }
+        ],
+        "return_rva": 42831,
+        "new_relocations": [
+          1669243,
+          1669264
+        ]
+      },
+      {
+        "rva": 730519,
+        "mode": "one",
+        "helper_rva": 1669280,
+        "helper_bytes": "8b04248d40018904249f0f90c089c289e025ff0f000083f8400f82f100000081f9000000800f82e500000083f9fc0f87dc000000f7c1030000000f85d000000089c829e083c05025ff0f00003d800000000f82b900000089d0ba01000000047f9e8b4424049cfa6089e58b7d18f74520000100000f858e00000081ff000000c0720881ff000040c0727e89fac1ea168b0495000030c0259f00000083f803756889fac1ea0a81e2fcff3f008b82000000c089c281e21f06000083fa03754a2500f0ffff3d00000002733e3d00000a0072073d0000100072308b078b551c39c29c597509ba010000008717eb04f0830f0089451c81e1d50800008165202af7ffff094d20619dc20400619dff255c4b16a089d0ba01000000047f9e8b442404ff255c4b16a0",
+        "helper_size": 292,
+        "helper_asm": [
+          "mov eax,[esp]",
+          "lea eax,[eax+1]",
+          "mov [esp],eax",
+          "lahf",
+          "seto al",
+          "mov edx,eax",
+          "mov eax,esp",
+          "and eax,0xfff",
+          "cmp eax,64",
+          "jb cold_pre",
+          "cmp ecx,0x80000000",
+          "jb cold_pre",
+          "cmp ecx,0xfffffffc",
+          "ja cold_pre",
+          "test ecx,3",
+          "jnz cold_pre",
+          "mov eax,ecx",
+          "sub eax,esp",
+          "add eax,80",
+          "and eax,0xfff",
+          "cmp eax,128",
+          "jb cold_pre",
+          "mov eax,edx",
+          "mov edx,1",
+          "add al,0x7f",
+          "sahf",
+          "mov eax,[esp+4]",
+          "pushfd",
+          "cli",
+          "pushad",
+          "mov ebp,esp",
+          "mov edi,[ebp+24]",
+          "test dword ptr [ebp+32],0x100",
+          "jnz cold",
+          "cmp edi,0xc0000000",
+          "jb map_ok",
+          "cmp edi,0xc0400000",
+          "jb cold",
+          "map_ok:",
+          "mov edx,edi",
+          "shr edx,22",
+          "mov eax,[edx*4+0xc0300000]",
+          "and eax,0x9f",
+          "cmp eax,3",
+          "jne cold",
+          "mov edx,edi",
+          "shr edx,10",
+          "and edx,0x3ffffc",
+          "mov eax,[edx+0xc0000000]",
+          "mov edx,eax",
+          "and edx,0x61f",
+          "cmp edx,3",
+          "jne cold",
+          "and eax,0xfffff000",
+          "cmp eax,0x2000000",
+          "jae cold",
+          "cmp eax,0xa0000",
+          "jb ram_ok",
+          "cmp eax,0x100000",
+          "jb cold",
+          "ram_ok:",
+          "mov eax,[edi]",
+          "mov edx,[ebp+28]",
+          "cmp edx,eax",
+          "pushfd",
+          "pop ecx",
+          "jne mismatch",
+          "mov edx,1",
+          "xchg [edi],edx",
+          "jmp commit",
+          "mismatch:",
+          "lock or dword ptr [edi],0",
+          "commit:",
+          "mov [ebp+28],eax",
+          "and ecx,2261",
+          "and dword ptr [ebp+32],4294965034",
+          "or [ebp+32],ecx",
+          "popad",
+          "popfd",
+          "ret 4",
+          "cold:",
+          "popad",
+          "popfd",
+          "jmp dword ptr [2685815644]",
+          "cold_pre:",
+          "mov eax,edx",
+          "mov edx,1",
+          "add al,0x7f",
+          "sahf",
+          "mov eax,[esp+4]",
+          "jmp dword ptr [2685815644]"
+        ],
+        "flag_rva": 1669268,
+        "guards": [
+          {
+            "rva": 730513,
+            "window_size": 12,
+            "window_bytes": "536a015a8bceff155c4b16a0",
+            "original_base": 2684354560,
+            "relocations": [
+              730521
+            ]
+          }
+        ],
+        "return_rva": 730525,
+        "new_relocations": [
+          1669548,
+          1669568
+        ]
+      }
+    ],
+    "cas_iat_rva": 1461084,
+    "new_relocations": [
+      1669243,
+      1669264,
+      1669548,
+      1669568
+    ],
+    "relocation_directory_rva": 1670236,
+    "old_relocations_preserved": true,
+    "old_image_size": 1668960,
+    "scope": "Exact normal-entry Win32k callers with valid previously pushed stack arguments; debug/single-step and corrupt kernel stacks are excluded",
+    "fault_policy": "Retain caller stores/PUSH/CALL PCs, fix return word before any pointer access, preserve original kernel-CAS data-fault context on cold paths"
+  },
+  "v57_checksum_pairs": [
+    {
+      "rva": 1669572,
+      "old": [
+        3900506,
+        4291066789
+      ],
+      "new": [
+        3890351,
+        4291076944
+      ]
+    },
+    {
+      "rva": 1669580,
+      "old": [
+        3820763,
+        4291146532
+      ],
+      "new": [
+        3857806,
+        4291109489
+      ]
+    }
+  ]
+}

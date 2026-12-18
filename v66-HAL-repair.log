@@ -1,0 +1,10 @@
+Delta 268435456 bytes read; 1120 changed blocks
+Delta 536870912 bytes read; 1120 changed blocks
+Delta 805306368 bytes read; 1123 changed blocks
+Delta 1073741824 bytes read; 10509 changed blocks
+Delta 1342177280 bytes read; 11278 changed blocks
+Delta 1610612736 bytes read; 11278 changed blocks
+Delta 1879048192 bytes read; 11278 changed blocks
+Delta 2147483648 bytes read; 11278 changed blocks
+Delta verified 11278 12991941
+HAL relocated, unchanged SHA256: 7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a clusters [19307, 19308] -> [2371, 2372]

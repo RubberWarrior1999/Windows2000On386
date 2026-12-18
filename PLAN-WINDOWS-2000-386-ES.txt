@@ -1,0 +1,312 @@
+PLAN EXPERIMENTAL: WINDOWS 2000 EN AM386DX40
+Actualizado: 7 de octubre de 2026
+Estado: hay ISOs experimentales v1–v7 y arranque de Setup acreditado sobre
+Am386DX40 real emulado. La partición de exactamente 2048 MiB se formateó
+en FAT16 y la v6 terminó la copia de archivos. Se confirmó después un bucle
+del shim al cargar HIVESYS.INF: PTE de kernel MP con Write de software y
+Dirty, pero sin RW de hardware. La v7 corrige esa comprobación restringida.
+Pasaron 12.276 pruebas de instrucciones/guardas y 384 comprobaciones
+adicionales de permisos sin modificaciones de PDE/PTE. La VM v7 se abrió
+con una copia del disco v6 detenido. Se conservan ISOs, discos y diagnósticos
+anteriores. XADD/CMPXCHG/BSWAP e INVLPG continúan cubiertos; BSWAP aún
+no se acredita ejecutado en la instalación real. No se acredita todavía
+instalación completa ni arranque del sistema instalado.
+Estado detallado: ITERACION-7-ESTADO-ES.txt y reports/iteration7-*.json.
+
+PROPUESTA
+
+Construir una adaptación propia de Windows 2000 basada en el diseño final de NT4
+v12: correcciones tempranas de arranque, un manejador restringido de instrucciones
+inválidas (#UD) en el kernel y tratamiento explícito de paginación/COW. Complementar
+con sustituciones directas de rutinas, como en Me, donde eviten excepciones frecuentes.
+Primero un único procesador, kernel UP, HAL Standard PC, paginación convencional
+de 4 KiB y 387. No prometer soporte general de 486, SMP ni protección de supervisor
+completa por el hecho de conseguir escritorio.
+
+1. EVIDENCIA REUTILIZABLE
+
+NT4: la memoria final acredita escritorio y System Properties con NT 4.00.1381,
+80386-D1 y 31,932 KB, sobre Am386DX40 + 387 en 86Box. El informe anterior que
+decía installation_completed=false correspondía a una captura de Setup anterior.
+La versión final SP6a no quedó certificada. El diseño v12 incorporó:
+ - XADD, CMPXCHG e INVLPG atendidos en #UD, con sitios y bytes exactos permitidos.
+ - BSWAP de VGA, WIN32K y otras rutas autorizadas.
+ - Soporte de operandos paginados y COW, tanto usuario como supervisor.
+ - Privatización anticipada de ciertas páginas COW mediante MmAccessFault.
+ - Operandos de usuario válidos usados por código de kernel, incluidos campos TEB.
+ - Identificación de módulos en su base real, no direcciones absolutas fijas.
+ - Atención a la permanencia del shim en RAM y a la carga de relocaciones.
+Fuente local: ../nt4-386-audit/documentation/PARCHE-NT4-386-ES.md
+Evidencia final: ../nt4-386-audit/documentation/evidence/desktop-observation.json
+
+Me: llegó a escritorio normal y reinició sobre Am386DX40 + 387 + 32 MB. Las 72
+instancias incompatibles históricas fueron 41 CMPXCHG, 16 XADD y 15 BSWAP; son
+recuentos de aquel parche, no de Windows 2000. Aporta:
+ - Helpers privilegiados de operaciones atómicas con una CPU.
+ - Redirección de DLL de usuario a API Interlocked previamente compatibles.
+ - Reconstrucción correcta de banderas en trampolines inline.
+ - Validación de instrucciones desplazadas, saltos, relocaciones y contratos API.
+ - Distinción entre extracción correcta de archivos e instalación completa.
+ - Detección AC/CPUID real y etiqueta automática; no falsificar familia o fabricante.
+La ISO reciente de Me no integra todas las reparaciones históricas de ejecución.
+Fuente local: ../386-windows-patch-documentation/Windows-Me-386-ES.md
+
+Reutilizar semántica, generadores y pruebas como referencias; NO trasladar RVA,
+offsets, marcos de excepción, campos KPCR ni binarios completos entre versiones.
+No sustituir el kernel de Windows 2000 por el de NT4 ni VxD de Me.
+
+2. MEDIO LOCAL EXAMINADO
+
+Archivo: C:\Users\user\Downloads\Windows 2000 (SP4).iso
+Tamaño: 594,280,448 bytes
+SHA256: 75ae5e4980e074377d3f0c2ab2e82dff0e3f80400da13c8e2d5a1479d2ccda1f
+Tiene catálogo El Torito y árbol Joliet. El medio original se conserva intacto;
+se probaron clones modificados v1–v4.
+Se extrajeron 30 entradas seleccionadas de I386, SYSTEM32 y UNIPROC; la selección
+no constituye una extracción ni un inventario completo del CD.
+
+Versiones observadas:
+ - NTOSKRNL/NTKRNLMP: 5.0.2195.7376.
+ - HAL Standard PC: 5.0.2195.6655.
+ - NTDLL: 5.0.2195.7027.
+ - KERNEL32: 5.0.2195.7135.
+ - WIN32K de UNIPROC: 5.0.2195.7397.
+ - TCPIP: 5.0.2195.7162.
+Estas versiones deben fijarse por hash. El nombre SP4 de la ISO no implica que
+todos los componentes tengan una única revisión ni prueba su procedencia exacta.
+
+Hallazgos concretos:
+ - SETUPLDR.BIN contiene el mensaje de rechazo de 386 en file offset 0x37838:
+   "Windows 2000 requires an 80486 or later processor."
+   Este offset apunta al TEXTO. La auditoría posterior localizó JE en 0x1F2C6,
+   bytes 74 0B, después de CALL al detector AC de 0x28FD8 y TEST AL,AL.
+   AL=0 salta a 0x1F2D3; AL!=0 entra al rechazo en 0x1F2C8 (mensaje 0x236D).
+   Bypass candidato: 74 0B -> EB 0B. No aplicado a ningún archivo/ISO.
+   Véanse RAMA-SETUPLDR-386-ES.txt y reports/setupldr-386-gate.json: 12 casos
+   detector+rama y 512 casos de AL en Unicorn. La restricción AC del 386 fue
+   modelada explícitamente; todavía no se acredita arranque real en 386.
+ - TXTSETUP.SIF: e_isa_up = "Standard PC"; la asociación usa hal.dll.
+   ACPIEnable=2 figura en la fuente. Confirmar selección efectiva en RAM/invitado.
+ - KERNEL32.InterlockedCompareExchange entra en RVA 0xB5FC y ejecuta
+   LOCK CMPXCHG [ECX],EDX en 0xB608. InterlockedExchangeAdd entra en 0xB610 y
+   ejecuta LOCK XADD [ECX],EAX en 0xB618.
+ - NTOSKRNL.InterlockedCompareExchange contiene CMPXCHG en RVA 0x64254;
+   InterlockedExchangeAdd contiene XADD en 0x642AC.
+ - ExInterlockedCompareExchange64 tiene CMPXCHG8B en 0x6426E. Cerca, desde
+   0x64278, hay una secuencia compatible: PUSHFD/CLI, dos comparaciones de 32
+   bits, escrituras de ambas mitades o retorno del valor antiguo, POPFD.
+   Es un candidato a fallback nativo. Su presencia no demuestra que el detector
+   lo seleccione en 386 ni que todo su contrato esté validado.
+ - ProbeForWrite, export RVA 0x95CA4, contiene lectura/escritura de un byte de cada
+   página en 0x95CDB/0x95CDD. Es evidencia directa para revisar el mismo problema
+   de escritura de supervisor sobre páginas compartidas que apareció en NT4.
+ - I386/NTDLL, SYSTEM32/NTDLL y UNIPROC/NTDLL coinciden por SHA256 en esta ISO.
+   Los KERNEL32 de I386 y UNIPROC tienen la misma versión pero DISTINTO hash.
+   La instalación puede escoger otra variante: registrar lo instalado realmente.
+
+Inventario preliminar, columnas XADD / CMPXCHG / INVLPG / BSWAP / CMPXCHG8B:
+ NTOSKRNL UP             369 / 126 / 44 /  3 / 7
+ NTKRNLMP                356 /  27 /  4 /  3 / 7
+ NTDLL                   82 /  11 /  0 /  3 / 3
+ KERNEL32                 3 /   2 /  0 /  0 / 0
+ NTFS                   103 /   2 /  0 /  0 / 0
+ WIN32K UNIPROC           43 /   2 /  0 /  3 / 0
+ CSRSRV                  11 /   0 /  0 /  0 / 0
+ VGA                      0 /   0 /  0 / 13 / 0
+ TCPIP                  245 /   1 /  0 / 15 / 1
+
+Son CANDIDATOS de desensamblado lineal de secciones ejecutables. Pueden incluir
+datos, límites de instrucción incorrectos o rutas opcionales. NO son número de
+parches necesarios ni fallos observados. Hay también candidatos CPUID, CR4,
+WBINVD, instrucciones de MSR, FXSAVE y otros: demostrar sus guardas de capacidad
+antes de intervenir. Este escáner no clasifica exhaustivamente todas las SSE.
+No se examinó el contenido completo de SP4.CAB/DRIVER.CAB ni el WIN32K MP.
+No se analizó como PE el código mixto de SETUPLDR, NTLDR y NTDETECT.
+
+3. CONFIGURACIÓN INICIAL Y CONTROLES
+
+Crear VM y disco nuevos, conservando los definitivos de NT4 y Me. La primera
+configuración debe reproducir Am386DX40, 387, una CPU, ASUS 386, VGA ISA, IDE ISA,
+32 MiB, sin recompilador y sin sincronización del reloj. Usar el emulador que
+permita registrar excepciones sin añadir instrucciones 486 al modelo 386.
+
+Usar control 486 + 387/FPU y la MISMA fuente Windows 2000 para diferenciar fallos
+del medio, RAM y periféricos de incompatibilidades exclusivas del 386. La prueba
+control no sustituye la instalación directa final en 386. Conservar un control
+Pentium si una ruta requiere contrastar capacidades posteriores al 486.
+
+Planificar HDD IDE de unos 2 GB. Antes de instalar, verificar geometría CMOS,
+capacidad visible, traducción BIOS y que los archivos necesarios para el arranque
+queden accesibles al loader. Un disco grande no garantiza arranque en la BIOS 386.
+Elegir particionado después de esa comprobación. FAT16 puede servir para diagnóstico
+y reparación inicial; probar NTFS como recorrido independiente antes de afirmarlo
+compatible. No confiar en nombres de archivos o rendimiento como prueba de CPU.
+
+32 MiB es el punto de partida del hardware ya demostrado, no una afirmación de
+que Setup de Windows 2000 lo acepte. Si falta RAM, medir/revisar ese rechazo por
+separado. Un control de 64/128 MiB solo procede en una placa/modelo que lo soporte.
+Los límites físicos del shim deben derivarse de la RAM real: no copiar la constante
+de 32 MiB ni las exclusiones específicas de NT4 sin verificarlas.
+
+4. IMPLEMENTACIÓN PROPUESTA POR ETAPAS
+
+Etapa A — fuente, variantes y arranque previo al kernel
+ Completar inventario de los CAB y rutas de sustitución de Setup; localizar las
+ copias que realmente se instalan. Extraer también componentes PAE para identificar
+ la selección y mantenerla desactivada; la primera meta usa NTOSKRNL UP convencional.
+ Auditar la imagen El Torito, SETUPLDR, NTDETECT y NTLDR como código 16/32 bits.
+ Ubicar el detector y la rama que imprime el mensaje 80486; permitir familia 3
+ preservando detección real y las demás comprobaciones. Si usan CMPXCHG/XADD/BSWAP
+ antes del hook #UD, reemplazar esos sitios con rutinas 386 locales.
+ Usar el GRUB4DOS parcheado de NT4 únicamente si se necesita como arranque auxiliar,
+ con hash/configuración exactos y validando su cadena El Torito para esta ISO.
+ No añadirlo por defecto si el arranque propio funciona.
+ Entregable: parche de loader reproducible + traza de llegada a entrada del kernel.
+
+Etapa B — inicialización y HAL
+ Seleccionar Standard PC, una CPU, sin ACPI/APIC/PAE/páginas grandes/PGE/SSE.
+ Localizar rechazo de familia dentro del kernel y sus caminos de bugcheck.
+ Verificar que CPUID solo se ejecute si el bit ID lo permite; familia 3 obtenida
+ mediante detección real. No anunciar CX8/TSC/MSR/FXSR/SSE que el CPU no tenga.
+ Revisar escrituras CR0 y accesos CR4; no confundir #GP con #UD. Saltar instrucciones
+ privilegiadas ausentes requiere estudiar su función, no hacerlas pasar por NOP.
+ Desactivar inicialización opcional de caché mediante INVD/WBINVD solo si se demuestra
+ que es innecesaria en esta configuración; no tocar indiscriminadamente esos sitios.
+ Instalar hook #UD residente suficientemente pronto. Todo sitio incompatible ejecutado
+ antes debe tener reparación directa, también rutas de error y diagnóstico temprano.
+ Entregable: kernel+HAL llegan a una excepción/bugcheck legible, sin cascada recursiva.
+
+Etapa C — shim 386 propio de Windows 2000
+ Recuperar para esta build KTRAP_FRAME, KPCR, modo previo, IRQL, contexto de retorno,
+ KiTrap06, KiPageFault/MmAccessFault y lista de módulos. Usar símbolos exactos si están
+ disponibles; si no, verificar por desensamblado y capturas. Todos los offsets nuevos.
+ Autorizar primero sitios exactos de kernel, HAL y componentes de sesión. Guardas:
+ CPU=386 real; una CPU; identidad del módulo/versión esperada; base real; RVA; bytes;
+ modo y permisos del operando. Lo no autorizado continúa por la excepción nativa.
+ Semántica:
+  XADD: suma al destino, valor antiguo al origen y flags de ADD exactos.
+  CMPXCHG: comparación con acumulador, escritura/retorno y flags de CMP exactos.
+  BSWAP: intercambio de bytes y rotación, preservando todas las banderas originales.
+  INVLPG: recarga conservadora de CR3 en la configuración sin globales/PAE.
+  CMPXCHG8B: preferir fallback nativo comprobado; añadir emulación restringida solo
+   si aparece una ruta indispensable sin alternativa y se valida su contrato de 64 bits.
+ Las operaciones atómicas en RAM se completan con exclusión de interrupciones y una
+ CPU. Esto no proporciona atomicidad SMP ni protege frente a DMA/NMI arbitrarios.
+ No ejecutar CLI desde código de usuario. No tratar MMIO como RAM normal.
+ No generalizar todavía a operandos segmentados, formas 8/16 bits o cruces de página.
+ Registrar y resolver los casos que sean necesarios, sin completarlos parcialmente.
+
+Etapa D — paginación y ausencia de protección de escritura de supervisor
+ Esta etapa debe estar en el primer prototipo funcional, antes de servicios/escritorio.
+ En 386 las escrituras del kernel no tienen la protección de supervisor CR0.WP del
+ 486; las sondas que dependen del fallo de escritura pueden modificar páginas COW
+ compartidas sin privatizarlas. Repetir el diagnóstico NT4 con esta build.
+ Probar páginas presentes RW, ausentes, COW, solo lectura auténtica, direcciones de
+ usuario desde kernel y operandos al borde de página. Revisar PDE Y PTE.
+ Usar el administrador nativo para paginar/privatizar y reintentar el EIP original.
+ No modificar destino, fuente, flags ni EIP antes de resolver el acceso completo.
+ No pedir al administrador paginar desde un IRQL que lo impida; respetar la semántica
+ original de error y las restricciones de memoria no paginada.
+ Adaptar la privatización anticipada de NT4 solo tras verificar ABI y codificación
+ PTE/COW de Windows 2000; las máscaras 0x207/0x205 de NT4 no son especificación portable.
+ Auditar ProbeForWrite, sondas inline y escrituras a buffers de salida en syscalls.
+ El wrapper que ayudó a NT4 no cubre por sí solo páginas residentes/compartidas nuevas,
+ cambios de protección ni todos los drivers. Decidir correcciones adicionales mediante
+ evidencia; no declarar emulación completa de WP.
+ Entregable: dos procesos mantienen variables/handles independientes y reciben
+ errores correctos al escribir buffers de usuario realmente protegidos.
+
+Etapa E — texto, sesión, interfaz y optimización
+ Orden de recorrido: Setup de texto/discos/copia -> primer arranque HDD -> SMSS/NTDLL
+ -> CSRSS/CSRSRV -> WIN32K/VGA -> services/LSASS/Winlogon -> Setup gráfico -> Explorer.
+ Empezar sin red para reducir variables; incorporar TCPIP tras escritorio básico.
+ Conservar checkpoints por hito. Capturar primer #UD/#GP/#PF, módulo, EIP, bytes,
+ registros, trap frame, CR0/CR2/CR3, PDE/PTE y bugcheck; no parchear por pantalla corrupta.
+ Las funciones Interlocked de KERNEL32 son prioridad: después de hacerlas compatibles,
+ otras DLL pueden delegar en ellas siguiendo el método Me y el contrato API real.
+ Si #UD funciona pero consume demasiado tiempo, reemplazar helpers centrales por
+ versiones 386 directas. Mantener #UD para sitios inline restantes y diagnóstico.
+ NTFS y TCPIP tienen muchos candidatos; eso justifica medir frecuencia, no modificar
+ todas las coincidencias de una vez. BSWAP de TCPIP y VGA reaprovecha las pruebas de Me/NT4.
+
+Etapa F — medio instalable reproducible
+ Kernel UP, HAL, loader y cualquier DLL reparada deben integrarse en todas las fuentes
+ que Setup seleccione; también CAB/UNIPROC si son autoridad para esa instalación.
+ Conservar alias ISO9660/Joliet y El Torito, recalcular checksums PE, relocaciones y
+ tamaños correctos. El shim debe ser ejecutable y residente; no usar sección INIT o
+ descartable después del arranque. Verificar el código cargado en RAM.
+ Validar extracción con las herramientas reales de la versión y después copia de
+ Setup. Un extract.exe/expand.exe moderno correcto no acredita Setup antiguo.
+ Instalación completa desde disco vacío en 386, sin reparaciones offline no documentadas,
+ es el criterio del medio final. Una instalación realizada en 486 y movida a 386 es
+ una herramienta de diagnóstico y debe identificarse como tal.
+
+5. PRUEBAS Y CRITERIOS DE ÉXITO
+
+Comparar rutinas con referencia x86 que sí ejecute las instrucciones originales:
+registros, flags, memoria, pila, retorno, igualdad/desigualdad y valores límite.
+Reaprovechar matrices NT4/Me, adaptadas a las variantes nuevas; no sumar sus cifras
+como pruebas de Windows 2000. Verificar que el shim solo contiene instrucciones 386.
+Probar rechazo correcto de sitios, CPU/modo erróneos, bytes distintos y operandos inválidos.
+
+Pruebas de memoria: COW entre dos procesos, página ausente con reintento, usuario leído
+pero no escribible, acceso kernel a TEB, fallo parcial/cruce de página y retorno de error.
+El contenido de las páginas compartidas originales no debe corromperse.
+Pruebas de PE: reubicación a otra base, imports/exports, rangos/tamaños/checksum y
+permanencia del código tras descartar INIT. Confirmar loader de CD y loader instalado.
+
+Hitos acreditados por separado:
+ H0: fuente e identidad del hardware documentadas.
+ H1: entrada al kernel/HAL sin cascada de excepciones.
+ H2: Setup texto y copia terminan; reinicio desde HDD.
+ H3: sesión/servicios, con paginación y COW comprobados.
+ H4: instalación termina y escritorio/Propiedades muestra CPU real.
+ H5: reinicio en frío, escritura/lectura de archivos, aplicaciones básicas, dos procesos
+     concurrentes, archivo de paginación y NTFS; prueba de red al incorporarla.
+ H6: reproducción completa desde la ISO candidata en disco vacío con mismos hashes.
+
+No llamar "estable" a una captura de escritorio. Medir arranque y frecuencia de #UD;
+separar lentitud del 386 de fallo real mediante EIP, actividad de disco y progreso.
+Mantener manifiesto de puntos parcheados, instrucciones atendidas, pruebas y pendientes.
+El hardware físico será una validación posterior independiente; 86Box no lo acredita.
+
+6. PRIMER ENTREGABLE DE IMPLEMENTACIÓN
+
+Un prototipo v1 pequeño y revisable: rama CPU de SETUPLDR localizada; Standard PC/UP
+confirmados; bootstrap 386; hook #UD residente; XADD/CMPXCHG/INVLPG restringidos;
+tratamiento mínimo pero comprobado de operandos paginados/COW; registro de fallos.
+Objetivo inicial: llegar a Setup de texto en el 386 con un error siguiente diagnosticable.
+Después incorporar sesión, BSWAP y componentes gráficos. No fijar todavía número de
+bytes, offsets finales, calendario ni garantía de llegar a escritorio.
+
+7. ARCHIVOS PRODUCIDOS EN ESTA PLANIFICACIÓN
+
+ audit_core.py: extracción selectiva e inventario estático; no cambia fuente ISO.
+ capture_evidence.py: desensamblado dirigido de entradas exportadas; no ejecuta NT.
+ reports/source-manifest.json: hash ISO, arranque, fuentes y resultados de expansión.
+ reports/core-inventory.json: candidatos por imagen, versiones, hashes y cadenas loader.
+ reports/entrypoint-evidence.json: bytes/RVA de los puntos descritos arriba.
+ reports/*.asm.txt: listados lineales auxiliares; no prueban caminos alcanzables.
+ source/ y expanded/: solo entradas seleccionadas para esta auditoría, sin modificaciones.
+
+Para repetir, desde C:\Users\user\Downloads:
+ python win2000-386-plan/audit_core.py
+ python win2000-386-plan/capture_evidence.py
+Dependencias reutilizadas: xp486-cpuid/tools/python; expand.exe de Windows.
+El escáner puede reutilizar registros con hash idéntico para evitar repetir desensamblado.
+No es un parcheador. No se tocó ninguna VM ni ISO definitiva de los proyectos anteriores.
+
+REFERENCIAS EXTERNAS
+
+Microsoft, ProbeForWrite: explica el contexto histórico de procesadores que no respetaban
+permisos de solo lectura para código kernel. Respalda el problema arquitectónico, no
+certifica ninguna solución propuesta aquí:
+https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-probeforwrite
+
+Microsoft KB Q250297, copia archivada: requisitos publicados Pentium 133 MHz y 64 MB;
+estos requisitos de soporte no equivalen a una prueba de imposibilidad técnica de parche:
+https://ftp.zx.net.nz/pub/Patches/ftp.microsoft.com/MISC/KB/en-us/250/297.HTM
+
+Intel, manuales de arquitectura e instrucciones; referencia para flags, excepciones
+y operaciones, que debe contrastarse con los manuales históricos 386/486:
+https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html

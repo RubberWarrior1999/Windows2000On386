@@ -1,0 +1,71 @@
+V67_CAMPAIGN_ACTIVATED native-confirmation
+V67_HISTORICAL_VM_STARTED 29572
+V67_RUNNING 3 checkpoints [] owner None free_GB 373.19
+V67_RUNNING 63 checkpoints [] owner None free_GB 373.65
+V67_RUNNING 124 checkpoints [] owner None free_GB 373.98
+V67_RUNNING 185 checkpoints [] owner None free_GB 374.37
+V67_RUNNING 245 checkpoints [] owner None free_GB 374.34
+V67_RUNNING 305 checkpoints [] owner None free_GB 374.32
+V67_RUNNING 365 checkpoints [] owner None free_GB 374.28
+V67_RUNNING 425 checkpoints [] owner None free_GB 374.26
+V67_RUNNING 485 checkpoints [] owner None free_GB 374.04
+V67_RUNNING 546 checkpoints [] owner None free_GB 373.97
+V67_RUNNING 606 checkpoints [] owner None free_GB 373.92
+V67_RUNNING 666 checkpoints [] owner None free_GB 373.89
+V67_RUNNING 726 checkpoints [] owner None free_GB 373.87
+V67_RUNNING 786 checkpoints [] owner None free_GB 373.86
+V67_RUNNING 846 checkpoints [] owner None free_GB 373.84
+V67_RUNNING 906 checkpoints [] owner None free_GB 373.82
+V67_RUNNING 966 checkpoints [] owner None free_GB 373.8
+V67_RUNNING 1026 checkpoints [] owner None free_GB 373.78
+V67_RUNNING 1086 checkpoints [] owner None free_GB 373.55
+V67_RUNNING 1146 checkpoints [] owner None free_GB 373.53
+V67_RUNNING 1206 checkpoints [] owner None free_GB 373.49
+V67_RUNNING 1266 checkpoints [] owner None free_GB 373.47
+V67_RUNNING 1326 checkpoints [] owner None free_GB 373.44
+V67_RUNNING 1387 checkpoints [] owner None free_GB 373.42
+V67_RUNNING 1447 checkpoints [] owner None free_GB 373.41
+V67_RUNNING 1507 checkpoints [] owner None free_GB 373.38
+V67_RUNNING 1567 checkpoints [] owner None free_GB 373.36
+V67_RUNNING 1627 checkpoints [] owner None free_GB 373.34
+V67_RUNNING 1687 checkpoints [] owner None free_GB 373.29
+V67_RUNNING 1747 checkpoints [] owner None free_GB 373.27
+V67_RUNNING 1808 checkpoints [] owner None free_GB 373.18
+V67_RUNNING 1868 checkpoints [] owner None free_GB 372.95
+V67_RUNNING 1928 checkpoints [] owner None free_GB 372.94
+V67_RUNNING 1989 checkpoints [] owner None free_GB 372.81
+V67_RUNNING 2049 checkpoints [] owner None free_GB 373.62
+V67_RUNNING 2109 checkpoints [] owner None free_GB 373.78
+V67_RUNNING 2169 checkpoints [] owner None free_GB 373.75
+V67_RUNNING 2229 checkpoints [] owner None free_GB 373.65
+V67_RUNNING 2289 checkpoints [] owner None free_GB 374.15
+V67_RUNNING 2349 checkpoints [] owner None free_GB 374.11
+V67_RUNNING 2409 checkpoints [] owner None free_GB 374.08
+V67_RUNNING 2469 checkpoints [] owner None free_GB 374.06
+V67_RUNNING 2530 checkpoints [] owner None free_GB 373.98
+V67_RUNNING 2590 checkpoints [] owner None free_GB 373.83
+V67_RUNNING 2650 checkpoints [] owner None free_GB 373.79
+V67_RUNNING 2710 checkpoints [] owner None free_GB 373.77
+V67_RUNNING 2770 checkpoints [] owner None free_GB 373.75
+V67_RUNNING 2830 checkpoints [] owner None free_GB 373.74
+V67_RUNNING 2890 checkpoints [] owner None free_GB 373.72
+V67_RUNNING 2950 checkpoints [] owner None free_GB 373.7
+V67_RUNNING 3010 checkpoints [] owner None free_GB 373.68
+V67_RUNNING 3070 checkpoints [] owner None free_GB 373.67
+V67_RUNNING 3130 checkpoints [] owner None free_GB 373.65
+V67_RUNNING 3191 checkpoints [] owner None free_GB 373.62
+V67_RUNNING 3251 checkpoints [] owner None free_GB 373.35
+V67_RUNNING 3311 checkpoints [] owner None free_GB 373.31
+V67_RUNNING 3371 checkpoints [] owner None free_GB 373.28
+V67_RUNNING 3431 checkpoints [] owner None free_GB 373.25
+V67_RUNNING 3491 checkpoints [] owner None free_GB 373.2
+V67_RUNNING 3551 checkpoints [] owner None free_GB 373.15
+{"status": "INCOMPLETE", "checkpoints": [], "native_shutdown": false, "forced_owned_close": false, "error": "RuntimeError('Bounded campaign incomplete; no performance admission')", "diagnostic_host_close": {"request": "WM_CLOSE on exact owned hidden desktop windows", "windows": [{"handle": 749011512, "title": "vm - 86Box 5.2 [build 8000]"}], "process_exited": true, "exit_code": 0, "forced": false, "Windows_clean_shutdown": false}, "elapsed_host_seconds": 3601.4964275000384}
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import activate_campaign_v67 as a; a.main('native-confirmation','v67-reference-cold-warm-controller-exit-poll-failure'); import run_msvcrt_v67 as r; r.main(6,build_file='reports/performance-v67/native-confirmation/active-build.json')
+                                                                                                                                                         ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 217, in main
+    else:raise RuntimeError('Bounded campaign incomplete; no performance admission')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Bounded campaign incomplete; no performance admission

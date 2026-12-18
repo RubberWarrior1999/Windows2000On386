@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 135, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]) if len(sys.argv)>1 else 1)
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 70, in main
+    historical.SLOT=WORK;admit(160<<20);case=OUT/'original-boot'/f'run{number:02d}';case.mkdir(parents=True,exist_ok=False);(case/'driver-source.py').write_bytes(Path(__file__).read_bytes());build=json.loads((OUT/'msvcrt/active-build.json').read_text());(case/'build.json').write_text(json.dumps(build,indent=2));assert sha(WORK/'disk.img')==build['expected_disk_SHA256'];assert sha(build['executable'])==build['exe_sha256'];before=historical.state_disk();cfg=(WORK/'86box.cfg').read_text(encoding='utf-8-sig');assert 'cpu_family = am386dx' in cfg and 'cpu_speed = 40000000' in cfg and '.iso' not in cfg.lower();assert qualify(WORK/'disk.img')['status']=='PASS_REFERENCE_GATES'
+                                                                                                                                                                                                                                                                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

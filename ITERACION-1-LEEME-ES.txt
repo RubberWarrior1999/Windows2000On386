@@ -1,0 +1,80 @@
+Windows 2000 / 386 — primera iteración, 7 de octubre de 2026
+
+ISO: C:\Users\user\Downloads\Windows 2000 - 386 installer v1 experimental.iso
+SHA256: 06eb84c9bb525a2bfad3382c40c23111c48d4926f20fa88fb607ce1275d4ad0f
+
+Se cambia un solo byte de SETUPLDR.BIN: offset 0x1F2C6, 74 -> EB.
+La instrucción pasa de JE +0B a JMP +0B, evitando el rechazo explícito de 386.
+Posición del byte en la ISO: 0x0BD512C6.
+La comparación completa de ISO confirma exactamente un byte distinto. La ISO
+original conserva su hash. ISO9660/Joliet extraen el mismo loader parcheado;
+El Torito y todos los demás bytes del medio permanecen iguales.
+Se repitieron 524 casos de detector/rama en Unicorn con restricción AC modelada.
+
+Máquina independiente preparada:
+ C:\Users\user\Downloads\win2000-386-plan\vm\windows2000-386-v1
+ Am386DX40 + 387, una CPU, 32 MiB, ASUS ISA-386C, VGA ISA, IDE ISA.
+ Recompilador desactivado; sincronización de reloj desactivada.
+ 86Box 5.2 build 8000, en una copia privada del ejecutable y sus DLL.
+ Disco de instalación nuevo de 2,113,929,216 bytes (2016 MiB), sin particionar.
+ Disco auxiliar nuevo GRUB4DOS, con corrección ATAPI BSWAP para 386.
+ Los 532 casos semánticos de esa corrección se ejecutaron de nuevo.
+ El auxiliar encadena la imagen El Torito del CD; no contiene una instalación NT4.
+ CMOS independiente inicializado; checksum y geometrías comprobados.
+ Se configuró el HDD 4096/16/63. La capacidad completa a través de esta BIOS y la
+ traducción CHS por encima de 1024 cilindros requieren comprobación antes de instalar.
+ Las ROM se leen de la carpeta local existente:
+ C:\Users\user\Downloads\nt4-386-audit\emulator52\roms
+ No se modificaron esas ROM ni las VM anteriores.
+
+ABRIR LA MÁQUINA
+
+Doble clic en C:\Users\user\Downloads\Windows 2000 - 386 v1.lnk
+El acceso directo selecciona la configuración, ROM y la ISO experimental correctas.
+El menú auxiliar intenta arrancar el CD después de cinco segundos.
+No necesitas clave de producto para diagnosticar este arranque temprano.
+
+ESTADO DE LA PRUEBA
+
+Se lanzó 86Box y se comprobó que leyó la configuración de Am386DX/387/32 MiB y
+guardó los parámetros esperados. La herramienta de Computer Use no devolvió una
+ventana seleccionable de esta instancia: no se obtuvo captura del invitado.
+El proceso de prueba quedó detenido para no consumir CPU sin observación.
+NO se acredita todavía superar el rechazo en un arranque real ni llegar a Setup.
+
+Esta ISO solo cambia la admisión del loader. No adapta kernel, HAL, paginación/COW
+ni instrucciones incompatibles posteriores. Un siguiente fallo es esperable y
+debe capturarse antes de decidir la iteración 2.
+
+REPRODUCCIÓN Y EVIDENCIA
+
+build_iteration1_iso.py: exige hashes exactos y rechaza sobrescribir la ISO.
+prepare_iteration1_vm.py: prepara disco/boot/CMOS privados y rechaza VM existente.
+reports/iteration1-iso.json: comparación de medio, checksums y hashes.
+reports/iteration1-vm.json: configuración, dependencias y estado de observación.
+reports/setupldr-386-gate.json: rama, detector, tabla de mensajes y pruebas.
+
+Los scripts de preparación están pensados para una salida nueva; no ejecutarlos
+sobre esta VM existente para actualizarla. El acceso directo abre la VM preparada.
+
+ACTUALIZACIÓN DE ARRANQUE VISIBLE — 7 de octubre de 2026
+
+Al abrir el acceso directo desde el Explorador se obtuvo una ventana visible de
+86Box 5.2 build 8000 con el título Windows 2000 - Am386DX40 - v1.
+Computer Use confirmó la pantalla azul Windows 2000 Setup y el mensaje
+Setup is loading files (M-Systems Flash Disk Adapter)...
+La VM queda abierta y ejecutándose. Este resultado acredita el arranque del
+medio hasta carga de archivos; aún no certifica la inicialización del kernel,
+la instalación terminada ni todas las instrucciones necesarias en 386.
+
+DIAGNÓSTICO DEL BLOQUEO — 7 de octubre de 2026
+
+Se confirmó el bloqueo al iniciar el kernel en "Setup is starting Windows 2000".
+El kernel NTKRNLMP.EXE ejecutó su rechazo de CPU tipo 3 y llamó a
+KeBugCheckEx(0x5D, 0x386, 0, 0, 0). Los argumentos y la dirección de retorno
+se conservaron en RAM. Dos capturas separadas por más de seis minutos tienen
+RAM idéntica y 48 muestras con EIP fijo en 0x8046AFE0 (HLT en código sobrescrito).
+Detalles, límite de la reconstrucción de excepciones y candidato para v2 en:
+ DIAGNOSTICO-STARTING-WINDOWS-2000-ES.txt
+ reports/startup-diagnosis.json
+No se modificó la ISO ni el kernel, ni se reinició la VM durante el diagnóstico.

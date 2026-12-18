@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-14T06:05:36.866644+00:00",
+  "status": "PASS",
+  "source_archive_entries": 725,
+  "source_archive_hashes_verified": true,
+  "unique_sites": 4613,
+  "historical_records": 56736,
+  "compiled_file_offsets_source_verified": 56736,
+  "kernel_manifests": 30,
+  "latest_module_identities": 70,
+  "iterations": 26,
+  "local_report_links_checked": 162,
+  "key_fault_rvas_checked": 6,
+  "current_v26_iso_hash_reverified": true,
+  "reader": {
+    "status": "PASS",
+    "method": "Node VM with modeled DOM; syntax, bilingual rendering and filters; not a visual browser screenshot",
+    "checks": [
+      "26 chapters ES",
+      "26 chapters EN",
+      "table rendering",
+      "4613-site catalog",
+      "SHLWAPI RVA search",
+      "TCPIP v19 driver filter",
+      "empty filter result",
+      "no network dependency"
+    ]
+  },
+  "vm_accessed": false,
+  "old_full_test_suites_rerun": false
+}

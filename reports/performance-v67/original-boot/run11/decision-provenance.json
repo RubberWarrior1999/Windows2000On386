@@ -1,0 +1,11 @@
+{
+  "analyzer_source_SHA256": "3c761f97dadeee0c46ce7de15551de1f03196f01432d3a3b881828966743964c",
+  "result_SHA256": "b59f09f2d88bbced69fca60958076acab67bbe4a41e6efcc9051b330be804f71",
+  "timing_parser_SHA256": "e5c456af9ff0121d600b3cfb13ef44da69e3c9734c0b8655c20b8569a0a5e194",
+  "storage_qualifier_SHA256": "652d8646f5629a5a9ed17bd0d2a623f412394c578e208895dacefa7649ce3d93",
+  "driver_saved_source_SHA256": "ebc99c39e151301c7cc90e906e4882977ac142ae7b201034758802e1c86c7feb",
+  "formal_composition_SHA256": "e5875082684e81249bcd06024e1019d631688719ebbdf4df35bf33a0200b72a7",
+  "performance_admitted": false,
+  "integration_eligible": false,
+  "interpretation": "Controlled functional/native/storage checks pass. Finite cross-boot timing admission fails; preserve both matrices without favourable repetition. No global provider/MM/debugger certificate or System32 integration."
+}

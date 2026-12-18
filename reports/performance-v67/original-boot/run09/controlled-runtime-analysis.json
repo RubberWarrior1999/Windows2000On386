@@ -1,0 +1,588 @@
+{
+  "status": "CONTROLLED_RUNTIME_CHECKS_PASS_BUT_TIMING_DOMAIN_REJECTED",
+  "stages": [
+    {
+      "checkpoint": 2,
+      "checkpoint_SHA256": "b98b3a9c46bcb5454bafb1519f97a70c378ea5cc0a43587d6c37b7be7d38bcb2",
+      "process_creation": [
+        2804663744,
+        31295345
+      ],
+      "source_bound": true,
+      "public_functional_pass": true,
+      "concurrency_pass": true,
+      "owned_retries": [
+        {
+          "row": 16,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 17,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 18,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2332592,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 19,
+          "passed": true,
+          "EIP": 2088031603,
+          "EAX": 2332528,
+          "CF": false,
+          "fault_address": 2332540,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 20,
+          "passed": true,
+          "EIP": 2088031597,
+          "EAX": 2347304,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 21,
+          "passed": true,
+          "EIP": 2088031597,
+          "EAX": 2347304,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 22,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2332592,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 23,
+          "passed": true,
+          "EIP": 2088031603,
+          "EAX": 2332528,
+          "CF": false,
+          "fault_address": 2332540,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        }
+      ],
+      "historical_component_retries": [
+        {
+          "row": 24,
+          "passed": true,
+          "EAX": 2147483648,
+          "CF": false
+        },
+        {
+          "row": 25,
+          "passed": true,
+          "EAX": 8916992,
+          "CF": false
+        },
+        {
+          "row": 26,
+          "passed": true,
+          "EAX": 2088031580,
+          "CF": false
+        },
+        {
+          "row": 27,
+          "passed": true,
+          "EAX": 8916992,
+          "CF": false
+        }
+      ],
+      "debug_cases": [
+        {
+          "variant": 0,
+          "passed": true,
+          "step_stop_EIP": 2088031598,
+          "EAX": 2332828,
+          "CF": false
+        },
+        {
+          "variant": 1,
+          "passed": true,
+          "step_stop_EIP": 2088031600,
+          "EAX": 2332816,
+          "CF": false
+        }
+      ],
+      "controlled_runtime_checks_pass": true
+    },
+    {
+      "checkpoint": 3,
+      "checkpoint_SHA256": "186524294aa24aa993e497df1f1924934d50e57757c0237cff1e07c2d4eaf08c",
+      "process_creation": [
+        2804663744,
+        31295345
+      ],
+      "source_bound": true,
+      "public_functional_pass": true,
+      "concurrency_pass": true,
+      "owned_retries": [
+        {
+          "row": 16,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 17,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 18,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2332592,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 19,
+          "passed": true,
+          "EIP": 2088031603,
+          "EAX": 2332528,
+          "CF": false,
+          "fault_address": 2332540,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 20,
+          "passed": true,
+          "EIP": 2088031597,
+          "EAX": 2347304,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 21,
+          "passed": true,
+          "EIP": 2088031597,
+          "EAX": 2347304,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 22,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2332592,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 23,
+          "passed": true,
+          "EIP": 2088031603,
+          "EAX": 2332528,
+          "CF": false,
+          "fault_address": 2332540,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        }
+      ],
+      "historical_component_retries": [
+        {
+          "row": 24,
+          "passed": true,
+          "EAX": 2147483648,
+          "CF": false
+        },
+        {
+          "row": 25,
+          "passed": true,
+          "EAX": 8916992,
+          "CF": false
+        },
+        {
+          "row": 26,
+          "passed": true,
+          "EAX": 2088031580,
+          "CF": false
+        },
+        {
+          "row": 27,
+          "passed": true,
+          "EAX": 8916992,
+          "CF": false
+        }
+      ],
+      "debug_cases": [
+        {
+          "variant": 0,
+          "passed": true,
+          "step_stop_EIP": 2088031598,
+          "EAX": 2332828,
+          "CF": false
+        },
+        {
+          "variant": 1,
+          "passed": true,
+          "step_stop_EIP": 2088031600,
+          "EAX": 2332816,
+          "CF": false
+        }
+      ],
+      "controlled_runtime_checks_pass": true
+    },
+    {
+      "checkpoint": 5,
+      "checkpoint_SHA256": "2df1ed917075b48729c700ba8babedc82630d739079b149956c74afbeedffa40",
+      "process_creation": [
+        1970213568,
+        31295347
+      ],
+      "source_bound": true,
+      "public_functional_pass": true,
+      "concurrency_pass": true,
+      "owned_retries": [
+        {
+          "row": 16,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 17,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 18,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2332592,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 19,
+          "passed": true,
+          "EIP": 2088031603,
+          "EAX": 2332528,
+          "CF": false,
+          "fault_address": 2332540,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 20,
+          "passed": true,
+          "EIP": 2088031597,
+          "EAX": 2347304,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 21,
+          "passed": true,
+          "EIP": 2088031597,
+          "EAX": 2347304,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 22,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2332592,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 23,
+          "passed": true,
+          "EIP": 2088031603,
+          "EAX": 2332528,
+          "CF": false,
+          "fault_address": 2332540,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        }
+      ],
+      "historical_component_retries": [
+        {
+          "row": 24,
+          "passed": true,
+          "EAX": 2147483648,
+          "CF": false
+        },
+        {
+          "row": 25,
+          "passed": true,
+          "EAX": 8916992,
+          "CF": false
+        },
+        {
+          "row": 26,
+          "passed": true,
+          "EAX": 2088031580,
+          "CF": false
+        },
+        {
+          "row": 27,
+          "passed": true,
+          "EAX": 8916992,
+          "CF": false
+        }
+      ],
+      "debug_cases": [
+        {
+          "variant": 0,
+          "passed": true,
+          "step_stop_EIP": 2088031598,
+          "EAX": 2332828,
+          "CF": false
+        },
+        {
+          "variant": 1,
+          "passed": true,
+          "step_stop_EIP": 2088031600,
+          "EAX": 2332816,
+          "CF": false
+        }
+      ],
+      "controlled_runtime_checks_pass": true
+    },
+    {
+      "checkpoint": 6,
+      "checkpoint_SHA256": "6e70b003a94beef8c24f8e1b85f4c8d9d9a3d88245b31b4dcf5b4d24c594f980",
+      "process_creation": [
+        1970213568,
+        31295347
+      ],
+      "source_bound": true,
+      "public_functional_pass": true,
+      "concurrency_pass": true,
+      "owned_retries": [
+        {
+          "row": 16,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 17,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 18,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2332592,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 19,
+          "passed": true,
+          "EIP": 2088031603,
+          "EAX": 2332528,
+          "CF": false,
+          "fault_address": 2332540,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 20,
+          "passed": true,
+          "EIP": 2088031597,
+          "EAX": 2347304,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 21,
+          "passed": true,
+          "EIP": 2088031597,
+          "EAX": 2347304,
+          "CF": false,
+          "fault_address": 2347316,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 22,
+          "passed": true,
+          "EIP": 2086122954,
+          "EAX": 1,
+          "CF": false,
+          "fault_address": 2332592,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        },
+        {
+          "row": 23,
+          "passed": true,
+          "EIP": 2088031603,
+          "EAX": 2332528,
+          "CF": false,
+          "fault_address": 2332540,
+          "primary_before": 2,
+          "primary_after_duplicate": 3,
+          "primary_after_release": 2
+        }
+      ],
+      "historical_component_retries": [
+        {
+          "row": 24,
+          "passed": true,
+          "EAX": 2147483648,
+          "CF": false
+        },
+        {
+          "row": 25,
+          "passed": true,
+          "EAX": 8916992,
+          "CF": false
+        },
+        {
+          "row": 26,
+          "passed": true,
+          "EAX": 2088031580,
+          "CF": false
+        },
+        {
+          "row": 27,
+          "passed": true,
+          "EAX": 8916992,
+          "CF": false
+        }
+      ],
+      "debug_cases": [
+        {
+          "variant": 0,
+          "passed": true,
+          "step_stop_EIP": 2088031598,
+          "EAX": 2332828,
+          "CF": false
+        },
+        {
+          "variant": 1,
+          "passed": true,
+          "step_stop_EIP": 2088031600,
+          "EAX": 2332816,
+          "CF": false
+        }
+      ],
+      "controlled_runtime_checks_pass": true
+    }
+  ],
+  "all_controlled_runtime_checks_pass": true,
+  "independent_process_boots": 2,
+  "timing_observations": 0,
+  "performance_admission": false,
+  "global_certification": false,
+  "system_integration": false,
+  "scope": "Only recorded consumer/store layouts, owned page repair, historical synthetic following-read retries and two debugger stops. No arbitrary providers, exception observers or MM proof."
+}

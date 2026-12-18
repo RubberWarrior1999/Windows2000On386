@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1c7e53d23a0fc1c89e0a0bc825ec047364eff5f4315f633259d734804680a75f-dec200~4.cab: xact2_5_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1c7e53d23a0fc1c89e0a0bc825ec047364eff5f4315f633259d734804680a75f-dec200~4.cab: x3daudio1_1.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1c7e53d23a0fc1c89e0a0bc825ec047364eff5f4315f633259d734804680a75f-dec200~4.cab: xactengine2_5.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1c7e53d23a0fc1c89e0a0bc825ec047364eff5f4315f633259d734804680a75f-dec200~4.cab: dec2006_xact_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\1c7e53d23a0fc1c89e0a0bc825ec047364eff5f4315f633259d734804680a75f-dec200~4.cab: xact2_5_x86.inf
+
+5 total de archivos.

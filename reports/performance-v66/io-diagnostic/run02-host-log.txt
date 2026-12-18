@@ -1,0 +1,40 @@
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.53
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.51
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.49
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.48
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.47
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.46
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.98
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.49
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.48
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.46
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.46
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.45
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.43
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.41
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.19
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.16
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.14
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.13
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.11
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.09
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.07
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.05
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.02
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.01
+V66_IO_RUNNING checkpoint_hits 0 free_GB 83.0
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.99
+V66_IO_RUNNING checkpoint_hits 0 free_GB 82.97
+V66_IO_CHECKPOINT 1 phase 2 RAM records True raw exact False
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.93
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.65
+V66_IO_RUNNING checkpoint_hits 1 free_GB 82.74
+V66_IO_CHECKPOINT 2 phase 3 RAM records True raw exact False
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 191, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 174, in main
+    if not close['process_exited']:raise RuntimeError('GRACEFUL_EMULATOR_CLOSE_TIMEOUT')
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: GRACEFUL_EMULATOR_CLOSE_TIMEOUT

@@ -1,0 +1,45 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: dxbda.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: kstvtune.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: kswdmcap.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: ccdecode.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: vbisurf.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: msyuv.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: ksxbar.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: msdv.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: nabtsfec.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wstcodec.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wstdecod.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: bda.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: ccdecode.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: mpe.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: nabtsfec.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: ndisip.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: slip.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: streamip.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wstcodec.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: bdaplgin.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: bdasup.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: ipsink.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: mpe.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: Mpeg2Data.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: MSDvbNP.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: ndisip.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: psisdecd.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: psisrndr.ax
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: slip.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: streamip.sys
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wst_czec.fon
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wst_engl.fon
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wst_fren.fon
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wst_germ.fon
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wst_ital.fon
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wst_span.fon
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: wst_swed.fon
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: MSVidCtl.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: dx9bda.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\7cbeacdfd255a032c947aee04b5d2379c1d0f81d0f7528d6e197d8499475c03b-bdant.cab: MSVidCtl.w2k
+
+40 total de archivos.

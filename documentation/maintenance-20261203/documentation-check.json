@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "evidence_files": 32106,
+  "declared_coordinate_records": 1196672,
+  "offset_source_files": 881,
+  "source_files_snapshotted": 597,
+  "parse_exclusions": [],
+  "offsets_are_not_all_applied_patches": true,
+  "older_verified_offsets": "documentation/history-v1-v26/sites-unique.csv",
+  "QEMU_runners_excluded": true
+}

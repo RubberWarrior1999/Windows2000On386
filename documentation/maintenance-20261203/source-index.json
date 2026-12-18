@@ -1,0 +1,3589 @@
+{
+  "archive": "source-snapshot.zip",
+  "sha256": "82c4a6b5f6717d5b6ce0aa62f6d7f763a6eea819d164bbdfa4bd305a729030bf",
+  "files": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\arithmetic_lite_v23.py",
+      "archive_path": "external/nt4-386-audit/arithmetic_lite_v23.py",
+      "sha256": "35cf89e77e424049a7b2179b213bf3db4e519ff619b7f2608edb6f44f5897240",
+      "bytes": 2190
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\arithmetic_v23.py",
+      "archive_path": "external/nt4-386-audit/arithmetic_v23.py",
+      "sha256": "bd7575da5499ecc7f2775a144400ce5585a604de5843f148ba328b08bdd1aed7",
+      "bytes": 12891
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\audit_atomic_folds.py",
+      "archive_path": "external/nt4-386-audit/audit_atomic_folds.py",
+      "sha256": "fbce1697ed664893c1c653abfafeaf92cb53b42599b56379c9509b9aec9470dc",
+      "bytes": 16258
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\boolean_v24.py",
+      "archive_path": "external/nt4-386-audit/boolean_v24.py",
+      "sha256": "f7a531049244675ed4202af65896069dec24c5b37a05e60f4f92934595491e9d",
+      "bytes": 12561
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\cas_folds_v22.py",
+      "archive_path": "external/nt4-386-audit/cas_folds_v22.py",
+      "sha256": "528b123e4f24d3cf5769dac4ccdbb12a576f1e97c7650a44910066901cf1fc28",
+      "bytes": 9177
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\inspect_installed_boot.py",
+      "archive_path": "external/nt4-386-audit/inspect_installed_boot.py",
+      "sha256": "ff2a3a23cdb860c00ce8cb2df660a6aad9f1da1421319f7757aff01fa3c43feb",
+      "bytes": 3241
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\kernel_386_v14.py",
+      "archive_path": "external/nt4-386-audit/kernel_386_v14.py",
+      "sha256": "1102b2f302b63fc4c8be0f8d030c48259b03e12dc6901fcac42a3421642da546",
+      "bytes": 13567
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\kernel_386_v15.py",
+      "archive_path": "external/nt4-386-audit/kernel_386_v15.py",
+      "sha256": "9987026fb6900469dffa3dbf8a23be9e0e1a84450dc058d2718dca88972b8147",
+      "bytes": 10260
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\kernel_stage1.py",
+      "archive_path": "external/nt4-386-audit/kernel_stage1.py",
+      "sha256": "a846a7a234e5e445f8f4ad646b5e02dbc0865b6e72f285f69e8a44bf972f8eaa",
+      "bytes": 7707
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\make_fast_cas_iso.py",
+      "archive_path": "external/nt4-386-audit/make_fast_cas_iso.py",
+      "sha256": "9fb752cb98699a96bd33bbd881ad781e169c27bcb4d8fbbe7286123f1dd986e3",
+      "bytes": 18266
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\prefix_model_v26.py",
+      "archive_path": "external/nt4-386-audit/prefix_model_v26.py",
+      "sha256": "f9d974abc5724b32c57ff7ac72657335751786fd9077eef8aba7276870849aaa",
+      "bytes": 9464
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\prepare_static_vm_v14.py",
+      "archive_path": "external/nt4-386-audit/prepare_static_vm_v14.py",
+      "sha256": "979b20bb0a56c0890d7666e431258fc6b404a1e3289c808d36ab21e1c6694ec6",
+      "bytes": 5917
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\promote_static_v14.py",
+      "archive_path": "external/nt4-386-audit/promote_static_v14.py",
+      "sha256": "446eda82911f3f8e0570762df8d868aa61c312a1a51c5a3f1d2ab58fdbb5695e",
+      "bytes": 4502
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\promote_vm_v18.py",
+      "archive_path": "external/nt4-386-audit/promote_vm_v18.py",
+      "sha256": "1b25683c407a82e0cdc32235cef928eaa8d1939961e5e589b422dcc28204a127",
+      "bytes": 4764
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\promote_vm_v19.py",
+      "archive_path": "external/nt4-386-audit/promote_vm_v19.py",
+      "sha256": "7fc7ddb86815700e964caf6eb611e4f3fd75183ab63834ed7d16bb37e17b284e",
+      "bytes": 4513
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\static_386_helpers.py",
+      "archive_path": "external/nt4-386-audit/static_386_helpers.py",
+      "sha256": "2fb1442ac2a0777097914758c5622e9f09211a732436a0bed96b72bc4f54569d",
+      "bytes": 3569
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\static_386_liveness.py",
+      "archive_path": "external/nt4-386-audit/static_386_liveness.py",
+      "sha256": "5fbd270e357ad85015f61d803e34cab4bf448e37ae23598c2bd80c18ff7d7345",
+      "bytes": 6649
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\static_386_pe.py",
+      "archive_path": "external/nt4-386-audit/static_386_pe.py",
+      "sha256": "c9fb1dd60b1bd5312ab2291546c417d0d6f8632d82dabc7868636b4186e8f66d",
+      "bytes": 12651
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\nt4-386-audit\\static_386_plan.py",
+      "archive_path": "external/nt4-386-audit/static_386_plan.py",
+      "sha256": "25c549b78bd9c332937a87a8cf49cdad112a6ef5c5148f1d832cfee9b5d2c992",
+      "bytes": 14565
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\__init__.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/__init__.py",
+      "sha256": "54e1833c2df2ca01c33b487180f75580eab8364dc1800a259263b64310069bf3",
+      "bytes": 232
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3.py",
+      "sha256": "3c660d753a41ac5dbae8f6009fdab33c0f39a50212140294ddd5a7d62fe638e8",
+      "bytes": 377967
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3consts.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3consts.py",
+      "sha256": "e83920004a1746b50b4e85e09f8510f13f739ee54035f14c15d85c685c882207",
+      "bytes": 9147
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3core.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3core.py",
+      "sha256": "4edf7330f4e16489ff81ab12a308d24e18010e8e9340f9bbaf0a7c6d68229dcf",
+      "bytes": 216833
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3num.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3num.py",
+      "sha256": "b099dee2352be581ef96fbedc183ac324f03002ee7cf71fbebf6aa1355cd4341",
+      "bytes": 16384
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3poly.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3poly.py",
+      "sha256": "fd06029418e5899b300fe3b3a300d110c8e174e633cba8b751314f22a583394e",
+      "bytes": 1113
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3printer.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3printer.py",
+      "sha256": "0962d30b9543e04f0bdd4636d91983973a604d6ab2b76a028300db37dfa0154e",
+      "bytes": 46731
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3rcf.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3rcf.py",
+      "sha256": "504e0339b1bb06075c19ca52e51457716671218a2f2191d0c9754e0b75bede87",
+      "bytes": 5039
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3regex.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3regex.py",
+      "sha256": "4f64903cce356c6fb541041d9c50ce70c8d12a0824592611d87bd603290f83e4",
+      "bytes": 5039
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3types.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3types.py",
+      "sha256": "ba728354b4a9ee40bcfbd899f405d904bc4bb023e41807044c06c318548c3080",
+      "bytes": 4883
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\server2003-arithmetic-v13\\tools\\z3\\z3util.py",
+      "archive_path": "external/server2003-arithmetic-v13/tools/z3/z3util.py",
+      "sha256": "bd1b436749b0d7700100a6a49fd09f09975c025f156925fc8805ac99e6db50f8",
+      "bytes": 11466
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\account_v16_drivers.py",
+      "archive_path": "account_v16_drivers.py",
+      "sha256": "68b78ec15b0907994f7415d7cf07579f64a8682b661bb62581ecc65e7b1a0479",
+      "bytes": 2020
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\account_v18_drivers.py",
+      "archive_path": "account_v18_drivers.py",
+      "sha256": "c4cb856d6427b07a4d34968ad6ca81e2934ba225cf5a3c4f8963f7dcaaba2ed9",
+      "bytes": 2360
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\add_runtime_status.py",
+      "archive_path": "add_runtime_status.py",
+      "sha256": "943882795b79a6ae75ccc823f53b0b203cc7d2604f04f4976d1145c540aa5b0e",
+      "bytes": 543
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\address_memory_proofs_v51.py",
+      "archive_path": "address_memory_proofs_v51.py",
+      "sha256": "69a3e9e3454862638dcba170de033b2ca42fa979e690e1c768af4bbe58581478",
+      "bytes": 3269
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\address_memory_rom_v51.py",
+      "archive_path": "address_memory_rom_v51.py",
+      "sha256": "3d6c6516c4c8ba9e9151ca5cafeab8e22c79fe40d0b9dc8fc6f8fb55e7929d6e",
+      "bytes": 3593
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\address_prefix_catalog_v49.py",
+      "archive_path": "address_prefix_catalog_v49.py",
+      "sha256": "cabe88e3052208a7716dc2311b61cb1fab17d36645b3527ea89f2fd4282da763",
+      "bytes": 8257
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\address_prefix_costs_v49.py",
+      "archive_path": "address_prefix_costs_v49.py",
+      "sha256": "27bebe2210ea88c9c901581b48992c74a81ed6799602270a02afec6e1bb72c1a",
+      "bytes": 4085
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\advanced_kernel_386.py",
+      "archive_path": "advanced_kernel_386.py",
+      "sha256": "a071c5feaf906b9456b6fb4711fcd46de84c8a808bcf82cfc3b5250c95f035b5",
+      "bytes": 2251
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\AGENTS.md",
+      "archive_path": "AGENTS.md",
+      "sha256": "f0b22714c7140cf1e47be66beabd3343851d08f1afc09e99815880333d243949",
+      "bytes": 3027
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\analyze_iteration2.py",
+      "archive_path": "analyze_iteration2.py",
+      "sha256": "85f68544504837fa9290ac304354e62c3065439c8459c3d721c6ec6972f4e1cc",
+      "bytes": 3056
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\analyze_lsass_stop.py",
+      "archive_path": "analyze_lsass_stop.py",
+      "sha256": "c92c16b705b0f84d9c411460da8b289fd5040ee484447bf71673271be5b1443a",
+      "bytes": 2642
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\analyze_shim_capture.py",
+      "archive_path": "analyze_shim_capture.py",
+      "sha256": "2ce5d82c42e924ad802b30824bc983337e04afaeec0a7a431ff25f924c911cbc",
+      "bytes": 2818
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\analyze_startup.py",
+      "archive_path": "analyze_startup.py",
+      "sha256": "00f99a5b91e87f3a551e890dd359346b244f7e3dcc819d4d8289edef927dd3f6",
+      "bytes": 4382
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\analyze_v19_ksecdd.py",
+      "archive_path": "analyze_v19_ksecdd.py",
+      "sha256": "6f7780693683fd87a0a7425754d3a5d78897bc99a9f08f4bd05442d385b182f7",
+      "bytes": 1075
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\append_legacy_driver_audit.py",
+      "archive_path": "append_legacy_driver_audit.py",
+      "sha256": "3f5c2589e317c589ea5bf7fb1bf3eec32573aaa82d0858c13432f2ad48e6b620",
+      "bytes": 3430
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\apply_v24_bus_binding.py",
+      "archive_path": "apply_v24_bus_binding.py",
+      "sha256": "9f603d23ac312ba3aa79c5e4da426e80d36320befd53684a8faf5d6b3cccac4b",
+      "bytes": 3830
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\archive_v24_ram.py",
+      "archive_path": "archive_v24_ram.py",
+      "sha256": "fe3e883c48321451871f4cedbde9332f9b5e5bf2c0f088ec9a6e1dc24a74b86c",
+      "bytes": 1568
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\attach_2gb_install_disk.py",
+      "archive_path": "attach_2gb_install_disk.py",
+      "sha256": "03b8721dd8365f315b2fb357388e3af1cf846ce79077341504c93c3f36747acd",
+      "bytes": 1365
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_address_prefix_v49.py",
+      "archive_path": "audit_address_prefix_v49.py",
+      "sha256": "68fae341424195f403c76540292592d348b50d4ccb8eb28379a46e87dab1ceb2",
+      "bytes": 4124
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_arithmetic_exhaustive_v42.py",
+      "archive_path": "audit_arithmetic_exhaustive_v42.py",
+      "sha256": "a3be0d1341146c595ead4f9c8c1fcf5ee57fce7221211f7323235935692b414c",
+      "bytes": 21342
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_bit_cas_v37.py",
+      "archive_path": "audit_bit_cas_v37.py",
+      "sha256": "c2b44f5423b446f1ec86e3804a8cc4334def783cbd0900c60b47624b37825548",
+      "bytes": 9885
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_boolean_v43.py",
+      "archive_path": "audit_boolean_v43.py",
+      "sha256": "d8ad5f42037ffaaf29c50072cef477752eb8c0a821f8d69daffd6412f723ec2b",
+      "bytes": 10194
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_cmpxchg_loops_386.py",
+      "archive_path": "audit_cmpxchg_loops_386.py",
+      "sha256": "3f5ca9f917538472b800a55d93fac2a911ed28304d42a5b829b9881fe64f05a9",
+      "bytes": 3970
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_core.py",
+      "archive_path": "audit_core.py",
+      "sha256": "c17e6a532eef0827fe32e1cbb72857bf80f3d2789aa3ee2b210ea641884f76cb",
+      "bytes": 5506
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_cow_memory_effects.py",
+      "archive_path": "audit_cow_memory_effects.py",
+      "sha256": "ba5740b36e33d6fd4c10edc7b8afdaa52f834a5df1ac5ff83d2b0b1963c048c7",
+      "bytes": 5055
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_driver_386_coverage.py",
+      "archive_path": "audit_driver_386_coverage.py",
+      "sha256": "42f0328c693c6176f04005dd65270900c6c4ae3bc2c06bb2c813b221b06f63a6",
+      "bytes": 13484
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_equivalent_encodings_v42.py",
+      "archive_path": "audit_equivalent_encodings_v42.py",
+      "sha256": "65382a79fa51a8da85b54c3f54f19265c75bba35d1f99d3d502a5f35a059f7d3",
+      "bytes": 7257
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_extra_user_media_v35.py",
+      "archive_path": "audit_extra_user_media_v35.py",
+      "sha256": "c3fed92100f66707fccc76b6077302630c3dd72cb3e5ad7483305368325fa13f",
+      "bytes": 5337
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_fixed_cas_v36.py",
+      "archive_path": "audit_fixed_cas_v36.py",
+      "sha256": "b5476529a8ecee6f323c0c60984f55d3bbe00fa1d4f8bd7ffe63d5a07869724e",
+      "bytes": 9273
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_interlocked_v34.py",
+      "archive_path": "audit_interlocked_v34.py",
+      "sha256": "9108f67b02d823a55a9a84aa1f7c493264f9e8af7c279f014136907e7945fe1f",
+      "bytes": 10790
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_kernel_layout.py",
+      "archive_path": "audit_kernel_layout.py",
+      "sha256": "14d7c85e299dc30f1afc59025ec1a5a604e73eb35138ab78adcaff54644ba8f2",
+      "bytes": 1526
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_legacy_fault_contracts_v43.py",
+      "archive_path": "audit_legacy_fault_contracts_v43.py",
+      "sha256": "ed88fcabf4e75584242a5064a8923145233971a885168761bdbfae6621eea037",
+      "bytes": 2312
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_native_atomics_386.py",
+      "archive_path": "audit_native_atomics_386.py",
+      "sha256": "62ab04c04d52f6bbde31e348bf1824fc7dc6b6b7ad35601c47192be682ea5a55",
+      "bytes": 6180
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_native_cpu_gate.py",
+      "archive_path": "audit_native_cpu_gate.py",
+      "sha256": "57979d6f3050a84299fdb0987945a3c6ab18c2f25d99f91f69f182140d4f76c3",
+      "bytes": 8495
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_ntldr_gate.py",
+      "archive_path": "audit_ntldr_gate.py",
+      "sha256": "4d23b8c230c954b9affdba3590d9958e3bc7065de6d9795d4bc2b0fba83868ef",
+      "bytes": 1168
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_operand_prefixes_v48.py",
+      "archive_path": "audit_operand_prefixes_v48.py",
+      "sha256": "9d45bd94424ffe0e091a319f13263f78088d6ba04570cb0e5b81173486a7ad37",
+      "bytes": 11091
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_strength_v42.py",
+      "archive_path": "audit_strength_v42.py",
+      "sha256": "41ef5b4aad5744efbf142b05a557eae83b136106611c5173beaf2b7d0684ef96",
+      "bytes": 13335
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_txfaux_atomics.py",
+      "archive_path": "audit_txfaux_atomics.py",
+      "sha256": "d4b87f7d7fe6cf4896d907e1e1c4289aa07e447de72f4c24ff6c58fe7dad50bd",
+      "bytes": 11842
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_user_atomics_v35.py",
+      "archive_path": "audit_user_atomics_v35.py",
+      "sha256": "7c9203fde16f1667e54f505a1e08d41dcd4766f72524519248d719db8555003b",
+      "bytes": 6689
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_xadd_system_386.py",
+      "archive_path": "audit_xadd_system_386.py",
+      "sha256": "21d1aeb1c5722aa1454c4fabae631397eb962c630d0ab20de4500d550be232cd",
+      "bytes": 3004
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\audit_zero_cas_v36.py",
+      "archive_path": "audit_zero_cas_v36.py",
+      "sha256": "359f795a06142615810319ab0c1fc9a08632a3cb3496b8ee402d03e414de7fd5",
+      "bytes": 6686
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\boolean_algebra_v43.py",
+      "archive_path": "boolean_algebra_v43.py",
+      "sha256": "edb99e80ec780b0a116187401c7ac884642790b2a04d7fac6530a957c94e0738",
+      "bytes": 10792
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\boot_installed_v7.py",
+      "archive_path": "boot_installed_v7.py",
+      "sha256": "906e1ac3bf72faf804bf7854ba54fdda8e060fc53e0e17598f938b5d3fff53f7",
+      "bytes": 2695
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_advanced_386_v29.py",
+      "archive_path": "build_advanced_386_v29.py",
+      "sha256": "b50d3bfd9d3be5e8e19a0573c62b2157063e5c17fd3f287b348cfebf27f11939",
+      "bytes": 8704
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_boolean_bench_v43.py",
+      "archive_path": "build_boolean_bench_v43.py",
+      "sha256": "f6ee08735e402d308b88809e9c5c64babb59266f62f6ca77810299af0438c4b0",
+      "bytes": 4094
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_cas_syscall_lab_v36.py",
+      "archive_path": "build_cas_syscall_lab_v36.py",
+      "sha256": "9f3ae73f602509157b5bc4d0d0fa7b38840684ff7c429d6411dd05e1727b82fc",
+      "bytes": 10403
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_cmpxchg_iso_v32.py",
+      "archive_path": "build_cmpxchg_iso_v32.py",
+      "sha256": "6f3aadc597ca3c8d98ecc5bff8289fd9ea15965d9e8d5c3bb7b67bd790117649",
+      "bytes": 5232
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_cmpxchg_v32.py",
+      "archive_path": "build_cmpxchg_v32.py",
+      "sha256": "0d572333ba58d17681264b533fcc333f7967c8e9557a07dedf231b8e392664dd",
+      "bytes": 5534
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_compareexchange_iso_v36.py",
+      "archive_path": "build_compareexchange_iso_v36.py",
+      "sha256": "82476dfdb590025eba5c50b33dd59c5982439d0a3f9121593f2d3b3c2ea7fb41",
+      "bytes": 7965
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_compareexchange_v36.py",
+      "archive_path": "build_compareexchange_v36.py",
+      "sha256": "d11f7fe4a09a09573f2a74c4334fb2bb55ea69c4288549dffb3d3cdaee90bfe7",
+      "bytes": 4715
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_conditional_lfh_iso_v13.py",
+      "archive_path": "build_conditional_lfh_iso_v13.py",
+      "sha256": "3f325cd04ab640279db954eda9e53a2cee8124bd02cf0182d1b0b3f9c16e411a",
+      "bytes": 3215
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_conditional_lfh_v13.py",
+      "archive_path": "build_conditional_lfh_v13.py",
+      "sha256": "ff9dd2d49f2c9eb96aeabca42475e22ed4d828c71d79db7d0c4334d5fefec7a7",
+      "bytes": 7090
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_direct_iso_v31.py",
+      "archive_path": "build_direct_iso_v31.py",
+      "sha256": "23de375ff295bed2cc2258e3f2eca6a894820b50172c7bdde5137a0bdcf1ce7f",
+      "bytes": 11830
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_driver_exchange_v34.py",
+      "archive_path": "build_driver_exchange_v34.py",
+      "sha256": "51dfda225a8f644bef92faf3770871ef563fca70b7284854ee5bb1f2d24d7248",
+      "bytes": 6726
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_equivalent_encodings_v42.py",
+      "archive_path": "build_equivalent_encodings_v42.py",
+      "sha256": "f12529d505adc9c7c48a3104cc8b8d30369fb87d1dc3abf893c7b69e848b8486",
+      "bytes": 5222
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_equivalent_iso_v42.py",
+      "archive_path": "build_equivalent_iso_v42.py",
+      "sha256": "50997c413764821a1dbdfa3a3df5e116baeaa71f09a7d97a6e5cdc98aeff9a3b",
+      "bytes": 2740
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_fltmgr_bts_v38.py",
+      "archive_path": "build_fltmgr_bts_v38.py",
+      "sha256": "80bff21000f88b54a9e53b30f53e7eb0cc1ff9377d4daf02692da823b8c7666f",
+      "bytes": 11253
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_fltmgr_iso_v38.py",
+      "archive_path": "build_fltmgr_iso_v38.py",
+      "sha256": "43815e11e45a3b5db554bdf71a9ecfa1e42b9130ade1aa90979ae6fe9c94cc2a",
+      "bytes": 7882
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_fltmgr_iso_v39.py",
+      "archive_path": "build_fltmgr_iso_v39.py",
+      "sha256": "ac883797e1d59d4751add6dad538aeb957656d7b6d5fd240e05cb22ef8198078",
+      "bytes": 7949
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_fltmgr_iso_v40.py",
+      "archive_path": "build_fltmgr_iso_v40.py",
+      "sha256": "7ac1c21745541fdb2422890bf13cc9e62c13fb89783495d607d2f9f9197cd347",
+      "bytes": 7949
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_fltmgr_native_v39.py",
+      "archive_path": "build_fltmgr_native_v39.py",
+      "sha256": "1ba2c7a01c10c858893850bdd2a4d7bcc4ca428329d0b3b53ff2442c97d4f335",
+      "bytes": 9832
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_graphics_iso_v41.py",
+      "archive_path": "build_graphics_iso_v41.py",
+      "sha256": "e04f93d85a790d7399f393f45bf58c68e6d628703a5c42e79aef15c7c27f71f3",
+      "bytes": 3273
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_graphics_v41.py",
+      "archive_path": "build_graphics_v41.py",
+      "sha256": "d77dbfb3444e57fc92a174408b1a89252995862741c2b0ec82eecdac8f8f299d",
+      "bytes": 11545
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_host_exchange_v44_v2.py",
+      "archive_path": "build_host_exchange_v44_v2.py",
+      "sha256": "f131878f91b94bc83f3f1c20d00d72d90b125ca75543677629f3c9dabe1209f9",
+      "bytes": 3590
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_indirect_fltmgr_v40.py",
+      "archive_path": "build_indirect_fltmgr_v40.py",
+      "sha256": "fb8fea8fd28eef3acad3c1ecae88a3280d0e76f6aaac9966da17b019f9c2958b",
+      "bytes": 8085
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_interlocked_iso_v34.py",
+      "archive_path": "build_interlocked_iso_v34.py",
+      "sha256": "001faca3a4ef14089e8e5afc6b05047910201d41d7968b84e380aa1bb7b4e877",
+      "bytes": 8331
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_interlocked_v34.py",
+      "archive_path": "build_interlocked_v34.py",
+      "sha256": "4229c6f8beee8fd7d698177b6b3442741c0f0fc0d118f44d997cec8fc6ee39ca",
+      "bytes": 15820
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_iteration1_iso.py",
+      "archive_path": "build_iteration1_iso.py",
+      "sha256": "9a25d69601e4406f3c4771ff266658c59bac34a06208c1b138980d39d4efcbeb",
+      "bytes": 3209
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_iteration2_iso.py",
+      "archive_path": "build_iteration2_iso.py",
+      "sha256": "aa00f1d4ee37919d60cbbd74b4e2cd13dc40d9541011335379884b939ad17cd5",
+      "bytes": 7382
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_iteration3_iso.py",
+      "archive_path": "build_iteration3_iso.py",
+      "sha256": "bd95047e83e05b254845c41e9497e36d51a2a30f2eedff3603f8d9442d1267a3",
+      "bytes": 8217
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_kernel_386.py",
+      "archive_path": "build_kernel_386.py",
+      "sha256": "b52f34f6a7a1e65a02a9161f816cae6477eb936a3f3b63a729b4249866eee401",
+      "bytes": 29515
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_kernel_exchange_v34.py",
+      "archive_path": "build_kernel_exchange_v34.py",
+      "sha256": "5ae69c09c89252e071d8fbda65bddfbcb971be1247b93964ff868fb9765263ce",
+      "bytes": 5784
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_maxperf_component_v54.py",
+      "archive_path": "build_maxperf_component_v54.py",
+      "sha256": "6afa8d00f0ecf303267e2b4b9830bb17065c821473d727ee5b22ea1ab9bb002c",
+      "bytes": 8280
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_movzx_iso_v47.py",
+      "archive_path": "build_movzx_iso_v47.py",
+      "sha256": "241482c92f6f606c2cac525e3760585da432b38a2c600adc9e90d4ba0215ba20",
+      "bytes": 2989
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_movzx_v47.py",
+      "archive_path": "build_movzx_v47.py",
+      "sha256": "4b7b2015c3934b09591ca44d9993e835f6f1ddafd896ca90cc24bc987476ffa5",
+      "bytes": 4195
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_native_add_pilot_v28.py",
+      "archive_path": "build_native_add_pilot_v28.py",
+      "sha256": "977d8a16594566b631b8b65e2c3e87c6b1715e7cf92ae4b7691469793c3a4908",
+      "bytes": 5869
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_project_documentation_20261203.py",
+      "archive_path": "build_project_documentation_20261203.py",
+      "sha256": "ab8488e6c3d3bd343827d9ea1e17e85cacd27be56334577bb1fe40356a1801a0",
+      "bytes": 8530
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_reused_iso_v43.py",
+      "archive_path": "build_reused_iso_v43.py",
+      "sha256": "3b36b5fecf3a9c963ecb5d95715d9b05351e643da54e4bdf24957595877929a3",
+      "bytes": 1419
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_sfc_policy_v18.py",
+      "archive_path": "build_sfc_policy_v18.py",
+      "sha256": "1cf938aee2358fd88c64491c6331815f675b34223030c87bdbfa8e8a05d6209e",
+      "bytes": 14114
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_strength_microbench_v42.py",
+      "archive_path": "build_strength_microbench_v42.py",
+      "sha256": "f8fa690a0e1125c37b77ab3334e58b85b29ba75938d1017d088e9cdc036e999a",
+      "bytes": 9546
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_user_atomics_iso_v33.py",
+      "archive_path": "build_user_atomics_iso_v33.py",
+      "sha256": "6fd518ce4d3fda63bbbdb81bc8ef2d5ced434b34908726484de902bb707a77ec",
+      "bytes": 7693
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_user_atomics_v35.py",
+      "archive_path": "build_user_atomics_v35.py",
+      "sha256": "14743df12282328e4a32e9d8be93572c4b38aedb6624907f1acf87e5454b6b21",
+      "bytes": 9040
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_user_iso_v35.py",
+      "archive_path": "build_user_iso_v35.py",
+      "sha256": "458053d384f7cce9ada7b0f0102c9fe347a0814a6ad00f7b5bac90108b488738",
+      "bytes": 6672
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_user_native_atomics_v33.py",
+      "archive_path": "build_user_native_atomics_v33.py",
+      "sha256": "5a16c58bf4079834df9e41763e263c348e212e72d7d9df81ef37ffaad7a190da",
+      "bytes": 8462
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_v20_sfc_control_iso.py",
+      "archive_path": "build_v20_sfc_control_iso.py",
+      "sha256": "2424d3ab0c97a8806a8635e3fbc1c6240d000118160cc16dedca39160d75c7ae",
+      "bytes": 4190
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_v21_input_storage.py",
+      "archive_path": "build_v21_input_storage.py",
+      "sha256": "dfdce2be2f849ecf1e9616e089b2c98e09828036f1ab831bcb3dfaa4dd07dee5",
+      "bytes": 12992
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_v24_pci_iso.py",
+      "archive_path": "build_v24_pci_iso.py",
+      "sha256": "d544761ac7e9d1d9408048034d0b5e5b438f0346489d411bef379eb557a1a909",
+      "bytes": 3971
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_v25_bus_iso.py",
+      "archive_path": "build_v25_bus_iso.py",
+      "sha256": "d7140c000caf2976f9c2ef9f311179cd8dc26a9d3efa4e715223cf299f66acf1",
+      "bytes": 4405
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\build_v26_serial_iso.py",
+      "archive_path": "build_v26_serial_iso.py",
+      "sha256": "05fef8a209312ef824fb1d55a84ec9b3cc1b14fd4a5a5decdcfe0368f8b2de4f",
+      "bytes": 5460
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\capture_board_boot.py",
+      "archive_path": "capture_board_boot.py",
+      "sha256": "64dc8ae239bc22b5f6e7b10875e10022198e5cd14cdceedf2913234d4da7e308",
+      "bytes": 551
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\capture_evidence.py",
+      "archive_path": "capture_evidence.py",
+      "sha256": "1805456571a2a5a33b54682aab5e00d3e55d31443accd4c988f2406787401231",
+      "bytes": 1507
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\capture_startup.py",
+      "archive_path": "capture_startup.py",
+      "sha256": "86cbc1bd2a0ce4475d01ae40a84cba7242f97ab197f30d9cc7be0ac810804d88",
+      "bytes": 3509
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\capture_v24_memory.py",
+      "archive_path": "capture_v24_memory.py",
+      "sha256": "0926c64470603f695ffa840d6b938063f5708893d6f84277b8c8e554de7d8e82",
+      "bytes": 3672
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\catalog_exchange_v44.py",
+      "archive_path": "catalog_exchange_v44.py",
+      "sha256": "6424855372eff5885080aeedcf2b1e4d21d93bffe430e0e25a71c0f34a8f9066",
+      "bytes": 4106
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\catalog_ksec.py",
+      "archive_path": "catalog_ksec.py",
+      "sha256": "a2f39863d191dff745501645ccab33f7f6edc87d11c259b39b16bb7308140fe2",
+      "bytes": 1502
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\catalog_nt4_followup.py",
+      "archive_path": "catalog_nt4_followup.py",
+      "sha256": "cd52a0bf09a09cf00f1cf122cb81470c1e6eba02e9f58bbf6aa97eedd04aa325",
+      "bytes": 3101
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\catalog_setup_dlls_v14.py",
+      "archive_path": "catalog_setup_dlls_v14.py",
+      "sha256": "7aaad05986d7823257fe04ed554c1637ce40990b58849e7b671763457b056a30",
+      "bytes": 3437
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\catalog_setup_media_v14.py",
+      "archive_path": "catalog_setup_media_v14.py",
+      "sha256": "2ca402ea3601254b7da61423069892ab932f5a401068419e7aa563eff1687c94",
+      "bytes": 3338
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\catalog_win32k_v9.py",
+      "archive_path": "catalog_win32k_v9.py",
+      "sha256": "bda286f8923534f0ed5bae56cff61b2fd31a0be376504bec4174fa004e3a5216",
+      "bytes": 1105
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\check_gui_data_integrity.py",
+      "archive_path": "check_gui_data_integrity.py",
+      "sha256": "d025672f0070db884deab684ad7213734310ec0abc3dfd15001fed3a6fc68293",
+      "bytes": 3609
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\check_lsass_runtime_v11.py",
+      "archive_path": "check_lsass_runtime_v11.py",
+      "sha256": "8e5bd8f185361a36b1847b7bcdabeaf0c1ddf8ea1355de577e377a15342214fa",
+      "bytes": 2177
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\check_lsass_runtime_v14.py",
+      "archive_path": "check_lsass_runtime_v14.py",
+      "sha256": "e329d9ff40f25c30a2f7c63dea2f60cbb912e4276b43b6edd37ae9933b699cda",
+      "bytes": 2246
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\check_lsass_runtime_v15.py",
+      "archive_path": "check_lsass_runtime_v15.py",
+      "sha256": "7357068de58e540d5f07a61d973de36b08125188f7d7f8d5528af8a808b42805",
+      "bytes": 2279
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\check_lsass_runtime_v16.py",
+      "archive_path": "check_lsass_runtime_v16.py",
+      "sha256": "7897987c551abc6734b0d2f902a140de17c01e13a2d82ed1dcdb923481e156fc",
+      "bytes": 2279
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\check_lsass_runtime_v17.py",
+      "archive_path": "check_lsass_runtime_v17.py",
+      "sha256": "87c1d463a3627988389819e440c2f1e99f294bb89ba7a2bd149d55e931e6d13b",
+      "bytes": 957
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\check_lsass_runtime_v18.py",
+      "archive_path": "check_lsass_runtime_v18.py",
+      "sha256": "7182fdfacaeaf4d88a35428ead5fa8d539bad72806626c0edeea8e1e0ba07989",
+      "bytes": 971
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\check_lsass_runtime_v19.py",
+      "archive_path": "check_lsass_runtime_v19.py",
+      "sha256": "7c82fcbeac216b56fd2c7457847e76c0e054d518b91aec516ad20c3ab646b450",
+      "bytes": 328
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\classify_cmpxchg_loops_386.py",
+      "archive_path": "classify_cmpxchg_loops_386.py",
+      "sha256": "1b473cf129a90aefcca34d558c5f268a65aadf536f035f0dd1a34eed3f7f2dcc",
+      "bytes": 3258
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\classify_driver_audit_exclusions.py",
+      "archive_path": "classify_driver_audit_exclusions.py",
+      "sha256": "188677ce33fa6587284405cbc3e571171c24425da6b6ba5141a7069525cdb3f1",
+      "bytes": 2651
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\classify_fixed_cas_relocations_v36.py",
+      "archive_path": "classify_fixed_cas_relocations_v36.py",
+      "sha256": "b345f67d568a2f1446332e6481baead0d50febc1600ecc39e22027a62e287d99",
+      "bytes": 3042
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\classify_indirect_cas_v40.py",
+      "archive_path": "classify_indirect_cas_v40.py",
+      "sha256": "d25eb53b42834e76836859b1e7ab2005938f7644e6261b387223d5b5272cc7cc",
+      "bytes": 10512
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\classify_native_atomic_loops_386.py",
+      "archive_path": "classify_native_atomic_loops_386.py",
+      "sha256": "d3a67ca2686462d2f0947704f9c5efcb64b92f93fa216ffe7d954294c44b45e9",
+      "bytes": 7078
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\cleanup_old_win2000_versions.ps1",
+      "archive_path": "cleanup_old_win2000_versions.ps1",
+      "sha256": "0e54aa920ed47625e4c9fafa2b9f8afd7b63dbfe849d6dfae3ecf6383df9f5d1",
+      "bytes": 10984
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\collect_history_documentation.py",
+      "archive_path": "collect_history_documentation.py",
+      "sha256": "4d68b93a9c402ec01961766d4981707c585d0d05364e32ae07f397190535fbeb",
+      "bytes": 13677
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\compare_cx8_legacy.py",
+      "archive_path": "compare_cx8_legacy.py",
+      "sha256": "d56ff98a8fbf2a1d750dd0b09ae0d9f40632029c682d324c072bde79e0e05e23",
+      "bytes": 2280
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\compare_v16_bootvid.py",
+      "archive_path": "compare_v16_bootvid.py",
+      "sha256": "407caeb21635ea6db71a1309b1bf189aadba7cbd04dc288994fec19ab226b488",
+      "bytes": 1479
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\configure_2gb_cmos.py",
+      "archive_path": "configure_2gb_cmos.py",
+      "sha256": "c103c6a6fcb1689af2f9292cbb6645a3fbfd43f341be00434a17580433343845",
+      "bytes": 1034
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\cow_user_patch.py",
+      "archive_path": "cow_user_patch.py",
+      "sha256": "3c209bc2705b6643b5324de0431173e163c05078eb1fdca1fa64a77f51573101",
+      "bytes": 2083
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\cr4_diagnostic_patch.py",
+      "archive_path": "cr4_diagnostic_patch.py",
+      "sha256": "48e4367b3abe38cecae13f129193993d7419047006ffae0abb6b492d6f4b1ae7",
+      "bytes": 1470
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\create_2gb_install_disk.py",
+      "archive_path": "create_2gb_install_disk.py",
+      "sha256": "5ace31241ea8f9706021c98c43c8d0d8cfbf427ee0b31ec8ef23f9a955dc8e51",
+      "bytes": 1622
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\dead_xadd_analysis.py",
+      "archive_path": "dead_xadd_analysis.py",
+      "sha256": "a0dd5a5327184da0fb6ab8ecceb50da0bb1292f69c6c9e2a1f90a4c0fd08bb89",
+      "bytes": 10758
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\diagnose_gui_wait.py",
+      "archive_path": "diagnose_gui_wait.py",
+      "sha256": "b4586c28b2aa336a104a38ef95d9f93d797b92b67403a568ac26aeadcc8e7f4c",
+      "bytes": 4122
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\diagnose_installed_wait.py",
+      "archive_path": "diagnose_installed_wait.py",
+      "sha256": "7a59de225599582ea60bcd04c72253b1f583b86846f07b2a50a18cbafc3e93e6",
+      "bytes": 2275
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\diagnose_v19_fatal.py",
+      "archive_path": "diagnose_v19_fatal.py",
+      "sha256": "b484baa104fc8da3e35d8d136da8feb1344c1512a7aeb98c9d459a2db3ec46e8",
+      "bytes": 2264
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\direct_386_backend.py",
+      "archive_path": "direct_386_backend.py",
+      "sha256": "d3f81aadc1e159ee5b05381018e28328d1bc80749214d74ea235f83de2105795",
+      "bytes": 20915
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\discover_more_cas_v39.py",
+      "archive_path": "discover_more_cas_v39.py",
+      "sha256": "ef3a387399566629a3cf93a8443e1e361b67488d70aa819b4bad8135c9f8f595",
+      "bytes": 10359
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\document_v17_bus_progress.py",
+      "archive_path": "document_v17_bus_progress.py",
+      "sha256": "a025b295869a6d4e97bd0a7d4c0596cbde91833f6aca1372d36a29ee81cb39bc",
+      "bytes": 1432
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\document_v17_logitech_check.py",
+      "archive_path": "document_v17_logitech_check.py",
+      "sha256": "7a7d9f9a35aa5254eea1d015252548110cdd4822e640b1b09836b3626c56ff60",
+      "bytes": 3349
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\document_v17_serial_stall.py",
+      "archive_path": "document_v17_serial_stall.py",
+      "sha256": "6c450e70fecc522e06faac7f816161e0fa3176d2a40557260fc734444fab0b22",
+      "bytes": 5031
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\cleanup.ps1",
+      "archive_path": "documentation/maintenance-20261203/cleanup.ps1",
+      "sha256": "a2fb400951cb6b444d933fdb9bb2f195d55db6e0e7499c66172c483de9b92f65",
+      "bytes": 4442
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\HISTORIAL.md",
+      "archive_path": "documentation/maintenance-20261203/HISTORIAL.md",
+      "sha256": "5560d9d866b1c92d2ab7ccdb97d5379d8175c0869ae232e0af38203380c2a572",
+      "bytes": 11345
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\instrucciones-originales\\auditoria-prefijos-especifica.txt",
+      "archive_path": "documentation/maintenance-20261203/instrucciones-originales/auditoria-prefijos-especifica.txt",
+      "sha256": "474a5e7c0f914619dca415dece9388079fb373b4eb7f7c360e1967cbcedef7e4",
+      "bytes": 5239
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\instrucciones-originales\\investigacion-prefijos-inicial.txt",
+      "archive_path": "documentation/maintenance-20261203/instrucciones-originales/investigacion-prefijos-inicial.txt",
+      "sha256": "53dd76963f184d256e0086bf7716e6af239dc10928b30c3402d9b43724ba1d75",
+      "bytes": 5205
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\instrucciones-originales\\superoptimizacion-v55-vigente.txt",
+      "archive_path": "documentation/maintenance-20261203/instrucciones-originales/superoptimizacion-v55-vigente.txt",
+      "sha256": "2cb639233c37019e278b30e59748f3f91166947cc2c32a7881ca6bf1a468ace4",
+      "bytes": 7216
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\INSTRUCCIONES.md",
+      "archive_path": "documentation/maintenance-20261203/INSTRUCCIONES.md",
+      "sha256": "4ef52d0fd3aa81b6b3dac4bc30e08e79929cb660efea1d8a75b283c1ef90d8db",
+      "bytes": 5417
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\iso_recovery.py",
+      "archive_path": "documentation/maintenance-20261203/iso_recovery.py",
+      "sha256": "fcde7c3540b25575ab8817ea4c843979956aa01014a6da4ec7c6c8d9cb6d2260",
+      "bytes": 8136
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\LIMPIEZA.md",
+      "archive_path": "documentation/maintenance-20261203/LIMPIEZA.md",
+      "sha256": "f0e4f6c93d1bd45a3419756a82dae3baec20ffab270454ee6bec884e50e2ccc5",
+      "bytes": 3391
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\OFFSETS.md",
+      "archive_path": "documentation/maintenance-20261203/OFFSETS.md",
+      "sha256": "2e9d62fd77212cb6a0943a5c9c36e2d11fc2bfe899d7139b4d395043d221ff59",
+      "bytes": 7163
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\README.md",
+      "archive_path": "documentation/maintenance-20261203/README.md",
+      "sha256": "5bd6db22299aa8b6a48b7e752c9955bc99b4ae45db2dc11f6fb879b4730e6bab",
+      "bytes": 4767
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\REGENERACION.md",
+      "archive_path": "documentation/maintenance-20261203/REGENERACION.md",
+      "sha256": "6f8f2d326b462ae051e60816888519cf606d49045073d9f94af1baf39eb8d5a9",
+      "bytes": 9167
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\driver_trap_case_v16.py",
+      "archive_path": "driver_trap_case_v16.py",
+      "sha256": "77292feddb53a583b9a55d17b6ecf895683bb0880f67977a863d3a42bca1ad95",
+      "bytes": 7595
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\edit_v21_hive_linux.py",
+      "archive_path": "edit_v21_hive_linux.py",
+      "sha256": "8634a1f39e83ebfb887d85baf26962c3b0a71c13171f7bc0a6e7f760d34a25e2",
+      "bytes": 2054
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\equivalent_386_encodings.py",
+      "archive_path": "equivalent_386_encodings.py",
+      "sha256": "cc3e46d313c337afcdf0f29fc707a7ff975ec501a11584ea2645cb5cc2aca23e",
+      "bytes": 7675
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\export_boolean_proofs_v43.py",
+      "archive_path": "export_boolean_proofs_v43.py",
+      "sha256": "f95bddc806ee17c17e27547518e343aaa8cb3a78e3e07dc37a62ef98e487e398",
+      "bytes": 1674
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\export_key_offsets_20261203.py",
+      "archive_path": "export_key_offsets_20261203.py",
+      "sha256": "ac33e35636a5c3c6cfea0da88d7414d355c255a071b439e276646b11365fb308",
+      "bytes": 2393
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\export_superopt_v55.py",
+      "archive_path": "export_superopt_v55.py",
+      "sha256": "73a1ca47c5f0cc7e2f5965ebd2091889795a5cac984c5fc650971c242fde9351",
+      "bytes": 22411
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\extend_win32k_cas_v41.py",
+      "archive_path": "extend_win32k_cas_v41.py",
+      "sha256": "12e566a805e3ec536d8fe7e94ca0b796a89867342361a7411e74247de87367c7",
+      "bytes": 11528
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\extract_arithmetic_media_v42.py",
+      "archive_path": "extract_arithmetic_media_v42.py",
+      "sha256": "4958959f05803fc32700e7f302073be81cff1cac86807b95a9ff904b5a69e887",
+      "bytes": 4861
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\extract_strength_sources_v42.py",
+      "archive_path": "extract_strength_sources_v42.py",
+      "sha256": "0c61cac129a00404dd8130df900a87f9ed3e570e476841bd0521c28a4b1eb125",
+      "bytes": 1720
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\finalize_boolean_validation_v45.py",
+      "archive_path": "finalize_boolean_validation_v45.py",
+      "sha256": "e512fac2f89d3c8d15dd3c6cc3b030388c2533da0b38a269b68108dbed53a1b2",
+      "bytes": 7660
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\finalize_cas_study_v36.py",
+      "archive_path": "finalize_cas_study_v36.py",
+      "sha256": "c72afdaa6b5db9db63b67d2555e3af01b69ce2dd41a9c0037a62a989890ad8ed",
+      "bytes": 12678
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\finalize_direct_386_v31.py",
+      "archive_path": "finalize_direct_386_v31.py",
+      "sha256": "4a02c072a1eaec8c5fca4dec6a5002ac2a4e95a44abc2801b2c55c0843a957fe",
+      "bytes": 3203
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\finalize_maintenance_20261203.py",
+      "archive_path": "finalize_maintenance_20261203.py",
+      "sha256": "ed1699295ffe807384b62e6c1cddad7669a5606037c7938a53a35094cf1b8845",
+      "bytes": 6835
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\finalize_v17_boot.py",
+      "archive_path": "finalize_v17_boot.py",
+      "sha256": "ea1c842682ad7ec7be0e24f96ec53db6547077cec3b7a5a6b158249ad0e47af3",
+      "bytes": 4239
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\finish_v17_media.py",
+      "archive_path": "finish_v17_media.py",
+      "sha256": "6c069e1a3e4a8ec24acd6b1c62b1aa1ffbf0324d8bd76063c12fc1712a6adb78",
+      "bytes": 1684
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_boolean_probe_v43.c",
+      "archive_path": "guest_boolean_probe_v43.c",
+      "sha256": "d2fa8ef7f1a8aa04054df81e22f7fb482ef034493cc8c223406778c8e48f9492",
+      "bytes": 3841
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_movzx_probe_v47.c",
+      "archive_path": "guest_movzx_probe_v47.c",
+      "sha256": "75c4290d2b067c1f335e5902cc5e4d3d4b8c1f41679bd111c9c78a1fc66de0e7",
+      "bytes": 3649
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_compaction_v42.py",
+      "archive_path": "inspect_compaction_v42.py",
+      "sha256": "7a8456f70a0ea9bd751c70eca265f844095ec24efcead139eaa40835f271f44a",
+      "bytes": 8868
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_direct_backend.py",
+      "archive_path": "inspect_direct_backend.py",
+      "sha256": "e0027f0e02eaeb73f655da53a86618235bf0e90ca00d9a7faf8c3df3f832cb12",
+      "bytes": 1414
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_documentation_sources.py",
+      "archive_path": "inspect_documentation_sources.py",
+      "sha256": "88e7c902733e7ff915e1164b267d7ff9c9760c5ce75b85270a5fb1d89e340295",
+      "bytes": 1562
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_format_fault.py",
+      "archive_path": "inspect_format_fault.py",
+      "sha256": "f4d5146a40ad1973de7e4c70fb29c55b27de2969a77326741080db288fb5479d",
+      "bytes": 2399
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_gui_catalog.py",
+      "archive_path": "inspect_gui_catalog.py",
+      "sha256": "e7e59cc85208111dfa395c2c8cdab5960d93bd0b6aec8716d0e2fca62cf1d125",
+      "bytes": 1557
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_hivesys_livelock.py",
+      "archive_path": "inspect_hivesys_livelock.py",
+      "sha256": "49e59b7883247bea6dbc38f65a56b778103ffd7483ad8e9f852c56ac7ce5e43b",
+      "bytes": 1130
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_host_inport.py",
+      "archive_path": "inspect_host_inport.py",
+      "sha256": "90f056f7be63ecb5a2b4478627a7d04339221377895825d81e83f8386b67f813",
+      "bytes": 3033
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_host_uart.py",
+      "archive_path": "inspect_host_uart.py",
+      "sha256": "4a5baa0e66d1136a4a6c544dec45dc1fd691bf446e55d02a89c58a540d24782c",
+      "bytes": 2708
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_kernel_paths.py",
+      "archive_path": "inspect_kernel_paths.py",
+      "sha256": "9e522e7d5a5ec6ef2a7caa408970dccea7a69dd36c1d1ee9bc2d90994ddc02b3",
+      "bytes": 520
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_lsass_heap.py",
+      "archive_path": "inspect_lsass_heap.py",
+      "sha256": "57999e6b442ae9c51feb14c900234868bd46394d10904b3fe05038f3344a4a96",
+      "bytes": 1581
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_module_lists.py",
+      "archive_path": "inspect_module_lists.py",
+      "sha256": "225a29c7ebe0de276ea8e5f8fe2522b7d48cde5f366474399f97cb46290bb93d",
+      "bytes": 1060
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_registry_progress.py",
+      "archive_path": "inspect_registry_progress.py",
+      "sha256": "4c2ccac2d4735353fb749ad80d0cbadd9f1dee22ee8aa6a96026be1c1145ec72",
+      "bytes": 1812
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_remaining_mice.py",
+      "archive_path": "inspect_remaining_mice.py",
+      "sha256": "ba52b4d3b22a34b57fc337a298ab03c0809bac161c15d4e981a0a7c4307b714b",
+      "bytes": 3396
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_resume_v18.py",
+      "archive_path": "inspect_resume_v18.py",
+      "sha256": "611e915d3b95bd5f8f8d45196c98d85d36cc3e76e2f001f899b2287bb645194c",
+      "bytes": 740
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_setup_wait.py",
+      "archive_path": "inspect_setup_wait.py",
+      "sha256": "7438c8a1ac606b7c2c9813791f920e9e0078fdbee3ffecd3d5f932e8579735e4",
+      "bytes": 423
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_shim_inputs.py",
+      "archive_path": "inspect_shim_inputs.py",
+      "sha256": "70351be4dd1de5f28a027c705806ae6f12646f6e7c232ce098ab91dd7334ef46",
+      "bytes": 1348
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_startup_events.py",
+      "archive_path": "inspect_startup_events.py",
+      "sha256": "248d583c1e0b74ce5a630ea3d4d00aff30f5d20d03c72d5334f4eef0513d78cb",
+      "bytes": 1628
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v16_boot_stage.py",
+      "archive_path": "inspect_v16_boot_stage.py",
+      "sha256": "8b55c63b82af514791e523b5bb1aa4e893775e09a2c668552f2c59300e2021e9",
+      "bytes": 1685
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v16_contexts.py",
+      "archive_path": "inspect_v16_contexts.py",
+      "sha256": "55251b72d0d42c01f1002ee39e727d7a371d4537852bc97600bcbbd4f213ba0d",
+      "bytes": 1245
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v16_system_threads.py",
+      "archive_path": "inspect_v16_system_threads.py",
+      "sha256": "c534358c4238a7048ef94ca7a8a1a9c6ebb3d3c948225ed0036b5b0c767d3f1b",
+      "bytes": 1777
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v17_boot_stage.py",
+      "archive_path": "inspect_v17_boot_stage.py",
+      "sha256": "845240139f2d0b5d253432fd88619bb8bdbc88719e91fff28384fe89b7401b4a",
+      "bytes": 282
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v17_copy_signature_failures.py",
+      "archive_path": "inspect_v17_copy_signature_failures.py",
+      "sha256": "f5c4bf3f8fe0d9f3c7c54309ec01091117816d3febf4644cc52907f2f73b14ae",
+      "bytes": 4415
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v17_cpu_usage.py",
+      "archive_path": "inspect_v17_cpu_usage.py",
+      "sha256": "c4d0a4653cb30301fb55235b93b077ca6041949896e7b45f1beb53e417f5a47f",
+      "bytes": 3591
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v17_registration_errors.py",
+      "archive_path": "inspect_v17_registration_errors.py",
+      "sha256": "33cef75506407c446ae4859911410597a3670e80db588fafb11d66c87d6d74f9",
+      "bytes": 4125
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v17_saves_work.py",
+      "archive_path": "inspect_v17_saves_work.py",
+      "sha256": "e1892f34a37cba819475357e4334ef7902a878b5b2235c80db2865d061450914",
+      "bytes": 4166
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v17_serial_wait.py",
+      "archive_path": "inspect_v17_serial_wait.py",
+      "sha256": "2f5076f9a18147740e5586a28a080e86214ee6b423dc29df06e6e993594a5e0a",
+      "bytes": 1416
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v19_control_modules.py",
+      "archive_path": "inspect_v19_control_modules.py",
+      "sha256": "8b1acd13258005ca12a16715641671d69bf473aa4f5c641c4cd7cff21a8cc931",
+      "bytes": 1294
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v19_crash_artifacts.py",
+      "archive_path": "inspect_v19_crash_artifacts.py",
+      "sha256": "6dd8b8a9a8c3116ef9a8bfbe3d17967478dc4866a5b93b51cfe1e264ebf7cfeb",
+      "bytes": 2051
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v19_mdac_files.py",
+      "archive_path": "inspect_v19_mdac_files.py",
+      "sha256": "4001f245fed356fff18be876f95fab157a8cfbd41fdcfee58deb215925d6fd68",
+      "bytes": 1470
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v19_mdac_wait.py",
+      "archive_path": "inspect_v19_mdac_wait.py",
+      "sha256": "48d6c77e158ca852fe3e929e43a71c1bdfddc9815991b9e006470043b564d8dd",
+      "bytes": 6950
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v19_terminated.py",
+      "archive_path": "inspect_v19_terminated.py",
+      "sha256": "cb31e2c591628d25d2543379b1b3f65b734390b069d287f5a445a9948a14bd11",
+      "bytes": 3642
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v19_winlogon_imports.py",
+      "archive_path": "inspect_v19_winlogon_imports.py",
+      "sha256": "de6f5a90a215b68685a7a41083d77eb79952f0815c3ad79d6b9c7ff6d8b691b6",
+      "bytes": 692
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v20_input_storage.py",
+      "archive_path": "inspect_v20_input_storage.py",
+      "sha256": "265b6d0f23fa81cad6e74d82b7046cb26dc8350701f784352a4773948415932b",
+      "bytes": 3962
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v21_inputs.py",
+      "archive_path": "inspect_v21_inputs.py",
+      "sha256": "bee7df0d3ec84cdd53e7fa24df0c8b93321caf4faff13295cd2e7ff4a99016a0",
+      "bytes": 1883
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inspect_v3_fault.py",
+      "archive_path": "inspect_v3_fault.py",
+      "sha256": "41312c6efaa33aedf6be2956bdb2124b99fa3fb224c63f80eb56f69e22c273f5",
+      "bytes": 1423
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\install_conditional_lfh_v13.py",
+      "archive_path": "install_conditional_lfh_v13.py",
+      "sha256": "18313bb951b8c0a75805214d85a38947f0bb94fc7b3843bc8c6fe5709dfee714",
+      "bytes": 4880
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\install_v11_final_revision.py",
+      "archive_path": "install_v11_final_revision.py",
+      "sha256": "184c82c4125c2d1cce667f9da70191bc16f964996dbb060a857b7f0e57c2e33e",
+      "bytes": 1977
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\account_v18_drivers.py",
+      "archive_path": "installer-v18/build-source-snapshot/account_v18_drivers.py",
+      "sha256": "cd6c22fc70ebd1e25b3b51b75f6320d889a25e703a956fbf1e681407b52a2cb8",
+      "bytes": 2193
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\build_iteration3_iso.py",
+      "archive_path": "installer-v18/build-source-snapshot/build_iteration3_iso.py",
+      "sha256": "bd95047e83e05b254845c41e9497e36d51a2a30f2eedff3603f8d9442d1267a3",
+      "bytes": 8217
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\build_kernel_386.py",
+      "archive_path": "installer-v18/build-source-snapshot/build_kernel_386.py",
+      "sha256": "e63953d07e02c3a3bc9ceb9513da1309f07b325fb8aca9edd7166da321e15983",
+      "bytes": 25811
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\build_sfc_policy_v18.py",
+      "archive_path": "installer-v18/build-source-snapshot/build_sfc_policy_v18.py",
+      "sha256": "1f3e4f006638f154ade81142a53c9437d0d76518b88cba8d2bf47f6cedb54dc9",
+      "bytes": 14009
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\check_lsass_runtime_v18.py",
+      "archive_path": "installer-v18/build-source-snapshot/check_lsass_runtime_v18.py",
+      "sha256": "7182fdfacaeaf4d88a35428ead5fa8d539bad72806626c0edeea8e1e0ba07989",
+      "bytes": 971
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\prepare_boot_animation_v18.py",
+      "archive_path": "installer-v18/build-source-snapshot/prepare_boot_animation_v18.py",
+      "sha256": "e008a17d0c4777e4cc20c9c1595069d74fcfd296a5d31d7823408c6b02b23679",
+      "bytes": 3216
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\prepare_user_catalog_v18.py",
+      "archive_path": "installer-v18/build-source-snapshot/prepare_user_catalog_v18.py",
+      "sha256": "feac3c630000c430c80facc03d7e3ce20e03fcc8f40e0b0552fe444571427382",
+      "bytes": 6739
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\rebuild_sp4_cab.py",
+      "archive_path": "installer-v18/build-source-snapshot/rebuild_sp4_cab.py",
+      "sha256": "506f36c0f67989026a10c08429dadd69dc8d7f2a30cdba6d6046ae568da7842c",
+      "bytes": 6740
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\run_v18_regressions.py",
+      "archive_path": "installer-v18/build-source-snapshot/run_v18_regressions.py",
+      "sha256": "ae870e959fad1f098727d9f1a116d5a3db3452518290d01d1b73e696d21e8456",
+      "bytes": 1327
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\summarize_iteration18.py",
+      "archive_path": "installer-v18/build-source-snapshot/summarize_iteration18.py",
+      "sha256": "0945dd46620c30112690fa8cd3d8545775529edbb811a9fb4976c91ef4f53e96",
+      "bytes": 3371
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\test_all_driver_sites_v16.py",
+      "archive_path": "installer-v18/build-source-snapshot/test_all_driver_sites_v16.py",
+      "sha256": "7f86767dad980d4956b885ba81fba32af5c2542f84f2b08f877c2b74e7e07419",
+      "bytes": 7671
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\test_boot_animation_v17.py",
+      "archive_path": "installer-v18/build-source-snapshot/test_boot_animation_v17.py",
+      "sha256": "9ba8648873688f26d31c0ca816eb7ee3f4280238eb3c04eca6406e9f163ca8de",
+      "bytes": 2595
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\test_indirect_native_trap.py",
+      "archive_path": "installer-v18/build-source-snapshot/test_indirect_native_trap.py",
+      "sha256": "6485bf4cc8dff337e09d47781d66fad11b062e4d1fbdf79590a3dd1fe500ef90",
+      "bytes": 8320
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\test_kernel_386.py",
+      "archive_path": "installer-v18/build-source-snapshot/test_kernel_386.py",
+      "sha256": "46d83a4d57d77d1a264e8dc493e6013c1c00cee3c516baefe0ca24f243ba0942",
+      "bytes": 14038
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\test_sfc_callsites_v18.py",
+      "archive_path": "installer-v18/build-source-snapshot/test_sfc_callsites_v18.py",
+      "sha256": "76e73a627a9196d5cd810b3c4c54050c34e2ebfe5316a3ca0d1bf87b6a39283b",
+      "bytes": 2146
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\test_sfc_policy_v18.py",
+      "archive_path": "installer-v18/build-source-snapshot/test_sfc_policy_v18.py",
+      "sha256": "090eb25d7a601c41ae917b7ceed2461d9d0b15f2fd2e7919405f1507103d28f4",
+      "bytes": 6330
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\test_sp4_recovery_cab.py",
+      "archive_path": "installer-v18/build-source-snapshot/test_sp4_recovery_cab.py",
+      "sha256": "c1e97925269f134cb3cd4013f1b0d2849219adde74bd28b153ffcdac105d1730",
+      "bytes": 1966
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\test_user_sites_v18.py",
+      "archive_path": "installer-v18/build-source-snapshot/test_user_sites_v18.py",
+      "sha256": "68127009ddaec246341c5681100ecdd50ab1ece54360f909b47432ec315948ae",
+      "bytes": 1858
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v18\\build-source-snapshot\\verify_driver_matrix_gate.py",
+      "archive_path": "installer-v18/build-source-snapshot/verify_driver_matrix_gate.py",
+      "sha256": "d483423c71c9b4f717db55f162ce0f7255a6c3c526d2d4633d1278501fcf6189",
+      "bytes": 6505
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\inventory_accumulated_v43.py",
+      "archive_path": "inventory_accumulated_v43.py",
+      "sha256": "3d448622f7b3f5ab8fa1c632152112e5815ca49f5b08005366e978ef7141196e",
+      "bytes": 4053
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\investigate_lsass_lfh_selection.py",
+      "archive_path": "investigate_lsass_lfh_selection.py",
+      "sha256": "8ab754f0bd3a8bb9e773ffb3c684eb1c42232b0d7511085a23d0ab3cc3144ac3",
+      "bytes": 7688
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\investigate_wait_threads.py",
+      "archive_path": "investigate_wait_threads.py",
+      "sha256": "14a1d354734185fc86784a0a7a009de5ee0c277ffff6c1e8ac92debe1dfbcf6a",
+      "bytes": 3065
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\launch_vm.ps1",
+      "archive_path": "launch_vm.ps1",
+      "sha256": "29ff6d517778ae1a26885724c5d228a9944fc106a4bc07461a6d2416829347e3",
+      "bytes": 1294
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea16_address_v50.py",
+      "archive_path": "lea16_address_v50.py",
+      "sha256": "feefdb810787a6a59a2db42ba6b9125134d50db423741671031ac2341b6b96b6",
+      "bytes": 8070
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea16_costs_v50.py",
+      "archive_path": "lea16_costs_v50.py",
+      "sha256": "a3741ea9f5b47d1881e2d6dfa7c16e31da3d2a84abda57b438fc93b9bc640b0a",
+      "bytes": 3640
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea16_exceptions_v50.py",
+      "archive_path": "lea16_exceptions_v50.py",
+      "sha256": "c45db37ec19182e2494feb7a6567eede5e0e1eb7f782ffecf7e91e3a531cacc3",
+      "bytes": 3049
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea32_costs_v51.py",
+      "archive_path": "lea32_costs_v51.py",
+      "sha256": "45ee9975d2e609ba15a4c117b62faa78023d1a78b0d0c70213c16a875bd897d3",
+      "bytes": 3413
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea32_exceptions_v51.py",
+      "archive_path": "lea32_exceptions_v51.py",
+      "sha256": "1d2fd16dfe4fefe24857b62955b830524b002c10b8e0ac90235f6e99be11a6d0",
+      "bytes": 3613
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea32_preconditions_v51.py",
+      "archive_path": "lea32_preconditions_v51.py",
+      "sha256": "fefa790c92e545c54a2fe56fd9d9c4e4907884140cd8de920a90f4da40e45813",
+      "bytes": 8713
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_inverse_v50.py",
+      "archive_path": "lea_inverse_v50.py",
+      "sha256": "8b2e8bae6f89a11e20109c70a52b400df694792bdd155f5a7d2d9f27ec86c7f6",
+      "bytes": 2882
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_legacy_paths_v51.py",
+      "archive_path": "lea_legacy_paths_v51.py",
+      "sha256": "e29faa778271bb8b22f13b184d326e9461f7baf6a4847a0974556e7b6bf75fde",
+      "bytes": 3557
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_legacy_v52.py",
+      "archive_path": "lea_legacy_v52.py",
+      "sha256": "730234cd9c69c85c015bced2b3d88da08b9e94a2a28bd1149ff91572d23771ea",
+      "bytes": 3655
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_mov_context_scan_v52.py",
+      "archive_path": "lea_mov_context_scan_v52.py",
+      "sha256": "68416d5eb6e42835f1a19bc394ec097ab08bd4bda2c535b4cfd2e7c552106300",
+      "bytes": 5723
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_mov_costs_v52.py",
+      "archive_path": "lea_mov_costs_v52.py",
+      "sha256": "1f45196223dfe8aba624eefe061a2e0f4665581f74c9dff7f799786de79212b3",
+      "bytes": 3706
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_mov_exceptions_v52.py",
+      "archive_path": "lea_mov_exceptions_v52.py",
+      "sha256": "067aaa8543e2210e57f29316ffc43345139f331c6b10ff3175c6a940cc159ba5",
+      "bytes": 3271
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_mov_scan_v52.py",
+      "archive_path": "lea_mov_scan_v52.py",
+      "sha256": "0e6882ab0b4cc6d98f283621a4883a21ca0afaa94ce92231dde63eef1d05e1ed",
+      "bytes": 4836
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_mov_v52.py",
+      "archive_path": "lea_mov_v52.py",
+      "sha256": "106d70d63710e6a327f59602f6505c48e446dc3785c24738e6de814c35007b2b",
+      "bytes": 5862
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_rooted_scan_v51.py",
+      "archive_path": "lea_rooted_scan_v51.py",
+      "sha256": "d6af7a8f8759223d2027e21f7e39e5e91d3fe8ed7bb6b3a080979bd4739d3982",
+      "bytes": 2878
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_sequence_arithmetic_v53.py",
+      "archive_path": "lea_sequence_arithmetic_v53.py",
+      "sha256": "eed934c094c994f46e4eca3a78f7b9119c442cc8704c61c4acf7cb9cad3531ca",
+      "bytes": 2972
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_sequence_costs_v53.py",
+      "archive_path": "lea_sequence_costs_v53.py",
+      "sha256": "7049300d31decdcb99274d16fc1f74eea0cfb36fa0a334669e310e6d86e4ff92",
+      "bytes": 5288
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_sequence_exceptions_v53.py",
+      "archive_path": "lea_sequence_exceptions_v53.py",
+      "sha256": "564ac342e7ebbef9048f9a4b1ec67cdd73a0f869780cc823a4387763e875d740",
+      "bytes": 5653
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_sequence_inventory_v53.py",
+      "archive_path": "lea_sequence_inventory_v53.py",
+      "sha256": "3afc2aff684e5e7db26fb7c4f05dd7f2304f6b985a967d67300c9e867692f52b",
+      "bytes": 4141
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_sequence_legacy_v53.py",
+      "archive_path": "lea_sequence_legacy_v53.py",
+      "sha256": "05636344b32a55f7bee6aa34b9f9aad0d32b36dc163faca60c2902a178375e16",
+      "bytes": 4173
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_sequence_sites_v53.py",
+      "archive_path": "lea_sequence_sites_v53.py",
+      "sha256": "46021983684802c31dc7205794481f08b3d16af943cc69b724034f503e0ab56b",
+      "bytes": 5809
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_sequences_v53.py",
+      "archive_path": "lea_sequences_v53.py",
+      "sha256": "8b1dc139f96369fca84104977d9acc9d3ac0dd732a147b6311cec9a1099890f3",
+      "bytes": 14970
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\lea_site_admission_v51.py",
+      "archive_path": "lea_site_admission_v51.py",
+      "sha256": "633c28bcf0294a7b958a8f3761ec42d43f64d4778ad4154cc3d2cb5e6d6ced03",
+      "bytes": 1763
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\legacy_prefix_sources_v49.py",
+      "archive_path": "legacy_prefix_sources_v49.py",
+      "sha256": "b2f6174221124713c0b10816672365d589e2dfb05d22393963ec722d8c476180",
+      "bytes": 5733
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\locate_setupldr_gate.py",
+      "archive_path": "locate_setupldr_gate.py",
+      "sha256": "e0f329419f7ee93f3cfda84d65638115f5bbd73e8a3a1bed7e288ec468bd39b6",
+      "bytes": 7897
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\map_helper_space_v43.py",
+      "archive_path": "map_helper_space_v43.py",
+      "sha256": "429065456a8ba639947993e54f7e79bcb5c66339ea254486f167881075b0c2dc",
+      "bytes": 11993
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\maxperf_costs_v54.py",
+      "archive_path": "maxperf_costs_v54.py",
+      "sha256": "71933feecb62c63150e2caa62ad785b0b4458b16c5b2c6d69afe9510371be9e1",
+      "bytes": 3988
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\maxperf_fault_rom_v54.py",
+      "archive_path": "maxperf_fault_rom_v54.py",
+      "sha256": "30aa6e5d3903b9946aeaf2a066abf45c3b0a7857ab5b1afeddc47993f90ac029",
+      "bytes": 7084
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\monitor_shim.py",
+      "archive_path": "monitor_shim.py",
+      "sha256": "d0eb0eaf20a3ba0b8d3c5b976203409ee106e792bebe141d523d1d8dd8c20f9a",
+      "bytes": 4191
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\movzx_admission_v47.py",
+      "archive_path": "movzx_admission_v47.py",
+      "sha256": "3aa2a02614d81dc92e9f3228af67a4eaa8c92729dd7531cf8ab496415b9d645d",
+      "bytes": 4419
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\movzx_exceptions_v47.py",
+      "archive_path": "movzx_exceptions_v47.py",
+      "sha256": "4f28a08c21d5447f757dc4a17e6f463b8d7a033651285444204a53aec37d251a",
+      "bytes": 3536
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\movzx_windows_worker_v47.py",
+      "archive_path": "movzx_windows_worker_v47.py",
+      "sha256": "4eea4c8b175a207464baccf8c6f5bbc3a4c3508f3bf8ff5f7b8dfd2f33f76b48",
+      "bytes": 3746
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\native_boolean_validation_v45.py",
+      "archive_path": "native_boolean_validation_v45.py",
+      "sha256": "f75b2ad294601bc9d00a66ede9e79b0d3a8fcbcb4ac2eb0ed555acdce1b77308",
+      "bytes": 6668
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\native_exchange_pages_v44.c",
+      "archive_path": "native_exchange_pages_v44.c",
+      "sha256": "22df983c7129b10a6bd4285284c12ccde05c029c2aa2d1f10610e192e59a8217",
+      "bytes": 9584
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\native_prefix_memory_v48.py",
+      "archive_path": "native_prefix_memory_v48.py",
+      "sha256": "28c0abdb90626bf0727221dab6d5a2241a4f84dc90b2253fbd312c5cfe778b7d",
+      "bytes": 5859
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\optimization_policy_v54.json",
+      "archive_path": "optimization_policy_v54.json",
+      "sha256": "739d935ad861ebc47d6bb9b544bab5c5ecaa5385a82b91ab92bb3bacd6335cfe",
+      "bytes": 2767
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\optimization_policy_v55.json",
+      "archive_path": "optimization_policy_v55.json",
+      "sha256": "d3c5e1338222b617c25d3941b5de20c8e5948b419f2128568c6d2ce3e7f38dfd",
+      "bytes": 3656
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\pe_append_386.py",
+      "archive_path": "pe_append_386.py",
+      "sha256": "04aea847f57e9a51f63be1adcfb2d853cd7715a487edf2c39ecba1dd9a7da33b",
+      "bytes": 5856
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\pe_append_raw_v35.py",
+      "archive_path": "pe_append_raw_v35.py",
+      "sha256": "65e201983f446f010abb290441dc8bf8ef13f3d9077c3fde80e07c994b6522f6",
+      "bytes": 3214
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prefix_costs_v48.py",
+      "archive_path": "prefix_costs_v48.py",
+      "sha256": "96667880ae3ed7a77fd8826532a89544650cc0169926fa01b8697249a4b6704c",
+      "bytes": 3669
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prefix_memory_rom_v48.py",
+      "archive_path": "prefix_memory_rom_v48.py",
+      "sha256": "3cc713b85acc1835c878e08056848b7022c5e6809209f87ae46a9189456ce29f",
+      "bytes": 4101
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prefix_semantic_catalog_v48.py",
+      "archive_path": "prefix_semantic_catalog_v48.py",
+      "sha256": "6e996789dd667297fd552788cf5b1c92cca40f808f681e0c193e6846226e5c39",
+      "bytes": 8302
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_2gb_followup_vm.py",
+      "archive_path": "prepare_2gb_followup_vm.py",
+      "sha256": "412da3e5aaf69b92a8dfeb29a565cbd14d9d8e66085d72dfcbbbc2e17c9d952c",
+      "bytes": 1874
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_boot_animation_v17.py",
+      "archive_path": "prepare_boot_animation_v17.py",
+      "sha256": "e84441b4761af492c3dde46e1b8f1384080a820ffb93222f67bb1056dd9040fa",
+      "bytes": 3373
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_boot_animation_v18.py",
+      "archive_path": "prepare_boot_animation_v18.py",
+      "sha256": "2cf0f60b2ebfc2421940f87972c7da342cd5fc47e3a5b4e5a25d9c66fb112f95",
+      "bytes": 3300
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_boot_logo_v16.py",
+      "archive_path": "prepare_boot_logo_v16.py",
+      "sha256": "691b341a55280cfafbd36d178376f55c668a4284735d951d47a70eed1f9b89c4",
+      "bytes": 2255
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_catalog_v15.py",
+      "archive_path": "prepare_catalog_v15.py",
+      "sha256": "b5028672f23207e43560ffc522078252d2019ce98d770d53edb761b21f08d658",
+      "bytes": 5778
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_catalog_v16.py",
+      "archive_path": "prepare_catalog_v16.py",
+      "sha256": "7b4e8c912c76d6cbceb0b56177ea9f9a9c60dfd197291ca625376a529554d93a",
+      "bytes": 5000
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_fresh_v18.py",
+      "archive_path": "prepare_fresh_v18.py",
+      "sha256": "dc200c0e4e3aacd7215a58e4cb1737c7c37ed4ab1875034e99617de7a6f2c90e",
+      "bytes": 2612
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_installed_followup.py",
+      "archive_path": "prepare_installed_followup.py",
+      "sha256": "2a8ffc7e7a9cbe3928f161a7c5d77bd5f4a8d120a93768a04c51fa285c4a26dc",
+      "bytes": 5054
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_installed_v14.py",
+      "archive_path": "prepare_installed_v14.py",
+      "sha256": "a7132267c1b366b00a3e6ec41fd5481909327f141c15b5b2eccd0e2be700e735",
+      "bytes": 6883
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_installed_v15.py",
+      "archive_path": "prepare_installed_v15.py",
+      "sha256": "6de37103fd15d3ffde4f2700200fe2590482eade903e9944e838781704b6d7e5",
+      "bytes": 7348
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_installed_v16.py",
+      "archive_path": "prepare_installed_v16.py",
+      "sha256": "3f560dcd50d3071c9d205d17a1efd28025bc548775bed70dafdcb6e5eb93c5ce",
+      "bytes": 7348
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_installed_v17.py",
+      "archive_path": "prepare_installed_v17.py",
+      "sha256": "e617eb7602f802edc1f49b64d612f01d56d681a59836eca30a8f8f29beb7341b",
+      "bytes": 7546
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_installed_v8.py",
+      "archive_path": "prepare_installed_v8.py",
+      "sha256": "7b284ad49cc35a7e3afb1f7993503906aba3c77bd15cb7e7cf800d8fec30ef49",
+      "bytes": 4814
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_iteration1_vm.py",
+      "archive_path": "prepare_iteration1_vm.py",
+      "sha256": "5de6958017a37988fe9a8a4995810b99483a4a8663e21becd0d307af66ffe824",
+      "bytes": 5737
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_iteration2_vm.py",
+      "archive_path": "prepare_iteration2_vm.py",
+      "sha256": "c5fe93c01513bc6f87fe85d6c0db3006cfee715ec582fc117967aafc9b9d0fb9",
+      "bytes": 1877
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_iteration3_vm.py",
+      "archive_path": "prepare_iteration3_vm.py",
+      "sha256": "cd4eb93eb23ceadad4d5bd019b468bedc22eced6c709dd8c51c729ee5bdcd993",
+      "bytes": 1708
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_lfh_off_v12.py",
+      "archive_path": "prepare_lfh_off_v12.py",
+      "sha256": "990b2359a9f205d2eb0da18fb8cd489471631aa344a0a6303b7822c9fe919303",
+      "bytes": 4913
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_lsass_diagnostic.py",
+      "archive_path": "prepare_lsass_diagnostic.py",
+      "sha256": "c8546f0c708a0cd10efa466b5fe5476886685a705c904d406c1e4e29a6bfd18b",
+      "bytes": 2513
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_maintenance_20261203.py",
+      "archive_path": "prepare_maintenance_20261203.py",
+      "sha256": "6d7ff40bb32a62a59916e863216c0ac0fa98a75144209e5040f2f293dbfd2921",
+      "bytes": 4782
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_movzx_windows_v47.py",
+      "archive_path": "prepare_movzx_windows_v47.py",
+      "sha256": "10aadf42f0ad37cf917a78d6484f67c7cc9aded249f00edeff01210b1392adf9",
+      "bytes": 6101
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_next_vm.py",
+      "archive_path": "prepare_next_vm.py",
+      "sha256": "357f04467cce7263ff54e38021d093995b4a8c8e847ca79d1ac4510f111fd563",
+      "bytes": 1722
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_resumed_v18.py",
+      "archive_path": "prepare_resumed_v18.py",
+      "sha256": "cad010ed63fb4a5ed404cc40ba6e9d4c4a97c8ae09f33077ff18ac8ef1cb5d8d",
+      "bytes": 7421
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_resumed_v19.py",
+      "archive_path": "prepare_resumed_v19.py",
+      "sha256": "64f837b6594de7bd01ca2586661bf2e9a09fb95c840143796d399de8f617400c",
+      "bytes": 6886
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_serial_diagnostic.py",
+      "archive_path": "prepare_serial_diagnostic.py",
+      "sha256": "75b653940a8ce20afb64a27a56238353f6af5df0c1dc5a6275bfbfeb25d0e89d",
+      "bytes": 2692
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_uart_coherence_fix.py",
+      "archive_path": "prepare_uart_coherence_fix.py",
+      "sha256": "7992cec2962ea581a6b6667c818413efdb98e61b5505f6e176ccafb5f583a9d7",
+      "bytes": 12052
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_user_catalog_v18.py",
+      "archive_path": "prepare_user_catalog_v18.py",
+      "sha256": "feac3c630000c430c80facc03d7e3ce20e03fcc8f40e0b0552fe444571427382",
+      "bytes": 6739
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_user_media_v35.py",
+      "archive_path": "prepare_user_media_v35.py",
+      "sha256": "2d11df556a6a4f01cdf91221a8308c935c11fa4f099c4f0550a423dff58b1d1c",
+      "bytes": 4357
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_v19_sfc_control.py",
+      "archive_path": "prepare_v19_sfc_control.py",
+      "sha256": "5034071d40745618357860b7bf148e6054da3ea47eabbf35dcb65450e2268c4c",
+      "bytes": 3087
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_v21_plan.py",
+      "archive_path": "prepare_v21_plan.py",
+      "sha256": "7d2cb3cabf8b8356c6d4cb5dfc969caa4740f28f325d591adebc3e6793e678cc",
+      "bytes": 6983
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_v22_portable_boot.py",
+      "archive_path": "prepare_v22_portable_boot.py",
+      "sha256": "d3dde1138769ecfd2285cb581d9e886a8331c36f579dc6c4f623b0230e8d1859",
+      "bytes": 3253
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_v23_self_boot.py",
+      "archive_path": "prepare_v23_self_boot.py",
+      "sha256": "5eeae48fe7b1753c6979852f394d4365ce8690bf10866b25d6a65755ff9d5eaf",
+      "bytes": 5301
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_v24_pci_inport.py",
+      "archive_path": "prepare_v24_pci_inport.py",
+      "sha256": "0db2e2bd93aa8ae85445b5033370e9efaae83a9bac41600922dd8e877713a4d5",
+      "bytes": 3957
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prepare_windows_probe_v43.py",
+      "archive_path": "prepare_windows_probe_v43.py",
+      "sha256": "9c22893cce35610dee5220c0173bdd4d7f8ceb24bf8a73f18734f4e82e4fb2dd",
+      "bytes": 5396
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\profile_gui_wait.py",
+      "archive_path": "profile_gui_wait.py",
+      "sha256": "42527fae23b4fad99efef9ce559e6071b34db164d10bae1d5fef7e06cde99c4a",
+      "bytes": 5388
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\promote_lsass_fix_v11.py",
+      "archive_path": "promote_lsass_fix_v11.py",
+      "sha256": "f93addbe1bd21e8ab0b45bfeae85491672fd423e9ed17e4e4f974ff817570446",
+      "bytes": 3074
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prove_exchange_v44.py",
+      "archive_path": "prove_exchange_v44.py",
+      "sha256": "f0a448327ddf1276f3bf1be542c08b973c002377c5a3dcba0adffbbdcdcef072",
+      "bytes": 5926
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\prove_setup_keyboard_wait.py",
+      "archive_path": "prove_setup_keyboard_wait.py",
+      "sha256": "b36e777beab11438683293453252cbcb479cf105c076c4afc9ac87b06878b120",
+      "bytes": 2369
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\README.md",
+      "archive_path": "README.md",
+      "sha256": "ba91431b256d3f49cfa6471a5b259f0c3e528daf7088514135a004d17fe6b045",
+      "bytes": 776
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\rebuild_sp4_cab.py",
+      "archive_path": "rebuild_sp4_cab.py",
+      "sha256": "506f36c0f67989026a10c08429dadd69dc8d7f2a30cdba6d6046ae568da7842c",
+      "bytes": 6740
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reclassify_maxperf_v54.py",
+      "archive_path": "reclassify_maxperf_v54.py",
+      "sha256": "2b92ed0a3fb4dea6c1cd39b77d7f23f9f8f98147774ceb5a56fa0900f9cd37a1",
+      "bytes": 4178
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reconcile_driver_386_forms.py",
+      "archive_path": "reconcile_driver_386_forms.py",
+      "sha256": "c6587f9f6ed49e3dff8fa66301fc7f86dc7ad353003d6f9f47fd82147024b7f0",
+      "bytes": 2629
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reconstruct_v2_faults.py",
+      "archive_path": "reconstruct_v2_faults.py",
+      "sha256": "afd2357fced975f70cb0721db0b006a5b270052495ea61e4cca706cce9cb67a7",
+      "bytes": 1579
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\record_gui_wait_diagnosis.py",
+      "archive_path": "record_gui_wait_diagnosis.py",
+      "sha256": "4903b7f146223ea3776627252484f3775283c927f19459a102da1dfcb0d2c07a",
+      "bytes": 1836
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\record_installation_timing_v13.py",
+      "archive_path": "record_installation_timing_v13.py",
+      "sha256": "fe5db8f1773f164494f144f0b96eb0b597f217a8c2a92a7db9ae60f1ee3b8afc",
+      "bytes": 3295
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\record_iteration19_boot.py",
+      "archive_path": "record_iteration19_boot.py",
+      "sha256": "bc08ac97a3e755be8424bf86190733d91a0c9e34c75d6e1a1b13a15aa7b2465f",
+      "bytes": 3040
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\record_iteration6_checkpoint.py",
+      "archive_path": "record_iteration6_checkpoint.py",
+      "sha256": "57f282a4ac1675a902ad1ee0b7329a00f7e5f1e348552c0f127ab34572330f87",
+      "bytes": 2169
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\record_v14_startup.py",
+      "archive_path": "record_v14_startup.py",
+      "sha256": "4d36a4e8462b74f9cf959ceca61e1466378d4bb0072a9e1cf622b88ac6ea95a8",
+      "bytes": 2269
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\record_v19_fatal.py",
+      "archive_path": "record_v19_fatal.py",
+      "sha256": "1d78ec8eb89544f58fd262a994a8bee5b171bf9130e60bb934c87c42325a937c",
+      "bytes": 1936
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\refresh_direct_initializers_v27.py",
+      "archive_path": "refresh_direct_initializers_v27.py",
+      "sha256": "2f01ec4de7b59b0f09bf7921f1f172a6efaf1b06c7c717bd410e26487d318cfc",
+      "bytes": 4305
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\replay_superopt_regressions_v55.py",
+      "archive_path": "replay_superopt_regressions_v55.py",
+      "sha256": "967452bfa3586e7a87bf98d16034093561a481d9054bbbe6fc8d8f916b38c15b",
+      "bytes": 1657
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_bit_cas_v37.py",
+      "archive_path": "report_bit_cas_v37.py",
+      "sha256": "bd914f31f599a44171cd6107edf520a42f76837e3f772d0580c19cc793e32b7b",
+      "bytes": 11189
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_cmpxchg_v32.py",
+      "archive_path": "report_cmpxchg_v32.py",
+      "sha256": "a74386ab5bfc9748108d2f6fe173e5f6b2be7f49a0d708c43d59fbe1b0a81db2",
+      "bytes": 7390
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_direct_386_v31.py",
+      "archive_path": "report_direct_386_v31.py",
+      "sha256": "29ce376ff9e29550b2a319fe1437a2beaf96eccb14585780848f8f5c2e8232a3",
+      "bytes": 13087
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_expanded_cas_v39.py",
+      "archive_path": "report_expanded_cas_v39.py",
+      "sha256": "9470ea131f8cd9e723e25f8a00f3dcbdde79b2becd2b4250afa634f4081272be",
+      "bytes": 15748
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_fltmgr_bts_v38.py",
+      "archive_path": "report_fltmgr_bts_v38.py",
+      "sha256": "8b2190b32d43b227174311a91223f3bb3c8ab538506c7dbba8076b63f8e5c3af",
+      "bytes": 10126
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_indirect_cas_v40.py",
+      "archive_path": "report_indirect_cas_v40.py",
+      "sha256": "a77b494adb7210e1df3d23df74def4d57b180586f2b2cc533dadf5c5d22a6486",
+      "bytes": 14977
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_interlocked_v34.py",
+      "archive_path": "report_interlocked_v34.py",
+      "sha256": "2ea665e32a2068abed6164b500fafdb722ad0464625f053d3c6ded423c931b92",
+      "bytes": 17777
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_memory_v43.py",
+      "archive_path": "report_memory_v43.py",
+      "sha256": "4f631bb2b69e343673dc55d929b6bcd9b1c1d5146ba6e47c4e627db8eb2a5b06",
+      "bytes": 4854
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_user_atomics_v33.py",
+      "archive_path": "report_user_atomics_v33.py",
+      "sha256": "2d426714efff3daa4bb799df1d7c62122b813c2616935043838fade9a3f3d9ac",
+      "bytes": 10291
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\report_user_atomics_v35.py",
+      "archive_path": "report_user_atomics_v35.py",
+      "sha256": "12e3f106e7de2a5adf90c416ed749ec28c4f2c682584fbddfb64b33bdb0e99f8",
+      "bytes": 14314
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cas-expanded-v39\\sources\\build_fltmgr_iso_v39.py",
+      "archive_path": "reports/cas-expanded-v39/sources/build_fltmgr_iso_v39.py",
+      "sha256": "ac883797e1d59d4751add6dad538aeb957656d7b6d5fd240e05cb22ef8198078",
+      "bytes": 7949
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cas-expanded-v39\\sources\\build_fltmgr_native_v39.py",
+      "archive_path": "reports/cas-expanded-v39/sources/build_fltmgr_native_v39.py",
+      "sha256": "1ba2c7a01c10c858893850bdd2a4d7bcc4ca428329d0b3b53ff2442c97d4f335",
+      "bytes": 9832
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cas-expanded-v39\\sources\\discover_more_cas_v39.py",
+      "archive_path": "reports/cas-expanded-v39/sources/discover_more_cas_v39.py",
+      "sha256": "ef3a387399566629a3cf93a8443e1e361b67488d70aa819b4bad8135c9f8f595",
+      "bytes": 10359
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cas-expanded-v39\\sources\\report_expanded_cas_v39.py",
+      "archive_path": "reports/cas-expanded-v39/sources/report_expanded_cas_v39.py",
+      "sha256": "9470ea131f8cd9e723e25f8a00f3dcbdde79b2becd2b4250afa634f4081272be",
+      "bytes": 15748
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cas-expanded-v39\\sources\\review_expanded_cas_v39.py",
+      "archive_path": "reports/cas-expanded-v39/sources/review_expanded_cas_v39.py",
+      "sha256": "5e5bfc46e8b480e79e38af39489171f800880a3fc76f86a2900958180561a94c",
+      "bytes": 7881
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cas-expanded-v39\\sources\\test_cas_exclusions_v39.py",
+      "archive_path": "reports/cas-expanded-v39/sources/test_cas_exclusions_v39.py",
+      "sha256": "301fce814d89a558c6c6b5c8652e0e3b7e82b5e4a1304d494b7347e9f867f37a",
+      "bytes": 2654
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cas-expanded-v39\\sources\\test_fltmgr_native_v39.py",
+      "archive_path": "reports/cas-expanded-v39/sources/test_fltmgr_native_v39.py",
+      "sha256": "5b9b046f8c47a7c90f7894dde68a3dfbee56f92dfa902c52cab7438fee026533",
+      "bytes": 11770
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cas-expanded-v39\\sources\\verify_fltmgr_media_v39.py",
+      "archive_path": "reports/cas-expanded-v39/sources/verify_fltmgr_media_v39.py",
+      "sha256": "f2ce6da3ea9a036d2034f74997a51731c1a0c60d1687cb9bbd8f6c30f66e0b68",
+      "bytes": 1655
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cmpxchg-v32\\sources\\build_cmpxchg_iso_v32.py",
+      "archive_path": "reports/cmpxchg-v32/sources/build_cmpxchg_iso_v32.py",
+      "sha256": "6f3aadc597ca3c8d98ecc5bff8289fd9ea15965d9e8d5c3bb7b67bd790117649",
+      "bytes": 5232
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cmpxchg-v32\\sources\\build_cmpxchg_v32.py",
+      "archive_path": "reports/cmpxchg-v32/sources/build_cmpxchg_v32.py",
+      "sha256": "0d572333ba58d17681264b533fcc333f7967c8e9557a07dedf231b8e392664dd",
+      "bytes": 5534
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cmpxchg-v32\\sources\\pe_append_386.py",
+      "archive_path": "reports/cmpxchg-v32/sources/pe_append_386.py",
+      "sha256": "04aea847f57e9a51f63be1adcfb2d853cd7715a487edf2c39ecba1dd9a7da33b",
+      "bytes": 5856
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cmpxchg-v32\\sources\\report_cmpxchg_v32.py",
+      "archive_path": "reports/cmpxchg-v32/sources/report_cmpxchg_v32.py",
+      "sha256": "a74386ab5bfc9748108d2f6fe173e5f6b2be7f49a0d708c43d59fbe1b0a81db2",
+      "bytes": 7390
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cmpxchg-v32\\sources\\rewrite_blocks_386.py",
+      "archive_path": "reports/cmpxchg-v32/sources/rewrite_blocks_386.py",
+      "sha256": "8e2ba970c13c4b032356c4daafec1a8cf1b0cc79b64328ada399a3fef818a328",
+      "bytes": 27448
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cmpxchg-v32\\sources\\test_cmpxchg_v32.py",
+      "archive_path": "reports/cmpxchg-v32/sources/test_cmpxchg_v32.py",
+      "sha256": "d462b08fa73fee199c4bad1357334c049a7278ef40bd288c53ccee0ba8b3bedb",
+      "bytes": 9695
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\cmpxchg-v32\\sources\\test_rewrite_blocks_386.py",
+      "archive_path": "reports/cmpxchg-v32/sources/test_rewrite_blocks_386.py",
+      "sha256": "b2db434f7cc863f91ba132043aef97f4db0216b38c20327dcacac760dcc187ea",
+      "bytes": 8515
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\advanced_kernel_386.py",
+      "archive_path": "reports/direct-386-v31/sources/advanced_kernel_386.py",
+      "sha256": "a071c5feaf906b9456b6fb4711fcd46de84c8a808bcf82cfc3b5250c95f035b5",
+      "bytes": 2251
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\audit_cmpxchg_loops_386.py",
+      "archive_path": "reports/direct-386-v31/sources/audit_cmpxchg_loops_386.py",
+      "sha256": "3f5ca9f917538472b800a55d93fac2a911ed28304d42a5b829b9881fe64f05a9",
+      "bytes": 3970
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\audit_xadd_system_386.py",
+      "archive_path": "reports/direct-386-v31/sources/audit_xadd_system_386.py",
+      "sha256": "21d1aeb1c5722aa1454c4fabae631397eb962c630d0ab20de4500d550be232cd",
+      "bytes": 3004
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\build_advanced_386_v29.py",
+      "archive_path": "reports/direct-386-v31/sources/build_advanced_386_v29.py",
+      "sha256": "b50d3bfd9d3be5e8e19a0573c62b2157063e5c17fd3f287b348cfebf27f11939",
+      "bytes": 8704
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\build_direct_iso_v31.py",
+      "archive_path": "reports/direct-386-v31/sources/build_direct_iso_v31.py",
+      "sha256": "23de375ff295bed2cc2258e3f2eca6a894820b50172c7bdde5137a0bdcf1ce7f",
+      "bytes": 11830
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\build_kernel_386.py",
+      "archive_path": "reports/direct-386-v31/sources/build_kernel_386.py",
+      "sha256": "b52f34f6a7a1e65a02a9161f816cae6477eb936a3f3b63a729b4249866eee401",
+      "bytes": 29515
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\classify_cmpxchg_loops_386.py",
+      "archive_path": "reports/direct-386-v31/sources/classify_cmpxchg_loops_386.py",
+      "sha256": "1b473cf129a90aefcca34d558c5f268a65aadf536f035f0dd1a34eed3f7f2dcc",
+      "bytes": 3258
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\dead_xadd_analysis.py",
+      "archive_path": "reports/direct-386-v31/sources/dead_xadd_analysis.py",
+      "sha256": "a0dd5a5327184da0fb6ab8ecceb50da0bb1292f69c6c9e2a1f90a4c0fd08bb89",
+      "bytes": 10758
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\direct_386_backend.py",
+      "archive_path": "reports/direct-386-v31/sources/direct_386_backend.py",
+      "sha256": "d3f81aadc1e159ee5b05381018e28328d1bc80749214d74ea235f83de2105795",
+      "bytes": 20915
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\finalize_direct_386_v31.py",
+      "archive_path": "reports/direct-386-v31/sources/finalize_direct_386_v31.py",
+      "sha256": "4a02c072a1eaec8c5fca4dec6a5002ac2a4e95a44abc2801b2c55c0843a957fe",
+      "bytes": 3203
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\pe_append_386.py",
+      "archive_path": "reports/direct-386-v31/sources/pe_append_386.py",
+      "sha256": "04aea847f57e9a51f63be1adcfb2d853cd7715a487edf2c39ecba1dd9a7da33b",
+      "bytes": 5856
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\report_direct_386_v31.py",
+      "archive_path": "reports/direct-386-v31/sources/report_direct_386_v31.py",
+      "sha256": "29ce376ff9e29550b2a319fe1437a2beaf96eccb14585780848f8f5c2e8232a3",
+      "bytes": 13087
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\rewrite_blocks_386.py",
+      "archive_path": "reports/direct-386-v31/sources/rewrite_blocks_386.py",
+      "sha256": "6b2371f31619bdb38b47940fcb0ce7a4f62ffbcf939e3a5f08d70a4df03f1017",
+      "bytes": 27184
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_advanced_386.py",
+      "archive_path": "reports/direct-386-v31/sources/test_advanced_386.py",
+      "sha256": "40d64a97da81ff01a4e990f882ec204c1726e4a970d822c1947b08c5941f50be",
+      "bytes": 11837
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_compatible_images_v31.py",
+      "archive_path": "reports/direct-386-v31/sources/test_compatible_images_v31.py",
+      "sha256": "0c387ea2d7a5b14a30751f9fa58416c963287605f7ff8d4fbed32df0a4b16a49",
+      "bytes": 2042
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_direct_386_backend.py",
+      "archive_path": "reports/direct-386-v31/sources/test_direct_386_backend.py",
+      "sha256": "4c86396da0376467003d6bf98504d832fced8a1e407321fb4d3220fc65e92c8d",
+      "bytes": 11514
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_indirect_native_trap.py",
+      "archive_path": "reports/direct-386-v31/sources/test_indirect_native_trap.py",
+      "sha256": "df4462a01e0a66330d9fedf2a90b3d9cd094dd3e6e57f66a3565f74f5ebdc944",
+      "bytes": 8376
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_kernel_386.py",
+      "archive_path": "reports/direct-386-v31/sources/test_kernel_386.py",
+      "sha256": "b6c15e38176ca018cf15de2163b02d9e1afce100f65895bef9c1e8c0ae2ff891",
+      "bytes": 14154
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_native_alias_386.py",
+      "archive_path": "reports/direct-386-v31/sources/test_native_alias_386.py",
+      "sha256": "fbcc9a161733eace8068e9e83c9fc6a8602b23ebbed55e32bc9b778edfcc5c32",
+      "bytes": 4198
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_rewrite_blocks_386.py",
+      "archive_path": "reports/direct-386-v31/sources/test_rewrite_blocks_386.py",
+      "sha256": "723c03e59a842edc1c6dfa39b5c5f76bca22142a4812c7b0be171b6878bb720e",
+      "bytes": 8097
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_user_bswap_386.py",
+      "archive_path": "reports/direct-386-v31/sources/test_user_bswap_386.py",
+      "sha256": "d067d19fede293abbad3b52ac8a1e1841a0bc4c5c16a5624eddde4ccba83bd7c",
+      "bytes": 4333
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\test_user_trap_direct.py",
+      "archive_path": "reports/direct-386-v31/sources/test_user_trap_direct.py",
+      "sha256": "3dd7f945c8d8cc21bb6e39641b74bc1102ffc95e7947d262fb62ea3623107da0",
+      "bytes": 1102
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\user_bswap_386.py",
+      "archive_path": "reports/direct-386-v31/sources/user_bswap_386.py",
+      "sha256": "82297cfce837066ac36dbc2e5b8297ac30ff56d991594d799b5ad3ff490c8133",
+      "bytes": 5288
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\direct-386-v31\\sources\\verify_runtime_v31.py",
+      "archive_path": "reports/direct-386-v31/sources/verify_runtime_v31.py",
+      "sha256": "b81ccff88f66e48d224babdf6a389beec4a8921ddd9540416d858aec9d356ba5",
+      "bytes": 759
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\build_fltmgr_iso_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/build_fltmgr_iso_v40.py",
+      "sha256": "7ac1c21745541fdb2422890bf13cc9e62c13fb89783495d607d2f9f9197cd347",
+      "bytes": 7949
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\build_indirect_fltmgr_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/build_indirect_fltmgr_v40.py",
+      "sha256": "fb8fea8fd28eef3acad3c1ecae88a3280d0e76f6aaac9966da17b019f9c2958b",
+      "bytes": 8085
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\classify_indirect_cas_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/classify_indirect_cas_v40.py",
+      "sha256": "d25eb53b42834e76836859b1e7ab2005938f7644e6261b387223d5b5272cc7cc",
+      "bytes": 10512
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\report_indirect_cas_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/report_indirect_cas_v40.py",
+      "sha256": "a77b494adb7210e1df3d23df74def4d57b180586f2b2cc533dadf5c5d22a6486",
+      "bytes": 14977
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\resolve_indirect_cas_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/resolve_indirect_cas_v40.py",
+      "sha256": "0edc1733930ede751e08a7f861eb712c3d826166bbf4ac6bc7353c70ea13b3be",
+      "bytes": 9327
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\test_indirect_counterexamples_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/test_indirect_counterexamples_v40.py",
+      "sha256": "20dedf55a2e9d554906ceb3717a58611508ad21e474f12130da5f01024471843",
+      "bytes": 2162
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\test_indirect_fltmgr_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/test_indirect_fltmgr_v40.py",
+      "sha256": "277f50c118f773c30f4bfb742fe0129afec87de11c2a1b574bb1ddfed2ccec2c",
+      "bytes": 12105
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\test_indirect_review_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/test_indirect_review_v40.py",
+      "sha256": "afba2dd860618a49d57557949d5738cd37403be980185109856193d2bc2d4ac3",
+      "bytes": 6236
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\indirect-cas-v40\\sources\\verify_fltmgr_media_v40.py",
+      "archive_path": "reports/indirect-cas-v40/sources/verify_fltmgr_media_v40.py",
+      "sha256": "b3cdbcf93e69670cee823184a2bfaf1009cffc2758adf20db9372b8d19e00515",
+      "bytes": 1655
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\audit_interlocked_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/audit_interlocked_v34.py",
+      "sha256": "9108f67b02d823a55a9a84aa1f7c493264f9e8af7c279f014136907e7945fe1f",
+      "bytes": 10790
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\build_direct_iso_v31.py",
+      "archive_path": "reports/interlocked-v34/sources/build_direct_iso_v31.py",
+      "sha256": "23de375ff295bed2cc2258e3f2eca6a894820b50172c7bdde5137a0bdcf1ce7f",
+      "bytes": 11830
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\build_driver_exchange_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/build_driver_exchange_v34.py",
+      "sha256": "51dfda225a8f644bef92faf3770871ef563fca70b7284854ee5bb1f2d24d7248",
+      "bytes": 6726
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\build_interlocked_iso_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/build_interlocked_iso_v34.py",
+      "sha256": "001faca3a4ef14089e8e5afc6b05047910201d41d7968b84e380aa1bb7b4e877",
+      "bytes": 8331
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\build_interlocked_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/build_interlocked_v34.py",
+      "sha256": "4229c6f8beee8fd7d698177b6b3442741c0f0fc0d118f44d997cec8fc6ee39ca",
+      "bytes": 15820
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\build_kernel_exchange_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/build_kernel_exchange_v34.py",
+      "sha256": "5ae69c09c89252e071d8fbda65bddfbcb971be1247b93964ff868fb9765263ce",
+      "bytes": 5784
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\build_user_atomics_iso_v33.py",
+      "archive_path": "reports/interlocked-v34/sources/build_user_atomics_iso_v33.py",
+      "sha256": "6fd518ce4d3fda63bbbdb81bc8ef2d5ced434b34908726484de902bb707a77ec",
+      "bytes": 7693
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\build_v24_pci_iso.py",
+      "archive_path": "reports/interlocked-v34/sources/build_v24_pci_iso.py",
+      "sha256": "d544761ac7e9d1d9408048034d0b5e5b438f0346489d411bef379eb557a1a909",
+      "bytes": 3971
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\dead_xadd_analysis.py",
+      "archive_path": "reports/interlocked-v34/sources/dead_xadd_analysis.py",
+      "sha256": "a0dd5a5327184da0fb6ab8ecceb50da0bb1292f69c6c9e2a1f90a4c0fd08bb89",
+      "bytes": 10758
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\direct_386_backend.py",
+      "archive_path": "reports/interlocked-v34/sources/direct_386_backend.py",
+      "sha256": "d3f81aadc1e159ee5b05381018e28328d1bc80749214d74ea235f83de2105795",
+      "bytes": 20915
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\pe_append_386.py",
+      "archive_path": "reports/interlocked-v34/sources/pe_append_386.py",
+      "sha256": "04aea847f57e9a51f63be1adcfb2d853cd7715a487edf2c39ecba1dd9a7da33b",
+      "bytes": 5856
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\report_interlocked_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/report_interlocked_v34.py",
+      "sha256": "2ea665e32a2068abed6164b500fafdb722ad0464625f053d3c6ded423c931b92",
+      "bytes": 17777
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\rewrite_blocks_386.py",
+      "archive_path": "reports/interlocked-v34/sources/rewrite_blocks_386.py",
+      "sha256": "8e2ba970c13c4b032356c4daafec1a8cf1b0cc79b64328ada399a3fef818a328",
+      "bytes": 27448
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\test_advanced_386.py",
+      "archive_path": "reports/interlocked-v34/sources/test_advanced_386.py",
+      "sha256": "40d64a97da81ff01a4e990f882ec204c1726e4a970d822c1947b08c5941f50be",
+      "bytes": 11837
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\test_compatibility_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/test_compatibility_v34.py",
+      "sha256": "53f18d5461e988937fd712402eead8a0f77d7f2382201b7f38a356ebdda12973",
+      "bytes": 5184
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\test_direct_386_backend.py",
+      "archive_path": "reports/interlocked-v34/sources/test_direct_386_backend.py",
+      "sha256": "2fac549170b5188ad9fd81c0f1638b2e69a042ff70696510263c55b570c999c4",
+      "bytes": 11565
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\test_interlocked_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/test_interlocked_v34.py",
+      "sha256": "ded50f02aff3675d67f0dca2a5dbc0615c92f396772d12d0b02b73a716ee3731",
+      "bytes": 15325
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\test_kernel_386.py",
+      "archive_path": "reports/interlocked-v34/sources/test_kernel_386.py",
+      "sha256": "b6c15e38176ca018cf15de2163b02d9e1afce100f65895bef9c1e8c0ae2ff891",
+      "bytes": 14154
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\test_kernel_exchange_v34.py",
+      "archive_path": "reports/interlocked-v34/sources/test_kernel_exchange_v34.py",
+      "sha256": "c95ab7f5b2ff693acf0aaceefdcc7bb4fecddb9cfaf555a1d218d91642eaa5ef",
+      "bytes": 3014
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\interlocked-v34\\sources\\test_user_native_atomics_v33.py",
+      "archive_path": "reports/interlocked-v34/sources/test_user_native_atomics_v33.py",
+      "sha256": "f1d8fd81860f668a0bcfccb59c86930039e797ef17ba773fb75251ff9e2d364c",
+      "bytes": 10425
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\audit_extra_user_media_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/audit_extra_user_media_v35.py",
+      "sha256": "c3fed92100f66707fccc76b6077302630c3dd72cb3e5ad7483305368325fa13f",
+      "bytes": 5337
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\audit_interlocked_v34.py",
+      "archive_path": "reports/user-atomics-v35/sources/audit_interlocked_v34.py",
+      "sha256": "9108f67b02d823a55a9a84aa1f7c493264f9e8af7c279f014136907e7945fe1f",
+      "bytes": 10790
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\audit_user_atomics_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/audit_user_atomics_v35.py",
+      "sha256": "7c9203fde16f1667e54f505a1e08d41dcd4766f72524519248d719db8555003b",
+      "bytes": 6689
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\build_direct_iso_v31.py",
+      "archive_path": "reports/user-atomics-v35/sources/build_direct_iso_v31.py",
+      "sha256": "23de375ff295bed2cc2258e3f2eca6a894820b50172c7bdde5137a0bdcf1ce7f",
+      "bytes": 11830
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\build_interlocked_v34.py",
+      "archive_path": "reports/user-atomics-v35/sources/build_interlocked_v34.py",
+      "sha256": "4229c6f8beee8fd7d698177b6b3442741c0f0fc0d118f44d997cec8fc6ee39ca",
+      "bytes": 15820
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\build_user_atomics_iso_v33.py",
+      "archive_path": "reports/user-atomics-v35/sources/build_user_atomics_iso_v33.py",
+      "sha256": "6fd518ce4d3fda63bbbdb81bc8ef2d5ced434b34908726484de902bb707a77ec",
+      "bytes": 7693
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\build_user_atomics_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/build_user_atomics_v35.py",
+      "sha256": "14743df12282328e4a32e9d8be93572c4b38aedb6624907f1acf87e5454b6b21",
+      "bytes": 9040
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\build_user_iso_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/build_user_iso_v35.py",
+      "sha256": "458053d384f7cce9ada7b0f0102c9fe347a0814a6ad00f7b5bac90108b488738",
+      "bytes": 6672
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\build_v24_pci_iso.py",
+      "archive_path": "reports/user-atomics-v35/sources/build_v24_pci_iso.py",
+      "sha256": "d544761ac7e9d1d9408048034d0b5e5b438f0346489d411bef379eb557a1a909",
+      "bytes": 3971
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\dead_xadd_analysis.py",
+      "archive_path": "reports/user-atomics-v35/sources/dead_xadd_analysis.py",
+      "sha256": "a0dd5a5327184da0fb6ab8ecceb50da0bb1292f69c6c9e2a1f90a4c0fd08bb89",
+      "bytes": 10758
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\direct_386_backend.py",
+      "archive_path": "reports/user-atomics-v35/sources/direct_386_backend.py",
+      "sha256": "d3f81aadc1e159ee5b05381018e28328d1bc80749214d74ea235f83de2105795",
+      "bytes": 20915
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\pe_append_386.py",
+      "archive_path": "reports/user-atomics-v35/sources/pe_append_386.py",
+      "sha256": "04aea847f57e9a51f63be1adcfb2d853cd7715a487edf2c39ecba1dd9a7da33b",
+      "bytes": 5856
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\pe_append_raw_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/pe_append_raw_v35.py",
+      "sha256": "65e201983f446f010abb290441dc8bf8ef13f3d9077c3fde80e07c994b6522f6",
+      "bytes": 3214
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\prepare_user_media_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/prepare_user_media_v35.py",
+      "sha256": "2d11df556a6a4f01cdf91221a8308c935c11fa4f099c4f0550a423dff58b1d1c",
+      "bytes": 4357
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\report_user_atomics_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/report_user_atomics_v35.py",
+      "sha256": "12e3f106e7de2a5adf90c416ed749ec28c4f2c682584fbddfb64b33bdb0e99f8",
+      "bytes": 14314
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\rewrite_blocks_386.py",
+      "archive_path": "reports/user-atomics-v35/sources/rewrite_blocks_386.py",
+      "sha256": "8e2ba970c13c4b032356c4daafec1a8cf1b0cc79b64328ada399a3fef818a328",
+      "bytes": 27448
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\test_direct_386_backend.py",
+      "archive_path": "reports/user-atomics-v35/sources/test_direct_386_backend.py",
+      "sha256": "2fac549170b5188ad9fd81c0f1638b2e69a042ff70696510263c55b570c999c4",
+      "bytes": 11565
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\test_interlocked_v34.py",
+      "archive_path": "reports/user-atomics-v35/sources/test_interlocked_v34.py",
+      "sha256": "2419ee39435331ac0832acb606c3360eb41e20d017e2d99e32fe629d366e8d6d",
+      "bytes": 15441
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\test_kernel_386.py",
+      "archive_path": "reports/user-atomics-v35/sources/test_kernel_386.py",
+      "sha256": "b6c15e38176ca018cf15de2163b02d9e1afce100f65895bef9c1e8c0ae2ff891",
+      "bytes": 14154
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\test_user_atomics_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/test_user_atomics_v35.py",
+      "sha256": "0159193f16ec94bd606a4c9659801fdc8cf32b684a34feea1a12c3ac7da12e31",
+      "bytes": 8901
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\test_user_native_atomics_v33.py",
+      "archive_path": "reports/user-atomics-v35/sources/test_user_native_atomics_v33.py",
+      "sha256": "f1d8fd81860f668a0bcfccb59c86930039e797ef17ba773fb75251ff9e2d364c",
+      "bytes": 10425
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\test_user_startup_guards_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/test_user_startup_guards_v35.py",
+      "sha256": "7cc82fed9458af0c7142c2d625ca956b63b17556ba41f4fd3e4bacd95edabac2",
+      "bytes": 1458
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\validate_user_candidates_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/validate_user_candidates_v35.py",
+      "sha256": "9b0d7a2b9df65dc0ab0f98434f3d469d47473da8e1489fdee8ca944e0a74a646",
+      "bytes": 4977
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-atomics-v35\\sources\\verify_user_images_v35.py",
+      "archive_path": "reports/user-atomics-v35/sources/verify_user_images_v35.py",
+      "sha256": "b00da47768b89dc425863617e5d252b8c0f448603d2f6eea1d533211fb314cda",
+      "bytes": 5009
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\audit_native_atomics_386.py",
+      "archive_path": "reports/user-native-v33/sources/audit_native_atomics_386.py",
+      "sha256": "62ab04c04d52f6bbde31e348bf1824fc7dc6b6b7ad35601c47192be682ea5a55",
+      "bytes": 6180
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\build_user_atomics_iso_v33.py",
+      "archive_path": "reports/user-native-v33/sources/build_user_atomics_iso_v33.py",
+      "sha256": "6fd518ce4d3fda63bbbdb81bc8ef2d5ced434b34908726484de902bb707a77ec",
+      "bytes": 7693
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\build_user_native_atomics_v33.py",
+      "archive_path": "reports/user-native-v33/sources/build_user_native_atomics_v33.py",
+      "sha256": "5a16c58bf4079834df9e41763e263c348e212e72d7d9df81ef37ffaad7a190da",
+      "bytes": 8462
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\classify_native_atomic_loops_386.py",
+      "archive_path": "reports/user-native-v33/sources/classify_native_atomic_loops_386.py",
+      "sha256": "d3a67ca2686462d2f0947704f9c5efcb64b92f93fa216ffe7d954294c44b45e9",
+      "bytes": 7078
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\dead_xadd_analysis.py",
+      "archive_path": "reports/user-native-v33/sources/dead_xadd_analysis.py",
+      "sha256": "a0dd5a5327184da0fb6ab8ecceb50da0bb1292f69c6c9e2a1f90a4c0fd08bb89",
+      "bytes": 10758
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\pe_append_386.py",
+      "archive_path": "reports/user-native-v33/sources/pe_append_386.py",
+      "sha256": "04aea847f57e9a51f63be1adcfb2d853cd7715a487edf2c39ecba1dd9a7da33b",
+      "bytes": 5856
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\report_user_atomics_v33.py",
+      "archive_path": "reports/user-native-v33/sources/report_user_atomics_v33.py",
+      "sha256": "2d426714efff3daa4bb799df1d7c62122b813c2616935043838fade9a3f3d9ac",
+      "bytes": 10291
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\rewrite_blocks_386.py",
+      "archive_path": "reports/user-native-v33/sources/rewrite_blocks_386.py",
+      "sha256": "8e2ba970c13c4b032356c4daafec1a8cf1b0cc79b64328ada399a3fef818a328",
+      "bytes": 27448
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\test_native_atomic_families_v33.py",
+      "archive_path": "reports/user-native-v33/sources/test_native_atomic_families_v33.py",
+      "sha256": "99074a2950d4680b929ef88b41c7f0c1b89c5fae1f2e8b2e2403223d4ca95e21",
+      "bytes": 4182
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\test_user_native_atomics_v33.py",
+      "archive_path": "reports/user-native-v33/sources/test_user_native_atomics_v33.py",
+      "sha256": "f1d8fd81860f668a0bcfccb59c86930039e797ef17ba773fb75251ff9e2d364c",
+      "bytes": 10425
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\user-native-v33\\sources\\verify_user_native_compat_v33.py",
+      "archive_path": "reports/user-native-v33/sources/verify_user_native_compat_v33.py",
+      "sha256": "5f05d7bc2aee1f049fd979e74bec065eb7213bbc230c41b7d7bd82af1b2c424d",
+      "bytes": 2487
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\resolve_indirect_cas_v40.py",
+      "archive_path": "resolve_indirect_cas_v40.py",
+      "sha256": "0edc1733930ede751e08a7f861eb712c3d826166bbf4ac6bc7353c70ea13b3be",
+      "bytes": 9327
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\retain_original_exchange_v44.py",
+      "archive_path": "retain_original_exchange_v44.py",
+      "sha256": "e9fd4e7d9461053ceddbc36da940b2c450b1691a307a98b4ffefbeb6017cb204",
+      "bytes": 4122
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reuse_selectors_v43.py",
+      "archive_path": "reuse_selectors_v43.py",
+      "sha256": "dcfd0e9905953434b6278362cb86a82cedea79295935f4cbb8097c7c38129402",
+      "bytes": 4496
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\revalidate_superopt_bundle_v55.py",
+      "archive_path": "revalidate_superopt_bundle_v55.py",
+      "sha256": "985bf4765889bba87e488bf45698a08b7b232a69206a38a78ee9c1d20c853eef",
+      "bytes": 1809
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\review_catalog_v16.py",
+      "archive_path": "review_catalog_v16.py",
+      "sha256": "a482d56598ca4b47b1df14e49e3997370a75beb196312d8b82e390cb07d55b94",
+      "bytes": 7272
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\review_compiler_atomics_v16.py",
+      "archive_path": "review_compiler_atomics_v16.py",
+      "sha256": "0aefdf6cc7f144553df66fc24cb087e1c0d835a61962de785a65089aa032a5b9",
+      "bytes": 4770
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\review_expanded_cas_v39.py",
+      "archive_path": "review_expanded_cas_v39.py",
+      "sha256": "5e5bfc46e8b480e79e38af39489171f800880a3fc76f86a2900958180561a94c",
+      "bytes": 7881
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\review_zero_cas_v36.py",
+      "archive_path": "review_zero_cas_v36.py",
+      "sha256": "2868977d5e4e9f25a39dc159ac89ace31386f06b0aa3c20f75dd94ad53cb5b30",
+      "bytes": 6461
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\rewrite_blocks_386.py",
+      "archive_path": "rewrite_blocks_386.py",
+      "sha256": "8e2ba970c13c4b032356c4daafec1a8cf1b0cc79b64328ada399a3fef818a328",
+      "bytes": 27448
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_boolean_bench_v43.py",
+      "archive_path": "run_boolean_bench_v43.py",
+      "sha256": "8d84ca00658267b23b94565684f9e53848e2f01c44e435b63c23df1f1cc74074",
+      "bytes": 1215
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_host_exchange_tests_v44.py",
+      "archive_path": "run_host_exchange_tests_v44.py",
+      "sha256": "98438ca27b7f081728fc7be168f017702c7cb89196d7256bb11974e248b2cf57",
+      "bytes": 1760
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_movzx_windows_v47.py",
+      "archive_path": "run_movzx_windows_v47.py",
+      "sha256": "4445d84daf3460e1e123c61976e03516153a1aa5836b8600a8191784749a1e10",
+      "bytes": 1898
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_strength_microbench_v42.py",
+      "archive_path": "run_strength_microbench_v42.py",
+      "sha256": "800c13fe2026f04b52e999273f50b3c88ce2d87e484ae0dea84e19bc1139164f",
+      "bytes": 6470
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_v16_regressions.py",
+      "archive_path": "run_v16_regressions.py",
+      "sha256": "bd4c6847a8a9f87ff5a58716e97515972bacf8841d80517036aa877ba72f6e5d",
+      "bytes": 1019
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_v17_regressions.py",
+      "archive_path": "run_v17_regressions.py",
+      "sha256": "07124565f57530ebd6d808efb21c4bbd2f7a8659383a74b592adce6a6e0c62fc",
+      "bytes": 1310
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_v18_regressions.py",
+      "archive_path": "run_v18_regressions.py",
+      "sha256": "5002a72b931d9a9e161f77f41d8d56df56b0e39e411ce8bdbd109481368b5551",
+      "bytes": 1502
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\run_windows_probe_v43.py",
+      "archive_path": "run_windows_probe_v43.py",
+      "sha256": "7c762afb311df95e8d7bd4477190719b4ae47affdb9aa22321016b2d2378d83f",
+      "bytes": 7465
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\sample_bootvid_live.py",
+      "archive_path": "sample_bootvid_live.py",
+      "sha256": "23fa0d4c19c069f53a76092dc2b91d4af98d148592709e31f7ca893cf474d72b",
+      "bytes": 2104
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\sample_host_uart.py",
+      "archive_path": "sample_host_uart.py",
+      "sha256": "2fb63525742a5103acf3dfbb465ffa867a784b081bbf8afbb1580525753df219",
+      "bytes": 1603
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\scan_v2_exceptions.py",
+      "archive_path": "scan_v2_exceptions.py",
+      "sha256": "a7c3b878003eb815ac17000681534554a115e4f2be18c2352a7244172860e64b",
+      "bytes": 1026
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\set_direct_setup_boot.py",
+      "archive_path": "set_direct_setup_boot.py",
+      "sha256": "d79f229ab08ea231f4ee369a6c3bf49d1edadaafe8d9485a1f351285a042e915",
+      "bytes": 907
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\snapshot_scheduled_v13.py",
+      "archive_path": "snapshot_scheduled_v13.py",
+      "sha256": "30780612ea4ab9f8a77cbcb392e3aa77b35e9bb58becfe6bc3450864c0b05bb4",
+      "bytes": 2977
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\stage_iteration16.py",
+      "archive_path": "stage_iteration16.py",
+      "sha256": "db375ce384144bbc5814668b4570d05f57d4fae68f24329a848f64f10fef0e43",
+      "bytes": 1663
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\stage_v24_bus_binding.py",
+      "archive_path": "stage_v24_bus_binding.py",
+      "sha256": "543f33e65515010cbf98a832c0a73dcbdc5f9d13c6fa4700331876521a61a946",
+      "bytes": 1523
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\stage_v24_isa_binding.py",
+      "archive_path": "stage_v24_isa_binding.py",
+      "sha256": "1b7425df56915135fb1503197ca502083a0eddadeb993a04f06cda50a67c844c",
+      "bytes": 1766
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\stage_v24_serial_binding.py",
+      "archive_path": "stage_v24_serial_binding.py",
+      "sha256": "210eaabde6c4f6ac8f96c44a3a0b53d2afd2bb850f871671e1b30f1269d29eb3",
+      "bytes": 1828
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\start-v19.ps1",
+      "archive_path": "start-v19.ps1",
+      "sha256": "38d0ffcf62ff35276783af45f612ff47781d9b0edf576e09e235fb645c7d311b",
+      "bytes": 1340
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\start-v21.ps1",
+      "archive_path": "start-v21.ps1",
+      "sha256": "b84f6169590fecf962cd414e68168c79e4cc2afb0443c9cf21699f7531bdc4f1",
+      "bytes": 1341
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\summarize_boolean_v43.py",
+      "archive_path": "summarize_boolean_v43.py",
+      "sha256": "a2aaf0434e78841bbe5f0268dd2e7691b2bc8fdf3b87dc040f5cd002136bd92f",
+      "bytes": 2306
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\summarize_driver_386_audit.py",
+      "archive_path": "summarize_driver_386_audit.py",
+      "sha256": "7aa88a2962c472178ec511406cb548f057f7c36e0319ab1612c98e301dfc5a1f",
+      "bytes": 8926
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\summarize_iteration15.py",
+      "archive_path": "summarize_iteration15.py",
+      "sha256": "3da62363ca5e4c8876686b3cfee1816f479d6fd737f5ce9384ef9bb9ad29e787",
+      "bytes": 2285
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\summarize_iteration16.py",
+      "archive_path": "summarize_iteration16.py",
+      "sha256": "c4dde06f4849f73f5c01d26521b94ec3b1a960dceb72efa09d125661e992f15c",
+      "bytes": 2403
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\summarize_iteration18.py",
+      "archive_path": "summarize_iteration18.py",
+      "sha256": "0945dd46620c30112690fa8cd3d8545775529edbb811a9fb4976c91ef4f53e96",
+      "bytes": 3371
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\superopt_affine_v55.py",
+      "archive_path": "superopt_affine_v55.py",
+      "sha256": "804ed9b4c05e90c8aad93553f49c4b4c024e7dcd67a3e48bb126ab19f5795350",
+      "bytes": 2471
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\superopt_chains_v55.py",
+      "archive_path": "superopt_chains_v55.py",
+      "sha256": "97fd4b3be43662957c52668e5759d1f3f3cc56cc98cc7dccb58f507d21ae952b",
+      "bytes": 10626
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\superopt_costs_v55.py",
+      "archive_path": "superopt_costs_v55.py",
+      "sha256": "a7da862bbc1f19ab73ba2d1a91dc0cbdd227d389c4413a362882313eec31c57f",
+      "bytes": 7920
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\superopt_inventory_v55.py",
+      "archive_path": "superopt_inventory_v55.py",
+      "sha256": "c00c87dc904f24964dd59c9d1bbf8e6c8a43885644aae9780e5f0c92d9db71d9",
+      "bytes": 4957
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\superopt_legacy_v55.py",
+      "archive_path": "superopt_legacy_v55.py",
+      "sha256": "0094346ba0ef2c017663325d5a1cf48209a2b79fa2a6d72226958d6f2e9b2187",
+      "bytes": 3644
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\superopt_real_v55.py",
+      "archive_path": "superopt_real_v55.py",
+      "sha256": "5fe2fc17c54a27ff2b0393e1031412ad1ddf129557a9f78db13e083dfdb4b4e5",
+      "bytes": 8762
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\superopt_ssa_v55.py",
+      "archive_path": "superopt_ssa_v55.py",
+      "sha256": "62f9a5fed90a0c449651f35c04e23cbd63c3772be26adefb6952aaab4b50ac97",
+      "bytes": 21335
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\survey_module_instructions.py",
+      "archive_path": "survey_module_instructions.py",
+      "sha256": "fe3d4d858dc26a6fb555873eae2209c600e96a2424a42f29b535f0c0ce8795b7",
+      "bytes": 831
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\synthesize_arithmetic_v42.py",
+      "archive_path": "synthesize_arithmetic_v42.py",
+      "sha256": "7c32c2135aa41d29ccd59c828867bc16b7aba993e10c1a80e7b7106cef8065fa",
+      "bytes": 6212
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_advanced_386.py",
+      "archive_path": "test_advanced_386.py",
+      "sha256": "40d64a97da81ff01a4e990f882ec204c1726e4a970d822c1947b08c5941f50be",
+      "bytes": 11837
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_all_driver_sites_v16.py",
+      "archive_path": "test_all_driver_sites_v16.py",
+      "sha256": "e8b67122f6614ff697c5f1e81b9bc1b1ae528109bfcd844750034722fed1f69a",
+      "bytes": 8497
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_arithmetic_research_v42.py",
+      "archive_path": "test_arithmetic_research_v42.py",
+      "sha256": "eba98055612d2fb41e4d44916ba94f5e39151d28e3bf5bd0d42b1d4e3a4e2f9b",
+      "bytes": 6838
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_bit_cas_v37.py",
+      "archive_path": "test_bit_cas_v37.py",
+      "sha256": "10a719ed651c524a428c7c2401c738a286b79d9eb6b69c32a28d130b483be8d9",
+      "bytes": 6980
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_boolean_v43.py",
+      "archive_path": "test_boolean_v43.py",
+      "sha256": "b3ccd8eb16bf9f8b8211dd0805340d3a582833fb191e9ab42cdd917b6e8129cc",
+      "bytes": 5804
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_boot_animation_v17.py",
+      "archive_path": "test_boot_animation_v17.py",
+      "sha256": "9ba8648873688f26d31c0ca816eb7ee3f4280238eb3c04eca6406e9f163ca8de",
+      "bytes": 2595
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_btc_semantics_v37.py",
+      "archive_path": "test_btc_semantics_v37.py",
+      "sha256": "5a7c7d10bfc3db49ccc1b9a5597229b7640800fac602be0a0c9279ebc926b013",
+      "bytes": 3601
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_btr_oldword_v37.py",
+      "archive_path": "test_btr_oldword_v37.py",
+      "sha256": "5b35082ad67719064563868abb99bcfef5f7cedd6621f51a4db5c30e1f19f07b",
+      "bytes": 3073
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_cas_exclusions_v39.py",
+      "archive_path": "test_cas_exclusions_v39.py",
+      "sha256": "301fce814d89a558c6c6b5c8652e0e3b7e82b5e4a1304d494b7347e9f867f37a",
+      "bytes": 2654
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_cas_syscall_lab_v36.py",
+      "archive_path": "test_cas_syscall_lab_v36.py",
+      "sha256": "6af7fd8aee00742f4568f584dfbf8b7a999745da233613c3ef210d175284b14d",
+      "bytes": 12859
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_cas_syscall_return_v36.py",
+      "archive_path": "test_cas_syscall_return_v36.py",
+      "sha256": "05c90dc440fa811096bf708641f9b7191cf4aad24a5eca3cc8058147ecc22b56",
+      "bytes": 6773
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_cmpxchg_v32.py",
+      "archive_path": "test_cmpxchg_v32.py",
+      "sha256": "d462b08fa73fee199c4bad1357334c049a7278ef40bd288c53ccee0ba8b3bedb",
+      "bytes": 9695
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_compareexchange_v36.py",
+      "archive_path": "test_compareexchange_v36.py",
+      "sha256": "6c51964c5ec35209cbe421dd0141cd3ff9f1c24c362fbeaf894ff43e57d0aeec",
+      "bytes": 6877
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_compatibility_v34.py",
+      "archive_path": "test_compatibility_v34.py",
+      "sha256": "53f18d5461e988937fd712402eead8a0f77d7f2382201b7f38a356ebdda12973",
+      "bytes": 5184
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_compatible_images_v31.py",
+      "archive_path": "test_compatible_images_v31.py",
+      "sha256": "0c387ea2d7a5b14a30751f9fa58416c963287605f7ff8d4fbed32df0a4b16a49",
+      "bytes": 2042
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_cow_v10.py",
+      "archive_path": "test_cow_v10.py",
+      "sha256": "4627c7dc13536ea8df37cbd833b2ac63b77dd73dbf80112c7a794b73f0575bde",
+      "bytes": 5473
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_cr4_diagnostics.py",
+      "archive_path": "test_cr4_diagnostics.py",
+      "sha256": "8283f34f204d951e3a0c05a53c09c57de9db5a88bd000b8a733b62eaf69dff6b",
+      "bytes": 3298
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_direct_386_backend.py",
+      "archive_path": "test_direct_386_backend.py",
+      "sha256": "2fac549170b5188ad9fd81c0f1638b2e69a042ff70696510263c55b570c999c4",
+      "bytes": 11565
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_direct_driver_identities_v27.py",
+      "archive_path": "test_direct_driver_identities_v27.py",
+      "sha256": "b2caf2956b6bcdcbfb9d34399a585cf5a48d73026f6e736cb3bccf8902cd541b",
+      "bytes": 2045
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_driver_feature_guards_v16.py",
+      "archive_path": "test_driver_feature_guards_v16.py",
+      "sha256": "4c852f983af45e25798af1c69b04a131ceaed77001a5cb48aae0868fb846d9fb",
+      "bytes": 9261
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_encoding_generator_v42.py",
+      "archive_path": "test_encoding_generator_v42.py",
+      "sha256": "aff584f02de111025c98c56eee493034a03cc6c35d3f4ae6d2a8daf182d16abf",
+      "bytes": 3680
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_equivalent_encodings_v42.py",
+      "archive_path": "test_equivalent_encodings_v42.py",
+      "sha256": "e9d0c2d3ba19d1c5ad787383597df4867985761811713a83553478e114da7aa1",
+      "bytes": 8286
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_exchange_fault_context_v44.py",
+      "archive_path": "test_exchange_fault_context_v44.py",
+      "sha256": "78cfb47efdd7fa1373fc8d1af193d9634fca62e9e94aabb0372387a3e2f2524a",
+      "bytes": 4792
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_expansion_v15.py",
+      "archive_path": "test_expansion_v15.py",
+      "sha256": "ba43c826bf6b2744366f0e84cd47bb5e3b4e3a20748eb695a87ab763653525ea",
+      "bytes": 3019
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_expansion_v16.py",
+      "archive_path": "test_expansion_v16.py",
+      "sha256": "edc081190536fc11dd37e8d0de252d912cfb49e18ab9ece061ff7afff64cf8a6",
+      "bytes": 3949
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_fltmgr_bts_extended_v38.py",
+      "archive_path": "test_fltmgr_bts_extended_v38.py",
+      "sha256": "ea47b159dc35d62b7e1ccda6353a2cc8da55ff0899f620ace5bf7c3e150d3279",
+      "bytes": 2447
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_fltmgr_bts_v38.py",
+      "archive_path": "test_fltmgr_bts_v38.py",
+      "sha256": "faf3903fd75c52d598c4a53be53d5a33765616e8478fc03b8ff82fcced230e33",
+      "bytes": 12627
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_fltmgr_native_v39.py",
+      "archive_path": "test_fltmgr_native_v39.py",
+      "sha256": "5b9b046f8c47a7c90f7894dde68a3dfbee56f92dfa902c52cab7438fee026533",
+      "bytes": 11770
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_graphics_regression_v41.py",
+      "archive_path": "test_graphics_regression_v41.py",
+      "sha256": "24c27dfdbc42b1748c8f90ecb7f8c913429cd78f8757816c712f8a9c62ee4c7e",
+      "bytes": 3366
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_graphics_v41.py",
+      "archive_path": "test_graphics_v41.py",
+      "sha256": "87fa66dbbafc02abd5df2f027466fca3d551a2287b83da128ee6a247433256d1",
+      "bytes": 16809
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_host_uart_pathology.py",
+      "archive_path": "test_host_uart_pathology.py",
+      "sha256": "a674a7587bdb594798e3cfd108c5b5a5b782abc4aeb1933b8e5f4fddabb880ee",
+      "bytes": 4026
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_indirect_counterexamples_v40.py",
+      "archive_path": "test_indirect_counterexamples_v40.py",
+      "sha256": "20dedf55a2e9d554906ceb3717a58611508ad21e474f12130da5f01024471843",
+      "bytes": 2162
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_indirect_fltmgr_v40.py",
+      "archive_path": "test_indirect_fltmgr_v40.py",
+      "sha256": "277f50c118f773c30f4bfb742fe0129afec87de11c2a1b574bb1ddfed2ccec2c",
+      "bytes": 12105
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_indirect_native_trap.py",
+      "archive_path": "test_indirect_native_trap.py",
+      "sha256": "df4462a01e0a66330d9fedf2a90b3d9cd094dd3e6e57f66a3565f74f5ebdc944",
+      "bytes": 8376
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_indirect_review_v40.py",
+      "archive_path": "test_indirect_review_v40.py",
+      "sha256": "afba2dd860618a49d57557949d5738cd37403be980185109856193d2bc2d4ac3",
+      "bytes": 6236
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_interlocked_v10.py",
+      "archive_path": "test_interlocked_v10.py",
+      "sha256": "d1d411a06057a55d17236be946904d6047007672aab832ed1baf07e2eb6a57c5",
+      "bytes": 6710
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_interlocked_v34.py",
+      "archive_path": "test_interlocked_v34.py",
+      "sha256": "2419ee39435331ac0832acb606c3360eb41e20d017e2d99e32fe629d366e8d6d",
+      "bytes": 15441
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_kernel_386.py",
+      "archive_path": "test_kernel_386.py",
+      "sha256": "b6c15e38176ca018cf15de2163b02d9e1afce100f65895bef9c1e8c0ae2ff891",
+      "bytes": 14154
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_kernel_exchange_v34.py",
+      "archive_path": "test_kernel_exchange_v34.py",
+      "sha256": "c95ab7f5b2ff693acf0aaceefdcc7bb4fecddb9cfaf555a1d218d91642eaa5ef",
+      "bytes": 3014
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_lea_cfg_v51.py",
+      "archive_path": "test_lea_cfg_v51.py",
+      "sha256": "80e175434d4b890430ad925318d5a8f032812f5e28eea7695cfeb65ba3040f3e",
+      "bytes": 2356
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_lea_mov_v52.py",
+      "archive_path": "test_lea_mov_v52.py",
+      "sha256": "292e759b2ebe47d0c3d4838e077822a4e2da77bee249bc10b4fb1cb8d2708fd8",
+      "bytes": 2041
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_lea_sequences_v53.py",
+      "archive_path": "test_lea_sequences_v53.py",
+      "sha256": "4f40047d5d0f98742f1a724b1576968c9e8ed87d59bb5c3f6f3588ad464ab67e",
+      "bytes": 2976
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_maxperf_component_v54.py",
+      "archive_path": "test_maxperf_component_v54.py",
+      "sha256": "2e4cf098aa945ae1855a1490e29396d2311c4b75dc8d2cb5790e65b16253880b",
+      "bytes": 5688
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_movzx_selector_v47.py",
+      "archive_path": "test_movzx_selector_v47.py",
+      "sha256": "8392c9e08d56b81988a08d7455ceb7b7aa3be15d82aedf48b694bec82c47fe02",
+      "bytes": 1715
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_native_add_pilot_v28.py",
+      "archive_path": "test_native_add_pilot_v28.py",
+      "sha256": "c93acd5a58608ec1dde9bc2d59e9261898c90f79713dd110988cf5ceceeb55e3",
+      "bytes": 4290
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_native_alias_386.py",
+      "archive_path": "test_native_alias_386.py",
+      "sha256": "fbcc9a161733eace8068e9e83c9fc6a8602b23ebbed55e32bc9b778edfcc5c32",
+      "bytes": 4198
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_native_atomic_families_v33.py",
+      "archive_path": "test_native_atomic_families_v33.py",
+      "sha256": "99074a2950d4680b929ef88b41c7f0c1b89c5fae1f2e8b2e2403223d4ca95e21",
+      "bytes": 4182
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_not_cas_v37.py",
+      "archive_path": "test_not_cas_v37.py",
+      "sha256": "a40303ed95b054051e1fc211a8ba9c144955bf4206fced1211deec111acd7575",
+      "bytes": 5833
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_prefix_semantics_v48.py",
+      "archive_path": "test_prefix_semantics_v48.py",
+      "sha256": "1e47d55cbf9d67cb77d0bba92fbe297512b7a963b40264c59b8c9ec5be10634f",
+      "bytes": 1771
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_reused_selectors_v43.py",
+      "archive_path": "test_reused_selectors_v43.py",
+      "sha256": "635cb94ecd77e54dcc23ee1e58846763866b336983e6f9c52ebbed1000629eb4",
+      "bytes": 263
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_rewrite_blocks_386.py",
+      "archive_path": "test_rewrite_blocks_386.py",
+      "sha256": "b2db434f7cc863f91ba132043aef97f4db0216b38c20327dcacac760dcc187ea",
+      "bytes": 8515
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_sfc_callsites_v18.py",
+      "archive_path": "test_sfc_callsites_v18.py",
+      "sha256": "0d260ea488a4933be48dfb7df9f88eeb7af8b1043dafce0e5dc25b241723009e",
+      "bytes": 2238
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_sfc_policy_v18.py",
+      "archive_path": "test_sfc_policy_v18.py",
+      "sha256": "055d84baab3fd4d614a396da1500bf62f08a7127cdd9dfb97df7026c3d7411fa",
+      "bytes": 6424
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_shlwapi_v14.py",
+      "archive_path": "test_shlwapi_v14.py",
+      "sha256": "91e6337d1a5852b7f19d6d4baacbfae8f459f29c2c03f1dead91498cd6a3b3a4",
+      "bytes": 1998
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_sp4_recovery_cab.py",
+      "archive_path": "test_sp4_recovery_cab.py",
+      "sha256": "c1e97925269f134cb3cd4013f1b0d2849219adde74bd28b153ffcdac105d1730",
+      "bytes": 1966
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_superopt_candidates_v55.py",
+      "archive_path": "test_superopt_candidates_v55.py",
+      "sha256": "ddd81aefa4308e68609012cc34fa7c384e1d790d281ca2d61588342b019c12b4",
+      "bytes": 2038
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_superopt_known_counts_v55.py",
+      "archive_path": "test_superopt_known_counts_v55.py",
+      "sha256": "43e684fa4bcfac562d0a2b363c376f7c9df712a0e127f3cdcaca11d1b4915414",
+      "bytes": 1479
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_superopt_ssa_v55.py",
+      "archive_path": "test_superopt_ssa_v55.py",
+      "sha256": "9e6e826531cfe7b0b32057c59587e197a3080443c00d22e46fd8acac1c194331",
+      "bytes": 3278
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_user_atomics_v35.py",
+      "archive_path": "test_user_atomics_v35.py",
+      "sha256": "0159193f16ec94bd606a4c9659801fdc8cf32b684a34feea1a12c3ac7da12e31",
+      "bytes": 8901
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_user_bswap_386.py",
+      "archive_path": "test_user_bswap_386.py",
+      "sha256": "d067d19fede293abbad3b52ac8a1e1841a0bc4c5c16a5624eddde4ccba83bd7c",
+      "bytes": 4333
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_user_native_atomics_v33.py",
+      "archive_path": "test_user_native_atomics_v33.py",
+      "sha256": "f1d8fd81860f668a0bcfccb59c86930039e797ef17ba773fb75251ff9e2d364c",
+      "bytes": 10425
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_user_sites_v18.py",
+      "archive_path": "test_user_sites_v18.py",
+      "sha256": "26d532422c3bebcc33ca7251931e0f885b42ae4bc217735dc922a24c19ab3ba6",
+      "bytes": 1952
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_user_startup_guards_v35.py",
+      "archive_path": "test_user_startup_guards_v35.py",
+      "sha256": "7cc82fed9458af0c7142c2d625ca956b63b17556ba41f4fd3e4bacd95edabac2",
+      "bytes": 1458
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_user_trap_direct.py",
+      "archive_path": "test_user_trap_direct.py",
+      "sha256": "3dd7f945c8d8cc21bb6e39641b74bc1102ffc95e7947d262fb62ea3623107da0",
+      "bytes": 1102
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\test_user_trap_v27.py",
+      "archive_path": "test_user_trap_v27.py",
+      "sha256": "eeb46c54ca63ec0817da5cda7540827e3bf1db3096ac91297102f2ef2235c56f",
+      "bytes": 1089
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\unicorn_page_mapping.py",
+      "archive_path": "unicorn_page_mapping.py",
+      "sha256": "9e6d99b4e482db42ebb1911933ee2b01d551d42a0962b6aab818e9119f811025",
+      "bytes": 421
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\user_bswap_386.py",
+      "archive_path": "user_bswap_386.py",
+      "sha256": "82297cfce837066ac36dbc2e5b8297ac30ff56d991594d799b5ad3ff490c8133",
+      "bytes": 5288
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_arithmetic_candidates_v42.py",
+      "archive_path": "validate_arithmetic_candidates_v42.py",
+      "sha256": "6351b93d4f1b53b7c4897b93cde7b0ecd481eaa795abed90930673c65198dc3c",
+      "bytes": 9911
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_boolean_candidates_v45.py",
+      "archive_path": "validate_boolean_candidates_v45.py",
+      "sha256": "a641c4465ee011b29a9a6ea90d4304cbb99d3be36cd15d3897488486a262513d",
+      "bytes": 25301
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_history_documentation.py",
+      "archive_path": "validate_history_documentation.py",
+      "sha256": "55912fdbf37960ed18fcde7511321e5f3eb57ff691c3adeafb2eb64265bfcad6",
+      "bytes": 3933
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_lea_mov_contexts_v52.py",
+      "archive_path": "validate_lea_mov_contexts_v52.py",
+      "sha256": "71f43447f5ac4ddc3d55e00e332b68aae23d78f508bcaf8b86a4153e09752729",
+      "bytes": 2902
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_maxperf_flag_liveness_v55.py",
+      "archive_path": "validate_maxperf_flag_liveness_v55.py",
+      "sha256": "54d83d630cdcb0db6e2543e98a6eb0c409cee08b9edf500e7a0c89f4535f4d0e",
+      "bytes": 2092
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_movzx_boundary_v46.py",
+      "archive_path": "validate_movzx_boundary_v46.py",
+      "sha256": "05f7d5181579fc2131ddd1f09ddef93bd2311310514416defc5f4818ac5d5ab7",
+      "bytes": 13960
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_prefix_mov_v48.py",
+      "archive_path": "validate_prefix_mov_v48.py",
+      "sha256": "03b317bb095cabe0f5f5d0513ea211208fd003e4b5098e7d45d306ddd28c3129",
+      "bytes": 8494
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_setup_sites_v14.py",
+      "archive_path": "validate_setup_sites_v14.py",
+      "sha256": "01816e79891346d8d551e619965d56753638d5f19ebb3007b56588cc3775f698",
+      "bytes": 3091
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_superopt_bundle_v55.py",
+      "archive_path": "validate_superopt_bundle_v55.py",
+      "sha256": "296facf0eb23fad16b408546fd289f11a68be83c7db1600a7731bf4c734d65ba",
+      "bytes": 2934
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_user_candidates_v35.py",
+      "archive_path": "validate_user_candidates_v35.py",
+      "sha256": "9b0d7a2b9df65dc0ab0f98434f3d469d47473da8e1489fdee8ca944e0a74a646",
+      "bytes": 4977
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_v21_native_hive.py",
+      "archive_path": "validate_v21_native_hive.py",
+      "sha256": "d0a6e1ce47881153309b76936bd570e7fc147bc2666f3e4ec25f789cc5d85837",
+      "bytes": 1822
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\validate_win9x_cabs_v43.py",
+      "archive_path": "validate_win9x_cabs_v43.py",
+      "sha256": "9ccde35cd594a442cbcfedd0b10bdcf9ed09b59f5858da53ef1de2da540047ab",
+      "bytes": 5015
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_2gb_volume.py",
+      "archive_path": "verify_2gb_volume.py",
+      "sha256": "88b2bd8a9c4b7de0546a2338e077862feeaff283c04ed8010e033499b83a908e",
+      "bytes": 1313
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_conditional_lfh_v13.py",
+      "archive_path": "verify_conditional_lfh_v13.py",
+      "sha256": "e2c98d3f4818b6b602757fe76b8d74d975d810678cd38ffb56c1b5f5820433a2",
+      "bytes": 3401
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_direct_coverage_v27.py",
+      "archive_path": "verify_direct_coverage_v27.py",
+      "sha256": "897d76d59ff841bc331f5a72a0a442ec6c8fd44f63f711dd7acf708a470fbdd7",
+      "bytes": 4401
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_driver_matrix_gate.py",
+      "archive_path": "verify_driver_matrix_gate.py",
+      "sha256": "790c14dc0fe42eb4c1b49a991a6033095a2f49468725441eb0de1f0ba0a862e7",
+      "bytes": 6840
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_fltmgr_media_v38.py",
+      "archive_path": "verify_fltmgr_media_v38.py",
+      "sha256": "472e60929886c7496267cc4ca071ce266b236f109847f8d3d9f2907751aa13a5",
+      "bytes": 1621
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_fltmgr_media_v39.py",
+      "archive_path": "verify_fltmgr_media_v39.py",
+      "sha256": "f2ce6da3ea9a036d2034f74997a51731c1a0c60d1687cb9bbd8f6c30f66e0b68",
+      "bytes": 1655
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_fltmgr_media_v40.py",
+      "archive_path": "verify_fltmgr_media_v40.py",
+      "sha256": "b3cdbcf93e69670cee823184a2bfaf1009cffc2758adf20db9372b8d19e00515",
+      "bytes": 1655
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_iteration4_runtime.py",
+      "archive_path": "verify_iteration4_runtime.py",
+      "sha256": "b0c3983368dbd8dc7fe00ea614872ab1b1ab44677a6c9dca0f639df54f9bb182",
+      "bytes": 3153
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_known_installation_failures.py",
+      "archive_path": "verify_known_installation_failures.py",
+      "sha256": "62c004e5603e8230b591496602296186af705b567bd745091e2887cc96f34051",
+      "bytes": 5903
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_resident_shim.py",
+      "archive_path": "verify_resident_shim.py",
+      "sha256": "976440ceb17ebcad771137f1c367a44b5dc068ed6cfe931b7e2f2ca9af841d6c",
+      "bytes": 2919
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_runtime_v31.py",
+      "archive_path": "verify_runtime_v31.py",
+      "sha256": "b81ccff88f66e48d224babdf6a389beec4a8921ddd9540416d858aec9d356ba5",
+      "bytes": 759
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_test_bindings.py",
+      "archive_path": "verify_test_bindings.py",
+      "sha256": "3bc0a86bcaf844587b558da1192f89aaa9d84a14b7735f8d4c8745f805d4553b",
+      "bytes": 896
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_user_images_v35.py",
+      "archive_path": "verify_user_images_v35.py",
+      "sha256": "b00da47768b89dc425863617e5d252b8c0f448603d2f6eea1d533211fb314cda",
+      "bytes": 5009
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_user_native_compat_v33.py",
+      "archive_path": "verify_user_native_compat_v33.py",
+      "sha256": "5f05d7bc2aee1f049fd979e74bec065eb7213bbc230c41b7d7bd82af1b2c424d",
+      "bytes": 2487
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\verify_v5_formatter_runtime.py",
+      "archive_path": "verify_v5_formatter_runtime.py",
+      "sha256": "0a21278fb07bae6dae32252e691d8b8656c1ef20f8d0f516c52c60aaa9aaa6ac",
+      "bytes": 2570
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\watch_catalog_v13.py",
+      "archive_path": "watch_catalog_v13.py",
+      "sha256": "c411316b9cca7585fc65b57cc127ab140d84273a9a983b7e5a25f9aeceee633c",
+      "bytes": 2659
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\watch_lsass_diagnostic.py",
+      "archive_path": "watch_lsass_diagnostic.py",
+      "sha256": "9e025d3f30d84b1e7645755d9b40401018573090d9f18e81afb7a057a1649ea3",
+      "bytes": 1408
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\watch_startup.py",
+      "archive_path": "watch_startup.py",
+      "sha256": "74c8e6b6ca1c5eeecc68bea5aef59842dde23d61a6e64c02ea669ebddb8ea07d",
+      "bytes": 3051
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\watch_v19_bugcheck.py",
+      "archive_path": "watch_v19_bugcheck.py",
+      "sha256": "78e4441aadb48b1c4af82d58890faee97724236117c6db2552e2a7661c4667d3",
+      "bytes": 2526
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\watch_v19_winlogon.py",
+      "archive_path": "watch_v19_winlogon.py",
+      "sha256": "82e63c11a0349c8e4286ac83dfc3c13c04e6404613b322f3e45af1cae369b8dc",
+      "bytes": 3443
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\write_history_documentation.py",
+      "archive_path": "write_history_documentation.py",
+      "sha256": "e5945acb6ae671672a089a0bb79eb2bd0e0212768c1c331f91c1d4afca53a75c",
+      "bytes": 88200
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\write_iteration2_diagnosis.py",
+      "archive_path": "write_iteration2_diagnosis.py",
+      "sha256": "6f7e25ad00ecedb548e2b20f429b38968820e2be215530336efcd03e61a9e19b",
+      "bytes": 4197
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\write_iteration_notes.py",
+      "archive_path": "write_iteration_notes.py",
+      "sha256": "0f6bc01b6a18320b7a2798fe8c0ea5b71cba7baf5ba253acd754712be6f62bc2",
+      "bytes": 3103
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\write_v25_summary.py",
+      "archive_path": "write_v25_summary.py",
+      "sha256": "0888e77ec1e0f8ef7b6bbb1fd4eb3621b0b904face0576828bd91c16fdeb5428",
+      "bytes": 2007
+    }
+  ],
+  "scope": "Project sources, instructions and imported local support modules. No retired QEMU runner or commercial binary in this ZIP."
+}

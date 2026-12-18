@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\68c0a6fffcca4b5bf9ab85a453b253ca8bba3f25c23a3848e94070827fbf3656-mafc54~1.cab: d3dx9_41.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\68c0a6fffcca4b5bf9ab85a453b253ca8bba3f25c23a3848e94070827fbf3656-mafc54~1.cab: d3dx9_41_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\68c0a6fffcca4b5bf9ab85a453b253ca8bba3f25c23a3848e94070827fbf3656-mafc54~1.cab: d3dx9_41_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\68c0a6fffcca4b5bf9ab85a453b253ca8bba3f25c23a3848e94070827fbf3656-mafc54~1.cab: d3dx9_41_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\68c0a6fffcca4b5bf9ab85a453b253ca8bba3f25c23a3848e94070827fbf3656-mafc54~1.cab: Mar2009_d3dx9_41_x86.inf
+
+5 total de archivos.

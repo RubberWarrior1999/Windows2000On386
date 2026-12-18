@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\4a0718babb63c9dde56c0be34fa79d1b900598f81278fc7a7e2999d3ac111b0b-jun200~4.cab: d3dx9_34_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\4a0718babb63c9dde56c0be34fa79d1b900598f81278fc7a7e2999d3ac111b0b-jun200~4.cab: d3dx9_34.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\4a0718babb63c9dde56c0be34fa79d1b900598f81278fc7a7e2999d3ac111b0b-jun200~4.cab: d3dx9_34_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\4a0718babb63c9dde56c0be34fa79d1b900598f81278fc7a7e2999d3ac111b0b-jun200~4.cab: d3dx9_34_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\4a0718babb63c9dde56c0be34fa79d1b900598f81278fc7a7e2999d3ac111b0b-jun200~4.cab: jun2007_d3dx9_34_x86.inf
+
+5 total de archivos.

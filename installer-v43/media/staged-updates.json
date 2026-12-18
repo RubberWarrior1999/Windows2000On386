@@ -1,0 +1,57 @@
+{
+  "replacements": {
+    "/I386/WINHTTP.DL_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media\\main\\file000\\new-WINHTTP.DL_",
+    "/I386/KERNEL32.DL_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media\\main\\file001\\new-KERNEL32.DL_",
+    "/I386/IMM32.DL_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media\\main\\file002\\new-IMM32.DL_",
+    "/I386/UNIPROC/KERNEL32.DL_": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media\\main\\file003\\new-KERNEL32.DL_",
+    "/I386/SP4.CAB": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media\\cabinets\\cab00\\updated.cab"
+  },
+  "replacement_sha256": {
+    "/I386/WINHTTP.DL_": "09e52fd27f16e3a6c61a46ba5c8faacaef4dcf82a837badfad45904fd65d6c21",
+    "/I386/KERNEL32.DL_": "8a1f579b75d7d29a6136cd75a7d2b71d489ff03e8cb3f36e8e50e5b342cb200e",
+    "/I386/IMM32.DL_": "51da35577118ea4cb329f549b273f71a4211ada85ff681828ba69041e4a01d7a",
+    "/I386/UNIPROC/KERNEL32.DL_": "b5f857f990e55467b603e588f4c3a85a5bf15b9141d350747ff47a7e5dde9e21",
+    "/I386/SP4.CAB": "e7b00da6e94cf78e110b8462ed8094ac4e3c0221274c3f82e5bd34db64c475ab"
+  },
+  "changes": [
+    {
+      "path": "/I386/WINHTTP.DL_",
+      "before_sha256": "a78dadbc1411969fe0cdc63f1cc5ac2999376ea56b97857824a1e6139f39faf5",
+      "after_sha256": "8cfda00d389a6f752905da45e8d9f9edeb8e9956a37c68684b0da58f1d5eb54d"
+    },
+    {
+      "path": "/I386/KERNEL32.DL_",
+      "before_sha256": "0a364d7b6b034594b009fdd5149a6a3c082aff08f93e6568b18382dfe7a42e4a",
+      "after_sha256": "8f36bcf59286c8e38ef98d6e86ebde4b66c49c8af3fc8f528030ae2a2d2e962b"
+    },
+    {
+      "path": "/I386/IMM32.DL_",
+      "before_sha256": "18265ab4d1b5a349ab7680bec50f3a0b2ae25544e72752caff808e8fa30bd584",
+      "after_sha256": "26deb10e39a7d2e6d03c34c21aa12eacaa3e69c4e972cc487704367b5ed678de"
+    },
+    {
+      "path": "/I386/UNIPROC/KERNEL32.DL_",
+      "before_sha256": "a63690598e56407beda2d79311bb9aa4c526c535776d2d495f47c33242c0d2c9",
+      "after_sha256": "eedd747a70c0a5096583e78b02a73581b545a8a86e7e57b171f9411ece30b140"
+    },
+    {
+      "path": "/I386/SP4.CAB",
+      "members_replaced": [
+        {
+          "name": "kernel32.dll",
+          "before_sha256": "0a364d7b6b034594b009fdd5149a6a3c082aff08f93e6568b18382dfe7a42e4a",
+          "after_sha256": "8f36bcf59286c8e38ef98d6e86ebde4b66c49c8af3fc8f528030ae2a2d2e962b"
+        }
+      ],
+      "members_roundtrip_verified": 158,
+      "after_sha256": "e7b00da6e94cf78e110b8462ed8094ac4e3c0221274c3f82e5bd34db64c475ab"
+    }
+  ],
+  "unknown": [],
+  "binary_sha256": {
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media-payloads\\a63690598e56407b\\kernel32.dll": "eedd747a70c0a5096583e78b02a73581b545a8a86e7e57b171f9411ece30b140",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media-payloads\\0a364d7b6b034594\\kernel32.dll": "8f36bcf59286c8e38ef98d6e86ebde4b66c49c8af3fc8f528030ae2a2d2e962b",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media-payloads\\a78dadbc1411969f\\winhttp.dll": "8cfda00d389a6f752905da45e8d9f9edeb8e9956a37c68684b0da58f1d5eb54d",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\media-payloads\\18265ab4d1b5a349\\imm32.dll": "26deb10e39a7d2e6d03c34c21aa12eacaa3e69c4e972cc487704367b5ed678de"
+  }
+}

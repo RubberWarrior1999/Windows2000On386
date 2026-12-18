@@ -1,0 +1,25 @@
+KERNEL 9ed5a4527806344f1d878a5beec7a9deef1262bdc213fcc2e0a1929b4ccab7aa 3858688
+BUGCHECK ['0xbe', '0x8056915a', '0x569021', '0xf718f8e4', '0xa']
+TRAP [('0x0', '0x0'), ('0x4', '0x0'), ('0x8', '0x0'), ('0xc', '0x0'), ('0x10', '0x35303030'), ('0x14', '0x30303030'), ('0x18', '0x30'), ('0x1c', '0x23'), ('0x20', '0x10'), ('0x24', '0x0'), ('0x28', '0x80466480'), ('0x2c', '0x0'), ('0x30', '0x0'), ('0x34', '0x23'), ('0x38', '0x23'), ('0x3c', '0x80569134'), ('0x40', '0x26'), ('0x44', '0xa'), ('0x48', '0xf'), ('0x4c', '0xf718f980'), ('0x50', '0x30'), ('0x54', '0x8056915c'), ('0x58', '0x0'), ('0x5c', '0x0'), ('0x60', '0xf718f990'), ('0x64', '0x3'), ('0x68', '0x8042a928'), ('0x6c', '0x8'), ('0x70', '0x3046'), ('0x74', '0x1df'), ('0x78', '0x0'), ('0x7c', '0xb4'), ('0x80', '0x26'), ('0x84', '0xf7411500'), ('0x88', '0x80569130'), ('0x8c', '0x80566618'), ('0x90', '0x80569134'), ('0x94', '0xf718f958'), ('0x98', '0x80476d44'), ('0x9c', '0xffffffff')]
+TARGET SECTION [('.386fix\x00', '0x68000060')]
+TARGET FILE 6420746f20696e697469616c697a650d0a00140000004c6f61646564206472697665720d0a001c000000446964206e6f
+TARGET RAM 6420746f20696e697469616c697a650d0a00140000004c6f61646564206472697665720d0a001c000000446964206e6f
+POSSIBLE EIP 0x68 0x8042a928
+0x8042a928 881c0a mov byte ptr [edx + ecx], bl
+0x8042a92b 49 dec ecx
+0x8042a92c 894dd4 mov dword ptr [ebp - 0x2c], ecx
+0x8042a92f ebe0 jmp 0x8042a911
+0x8042a931 3bf3 cmp esi, ebx
+0x8042a933 7508 jne 0x8042a93d
+0x8042a935 52 push edx
+0x8042a936 e82b24ffff call 0x8041cd66
+0x8042a93b eb0d jmp 0x8042a94a
+0x8042a93d 895604 mov dword ptr [esi + 4], edx
+0x8042a940 8d4101 lea eax, [ecx + 1]
+0x8042a943 668906 mov word ptr [esi], ax
+0x8042a946 66894602 mov word ptr [esi + 2], ax
+0x8042a94a c645d801 mov byte ptr [ebp - 0x28], 1
+0x8042a94e eb15 jmp 0x8042a965
+0x8042a950 83c00c add eax, 0xc
+0x8042a953 8945e0 mov dword ptr [ebp - 0x20], eax
+CORE FILES [('/WINNT.1/SYSTEM32/NTOSKRNL.EXE', 3858688, '9ed5a4527806344f1d878a5beec7a9deef1262bdc213fcc2e0a1929b4ccab7aa'), ('/WINNT.1/SYSTEM32/WIN32K.SYS', 1717760, '46127c801f4a48c6ada3f56ef7f1d1beb65779abba78f063bf7c948fdc8a92a3'), ('/WINNT.1/SYSTEM32/DRIVERS/FLTMGR.SYS', 136880, 'a8382b636bc966228000c7c59323903638e005154f02e00f408e64050179a7a9'), ('/WINNT.1/SYSTEM32/HAL.DLL', 95456, '7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a')]

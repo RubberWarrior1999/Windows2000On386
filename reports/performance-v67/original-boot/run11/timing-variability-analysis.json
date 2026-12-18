@@ -1,0 +1,125 @@
+{
+  "status": "VARIABILITY_DIAGNOSTIC_EXISTING_DATA_ONLY",
+  "boots": [
+    {
+      "creation": [
+        1876339328,
+        31295554
+      ],
+      "loads": [
+        {
+          "n": 256,
+          "AA_noise_envelope_ticks_per_operation": 15.79296875,
+          "AB_interval_ticks_per_operation": [
+            22.927734375,
+            46.583984375
+          ],
+          "median_saved_ticks_per_operation": 35.0849609375,
+          "median_saved_guest_QPC_us": 29.404534209785265,
+          "exceeds_AA_envelope": true,
+          "quantization_padding_ticks_per_operation": 0.015625,
+          "median_original_ticks_per_pair": 158.119140625,
+          "median_alternative_ticks_per_pair": 123.177734375
+        },
+        {
+          "n": 1024,
+          "AA_noise_envelope_ticks_per_operation": 5.41796875,
+          "AB_interval_ticks_per_operation": [
+            32.53759765625,
+            36.41357421875
+          ],
+          "median_saved_ticks_per_operation": 35.3427734375,
+          "median_saved_guest_QPC_us": 29.62060560543153,
+          "exceeds_AA_envelope": true,
+          "quantization_padding_ticks_per_operation": 0.00390625,
+          "median_original_ticks_per_pair": 159.179443359375,
+          "median_alternative_ticks_per_pair": 123.945556640625
+        },
+        {
+          "n": 4096,
+          "AA_noise_envelope_ticks_per_operation": 4.5523681640625,
+          "AB_interval_ticks_per_operation": [
+            34.23095703125,
+            36.2332763671875
+          ],
+          "median_saved_ticks_per_operation": 35.6915283203125,
+          "median_saved_guest_QPC_us": 29.912895367439752,
+          "exceeds_AA_envelope": true,
+          "quantization_padding_ticks_per_operation": 0.0009765625,
+          "median_original_ticks_per_pair": 159.091064453125,
+          "median_alternative_ticks_per_pair": 123.50799560546875
+        }
+      ]
+    },
+    {
+      "creation": [
+        1499029248,
+        31295556
+      ],
+      "loads": [
+        {
+          "n": 256,
+          "AA_noise_envelope_ticks_per_operation": 38.79296875,
+          "AB_interval_ticks_per_operation": [
+            69.916015625,
+            92.126953125
+          ],
+          "median_saved_ticks_per_operation": 87.9296875,
+          "median_saved_guest_QPC_us": 73.69344115147564,
+          "exceeds_AA_envelope": true,
+          "quantization_padding_ticks_per_operation": 0.015625,
+          "median_original_ticks_per_pair": 374.904296875,
+          "median_alternative_ticks_per_pair": 287.1220703125
+        },
+        {
+          "n": 1024,
+          "AA_noise_envelope_ticks_per_operation": 57.49853515625,
+          "AB_interval_ticks_per_operation": [
+            13.66650390625,
+            125.76708984375
+          ],
+          "median_saved_ticks_per_operation": 82.530517578125,
+          "median_saved_guest_QPC_us": 69.1684232398117,
+          "exceeds_AA_envelope": false,
+          "quantization_padding_ticks_per_operation": 0.00390625,
+          "median_original_ticks_per_pair": 370.257080078125,
+          "median_alternative_ticks_per_pair": 288.009521484375
+        },
+        {
+          "n": 4096,
+          "AA_noise_envelope_ticks_per_operation": 26.71484375,
+          "AB_interval_ticks_per_operation": [
+            35.733154296875,
+            94.9422607421875
+          ],
+          "median_saved_ticks_per_operation": 82.83453369140625,
+          "median_saved_guest_QPC_us": 69.42321765783112,
+          "exceeds_AA_envelope": true,
+          "quantization_padding_ticks_per_operation": 0.0009765625,
+          "median_original_ticks_per_pair": 381.7427978515625,
+          "median_alternative_ticks_per_pair": 296.165771484375
+        }
+      ]
+    }
+  ],
+  "warm_over_cold": [
+    {
+      "n": 256,
+      "original_warm_over_cold": 2.3710241239176355,
+      "alternative_warm_over_cold": 2.330957553078472
+    },
+    {
+      "n": 1024,
+      "original_warm_over_cold": 2.326035776128491,
+      "alternative_warm_over_cold": 2.323677663729783
+    },
+    {
+      "n": 4096,
+      "original_warm_over_cold": 2.399523814639132,
+      "alternative_warm_over_cold": 2.397948165481047
+    }
+  ],
+  "causal_cpu_clock_or_background_load_not_proven": true,
+  "no_repeated_timing_campaign": true,
+  "admission_criteria_unchanged": true
+}

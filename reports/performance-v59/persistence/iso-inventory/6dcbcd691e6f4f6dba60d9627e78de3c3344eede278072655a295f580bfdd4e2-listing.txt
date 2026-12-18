@@ -1,0 +1,39 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: _setup.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: setup.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: readme.txt
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: license.txt
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: getting_started.doc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: loc_card.doc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: loc_pin.doc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: ras_card.doc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: ras_pin.doc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdui.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdiis.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdiisflt.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdiischk.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: error.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: flterror.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: newpin.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: newpin1.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: newpin2.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: nextprn.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: passcode.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: showsys.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: grpdeny.htm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: aceclnt.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdmsg.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdiisutl.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdgina.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdras.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdagent.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdagent.msc
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdtest.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdcontrl.hlp
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdcontrl.cnt
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdeap.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\6dcbcd691e6f4f6dba60d9627e78de3c3344eede278072655a295f580bfdd4e2-aceclnt.cab: sdeap.inf
+
+34 total de archivos.

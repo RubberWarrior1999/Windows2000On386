@@ -1,0 +1,20 @@
+V67_HISTORICAL_VM_STARTED 13648
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 87, in main
+    regions=[r for r in probe.regions(pi.hProcess) if r.Type==0x20000 and r.Protect==4 and (32<<20)<=r.RegionSize<=(32<<20)+4096];assert len(regions)==1;pointer=regions[0].BaseAddress
+                                                                                                                                         ^^^^^^^^^^^^^^^
+AssertionError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 127, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]) if len(sys.argv)>1 else 1)
+                            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 118, in main
+    if k.WaitForSingleObject(pi.hProcess,0)==258:result['diagnostic_host_close']=graceful_close(desktop,pi.dwProcessId,pi.hProcess,k)
+                                                                                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_storage_integrity_v66.py", line 101, in graceful_close
+    callback=callback_type(visit);assert user.EnumDesktopWindows(desktop,callback,0)
+                                         ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError

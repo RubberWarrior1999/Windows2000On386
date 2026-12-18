@@ -1,0 +1,170 @@
+Continúa con Windows 2000 Performance v64 a partir de los resultados de v63. Conserva intactas Strict, la ISO v43, el checkpoint funcional elegido y los artefactos recuperables mediante CAS.
+
+**1. Prioridad máxima: rutas con mayor frecuencia de #UD**
+
+Concentra inicialmente la investigación en:
+
+- NTOSKRNL RVA 0x53DCD: 47.184 excepciones observadas.
+- KERNEL32 RVA 0xB5DE: 29.961 excepciones.
+- KERNEL32 RVA 0xB5CA: 29.024 excepciones.
+
+Analiza las funciones completas, sus consumidores y las condiciones bajo las cuales se seleccionan sus rutas.
+
+Para NTOSKRNL, determina por qué el auxiliar 0x2D7D10 contiene una ruta que restaura el opcode original. Identifica las condiciones que activan esa restauración y evalúa su costo acumulado.
+
+Distingue modificaciones legítimas del código en RAM de sustituciones del archivo en disco por WFP.
+
+Para las primitivas Interlocked de KERNEL32, investiga especializaciones que preserven los valores devueltos, flags, atomicidad, concurrencia y excepciones.
+
+No presupongas que sustituir XADD por INC/DEC y una lectura posterior conserva el resultado bajo concurrencia.
+
+**2. Optimización de los auxiliares más frecuentes**
+
+Clasifica los 1.385.990 recorridos observados entre los 172 auxiliares ejecutados.
+
+Construye un catálogo que incluya:
+
+- Frecuencia por sitio y función.
+- Costo exclusivo e inclusivo.
+- Costo de preparación y recuperación de registros.
+- Desvíos y retornos.
+- Guardados y restauraciones de flags.
+- Accesos a memoria.
+- Llamadas anidadas.
+- Oportunidades de sustitución nativa.
+
+Reutiliza la metodología de desglose que se está desarrollando en XP para 486, adaptándola al núcleo exacto de Windows 2000.
+
+No contabilices dos veces los desvíos y las entradas a sus cuerpos ni sumes repetidamente los costes de llamadas anidadas.
+
+**3. Cierre prioritario de las alternativas XCHG**
+
+Investiga los 21 candidatos de cuatro bytes y los dos de cinco bytes siguiendo el orden dinámico obtenido en v63.
+
+Comienza por 0xAF3E2, 0xC05FC, 0xAAB4B, 0xAB750 y 0xA7E6B.
+
+Completa sus contratos de registros, flags, atomicidad, memoria, COW, excepciones, recuperación y observadores.
+
+Mide los auxiliares completos y no solamente sus fragmentos centrales.
+
+Si se cierran los contratos, prepara integraciones experimentales independientes y comprueba su funcionamiento bajo cargas reales.
+
+**4. Superoptimizador guiado por perfiles**
+
+Amplía el sintetizador para priorizar las funciones y bloques que presentan mayor frecuencia dinámica o costo acumulado.
+
+Continúa desarrollando:
+
+- Síntesis de expresiones mediante LEA.
+- Simplificaciones booleanas y aritmética modular.
+- Vivacidad de registros completos y parciales.
+- Vivacidad individual de flags.
+- Propagación de constantes entre bloques.
+- Eliminación de instrucciones redundantes.
+- Optimización de accesos a la pila.
+- Permutaciones de registros.
+- Recodificación de longitud exacta.
+- Compactación y recuperación de espacio.
+
+Integra los 24 lemas demostrados de v63 en el proceso de búsqueda cuando sean aplicables, conservando la verificación específica de cada contexto.
+
+Utiliza la frecuencia observada multiplicada por el ahorro medido del camino completo para orientar las prioridades, sin confundir proyecciones con mejoras demostradas.
+
+Mantén la búsqueda general del corpus mediante presupuestos acotados y checkpoints persistentes.
+
+**5. Captura de banderas y optimización de secciones críticas**
+
+Investiga las posibilidades de reducir el costo de PUSHFD/POPFD y de las capturas individuales de flags, aprovechando también los resultados experimentales de XP486 R11.
+
+Considera saltos condicionales, SETcc, LAHF/SAHF y otras instrucciones compatibles con el 386 cuando permitan conservar los contratos.
+
+Distingue los guardados necesarios para preservar IF y proteger secciones críticas de aquellos que solamente capturan banderas aritméticas.
+
+Continúa investigando las dos restauraciones de flags pendientes, preservando sus contraejemplos de DF, TF, pila y excepciones.
+
+No traslades automáticamente las optimizaciones de XP al kernel de Windows 2000.
+
+**6. Perfeccionamiento del perfilador**
+
+Cierra las limitaciones detectadas en v63:
+
+- Agotamiento de slots de atribución CR3.
+- Lecturas de opcode no disponibles.
+- Identificación de generaciones de procesos e hilos.
+- Carga y descarga de módulos.
+- Clasificación de entregas reales de #UD.
+- Seguimiento de entradas y retornos.
+- Separación de costos exclusivos e inclusivos.
+
+Investiga mecanismos para reducir el costo del instrumental en el anfitrión sin alterar los tiempos del modelo ni perder eventos.
+
+Recalibra cada revisión mediante ROM PIT, instrucciones nativas e instrucciones incompatibles conocidas.
+
+**7. Refinamiento del benchmark Ring 3**
+
+Conserva el resultado favorable de 53,83 ns por fragmento de KERNEL32.
+
+Completa las pruebas pendientes con:
+
+- Alineación exacta del sitio original.
+- Rotación de las variantes entre direcciones.
+- Controles A/A.
+- Órdenes ABBA y BAAB.
+- Arranques independientes.
+- RTC y estado inicial controlados.
+
+Mantén separados los perfiles de prioridad normal y alta.
+
+No dediques un esfuerzo desproporcionado a demostrar una mejora global del candidato KERNEL32 de ocho bytes, cuya frecuencia observada fue reducida. Utiliza este candidato principalmente para consolidar la metodología de certificación y medición.
+
+**8. Planificación y determinismo**
+
+Continúa desarrollando el lector continuo del planificador NT5, utilizando las estructuras verificadas del núcleo exacto.
+
+Investiga las diferencias entre los ensayos de prioridad normal y alta, separando Running, Ready, Waiting, IRQ, DPC y ventanas de cambio de contexto.
+
+Controla RTC, time_sync, NVR, configuración y estado inicial para determinar si pueden reproducirse recorridos deterministas como los observados en XP.
+
+Investiga las causas de la baja disponibilidad de CPU para los hilos de prioridad normal, sin convertir el aumento de prioridad del benchmark en una supuesta optimización general del sistema operativo.
+
+**9. RAS y operaciones atómicas**
+
+Continúa investigando RAS de 32 bits solamente para operaciones frecuentes que no admitan sustituciones nativas más sencillas.
+
+Las nuevas frecuencias de Interlocked justifican evaluar su rentabilidad, pero no instalar soporte RAS sin cerrar las rutas de recuperación, concurrencia, permisos y excepciones.
+
+Mantén forward-roll de 64 bits como investigación secundaria y conserva el manejador general CMPXCHG8B.
+
+**10. Recuperación de espacio e integración acumulativa**
+
+Continúa investigando DIV10, las restauraciones de flags y los productores de espacio descubiertos por el sintetizador.
+
+Busca oportunidades para eliminar trampolines o auxiliares mediante código nativo del 386 directamente en los binarios, cuando exista espacio certificado y un consumidor compatible.
+
+Mantén separados los bytes potenciales, certificados, asignados y reutilizados.
+
+Construye progresivamente un conjunto de optimizaciones completamente validadas. Mide tanto sus efectos individuales como su beneficio acumulado dentro de Windows.
+
+**11. Compatibilidad y persistencia**
+
+Retoma las investigaciones todavía abiertas:
+
+- Inicialización completa de SFC.
+- Identificación del responsable histórico de restaurar NTOSKRNL v19.
+- Persistencia después de apagados limpios y reinicios.
+- STOP 0x7B del 486DX2.
+- Enumeración IDE/ATAPI y entrega de IRQ14/15.
+- Configuración CMOS de la SP3G.
+- Cargas prolongadas de gráficos, concurrencia y COW.
+
+Conserva la verificación de los 497 auxiliares del kernel, los trece sitios VGA y los hashes de los componentes.
+
+**12. Objetivo general de v64**
+
+El objetivo principal es pasar de optimizaciones aisladas de baja frecuencia a optimizaciones dirigidas por el costo real de ejecución de Windows 2000 en el Am386 DX-40.
+
+Prioriza las rutas frecuentes, pero conserva todos los contratos de corrección.
+
+Continúa desarrollando las herramientas de manera reutilizable en NT4, XP y Server 2003, sin trasladar automáticamente certificados, offsets ni mediciones entre sistemas.
+
+Documenta los resultados positivos, negativos, contraejemplos, limitaciones y mejoras efectivamente integradas. No promociones modificaciones con contratos abiertos.

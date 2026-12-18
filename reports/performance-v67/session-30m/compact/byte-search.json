@@ -1,0 +1,46 @@
+{
+  "byte_limit": 10,
+  "edges": 3110,
+  "example": [
+    "86c4",
+    "c1c810",
+    "86c4",
+    "c1e808"
+  ],
+  "flags_modeled": false,
+  "global_lower_bound": false,
+  "grammar_opcodes": [
+    "0fb6c0",
+    "0fb6c4",
+    "0fb7c0",
+    "30c0",
+    "30e4",
+    "86c4",
+    "88c4",
+    "88e0",
+    "c1c808",
+    "c1c810",
+    "c1c818",
+    "c1e008",
+    "c1e010",
+    "c1e018",
+    "c1e808",
+    "c1e810",
+    "c1e818"
+  ],
+  "initial": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "minimum_bytes_in_grammar": 10,
+  "scope": "Single-register routing only. The CFG candidate separately checks SHR output flags.",
+  "states": 468,
+  "target": [
+    3,
+    2,
+    1,
+    0
+  ]
+}

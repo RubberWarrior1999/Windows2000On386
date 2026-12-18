@@ -1,0 +1,32 @@
+V67_EXISTING_SLOT_RESET_VERIFIED
+QUALIFIED_DERIVED_SEED_REPLAYED C:\Users\user\Downloads\win2000-386-plan\reports\performance-v67\qualified-working-reference.json
+V67_CAMPAIGN_ACTIVATED cpu-dx2
+CPU_PRIVATE_SLOT_CONFIGURED dx2
+V67_HISTORICAL_VM_STARTED 26032
+V67_RUNNING 3 checkpoints [] owner None free_GB 336.56
+V67_RUNNING 63 checkpoints [] owner None free_GB 336.4
+V67_RUNNING 123 checkpoints [] owner None free_GB 336.39
+V67_RUNNING 183 checkpoints [] owner None free_GB 336.39
+V67_RUNNING 243 checkpoints [] owner None free_GB 336.39
+V67_RUNNING 303 checkpoints [] owner None free_GB 336.32
+V67_RUNNING 364 checkpoints [] owner None free_GB 336.31
+V67_RUNNING 424 checkpoints [] owner None free_GB 336.23
+V67_RUNNING 484 checkpoints [] owner None free_GB 335.99
+V67_RUNNING 544 checkpoints [] owner None free_GB 335.99
+V67_RUNNING 604 checkpoints [] owner None free_GB 335.98
+V67_RUNNING 664 checkpoints [] owner None free_GB 335.98
+V67_RUNNING 724 checkpoints [] owner None free_GB 335.97
+V67_RUNNING 784 checkpoints [] owner None free_GB 335.95
+V67_RUNNING 844 checkpoints [] owner None free_GB 335.95
+V67_RUNNING 905 checkpoints [] owner None free_GB 335.94
+V67_RUNNING 965 checkpoints [] owner None free_GB 335.94
+V67_RUNNING 1025 checkpoints [] owner None free_GB 335.95
+{"status": "INCOMPLETE", "checkpoints": [], "native_shutdown": false, "forced_owned_close": false, "error": "AssertionError('VM exited before native certificate')", "elapsed_host_seconds": 1079.7755644998979}
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import reset_qualified_working_v67 as s; s.main('v67-qualified-prolonged-calibration-native-pass'); import activate_qualified_api_v67 as a; a.main('cpu-dx2'); import configure_cpu_working_v67 as c; c.main('dx2'); import run_msvcrt_v67 as r; r.main(14,build_file='reports/performance-v67/cpu-dx2/active-build.json')
+                                                                                                                                                                                                                                                     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_msvcrt_v67.py", line 182, in main
+    assert k.WaitForSingleObject(pi.hProcess,0)==258,'VM exited before native certificate'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: VM exited before native certificate

@@ -1,0 +1,64 @@
+Windows 2000 / 386 - iteracion 8
+
+Causa observada en v7: STOP 1E (C000001D, FEF16013, FC81BDCC,
+8045FCA0). KSecDD.sys base FEF0C000 ejecuta CMPXCHG [ECX], EDX en
+RVA A013. El shim anterior no admitia ese modulo. Captura preservada
+en reports/v7-installed-bsod-15988.
+
+Cambio: incluir los dos sitios del KSecDD.sys exacto de la ISO y de
+WINNT.1: CMPXCHG A013 y XADD A69F. SHA256 del controlador:
+4038e2e1a1a52edd0c2fcfc72ffaaf2639ed4468bd63ea4c797dbd2ce3d46772.
+Se conserva la identidad por nombre, checksum, tamano y bytes de
+instruccion, busqueda del modulo reubicado y guardas de pagina/RAM.
+No se alteran KSecDD.sys, el sistema de archivos ni el registro.
+
+Pruebas: 12724 casos diferenciales/guardas aprobados para UP y MP.
+Incluyen los dos sitios nuevos, igualdad/desigualdad del CMPXCHG,
+la base y direccion del operando observadas en el fallo, identidad
+erronea del modulo, bytes diferentes, paginas ausentes, solo lectura,
+COW, MMIO, limite de RAM y cruce de pagina.
+Informe vinculado a hashes: reports/iteration8-shim-tests.json.
+
+ISO v8 verificada (ambos namespaces, cargador, CAB y payloads previos):
+1b20433942215f7d83ed4aa901dff69186e791a7bc6bac91b16694e5af05588f.
+Kernel UP: f3df62710a2c25607bfa18090655a0e5c5085320e37391db11e370cc378aee92.
+Kernel MP: b843faca53834c05d05dadba3f85b73f16098780fbf4d9811d08fb043469a650.
+
+VM nueva: copia de v7 apagada. Sustituir solo el NTOSKRNL.EXE de
+WINNT.1 por el UP v8. Conservar menu de sistema instalado, BOOT.INI,
+logotipo, CPU Am386DX40, 387 y 32 MiB, disco 2 GiB e ISO conectada.
+Comprobacion real de arranque pendiente al crear este documento.
+
+Espacio del host: la primera copia fallo antes de crear el disco.
+Se comprimio con NTFS el respaldo v7-installed-boot-correction y se
+activo compresion en el directorio de v8. No se eliminaron respaldos.
+
+La copia v8 termino y se verifico byte a byte contra v7: solo
+226981 bytes cambiaron dentro del archivo NTOSKRNL.EXE previsto.
+Se comprimieron tambien el disco v7 apagado y los informes de esta
+prueba para mantener espacio, preservando su contenido. La copia
+parcial fallida se elimino; la segunda copia parcial se verifico
+contra v7 antes de completar su cola. No se tocaron otros proyectos.
+VM v8 iniciada visiblemente, PID 8788. Validacion real en curso.
+
+Verificacion residente inicial completada: CPU familia 3, un
+procesador, shim v8 identico, hook correcto, KiBugCheckData cero.
+565 XADD, 194 CMPXCHG, 726 INVLPG; sin rechazos #UD ni #PF sinteticos.
+Esto confirma la carga de v8; todavia no acredita haber pasado el
+punto KSecDD. Monitor de solo lectura v8-installed-watch-8788 durante
+900 s, captura RAM al terminar o detectar fallo. No corrige fallos
+automaticamente. Ver iteration8-resident-shim-up.json.
+
+Resultado posterior: nuevo STOP 1E (C000001D, A0073D63, 0, FF0AD488).
+Primer rechazo #UD en WIN32K.SYS + 73D63: F0 0F C1 01 = LOCK XADD
+[ECX],EAX. Bytes residentes comprobados contra el archivo instalado
+con CR3 de la sesion 01951000. SHA256 WIN32K:
+414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92.
+Despues aparece un segundo #UD en NTOSKRNL + 21668: MOV EAX,CR4.
+Los datos globales de bugcheck fueron sustituidos por ese fallo
+secundario; pantalla y primer trap preservan la causa inicial WIN32K.
+Totales: 84410 XADD, 37048 CMPXCHG, 4760 INVLPG, diez #PF sinteticos
+y dos rechazos #UD. La captura se conserva en
+reports/v8-installed-bsod-8788/bugcheck-analysis.json.
+El monitor de 900 s ya habia terminado sin #UD desconocidos; el
+fallo llego despues. No se reinicio ni modifico esta VM en el diagnostico.

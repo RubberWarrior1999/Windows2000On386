@@ -1,0 +1,24 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.audiovideoplayback.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.diagnostics.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.direct3d.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.direct3dx.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.directdraw.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.directinput.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.directplay.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.directsound.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: apr2006_mdx1_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.audiovideoplayback.xml
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.diagnostics.xml
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.direct3d.xml
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.direct3dx.xml
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.directdraw.xml
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.directinput.xml
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.directplay.xml
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.directsound.xml
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c89e4d0ef52e98e5f24594d13d47e1fa0c06cbf457e686d0081f677f360f1d4f-apr200~3.cab: microsoft.directx.xml
+
+19 total de archivos.

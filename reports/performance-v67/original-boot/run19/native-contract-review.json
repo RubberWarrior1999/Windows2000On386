@@ -1,0 +1,10 @@
+{
+  "status": "ADDITIONAL_ANALYZER_EVENT6006_REQUIREMENT_EXCEEDED_RETAINED_NATIVE_CONTRACT",
+  "authoritative_qualifier": "qualify_safe_native_stop_v66.py",
+  "qualifier_source_SHA256": "80f60bc466b580fea437ef2d9b873eb60a8840767b3cb62214b246d732d268c0",
+  "certificate_SHA256": "83f20b650e6acd9eb2c999d33ebe1d5febc81f6b180c3410d83aa1f9c82958a8",
+  "Event6006_required_in_original_certificate": false,
+  "new_Event6006_observed": false,
+  "all_other_followup_gates_pass": true,
+  "correction": "Follow the existing certificate requirement rather than require an optional event; retain missing-event observation and the stricter failed analysis. No VM replay or change to original host result."
+}

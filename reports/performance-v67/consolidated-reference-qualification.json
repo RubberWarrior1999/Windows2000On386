@@ -1,0 +1,55 @@
+{
+  "status": "V67_PROLONGED_REPAIRED_REFERENCE_QUALIFIED",
+  "canonical_seed_descriptor": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\qualified-working-reference.json",
+  "canonical_descriptor_SHA256": "4628fb4c6faafd92a1313198081304f4d800478fdc07ca51936f39378404e4b2",
+  "canonical_seed_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "validated_campaign": "original-boot/run13",
+  "campaign_seconds_host": 3230.3107251001056,
+  "guest_stress_ms": [
+    602117,
+    604592
+  ],
+  "final_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\slot-archives\\v67-qualified-prolonged-calibration-native-pass.json",
+  "final_archive_SHA256": "1f96785f9de1aa386c42a3c8c1a46b0af2bf8243ebc7459e672d654b0fb9b27e",
+  "final_disk_SHA256": "03228fff8debc794459fcd0a05adb9c6ab8fdba2c6e9cbcd1f60f37862e3b1f7",
+  "checks": {
+    "prolonged_stress": true,
+    "native_restart": true,
+    "native_shutdown": true,
+    "cold_original_animation": true,
+    "warm_original_animation": true,
+    "storage_and_hives": true,
+    "Autochk_and_WFP_enabled": true,
+    "historical_persistence": true,
+    "new_64KiB_persistence": true
+  },
+  "persistent_files_SHA256": {
+    "/B67R002.BIN": "2877a706ddfd4c114da2a8c04b8f6452408f33616447840d66c548ede17ed561",
+    "/B67R003.BIN": "b9db106b7f5f2eb6148750ccbd8ef3fc3ef73f83af9761090195426b1e005107",
+    "/B67SIO.BIN": "3f9df8c3c784ac7330ba7d0e999a337dbe94afdeb4f0cc91961d708e143426b7",
+    "/B67J002.BIN": "886559c30035a00c99dd53cf078846b2069c9c8b74f611a3dfa0be499b139d7a",
+    "/B67J003.BIN": "a560cc434a964759a41ae053fa914ede7aa750a6bb1971c399f537315600161a",
+    "/B67JIO.BIN": "3f9df8c3c784ac7330ba7d0e999a337dbe94afdeb4f0cc91961d708e143426b7"
+  },
+  "evidence": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run13\\reference-stress-analysis.json",
+      "SHA256": "fca7c1d81562bd0b63112d4b60ba0e838e151f82e153b3bbf27cf324d11c389f"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run13\\animation-analysis.json",
+      "SHA256": "53bef77e71b83a6e15648dd4ddb2744ccf319319544fc877d82424ce970718ce"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run13\\native-clean-shutdown-qualified.json",
+      "SHA256": "55d6c8eb9d4d3d1c850cf5e67d67b3162152b4e7b5dc77a4a9dace9912cc36f0"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run13\\clock-calibration-analysis.json",
+      "SHA256": "c38bc1de995c50e707c2968d5b96492f814471d629994cb1d381f5f613de9155"
+    }
+  ],
+  "canonical_disk_or_manifest_modified": false,
+  "new_code_optimization_admitted": false,
+  "performance_comparability_cold_warm_not_qualified": true
+}

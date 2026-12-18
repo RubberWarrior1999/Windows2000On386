@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c66c62d0fcf1d0f019b4e963ee5c1b1864c13b3aef52c32d25f3b784202c246c-ju67e9~1.cab: d3dx9_38.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c66c62d0fcf1d0f019b4e963ee5c1b1864c13b3aef52c32d25f3b784202c246c-ju67e9~1.cab: d3dx9_38_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c66c62d0fcf1d0f019b4e963ee5c1b1864c13b3aef52c32d25f3b784202c246c-ju67e9~1.cab: d3dx9_38_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c66c62d0fcf1d0f019b4e963ee5c1b1864c13b3aef52c32d25f3b784202c246c-ju67e9~1.cab: d3dx9_38_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\c66c62d0fcf1d0f019b4e963ee5c1b1864c13b3aef52c32d25f3b784202c246c-ju67e9~1.cab: Jun2008_d3dx9_38_x86.inf
+
+5 total de archivos.

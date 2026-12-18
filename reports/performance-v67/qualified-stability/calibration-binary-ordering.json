@@ -1,0 +1,123 @@
+{
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\qualified-stability\\probe-calibrated-r2.exe",
+  "exe_SHA256": "9c9f2046baf51491ce31d7f7fd8214ff634dc8cc1e8bd8116bb431f6fd9a042a",
+  "source_SHA256": "9fc4fda7fadc1a99eb9e7ada4d9ee318df692f1437744b45a220e0764e4f8239",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "QPC_IAT": 4280928,
+  "stack_cached_function_pointer_slot": -1424,
+  "initial_pointer_assignment": [
+    {
+      "VA": 4208781,
+      "bytes": "a160524100",
+      "assembly": "mov eax, dword ptr [0x415260]"
+    },
+    {
+      "VA": 4208786,
+      "bytes": "898570faffff",
+      "assembly": "mov dword ptr [ebp - 0x590], eax"
+    }
+  ],
+  "QPC_calls": [
+    4210159,
+    4210212
+  ],
+  "loop_VA": 4210180,
+  "ordering_verified": true,
+  "window": [
+    {
+      "VA": 4210153,
+      "bytes": "8b8570faffff",
+      "assembly": "mov eax, dword ptr [ebp - 0x590]"
+    },
+    {
+      "VA": 4210159,
+      "bytes": "ffd0",
+      "assembly": "call eax"
+    },
+    {
+      "VA": 4210161,
+      "bytes": "51",
+      "assembly": "push ecx"
+    },
+    {
+      "VA": 4210162,
+      "bytes": "85c0",
+      "assembly": "test eax, eax"
+    },
+    {
+      "VA": 4210164,
+      "bytes": "7403",
+      "assembly": "je 0x403df9"
+    },
+    {
+      "VA": 4210166,
+      "bytes": "83cb02",
+      "assembly": "or ebx, 2"
+    },
+    {
+      "VA": 4210169,
+      "bytes": "bf23c1ab67",
+      "assembly": "mov edi, 0x67abc123"
+    },
+    {
+      "VA": 4210174,
+      "bytes": "8b8558faffff",
+      "assembly": "mov eax, dword ptr [ebp - 0x5a8]"
+    },
+    {
+      "VA": 4210180,
+      "bytes": "69ff0d661900",
+      "assembly": "imul edi, edi, 0x19660d"
+    },
+    {
+      "VA": 4210186,
+      "bytes": "81c75ff36e3c",
+      "assembly": "add edi, 0x3c6ef35f"
+    },
+    {
+      "VA": 4210192,
+      "bytes": "83e801",
+      "assembly": "sub eax, 1"
+    },
+    {
+      "VA": 4210195,
+      "bytes": "75ef",
+      "assembly": "jne 0x403e04"
+    },
+    {
+      "VA": 4210197,
+      "bytes": "8d85a0faffff",
+      "assembly": "lea eax, [ebp - 0x560]"
+    },
+    {
+      "VA": 4210203,
+      "bytes": "890424",
+      "assembly": "mov dword ptr [esp], eax"
+    },
+    {
+      "VA": 4210206,
+      "bytes": "8b8570faffff",
+      "assembly": "mov eax, dword ptr [ebp - 0x590]"
+    },
+    {
+      "VA": 4210212,
+      "bytes": "ffd0",
+      "assembly": "call eax"
+    }
+  ],
+  "initial_pattern_audit": "The first checker only recognized direct IAT calls. This binary caches the IAT pointer in its fixed EBP frame; its assignment and both indirect calls are now verified.",
+  "scope": "Actual pinned binary loop lies between the two QPC calls; not an exclusive-cycle or clock-frequency certificate.",
+  "LCG_expected_outputs": {
+    "262144": 3111108899,
+    "1048576": 2931540259,
+    "4194304": 2213265699
+  },
+  "affine_reference_cross_checked_against_iteration_counts": [
+    0,
+    1,
+    2,
+    10,
+    31,
+    1000
+  ]
+}

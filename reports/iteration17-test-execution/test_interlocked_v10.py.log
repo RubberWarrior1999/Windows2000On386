@@ -1,0 +1,2 @@
+{'kernel': 'ntoskrnl.exe', 'kernel_sha256': 'ad2416f1614d351e068e35334fe64288326cf02cb4e794ee293fd194b8d09f14', 'cases': 252, 'functions': 5, 'variants': 2, 'passed': True}
+{'kernel': 'ntkrnlmp.exe', 'kernel_sha256': 'b511dbacff5f29d2e465222517d6491343b745af7fd4251cc3c6fbd752371479', 'cases': 252, 'functions': 5, 'variants': 2, 'passed': True}

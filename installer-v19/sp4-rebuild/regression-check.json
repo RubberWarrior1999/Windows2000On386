@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "members_checked": 158,
+  "stock_kernel_regression_rejected": true,
+  "changed_other_member_rejected": true,
+  "source_files_modified": false,
+  "signature_acceptance_tested": false
+}

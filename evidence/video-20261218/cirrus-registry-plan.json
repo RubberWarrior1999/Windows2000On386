@@ -1,0 +1,218 @@
+{
+  "changes": [
+    {
+      "key": "ControlSet001\\Services\\cirrus",
+      "name": "Type",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus",
+      "name": "Start",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus",
+      "name": "ErrorControl",
+      "type": 4,
+      "value": 0
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus",
+      "name": "Group",
+      "type": 1,
+      "value": "Video"
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus",
+      "name": "ImagePath",
+      "type": 2,
+      "value": "\\SystemRoot\\System32\\drivers\\cirrus.sys"
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus\\Device0",
+      "name": "InstalledDisplayDrivers",
+      "type": 7,
+      "value": [
+        "vga",
+        "cirrus",
+        "vga256",
+        "vga64k"
+      ]
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus\\Device0",
+      "name": "VgaCompatible",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.BitsPerPel",
+      "type": 4,
+      "value": 16
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.XResolution",
+      "type": 4,
+      "value": 800
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.YResolution",
+      "type": 4,
+      "value": 600
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.VRefresh",
+      "type": 4,
+      "value": 60
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus\\Device0",
+      "name": "Device Description",
+      "type": 1,
+      "value": "Cirrus Logic GD5434 ISA"
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus",
+      "name": "Type",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus",
+      "name": "Start",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus",
+      "name": "ErrorControl",
+      "type": 4,
+      "value": 0
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus",
+      "name": "Group",
+      "type": 1,
+      "value": "Video"
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus",
+      "name": "ImagePath",
+      "type": 2,
+      "value": "\\SystemRoot\\System32\\drivers\\cirrus.sys"
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus\\Device0",
+      "name": "InstalledDisplayDrivers",
+      "type": 7,
+      "value": [
+        "vga",
+        "cirrus",
+        "vga256",
+        "vga64k"
+      ]
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus\\Device0",
+      "name": "VgaCompatible",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.BitsPerPel",
+      "type": 4,
+      "value": 16
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.XResolution",
+      "type": 4,
+      "value": 800
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.YResolution",
+      "type": 4,
+      "value": 600
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.VRefresh",
+      "type": 4,
+      "value": 60
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus\\Device0",
+      "name": "Device Description",
+      "type": 1,
+      "value": "Cirrus Logic GD5434 ISA"
+    },
+    {
+      "key": "ControlSet001\\Hardware Profiles\\0001\\System\\CurrentControlSet\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.BitsPerPel",
+      "type": 4,
+      "value": 16
+    },
+    {
+      "key": "ControlSet001\\Hardware Profiles\\0001\\System\\CurrentControlSet\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.XResolution",
+      "type": 4,
+      "value": 800
+    },
+    {
+      "key": "ControlSet001\\Hardware Profiles\\0001\\System\\CurrentControlSet\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.YResolution",
+      "type": 4,
+      "value": 600
+    },
+    {
+      "key": "ControlSet001\\Hardware Profiles\\0001\\System\\CurrentControlSet\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.VRefresh",
+      "type": 4,
+      "value": 60
+    },
+    {
+      "key": "ControlSet002\\Hardware Profiles\\0001\\System\\CurrentControlSet\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.BitsPerPel",
+      "type": 4,
+      "value": 16
+    },
+    {
+      "key": "ControlSet002\\Hardware Profiles\\0001\\System\\CurrentControlSet\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.XResolution",
+      "type": 4,
+      "value": 800
+    },
+    {
+      "key": "ControlSet002\\Hardware Profiles\\0001\\System\\CurrentControlSet\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.YResolution",
+      "type": 4,
+      "value": 600
+    },
+    {
+      "key": "ControlSet002\\Hardware Profiles\\0001\\System\\CurrentControlSet\\Services\\cirrus\\Device0",
+      "name": "DefaultSettings.VRefresh",
+      "type": 4,
+      "value": 60
+    },
+    {
+      "key": "ControlSet001\\Services\\cirrus",
+      "name": "ReportDevice",
+      "type": 4,
+      "value": 1
+    },
+    {
+      "key": "ControlSet002\\Services\\cirrus",
+      "name": "ReportDevice",
+      "type": 4,
+      "value": 1
+    }
+  ]
+}

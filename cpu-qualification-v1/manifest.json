@@ -1,0 +1,7 @@
+{
+  "project": "win2000-386-plan",
+  "model_sha256": "a9c61728d5a0c4b1d1f70fc97aaf2325eea6dc342d974265476f6946929afe2d",
+  "mandatory_before_performance_acceptance": true,
+  "local_measurements_required": true,
+  "frequencies_or_certificates_inherited": false
+}

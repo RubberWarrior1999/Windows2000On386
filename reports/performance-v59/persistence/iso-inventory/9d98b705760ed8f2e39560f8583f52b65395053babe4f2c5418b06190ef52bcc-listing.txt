@@ -1,0 +1,8 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9d98b705760ed8f2e39560f8583f52b65395053babe4f2c5418b06190ef52bcc-win.cab: mwclw32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9d98b705760ed8f2e39560f8583f52b65395053babe4f2c5418b06190ef52bcc-win.cab: mwcload.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\9d98b705760ed8f2e39560f8583f52b65395053babe4f2c5418b06190ef52bcc-win.cab: mwcloadw.exe
+
+3 total de archivos.

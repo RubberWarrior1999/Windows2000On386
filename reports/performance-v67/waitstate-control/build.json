@@ -1,0 +1,170 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_prefetch_probe_v67.c",
+  "source_sha256": "775276b494f6c2728fd0947c9fe21a2497b248965352f8699390a4fae16edf59",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\prefetch-diagnostic\\probe.exe",
+  "exe_sha256": "1a555be2ce4940b1856a8a187d469629125d5e461573a283c4822d70f742e2be",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\prefetch-diagnostic\\probe.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_prefetch_probe_v67.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-lgdi32"
+  ],
+  "family": "reference-stress",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "phase_VA": 4236768,
+  "ready_VA": 4230400,
+  "rows_VA": 4230624,
+  "baseline_VA": 4230432,
+  "maintenance_VA": 4230560,
+  "diagnostic_VA": 4230144,
+  "stress_rows_VA": 4224000,
+  "extra_files": [],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    1,
+    2,
+    1,
+    3
+  ],
+  "has_timed_work": true,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 10800,
+  "checkpoint_guest_ms": 90000,
+  "stability_guest_ms_per_boot": 10000,
+  "source_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "system_DLLs_modified": false,
+  "private_CRTs_loaded": false,
+  "thread_diagnostic": "WaitAll return and immediate GetLastError; individual waits and exit codes; worker counters and hashes",
+  "errors_trigger_native_shutdown": true,
+  "source_headers": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\stability_prefetch_v67.h",
+      "SHA256": "d1259cb9c2d4e18e5dd98913a77ac4ca4c12f2dfbb09cec58089f25c0962fd03"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reference_prefetch_v67.h",
+      "SHA256": "0253b6deacc8ae9aaf29029aa286f82aba20f9c316d658ce07d56cad55729e9d"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_storage_integrity_v66.c",
+      "SHA256": "6bd05fe5e7d2b0aad84dceee36d5dd2ef112d99e94464deb1ed4f4d3d5d21a41"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\native_boot_check_v66.h",
+      "SHA256": "5c07b7b3fcc1a826ed0e871b213cd0f68ea6d7f768c61493d90772d9eeb8ef14"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\cpu_calibration_v67.h",
+      "SHA256": "81918dd7c25baab9cb0b4cb521310b05b22ce69dd074b3db4cf0b60fe24d1fd3"
+    }
+  ],
+  "snapshot_pages_pinned": true,
+  "original_prepared_not_executed": true,
+  "early_thread_diagnostics": true,
+  "errors_trigger_native_shutdown_before_prolonged_load": true,
+  "wait_all_success_predicate": "unsigned(status - WAIT_OBJECT_0) < nCount",
+  "marker_letter": "T",
+  "independent_persistence_file": "B67TIO.BIN",
+  "prepared_only": true,
+  "parent_build": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run05\\build.json",
+  "parent_build_SHA256": "2414f49392f0507162f2d7b0cce62c1f2f8d988c668c64b43e170a30f71b8c59",
+  "reason_for_new_test": "Run15 measured prefetch2 cold versus7 after native reset, concurrent with slower unchanged register loop. Test standard cpu_waitstates=1 only, predicting prefetch2 in both boots.",
+  "substantive_workload_changed": true,
+  "unique_markers_avoid_historical_receipt_reuse": true,
+  "quiet_checkpoint_phases": [],
+  "additional_record_tables": [
+    {
+      "key": "calibration_records",
+      "symbol": "_v67_calibration_rows",
+      "VA": 4222976,
+      "count": 8
+    }
+  ],
+  "calibration": "Fixed six register-only LCG loops, three loads/two repetitions; record QPC, GetTickCount and process FILETIMEs. Optional ~MHz registry observation; no hardware/global timer modification.",
+  "needs_controller_quiet_checkpoint_phase_support_before_launch": true,
+  "calibration_is_not_candidate_performance_admission": true,
+  "working_reference_descriptor": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\qualified-working-reference.json",
+  "working_reference_disk_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "storage_correction_separate_from_code_optimization": true,
+  "capture_emulator_prefetch": true,
+  "prolonged_stability_certification": false,
+  "scope": "Same guest executable, qualified seed and hardware profile; single standard memory waitstate setting. Not a system code optimization or new hardware certificate.",
+  "control_parent_build": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\prefetch-diagnostic\\build.json",
+  "control_parent_build_SHA256": "03069f411b8365f6de2186f628ec5ecde05f81e51e8ba58fc758564fd6db25ce",
+  "requested_emulator_config_delta": {
+    "Machine.cpu_waitstates": {
+      "before_absent_default": 0,
+      "after": 1
+    }
+  },
+  "emulator_binary_changed": false,
+  "OS_code_changed": false,
+  "causal_claim_requires_control_results": true,
+  "global_optimization_admitted": false,
+  "predeclared_control_analyzer": "C:\\Users\\user\\Downloads\\win2000-386-plan\\analyze_waitstate_control_v67.py",
+  "predeclared_control_analyzer_SHA256": "34184af216cf2055adacd90230247f913d2fa7a89799efaf7c62d10404c39876",
+  "predeclared_decision_bounds": {
+    "cold_CPU": [
+      0.95,
+      1.05
+    ],
+    "warm_CPU": [
+      0.9,
+      1.1
+    ],
+    "warm_QPC_and_GTC": [
+      0.85,
+      1.15
+    ]
+  }
+}

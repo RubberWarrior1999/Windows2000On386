@@ -1,0 +1,6 @@
+[boot loader]
+timeout=30
+default=signature(b985f73d)disk(1)rdisk(0)partition(1)\WINNT.1
+[operating systems]
+signature(b985f73d)disk(1)rdisk(0)partition(1)\WINNT.1="Microsoft Windows 2000 Professional" /fastdetect
+C:\ = "Unidentified operating system on drive C."

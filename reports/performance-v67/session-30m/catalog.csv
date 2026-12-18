@@ -1,0 +1,9 @@
+RVA,candidate,before,after,Am386_direct,DX2_direct,scope
+4E8E9,XADD F,271,264,4.002,1.956,6 divergent PDE fault frames
+4E8E9,XADD S,271,266,4.002,,30 matched fault frames
+64250,CAS,962,944,9.973,4.994,conditional UP
+AAB4B,XCHG,287,281,7.99,2.002,private frame
+24628,QPC MOV,4,3,0,0,timing below threshold
+24628,QPC PUSH,4,1,1.997,1.001,EAX divergence
+361EC,WIN32K,49,49,,,DF=0
+1D698,MDL,65,54,,,length zero divergence

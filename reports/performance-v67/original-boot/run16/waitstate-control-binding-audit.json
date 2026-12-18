@@ -1,0 +1,41 @@
+{
+  "status": "WAITSTATE_CONTROL_BINDING_AND_HOST_PROFILE_PASS",
+  "same_initial_RAW_SHA256": "a37320df19c54dbef5c7341e0f51efca6216ddd6ff1d8fd4073f579aae4c3d93",
+  "same_guest_executable_SHA256": "1a555be2ce4940b1856a8a187d469629125d5e461573a283c4822d70f742e2be",
+  "prelaunch_config_SHA256_matches_receipt": true,
+  "same_qualified_seed_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "predeclared_decision_source_SHA256": "34184af216cf2055adacd90230247f913d2fa7a89799efaf7c62d10404c39876",
+  "configuration_receipt_SHA256": "ef4dfd5d1a2fb3943908ae48f7f1abbd18ee9f78246d51b69d485f477fb8e3b1",
+  "baseline_archive_SHA256": "bfcfe70b822e7146ee95c17da6998da680974087ef5c858e8fde8224d8ea3e04",
+  "all_post_close_configuration_differences": [
+    {
+      "section": "Machine",
+      "key": "cpu_waitstates",
+      "before": null,
+      "after": "1"
+    }
+  ],
+  "hardware_delta": [
+    {
+      "section": "Machine",
+      "key": "cpu_waitstates",
+      "before": null,
+      "after": "1"
+    }
+  ],
+  "host_profile_gate": {
+    "selected": "86box52-precomputed",
+    "experimental_components_allowed": true,
+    "reason": "Exact local86Box5.2 interpreter and CPU configuration match the completed tests",
+    "diagnostic_exception_allowed": true,
+    "Windows_D1_identification_used_as_evidence": false,
+    "physical_hardware_qualified": false,
+    "integration_permission_transferred_to_other_projects": false,
+    "scope": "Component selection plan only; no ISO, disk, installation or production promotion is performed"
+  },
+  "qualified_measurement_profile_only": true,
+  "canonical_reference_or_sidecar_replay_modified": false,
+  "kernel_or_emulator_binary_patch": false,
+  "system_optimization_promoted": false,
+  "scope": "Confirms the same initial disk and guest executable and the sole hardware setting difference. The primary default-waitstate reference remains protected; this is a separate measured configuration."
+}

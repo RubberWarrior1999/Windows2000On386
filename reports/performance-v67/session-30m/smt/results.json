@@ -1,0 +1,132 @@
+[
+  {
+    "name": "address-0x4e8e9-0",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "36bbb15f53cf3fe81944b2116768ac0664f12e6d143695c2cfee81b63f45b16f"
+  },
+  {
+    "name": "address-0x64250-0",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "5bf0bfccc83fc2bd5cabdcb57a1c318ac04e1c1a7522da856f6ea94e518babd4"
+  },
+  {
+    "name": "address-0x64250-1",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "8815c08de8b92a5e74a420bba37629729907fc213a73badde166e1415ecd34d0"
+  },
+  {
+    "name": "address-0x64250-2",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "8815c08de8b92a5e74a420bba37629729907fc213a73badde166e1415ecd34d0"
+  },
+  {
+    "name": "negative-live-eax-before-kill",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "233b18e8713bbabf26bc9e49cf4b57a035b059404694a64b2e265c0a5e611cc2",
+    "model": "[a = 4294967295, slot = 0]"
+  },
+  {
+    "name": "negative-intermediate-add-flags",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "319ca49f3a9f6d37faffa1e6b5617a2034ef1fc277253d8718a15b8c746a534b",
+    "model": "[flags = 2129, slot = 4294967295]"
+  },
+  {
+    "name": "negative-forget-offset",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "255a95474afb9ec047715ec8dd27b111336fb22690bf8fcf4308dc99d1000963",
+    "model": "[]"
+  },
+  {
+    "name": "exchange-value-and-address",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "af9ac6d5d64f012c4babee902b00bd19159263b2190696f67fc4ab07c32aaf21"
+  },
+  {
+    "name": "negative-stale-private-slot",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "200b4f71e46d871e9a803251f663fe13fca20484f3975283cbc9b3208459416d",
+    "model": "[edx = 4294967295, slot = 0, ptr = 0, ecx = 0]"
+  },
+  {
+    "name": "two-atomic-orders-AB",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "fa18337e97ce6657327fd525941f90438c1737d94a0c73de4d908f6eda875084"
+  },
+  {
+    "name": "two-atomic-orders-BA",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "b9fcf7fa93b9d14952f4cd17ad0ffaa2210e831205a60c15b0a6ef3564b6adad"
+  },
+  {
+    "name": "negative-failed-CAS-has-extra-write",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "4abf7369939430f28201b3f8bd20c8a5435b1954dfdae3f0f0435e1c24a58a0d",
+    "model": "[memory = 4294967295, c = 0]"
+  },
+  {
+    "name": "negative-split-XADD-lost-update",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "a596d879f7374ae07c959ca6de59cbd56f6b06cfde348537ea679ac7a364bfcb",
+    "model": "[b = 1, a = 1]"
+  },
+  {
+    "name": "negative-split-CAS-double-success",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "87affc63ce135a759aba4060980ad7a063ac140619bd7502c780d3f666fe6e9f",
+    "model": "[d = 4244067071,\n b = 50900224,\n a = 136383488,\n memory = 4244067071,\n c = 4244067071]"
+  },
+  {
+    "name": "negative-split-XCHG-both-return-old",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "03683ce37c69a19b46a44489ceae0c33ac0524d8e21dee55ed83171b5fc29194",
+    "model": "[b = 4294967295, a = 4294967295, memory = 0]"
+  },
+  {
+    "name": "up-xadd-value-and-address-order",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "8e24f901cb36cefb6e810c07a5b06752022b3521bf3f77cfe23e145f44cb731e"
+  },
+  {
+    "name": "cas-failure-writeback",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "c832ffebc74f2b9d5296cc10c9e1eeed39beeee0916a731d513504cc5a5cd6a5"
+  },
+  {
+    "name": "cas-success-write",
+    "status": "unsat",
+    "expected": "unsat",
+    "sha": "68c25f5b5390f01723cff965d6f99d2cd9c8f3d8ca21196b2094b6206a3b2884"
+  },
+  {
+    "name": "negative-suppress-failed-write",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "3bf0a0174d95b2f08f9a2c97214820a782e410609637659c41dc18272561c024",
+    "model": "[memory = 4294967295, c = 0]"
+  },
+  {
+    "name": "negative-guard-page-crossing",
+    "status": "sat",
+    "expected": "sat",
+    "sha": "a36e376acf7c222b9309ebdcf5f50976749aef5efbabc18b4f402242c7c18068",
+    "model": "[ptr = 4294967294]"
+  }
+]

@@ -1,0 +1,187 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_math_timing_v67.c",
+  "source_sha256": "2e2c116e7c1d9a7b647d7c3d086baab07f0c055ff8863c1159bb54c8fb238e46",
+  "executable": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\math-timing\\probe.exe",
+  "exe_sha256": "4a47b5b7a6c1fec94d40b282f91194e3e1db3efbb19e47703ad2c3b7f03280e6",
+  "compiler_SHA256": "c0ff96b59f9babb95318ea796257414edf0b1e47c6fb37c34ae18a2fa38d7f56",
+  "arguments": [
+    "C:\\Users\\user\\Downloads\\StreetChaves_1.5A\\reconstruccion_cpp\\herramientas\\w64devkit\\bin\\i686-w64-mingw32-gcc.exe",
+    "-march=i386",
+    "-mno-sse",
+    "-mno-mmx",
+    "-O2",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-nostdlib",
+    "-Wl,--subsystem,windows",
+    "-Wl,--entry,_start@0",
+    "-o",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\math-timing\\probe.exe",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_math_timing_v67.c",
+    "-lkernel32",
+    "-ladvapi32",
+    "-luser32",
+    "-Xlinker",
+    "--stack",
+    "-Xlinker",
+    "2097152,65536"
+  ],
+  "family": "public-api-diagnostic",
+  "fields": [
+    "id",
+    "kind",
+    "n",
+    "mismatches",
+    "field4",
+    "field5",
+    "field6",
+    "field7",
+    "field8",
+    "field9",
+    "field10",
+    "field11",
+    "field12",
+    "field13",
+    "field14",
+    "field15",
+    "field16",
+    "field17",
+    "field18",
+    "field19",
+    "field20",
+    "field21",
+    "field22",
+    "field23",
+    "field24",
+    "field25",
+    "field26",
+    "field27",
+    "field28",
+    "field29",
+    "field30",
+    "record_crc"
+  ],
+  "phase_VA": 4231712,
+  "ready_VA": 4231680,
+  "rows_VA": 4225536,
+  "extra_files": [],
+  "source_headers": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\math_timing_core_v67.h",
+      "SHA256": "17df2db5894d7b1f5370fb620235dfe65e837bf99435ecfc901416bc609c492e"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\math_timing_matrix_v67.h",
+      "SHA256": "9fe526fdc5586f66d1fd094156734899a54d2d8a804ddf5dcd5cdf1950b5e07c"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\guest_math_functional_v67.c",
+      "SHA256": "f634fe6f6ebe628ec77fc0607c613f95e72ea2f92432ee47f398c412d0129c0a"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\remainder_api_v67.h",
+      "SHA256": "e60bc843d91a221eaa93f0edb42292f0bf8add5f35a360f488aeb7d91ade78db"
+    }
+  ],
+  "owned_process_names": [
+    "b43probe.exe"
+  ],
+  "readiness_magic": 1740701678,
+  "expected_phases": [
+    6,
+    1,
+    2,
+    6,
+    1,
+    3
+  ],
+  "power_transition_phases": [
+    2,
+    3
+  ],
+  "has_timed_work": true,
+  "diagnostic_continue_on_error": true,
+  "wall_budget_seconds": 10800,
+  "kernel_live_windows": [
+    {
+      "name": "rooted-boot-timer-call",
+      "RVA": 119263,
+      "bytes": "e83cd30400"
+    },
+    {
+      "name": "timer-period-tailcall",
+      "RVA": 435488,
+      "bytes": "c7442410c8000000e9650ffcff"
+    }
+  ],
+  "additional_live_windows": [
+    {
+      "name": "remainder10",
+      "VA": 2086394146,
+      "phase_bytes": {
+        "6": "8bd06bd2f603da4883f808",
+        "1": "8bd06bd2f603da4883f808",
+        "2": "8bd06bd2f603da4883f808",
+        "3": "8bd06bd2f603da4883f808"
+      }
+    },
+    {
+      "name": "remainder100",
+      "VA": 2086394022,
+      "phase_bytes": {
+        "6": "8bc86bc99c03d983f803",
+        "1": "8bc86bc99c03d983f803",
+        "2": "8bc86bc99c03d983f803",
+        "3": "8bc86bc99c03d983f803"
+      }
+    }
+  ],
+  "expected_timer_period": 200,
+  "source_reference_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "prepared_only": true,
+  "system_DLLs_modified": false,
+  "code_alternatives_applied": true,
+  "timing_measurements": true,
+  "global_optimization_admitted": false,
+  "journal_record_bytes": 128,
+  "candidates_combined": false,
+  "measurement_profile_intent": "Run16-qualified cpu_waitstates=1 on the private slot only; canonical reference unchanged",
+  "working_reference_descriptor": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\qualified-working-reference.json",
+  "working_reference_disk_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "storage_correction_separate_from_code_optimization": true,
+  "quiet_checkpoint_phases": [
+    6
+  ],
+  "additional_record_tables": [
+    {
+      "key": "remainder_api_records",
+      "VA": 4214784,
+      "count": 84
+    }
+  ],
+  "prerequisite_functional": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run17\\functional-result-with-host-certificate-limitation.json",
+  "prerequisite_functional_SHA256": "a5f856b4b70c120af8389c1384181b41d6248aa945b44d698f112c4c30a89246",
+  "prerequisite_native_followup": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run19\\native-after-math-analysis.json",
+  "prerequisite_native_followup_SHA256": "b27a0169671a2bef47faee7b9746af5bf720517f72c149c36cd2c5458078c626",
+  "finite_matrix": "Each candidate individually: three loads256/1024/4096; six AA plus three ABBA/three BAAB at each load, cold and native warm process",
+  "durable_journals": [
+    "/B67J192.BIN",
+    "/B67J193.BIN"
+  ],
+  "expected_new_markers": [
+    "/B67M192.BIN",
+    "/B67M193.BIN"
+  ],
+  "journal_max_records_per_boot": 75,
+  "full_module_residency_requested": [
+    "consumer code/r sections",
+    "kernel32 code/r sections",
+    "ntdll code/r sections"
+  ],
+  "source_timing_matrix_derived_from": "C:\\Users\\user\\Downloads\\win2000-386-plan\\remainder_api_v67.h",
+  "source_timing_matrix_derived_SHA256": "e60bc843d91a221eaa93f0edb42292f0bf8add5f35a360f488aeb7d91ade78db",
+  "no_breakpoints_or_TF_in_timing": true,
+  "scope": "Finite matched cost campaign after retained real functional/debug evidence. Performance gate only: no system-wide admission, injected-fault or concurrent runtime certification.",
+  "binary_timing_ordering": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\math-timing\\binary-timing-ordering.json",
+  "binary_timing_ordering_SHA256": "560519319adcdade3a6bbdd908c9f6bb3a1c5fb57b32ad2899203ffed406660c"
+}

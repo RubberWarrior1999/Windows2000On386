@@ -1,0 +1,2015 @@
+{
+ "ram_file_SHA256": "10eb7d49fd665a51a744d8345eba3cb62d28cdfd2a3ea08d83406b4002cb7735",
+ "records": [
+  {
+   "branch": "e919dd2c00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    70311
+   ],
+   "original": "b93c4247000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 70306
+  },
+  {
+   "branch": "e9d0df2c00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    70352
+   ],
+   "original": "b93c4247000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 70347
+  },
+  {
+   "branch": "e92de02c00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    70995
+   ],
+   "original": "b93c4247000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 70990
+  },
+  {
+   "branch": "e93d982c00",
+   "entries": [
+    20302,
+    19612
+   ],
+   "intact_opcode_starts": [
+    120339
+   ],
+   "original": "b97ccb46000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 120334
+  },
+  {
+   "branch": "e9ab912c00",
+   "entries": [
+    20229,
+    19539
+   ],
+   "intact_opcode_starts": [
+    124533
+   ],
+   "original": "b97ccb46000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 124528
+  },
+  {
+   "branch": "e98c8b2c00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    127796
+   ],
+   "original": "b9348047000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 127791
+  },
+  {
+   "branch": "e9eb842c00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    131189
+   ],
+   "original": "ba000000000fb111",
+   "tail": "0fb111",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 131184
+  },
+  {
+   "branch": "e97e672c00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    148098
+   ],
+   "original": "b9348047000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 148093
+  },
+  {
+   "branch": "e9aba92b0090",
+   "entries": [
+    215,
+    209
+   ],
+   "intact_opcode_starts": [
+    212294
+   ],
+   "original": "8b8d70ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 212288
+  },
+  {
+   "branch": "e97ba12b00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    216309
+   ],
+   "original": "b9981148000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 216304
+  },
+  {
+   "branch": "e9cea32b00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    216450
+   ],
+   "original": "b9981148000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 216445
+  },
+  {
+   "branch": "e93b732b00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    229621
+   ],
+   "original": "b9981148000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 229616
+  },
+  {
+   "branch": "e93a432b0090",
+   "entries": [
+    126,
+    126
+   ],
+   "intact_opcode_starts": [
+    242647
+   ],
+   "original": "8b8d40ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 242641
+  },
+  {
+   "branch": "e900412b0090",
+   "entries": [
+    42,
+    41
+   ],
+   "intact_opcode_starts": [
+    244177
+   ],
+   "original": "8b8d34ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 244171
+  },
+  {
+   "branch": "e9bca82a00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    284116
+   ],
+   "original": "b93c2e47000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 284111
+  },
+  {
+   "branch": "e97fab2a00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    284145
+   ],
+   "original": "b93c2e47000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 284140
+  },
+  {
+   "branch": "e937ae2a00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    284185
+   ],
+   "original": "b93c2e47000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 284180
+  },
+  {
+   "branch": "e9afb02a00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    284289
+   ],
+   "original": "b93c2e47000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 284284
+  },
+  {
+   "branch": "e99cb22a00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    284532
+   ],
+   "original": "b93c2e47000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 284527
+  },
+  {
+   "branch": "e960b52a00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    284560
+   ],
+   "original": "b93c2e47000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 284555
+  },
+  {
+   "branch": "e98e1f2a0090",
+   "entries": [
+    17731,
+    16506
+   ],
+   "intact_opcode_starts": [
+    326531
+   ],
+   "original": "8b8db8fdffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 326525
+  },
+  {
+   "branch": "e9f33c2900",
+   "entries": [
+    57756,
+    56707
+   ],
+   "intact_opcode_starts": [
+    410173
+   ],
+   "original": "b8010000000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 410168
+  },
+  {
+   "branch": "e9b73f2900",
+   "entries": [
+    73190,
+    72126
+   ],
+   "intact_opcode_starts": [
+    410185
+   ],
+   "original": "b8ffffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 410180
+  },
+  {
+   "branch": "e9d62e2700",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    551114
+   ],
+   "original": "b9101848000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 551109
+  },
+  {
+   "branch": "e9b91e2700",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    555975
+   ],
+   "original": "b9981148000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 555970
+  },
+  {
+   "branch": "e9ef202700",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    556145
+   ],
+   "original": "b9981148000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 556140
+  },
+  {
+   "branch": "e9f420270090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    556877
+   ],
+   "original": "8b8d64ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 556871
+  },
+  {
+   "branch": "e9e16b2600",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    611871
+   ],
+   "original": "b9f0c946000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 611866
+  },
+  {
+   "branch": "e99dd82500",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    652227
+   ],
+   "original": "b9307f47000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 652222
+  },
+  {
+   "branch": "e99b8c250090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    686646
+   ],
+   "original": "8b8d78ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 686640
+  },
+  {
+   "branch": "e9c0b8250090",
+   "entries": [
+    353,
+    353
+   ],
+   "intact_opcode_starts": [
+    702321
+   ],
+   "original": "8b8d74ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 702315
+  },
+  {
+   "branch": "e922c9250090",
+   "entries": [
+    5142,
+    4926
+   ],
+   "intact_opcode_starts": [
+    717823
+   ],
+   "original": "8b8d7cffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 717817
+  },
+  {
+   "branch": "e939c52500",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    721415
+   ],
+   "original": "b93c8247000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 721410
+  },
+  {
+   "branch": "e907112500",
+   "entries": [
+    58,
+    58
+   ],
+   "intact_opcode_starts": [
+    773081
+   ],
+   "original": "b9f07947000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 773076
+  },
+  {
+   "branch": "e9daf52400",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    781734
+   ],
+   "original": "b9fc7547000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 781729
+  },
+  {
+   "branch": "e914f82400",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    781900
+   ],
+   "original": "b9fc7547000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 781895
+  },
+  {
+   "branch": "e934f92400",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    782348
+   ],
+   "original": "b9fc7547000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 782343
+  },
+  {
+   "branch": "e995f7240090",
+   "entries": [
+    95,
+    95
+   ],
+   "intact_opcode_starts": [
+    783500
+   ],
+   "original": "8b8d90feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 783494
+  },
+  {
+   "branch": "e93df2240090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    785828
+   ],
+   "original": "8b8d84feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 785822
+  },
+  {
+   "branch": "e961cf240090",
+   "entries": [
+    215,
+    209
+   ],
+   "intact_opcode_starts": [
+    810880
+   ],
+   "original": "8b8d74ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 810874
+  },
+  {
+   "branch": "e9e2d1240090",
+   "entries": [
+    16,
+    16
+   ],
+   "intact_opcode_starts": [
+    811199
+   ],
+   "original": "8b8d68ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 811193
+  },
+  {
+   "branch": "e9ddd4240090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    811396
+   ],
+   "original": "8b8d5cffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 811390
+  },
+  {
+   "branch": "e925d8240090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    811516
+   ],
+   "original": "8b8d58ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 811510
+  },
+  {
+   "branch": "e978d6240090",
+   "entries": [
+    60,
+    57
+   ],
+   "intact_opcode_starts": [
+    813865
+   ],
+   "original": "8b8d7cffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 813859
+  },
+  {
+   "branch": "e92b0f240090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    868726
+   ],
+   "original": "8b8d7cffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 868720
+  },
+  {
+   "branch": "e9f3eb230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    879662
+   ],
+   "original": "8b8d7cffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 879656
+  },
+  {
+   "branch": "e9dcee230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    879877
+   ],
+   "original": "8b8d74ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 879871
+  },
+  {
+   "branch": "e9ade6230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    888692
+   ],
+   "original": "8b8d5cffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 888686
+  },
+  {
+   "branch": "e91dea230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    888772
+   ],
+   "original": "8b8d58ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 888766
+  },
+  {
+   "branch": "e94781230090",
+   "entries": [
+    29,
+    29
+   ],
+   "intact_opcode_starts": [
+    923962
+   ],
+   "original": "8b8de8feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 923956
+  },
+  {
+   "branch": "e9467f230090",
+   "entries": [
+    251,
+    248
+   ],
+   "intact_opcode_starts": [
+    925435
+   ],
+   "original": "8b8dd4feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 925429
+  },
+  {
+   "branch": "e9e882230090",
+   "entries": [
+    251,
+    248
+   ],
+   "intact_opcode_starts": [
+    925465
+   ],
+   "original": "8b8dd0feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 925459
+  },
+  {
+   "branch": "e98a86230090",
+   "entries": [
+    251,
+    248
+   ],
+   "intact_opcode_starts": [
+    925495
+   ],
+   "original": "8b8dccfeffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 925489
+  },
+  {
+   "branch": "e92c7e230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    928597
+   ],
+   "original": "8b8ddcfeffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 928591
+  },
+  {
+   "branch": "e9ff72230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    932418
+   ],
+   "original": "8b8d74ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 932412
+  },
+  {
+   "branch": "e9a576230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    932444
+   ],
+   "original": "8b8d70ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 932438
+  },
+  {
+   "branch": "e92f7a230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    932498
+   ],
+   "original": "8b8d68ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 932492
+  },
+  {
+   "branch": "e9ba59230090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    942727
+   ],
+   "original": "8b8d70feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c4",
+    "r22c4"
+   ],
+   "window": 942721
+  },
+  {
+   "branch": "e9f29e210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1061887
+   ],
+   "original": "8b8d60ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1061881
+  },
+  {
+   "branch": "e97c682100",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1077604
+   ],
+   "original": "b9403d48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1077599
+  },
+  {
+   "branch": "e9eb6a2100",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1077717
+   ],
+   "original": "b9403d48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1077712
+  },
+  {
+   "branch": "e9246d2100",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1077884
+   ],
+   "original": "b9403d48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1077879
+  },
+  {
+   "branch": "e9316f2100",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1078095
+   ],
+   "original": "b9403d48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1078090
+  },
+  {
+   "branch": "e939712100",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1078311
+   ],
+   "original": "b9403d48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1078306
+  },
+  {
+   "branch": "e9af732100",
+   "entries": [
+    17,
+    17
+   ],
+   "intact_opcode_starts": [
+    1078417
+   ],
+   "original": "b9a83e48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1078412
+  },
+  {
+   "branch": "e920762100",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1078528
+   ],
+   "original": "b9a83e48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1078523
+  },
+  {
+   "branch": "e9a37d2100",
+   "entries": [
+    11,
+    11
+   ],
+   "intact_opcode_starts": [
+    1080077
+   ],
+   "original": "b9203e48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1080072
+  },
+  {
+   "branch": "e957802100",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1080121
+   ],
+   "original": "b9203e48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1080116
+  },
+  {
+   "branch": "e90d832100",
+   "entries": [
+    7,
+    7
+   ],
+   "intact_opcode_starts": [
+    1080163
+   ],
+   "original": "b9203e48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1080158
+  },
+  {
+   "branch": "e95a882100",
+   "entries": [
+    12,
+    12
+   ],
+   "intact_opcode_starts": [
+    1080358
+   ],
+   "original": "b9243e48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1080353
+  },
+  {
+   "branch": "e98c8c2100",
+   "entries": [
+    12,
+    12
+   ],
+   "intact_opcode_starts": [
+    1080980
+   ],
+   "original": "b9243e48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c2",
+    "r13c3",
+    "r21c3"
+   ],
+   "window": 1080975
+  },
+  {
+   "branch": "e9d591210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1081996
+   ],
+   "original": "8b8d14ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1081990
+  },
+  {
+   "branch": "e96d95210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1082036
+   ],
+   "original": "8b8d10ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1082030
+  },
+  {
+   "branch": "e9e198210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1082112
+   ],
+   "original": "8b8d0cffffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1082106
+  },
+  {
+   "branch": "e9569c210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1082187
+   ],
+   "original": "8b8d08ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1082181
+  },
+  {
+   "branch": "e9d49f210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1082253
+   ],
+   "original": "8b8d04ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1082247
+  },
+  {
+   "branch": "e948a3210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1082329
+   ],
+   "original": "8b8d00ffffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1082323
+  },
+  {
+   "branch": "e985a5210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1082716
+   ],
+   "original": "8b8dfcfeffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1082710
+  },
+  {
+   "branch": "e94aa7210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1083223
+   ],
+   "original": "8b8df4feffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1083217
+  },
+  {
+   "branch": "e93daa210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1083428
+   ],
+   "original": "8b8decfeffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1083422
+  },
+  {
+   "branch": "e96dad210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1083572
+   ],
+   "original": "8b8de8feffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1083566
+  },
+  {
+   "branch": "e9dcaf210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1083909
+   ],
+   "original": "8b8de4feffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1083903
+  },
+  {
+   "branch": "e95eb3210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1083971
+   ],
+   "original": "8b8de0feffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1083965
+  },
+  {
+   "branch": "e9f2b6210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1084015
+   ],
+   "original": "8b8ddcfeffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1084009
+  },
+  {
+   "branch": "e984ba210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1084061
+   ],
+   "original": "8b8dd8feffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1084055
+  },
+  {
+   "branch": "e92dbe210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1084084
+   ],
+   "original": "8b8dd4feffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1084078
+  },
+  {
+   "branch": "e945c1210090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1084252
+   ],
+   "original": "8b8df8feffff0fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1084246
+  },
+  {
+   "branch": "e956d21f00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1236778
+   ],
+   "original": "b9741748000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1236773
+  },
+  {
+   "branch": "e9eed41f00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1236850
+   ],
+   "original": "b9781748000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1236845
+  },
+  {
+   "branch": "e9aed71f00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1236882
+   ],
+   "original": "b9781748000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1236877
+  },
+  {
+   "branch": "e906d91f00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1237274
+   ],
+   "original": "b9701748000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1237269
+  },
+  {
+   "branch": "e996d01f00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1240170
+   ],
+   "original": "b920d746000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1240165
+  },
+  {
+   "branch": "e933781f00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1266477
+   ],
+   "original": "b9403d48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1266472
+  },
+  {
+   "branch": "e9667a1f00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1266650
+   ],
+   "original": "b9403d48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1266645
+  },
+  {
+   "branch": "e98b811f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1267478
+   ],
+   "original": "8b8d88feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1267472
+  },
+  {
+   "branch": "e9d1841f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1267600
+   ],
+   "original": "8b8d80feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1267594
+  },
+  {
+   "branch": "e9bb871f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1267814
+   ],
+   "original": "8b8d7cfeffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1267808
+  },
+  {
+   "branch": "e91d8b1f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1267908
+   ],
+   "original": "8b8d74feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1267902
+  },
+  {
+   "branch": "e99b8e1f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1267974
+   ],
+   "original": "8b8d70feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1267968
+  },
+  {
+   "branch": "e976901f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1268459
+   ],
+   "original": "8b8d64feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1268453
+  },
+  {
+   "branch": "e9f2931f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1268527
+   ],
+   "original": "8b8d84feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1268521
+  },
+  {
+   "branch": "e974971f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1268589
+   ],
+   "original": "8b8d6cfeffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1268583
+  },
+  {
+   "branch": "e9099b1f0090",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1268632
+   ],
+   "original": "8b8d68feffff0fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1268626
+  },
+  {
+   "branch": "e9939e1f00",
+   "entries": [
+    0,
+    0
+   ],
+   "intact_opcode_starts": [
+    1268685
+   ],
+   "original": "b9403d48000fc101",
+   "tail": "0fc101",
+   "visible": [
+    "r13c1",
+    "r13c2",
+    "r13c3",
+    "r13c4",
+    "r21c3",
+    "r22c4"
+   ],
+   "window": 1268680
+  },
+  {
+   "branch": "e9a4b81d00",
+   "entries": [
+    1,
+    1
+   ],
+   "intact_opcode_starts": [
+    1402028
+   ],
+   "original": "b93c2e47000fc101",
+   "tail": "0fc101",
+   "visible": [],
+   "window": 1402023
+  }
+ ],
+ "summary": {
+  "by_capture": {
+   "r13c1": {
+    "full_window": 374,
+    "preserved_suffix": 65
+   },
+   "r13c2": {
+    "full_window": 412,
+    "preserved_suffix": 78
+   },
+   "r13c3": {
+    "full_window": 412,
+    "preserved_suffix": 77
+   },
+   "r13c4": {
+    "full_window": 373,
+    "preserved_suffix": 66
+   },
+   "r21c3": {
+    "full_window": 411,
+    "preserved_suffix": 77
+   },
+   "r22c4": {
+    "full_window": 381,
+    "preserved_suffix": 66
+   }
+  },
+  "full_windows": 2363,
+  "residual_helper_hits": 23,
+  "residual_sites": 78,
+  "seen": 78,
+  "short_patches": 105
+ }
+}

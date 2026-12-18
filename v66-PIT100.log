@@ -1,0 +1,11 @@
+Full helper PIT completed am386-dx40 r1
+Full helper PIT completed intel-dx2-66 r1
+Full helper PIT completed intel-dx4-100 r1
+Full helper PIT completed amd-am5x86-133 r1
+Full helper PIT completed amd-am5x86-160 r1
+Full helper PIT completed am386-dx40 r2
+Full helper PIT completed intel-dx2-66 r2
+Full helper PIT completed intel-dx4-100 r2
+Full helper PIT completed amd-am5x86-133 r2
+Full helper PIT completed amd-am5x86-160 r2
+[{'cpu': 'am386-dx40', 'saved_cycles_median': 1.997023505215466, 'saved_cycles_range': [1.964285414966032, 2.0952377759637675], 'positive_all_conditions': True, 'control_absolute_max': 0.016369045124716933}, {'cpu': 'intel-dx2-66', 'saved_cycles_median': 0.9821426976615889, 'saved_cycles_range': [0.9821426976615889, 1.091269664068432], 'positive_all_conditions': True, 'control_absolute_max': 0.10912696640684322}, {'cpu': 'intel-dx4-100', 'saved_cycles_median': 0.982142707483016, 'saved_cycles_range': [0.982142707483016, 1.1458331587301853], 'positive_all_conditions': True, 'control_absolute_max': 0.0}, {'cpu': 'amd-am5x86-133', 'saved_cycles_median': 1.036706188640307, 'saved_cycles_range': [0.8730157378023637, 1.3095236067035456], 'positive_all_conditions': True, 'control_absolute_max': 0.21825393445059094}, {'cpu': 'amd-am5x86-160', 'saved_cycles_median': 1.0148807977324499, 'saved_cycles_range': [0.9166665269841483, 1.3095236099773546], 'positive_all_conditions': True, 'control_absolute_max': 0.13095236099773547}]

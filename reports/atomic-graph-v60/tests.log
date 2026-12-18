@@ -1,0 +1,53 @@
+test_cannot_double_spend (test_closure_allocation.Tests.test_cannot_double_spend) ... ok
+test_certificate_domain_isolation (test_closure_allocation.Tests.test_certificate_domain_isolation) ... ok
+test_cycle_cannot_bootstrap (test_closure_allocation.Tests.test_cycle_cannot_bootstrap) ... ok
+test_domain_isolation (test_closure_allocation.Tests.test_domain_isolation) ... ok
+test_existing_region_certificate_bound (test_closure_allocation.Tests.test_existing_region_certificate_bound) ... ok
+test_identity_guard_never_spent (test_closure_allocation.Tests.test_identity_guard_never_spent) ... ok
+test_identity_guard_rewrite_blocked (test_closure_allocation.Tests.test_identity_guard_rewrite_blocked) ... ok
+test_joint_closure (test_closure_allocation.Tests.test_joint_closure) ... ok
+test_missing_addressability (test_closure_allocation.Tests.test_missing_addressability) ... ok
+test_missing_reference_blocks (test_closure_allocation.Tests.test_missing_reference_blocks) ... ok
+test_overlap_resources_rejected (test_closure_allocation.Tests.test_overlap_resources_rejected) ... ok
+test_overlapping_rewrites_exclusive (test_closure_allocation.Tests.test_overlapping_rewrites_exclusive) ... ok
+test_partial_restore_cannot_close (test_closure_allocation.Tests.test_partial_restore_cannot_close) ... ok
+test_read_copy_gate (test_closure_allocation.Tests.test_read_copy_gate) ... ok
+test_adjacent_not_overlap (test_reference_closure.Tests.test_adjacent_not_overlap) ... ok
+test_all_typed_uses_block (test_reference_closure.Tests.test_all_typed_uses_block) ... ok
+test_control_only_not_enough (test_reference_closure.Tests.test_control_only_not_enough) ... ok
+test_movsx_is_read_not_string_copy (test_reference_closure.Tests.test_movsx_is_read_not_string_copy) ... ok
+test_partial_register_invalidates_address (test_reference_closure.Tests.test_partial_register_invalidates_address) ... ok
+test_retired_read (test_reference_closure.Tests.test_retired_read) ... ok
+test_foreign_overlap_rejected (test_helper_dependencies.Tests.test_foreign_overlap_rejected) ... ok
+test_images_not_joined (test_helper_dependencies.Tests.test_images_not_joined) ... ok
+test_mutual_call_group (test_helper_dependencies.Tests.test_mutual_call_group) ... ok
+test_one_way_not_grouped (test_helper_dependencies.Tests.test_one_way_not_grouped) ... ok
+test_overlap_joint_owner (test_helper_dependencies.Tests.test_overlap_joint_owner) ... ok
+test_combined_exact_affine_and_permutation (test_temporary_ssa.Tests.test_combined_exact_affine_and_permutation) ... ok
+test_div_affine_then_exact_copy (test_temporary_ssa.Tests.test_div_affine_then_exact_copy) ... ok
+test_div_modular_identity_signed_and_unsigned (test_temporary_ssa.Tests.test_div_modular_identity_signed_and_unsigned) ... ok
+test_division_origin_required (test_temporary_ssa.Tests.test_division_origin_required) ... ok
+test_full_kill (test_temporary_ssa.Tests.test_full_kill) ... ok
+test_high_byte (test_temporary_ssa.Tests.test_high_byte) ... ok
+test_memory_before_kill (test_temporary_ssa.Tests.test_memory_before_kill) ... ok
+test_partial_kill (test_temporary_ssa.Tests.test_partial_kill) ... ok
+test_partial_preserves_upper (test_temporary_ssa.Tests.test_partial_preserves_upper) ... ok
+test_read_before_kill (test_temporary_ssa.Tests.test_read_before_kill) ... ok
+test_xchg_versions (test_temporary_ssa.Tests.test_xchg_versions) ... ok
+test_cycle_group_and_external_predecessor (test_atomic_v60.Tests.test_cycle_group_and_external_predecessor) ... ok
+test_decrement_counterexample_AF (test_atomic_v60.Tests.test_decrement_counterexample_AF) ... ok
+test_decrement_counterexample_CF (test_atomic_v60.Tests.test_decrement_counterexample_CF) ... ok
+test_increment_flags_identity (test_atomic_v60.Tests.test_increment_flags_identity) ... ok
+test_nested_duplicate_adjacent_union (test_atomic_v60.Tests.test_nested_duplicate_adjacent_union) ... ok
+test_partial_kill_and_memory_observation (test_atomic_v60.Tests.test_partial_kill_and_memory_observation) ... ok
+test_partial_relocation_rejected (test_atomic_v60.Tests.test_partial_relocation_rejected) ... ok
+test_relocation_duplicate_overlap_and_type (test_atomic_v60.Tests.test_relocation_duplicate_overlap_and_type) ... ok
+test_relocation_evidence_and_capacity (test_atomic_v60.Tests.test_relocation_evidence_and_capacity) ... ok
+test_relocation_same_page_and_repack (test_atomic_v60.Tests.test_relocation_same_page_and_repack) ... ok
+test_removed_slot_only_after_retirement (test_atomic_v60.Tests.test_removed_slot_only_after_retirement) ... ok
+test_shared_target_not_cycle (test_atomic_v60.Tests.test_shared_target_not_cycle) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 11.489s
+
+OK

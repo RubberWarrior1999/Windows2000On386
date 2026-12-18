@@ -1,0 +1,163 @@
+Private invisible 86Box process 9208
+Invisible checkpoint recovery-winchip2a 30 seconds; [] bugcheck ['0x0']
+Invisible checkpoint recovery-winchip2a 60 seconds; ['System'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-winchip2a 90 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'savedump.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+Invisible checkpoint recovery-winchip2a 120 seconds; ['System', 'smss.exe', 'csrss.exe', 'winlogon.exe', 'services.exe', 'savedump.exe', 'lsass.exe', 'svchost.exe', 'spoolsv.exe', 'svchost.exe', 'regsvc.exe', 'MSTask.exe', 'userinit.exe', 'Explorer.EXE', 'svchost.exe', 'mobsync.exe', 'B43PROBE.EXE'] bugcheck ['0x0', '0x0', '0x0', '0x0', '0x0']
+{
+  "bugcheck": [
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0"
+  ],
+  "processes": [
+    {
+      "name": "System",
+      "pid": 8,
+      "eprocess": "0xfcd42ce0"
+    },
+    {
+      "name": "smss.exe",
+      "pid": 132,
+      "eprocess": "0xfccc9400"
+    },
+    {
+      "name": "csrss.exe",
+      "pid": 160,
+      "eprocess": "0xfcca4b60"
+    },
+    {
+      "name": "winlogon.exe",
+      "pid": 156,
+      "eprocess": "0xfcc9eae0"
+    },
+    {
+      "name": "services.exe",
+      "pid": 208,
+      "eprocess": "0xfcc90a80"
+    },
+    {
+      "name": "savedump.exe",
+      "pid": 220,
+      "eprocess": "0xfcc8f9c0"
+    },
+    {
+      "name": "lsass.exe",
+      "pid": 228,
+      "eprocess": "0xfcc8e020"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 404,
+      "eprocess": "0xfcc6c020"
+    },
+    {
+      "name": "spoolsv.exe",
+      "pid": 436,
+      "eprocess": "0xfcc5a9e0"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 468,
+      "eprocess": "0xfcc573e0"
+    },
+    {
+      "name": "regsvc.exe",
+      "pid": 504,
+      "eprocess": "0xfcc500e0"
+    },
+    {
+      "name": "MSTask.exe",
+      "pid": 544,
+      "eprocess": "0xfcc404e0"
+    },
+    {
+      "name": "userinit.exe",
+      "pid": 580,
+      "eprocess": "0xfcc35560"
+    },
+    {
+      "name": "Explorer.EXE",
+      "pid": 616,
+      "eprocess": "0xfcc2fd60"
+    },
+    {
+      "name": "svchost.exe",
+      "pid": 636,
+      "eprocess": "0xfcc2e8c0"
+    },
+    {
+      "name": "mobsync.exe",
+      "pid": 740,
+      "eprocess": "0xfcbfcd60"
+    },
+    {
+      "name": "B43PROBE.EXE",
+      "pid": 756,
+      "eprocess": "0xfcbf1d60"
+    }
+  ],
+  "kernel_present": true,
+  "CR3": "0x30000",
+  "kernel_base": "0x80400000",
+  "screen_text": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "emulator_CPU": {
+    "pc": "0x77fabeba",
+    "oldpc": "0x77fabeb7",
+    "cs_base": "0x0",
+    "cr0": "0x8001003b",
+    "abrt": 0,
+    "pc_bytes": "",
+    "BIOS_ticks": 1422879,
+    "registers": {
+      "eax": "0x0",
+      "ecx": "0xffffffff",
+      "edx": "0x9ee920",
+      "ebx": "0xc0000034",
+      "esp": "0x9ee904",
+      "ebp": "0x9ee92c",
+      "esi": "0x9ee9a0",
+      "edi": "0x7c2ee774"
+    }
+  },
+  "VGA_device_text": [],
+  "engine": "86Box 5.2",
+  "cpu": "recovery-winchip2a",
+  "invisible": true,
+  "private_desktop_never_activated": true,
+  "gui_input_used": false,
+  "host_screenshots_used": false,
+  "stopped_snapshot": false,
+  "pid": 9208,
+  "elapsed_seconds": 120,
+  "logon_subsystem_started_at_seconds": 90,
+  "first_capture_not_before_seconds": 0,
+  "logon_subsystem_observed_seconds": 30
+}

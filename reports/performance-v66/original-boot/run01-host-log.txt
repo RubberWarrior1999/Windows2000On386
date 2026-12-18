@@ -1,0 +1,14 @@
+HISTORICAL_52_STARTED 24092
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\run_original_boot_v66.py", line 133, in <module>
+    if __name__=='__main__':main(int(sys.argv[1]))
+                            ~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\run_original_boot_v66.py", line 85, in main
+    ram=reader.capture(pi.hProcess,base);system=rec.summary(ram);tick=reader.value(pi.hProcess,base,'tsc','<Q')
+  File "C:\Users\user\Downloads\win2000-386-plan\run_original_boot_v66.py", line 34, in capture
+    pointer=self.value(h,base,'ram','<Q');assert any(r.BaseAddress<=pointer and pointer+(32<<20)<=r.BaseAddress+r.RegionSize and r.Type==0x20000 for r in probe.regions(h))
+  File "C:\Users\user\Downloads\win2000-386-plan\run_original_boot_v66.py", line 32, in value
+    assert len(self.symbols[name])==1;return struct.unpack(fmt,probe.read(h,base+self.symbols[name][0],struct.calcsize(fmt)))[0]
+               ~~~~~~~~~~~~^^^^^^
+KeyError: 'ram'
+{"status": "HARNESS_ERROR", "checkpoints": [], "before_disk": {"FAT_entry1": 65535, "boot25": 0, "latest6005": 51, "latest6006": 52, "events_complete": true}, "halt_layout_unavailable": "KeyError('opHLT')", "error": "KeyError('ram')", "host_close": {"request": "WM_CLOSE on exact owned hidden desktop windows", "windows": [{"handle": 2049969320, "title": "vm - 86Box 5.2 [build 8000]"}], "process_exited": true, "exit_code": 0, "forced": false, "Windows_clean_shutdown": false}, "elapsed_host_seconds": 38.229609599977266}

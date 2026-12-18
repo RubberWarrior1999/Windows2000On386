@@ -1,0 +1,8 @@
+{
+  "original_serial_sha256": "cb8f4526f98dee5923e4cb7c468d96ac8eb290346bb46a6d8e9c364d2a8eb0c0",
+  "original_fifo_sha256": "5d8d9db2efae4b240a990380ad13f91d5dde4e40065203d04b359bf702bb2456",
+  "patch": "C:\\Users\\user\\Downloads\\win2000-386-plan\\uart-coherence-fix-v1\\86box-v5.2-uart-coherence.patch",
+  "emulator_binary_modified": false,
+  "guest_driver_modified": false,
+  "applied_to_iso": false
+}

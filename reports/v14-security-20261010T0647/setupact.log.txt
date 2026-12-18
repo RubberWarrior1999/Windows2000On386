@@ -1,0 +1,191 @@
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+GUI mode Setup has started.
+GUI mode Setup has started.
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+Setup encountered the following unhandled exception:
+
+Exception c000001e at address 70AAB2DD with the following parameters: 00000000 00000000
+GUI mode Setup has started.
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+D:\WINNT.1\Driver Cache\i386\sp4.cab was copied to D:\WINNT.1\system32\storprop.dll.
+E:\i386\SPOOLSV.EX_ was copied to D:\WINNT.1\system32\SPOOLSV.EXE.
+E:\i386\SPOOLSS.DL_ was copied to D:\WINNT.1\system32\SPOOLSS.DLL.
+E:\i386\WINSPOOL.DR_ was copied to D:\WINNT.1\SYSTEM\WINSPOOL.DRV.
+E:\i386\AUTOEXEC.NT_ was copied to D:\WINNT.1\system32\AUTOEXEC.TMP.
+E:\i386\CONFIG.NT_ was copied to D:\WINNT.1\system32\CONFIG.TMP.
+E:\i386\NOTEPAD.EX_ was copied to D:\WINNT.1\NOTEPAD.EXE.
+E:\i386\TASKMAN.EX_ was copied to D:\WINNT.1\TASKMAN.EXE.
+E:\i386\AVICAP.DL_ was copied to D:\WINNT.1\SYSTEM\AVICAP.DLL.
+E:\i386\AVIFILE.DL_ was copied to D:\WINNT.1\SYSTEM\AVIFILE.DLL.
+E:\i386\COMMDLG.DL_ was copied to D:\WINNT.1\SYSTEM\COMMDLG.DLL.
+E:\i386\LZEXPAND.DL_ was copied to D:\WINNT.1\SYSTEM\LZEXPAND.DLL.
+E:\i386\KEYBOARD.DR_ was copied to D:\WINNT.1\SYSTEM\KEYBOARD.DRV.
+E:\i386\MCIAVI.DR_ was copied to D:\WINNT.1\SYSTEM\MCIAVI.DRV.
+E:\i386\MCISEQ.DR_ was copied to D:\WINNT.1\SYSTEM\MCISEQ.DRV.
+E:\i386\MCIWAVE.DR_ was copied to D:\WINNT.1\SYSTEM\MCIWAVE.DRV.
+E:\i386\MMSYSTEM.DL_ was copied to D:\WINNT.1\SYSTEM\MMSYSTEM.DLL.
+E:\i386\MMTASK.TS_ was copied to D:\WINNT.1\SYSTEM\MMTASK.TSK.
+E:\i386\MOUSE.DR_ was copied to D:\WINNT.1\SYSTEM\MOUSE.DRV.
+E:\i386\MSVIDEO.DL_ was copied to D:\WINNT.1\SYSTEM\MSVIDEO.DLL.
+E:\i386\OLECLI.DL_ was copied to D:\WINNT.1\SYSTEM\OLECLI.DLL.
+E:\i386\OLESVR.DL_ was copied to D:\WINNT.1\SYSTEM\OLESVR.DLL.
+E:\i386\SHELL.DL_ was copied to D:\WINNT.1\SYSTEM\SHELL.DLL.
+E:\i386\SOUND.DR_ was copied to D:\WINNT.1\SYSTEM\SOUND.DRV.
+E:\i386\SYSTEM.DR_ was copied to D:\WINNT.1\SYSTEM\SYSTEM.DRV.
+E:\i386\TAPI.DL_ was copied to D:\WINNT.1\SYSTEM\TAPI.DLL.
+E:\i386\TIMER.DR_ was copied to D:\WINNT.1\SYSTEM\TIMER.DRV.
+E:\i386\VER.DL_ was copied to D:\WINNT.1\SYSTEM\VER.DLL.
+E:\i386\VGA.DR_ was copied to D:\WINNT.1\SYSTEM\VGA.DRV.
+E:\i386\WFWNET.DR_ was copied to D:\WINNT.1\SYSTEM\WFWNET.DRV.
+E:\i386\batt.dl_ was copied to D:\WINNT.1\system32\batt.dll.
+E:\i386\EqnClass.Dl_ was copied to D:\WINNT.1\system32\EqnClass.Dll.
+E:\i386\spxcoins.dl_ was copied to D:\WINNT.1\system32\spxcoins.dll.
+E:\i386\dgsetup.dl_ was copied to D:\WINNT.1\system32\dgsetup.dll.
+E:\i386\dgrpsetu.dl_ was copied to D:\WINNT.1\system32\dgrpsetu.dll.
+E:\i386\c_20127.nl_ was copied to D:\WINNT.1\system32\c_20127.nls.
+E:\i386\8514fix.fo_ was copied to D:\WINNT.1\fonts\8514fix.fon.
+E:\i386\8514oem.fo_ was copied to D:\WINNT.1\fonts\8514oem.fon.
+E:\i386\8514sys.fo_ was copied to D:\WINNT.1\fonts\8514sys.fon.
+E:\i386\app850.fo_ was copied to D:\WINNT.1\fonts\app850.fon.
+E:\i386\cga40850.fo_ was copied to D:\WINNT.1\fonts\cga40850.fon.
+E:\i386\cga40woa.fo_ was copied to D:\WINNT.1\fonts\cga40woa.fon.
+E:\i386\cga80850.fo_ was copied to D:\WINNT.1\fonts\cga80850.fon.
+E:\i386\cga80woa.fo_ was copied to D:\WINNT.1\fonts\cga80woa.fon.
+E:\i386\coure.fo_ was copied to D:\WINNT.1\fonts\coure.fon.
+E:\i386\courf.fo_ was copied to D:\WINNT.1\fonts\courf.fon.
+E:\i386\dosapp.fo_ was copied to D:\WINNT.1\fonts\dosapp.fon.
+E:\i386\ega40850.fo_ was copied to D:\WINNT.1\fonts\ega40850.fon.
+E:\i386\ega40woa.fo_ was copied to D:\WINNT.1\fonts\ega40woa.fon.
+E:\i386\ega80850.fo_ was copied to D:\WINNT.1\fonts\ega80850.fon.
+E:\i386\ega80woa.fo_ was copied to D:\WINNT.1\fonts\ega80woa.fon.
+E:\i386\serife.fo_ was copied to D:\WINNT.1\fonts\serife.fon.
+E:\i386\seriff.fo_ was copied to D:\WINNT.1\fonts\seriff.fon.
+E:\i386\smalle.fo_ was copied to D:\WINNT.1\fonts\smalle.fon.
+E:\i386\smallf.fo_ was copied to D:\WINNT.1\fonts\smallf.fon.
+E:\i386\sserife.fo_ was copied to D:\WINNT.1\fonts\sserife.fon.
+E:\i386\sseriff.fo_ was copied to D:\WINNT.1\fonts\sseriff.fon.
+E:\i386\vga850.fo_ was copied to D:\WINNT.1\fonts\vga850.fon.
+E:\i386\vga860.fo_ was copied to D:\WINNT.1\fonts\vga860.fon.
+E:\i386\vga863.fo_ was copied to D:\WINNT.1\fonts\vga863.fon.
+E:\i386\vga865.fo_ was copied to D:\WINNT.1\fonts\vga865.fon.
+E:\i386\vgafix.fo_ was copied to D:\WINNT.1\fonts\vgafix.fon.
+E:\i386\vgasys.fo_ was copied to D:\WINNT.1\fonts\vgasys.fon.
+E:\i386\agt0407.dl_ was copied to D:\WINNT.1\msagent\intl\agt0407.dll.
+E:\i386\agt040c.dl_ was copied to D:\WINNT.1\msagent\intl\agt040c.dll.
+E:\i386\agt0410.dl_ was copied to D:\WINNT.1\msagent\intl\agt0410.dll.
+E:\i386\agt0c0a.dl_ was copied to D:\WINNT.1\msagent\intl\agt0c0a.dll.
+E:\i386\agt0416.dl_ was copied to D:\WINNT.1\msagent\intl\agt0416.dll.
+E:\i386\agt0406.dl_ was copied to D:\WINNT.1\msagent\intl\agt0406.dll.
+E:\i386\agt0413.dl_ was copied to D:\WINNT.1\msagent\intl\agt0413.dll.
+E:\i386\agt040b.dl_ was copied to D:\WINNT.1\msagent\intl\agt040b.dll.
+E:\i386\agt0414.dl_ was copied to D:\WINNT.1\msagent\intl\agt0414.dll.
+E:\i386\agt0816.dl_ was copied to D:\WINNT.1\msagent\intl\agt0816.dll.
+E:\i386\agt041d.dl_ was copied to D:\WINNT.1\msagent\intl\agt041d.dll.
+E:\i386\agt0407.hl_ was copied to D:\WINNT.1\help\agt0407.hlp.
+E:\i386\agt040c.hl_ was copied to D:\WINNT.1\help\agt040c.hlp.
+E:\i386\agt0410.hl_ was copied to D:\WINNT.1\help\agt0410.hlp.
+E:\i386\agt0c0a.hl_ was copied to D:\WINNT.1\help\agt0c0a.hlp.
+E:\i386\agt0416.hl_ was copied to D:\WINNT.1\help\agt0416.hlp.
+E:\i386\agt0406.hl_ was copied to D:\WINNT.1\help\agt0406.hlp.
+E:\i386\agt0413.hl_ was copied to D:\WINNT.1\help\agt0413.hlp.
+E:\i386\agt040b.hl_ was copied to D:\WINNT.1\help\agt040b.hlp.
+E:\i386\agt0414.hl_ was copied to D:\WINNT.1\help\agt0414.hlp.
+E:\i386\agt0816.hl_ was copied to D:\WINNT.1\help\agt0816.hlp.
+E:\i386\agt041d.hl_ was copied to D:\WINNT.1\help\agt041d.hlp.
+E:\i386\dosapp.fo_ was copied to D:\WINNT.1\fonts\dosapp.fon.
+E:\i386\cga40woa.fo_ was copied to D:\WINNT.1\fonts\cga40woa.fon.
+E:\i386\cga80woa.fo_ was copied to D:\WINNT.1\fonts\cga80woa.fon.
+E:\i386\ega40woa.fo_ was copied to D:\WINNT.1\fonts\ega40woa.fon.
+E:\i386\ega80woa.fo_ was copied to D:\WINNT.1\fonts\ega80woa.fon.
+E:\i386\vgaoem.fo_ was copied to D:\WINNT.1\fonts\vgaoem.fon.
+E:\i386\vgafix.fo_ was copied to D:\WINNT.1\fonts\vgafix.fon.
+E:\i386\vgasys.fo_ was copied to D:\WINNT.1\fonts\vgasys.fon.
+E:\i386\coure.fo_ was copied to D:\WINNT.1\fonts\coure.fon.
+E:\i386\serife.fo_ was copied to D:\WINNT.1\fonts\serife.fon.
+E:\i386\smalle.fo_ was copied to D:\WINNT.1\fonts\smalle.fon.
+E:\i386\sserife.fo_ was copied to D:\WINNT.1\fonts\sserife.fon.
+The external program RUNDLL32 shell32,Control_RunDLL intl.cpl,,/f:"D:\WINNT.1\system32\$winnt$.inf" /s:"E:\I386" returned exit code 0.
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\mark.vce was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\melanie.vce was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\mark8.vce was not deleted because of the following error:
+The system cannot find the path specified.
+
+D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\melanie8.vce was not deleted because of the following error:
+The system cannot find the path specified.
+
+E:\i386\delttsul.ex_ was copied to D:\WINNT.1\delttsul.exe.
+E:\i386\msttssyn.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\msttssyn.dll.
+E:\i386\sam.vc_ was copied to D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\sam.vce.
+E:\i386\sam.cf_ was copied to D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\sam.cfg.
+E:\i386\wttss22.dl_ was copied to D:\Program Files\Common Files\Microsoft Shared\SpeechEngines\TTS\wttss22.dll.
+E:\i386\speech.dl_ was copied to D:\WINNT.1\Speech\speech.dll.
+E:\i386\spchtel.dl_ was copied to D:\WINNT.1\Speech\spchtel.dll.
+E:\i386\vcmd.ex_ was copied to D:\WINNT.1\Speech\vcmd.exe.
+E:\i386\vcauto.tl_ was copied to D:\WINNT.1\Speech\vcauto.tlb.
+E:\i386\vtxtauto.tl_ was copied to D:\WINNT.1\Speech\vtxtauto.tlb.
+E:\i386\vcmshl.dl_ was copied to D:\WINNT.1\Speech\vcmshl.dll.
+E:\i386\speech.hl_ was copied to D:\WINNT.1\Speech\speech.hlp.
+E:\i386\speech.cn_ was copied to D:\WINNT.1\Speech\speech.cnt.
+E:\i386\Xlisten.dl_ was copied to D:\WINNT.1\Speech\Xlisten.dll.
+E:\i386\Xvoice.dl_ was copied to D:\WINNT.1\Speech\Xvoice.dll.
+E:\i386\Xcommand.dl_ was copied to D:\WINNT.1\Speech\Xcommand.dll.
+E:\i386\Vdict.dl_ was copied to D:\WINNT.1\Speech\Vdict.dll.
+E:\i386\VText.dl_ was copied to D:\WINNT.1\Speech\VText.dll.
+E:\i386\XTel.Dl_ was copied to D:\WINNT.1\Speech\XTel.Dll.
+E:\i386\WrapSAPI.dl_ was copied to D:\WINNT.1\Speech\WrapSAPI.dll.
+NetSetup: SetupMode: 0x1, ProductType: 0x0, OperationFlags: 0x8008
+The external program msiexec /regserver /q returned exit code 0.
+The external program export\encinst returned exit code 1.
+The external program Lodctr /c:perfd009.dat /h:perfi009.dat /l:009 returned exit code 0.
+Setup encountered an error while trying to set system security.
+
+An exception occurred in the service when handling the control request.
+
+
+D:\WINNT.1\Driver Cache\i386\sp4.cab was copied to D:\WINNT.1\system32\DRIVERS\redbook.sys.
+NetSetup: HrFreeNetDetLibrary: 0x0
+NetSetup: calling low-level detection routine...
+NetSetup: ...low-level detection routine complete
+NetSetup: Status of InitFromAnswerFile: 0x0
+NetSetup: total 0 cards detected
+NetSetup: Status of net-detection: 0x0
+D:\WINNT.1\Driver Cache\i386\driver.cab was copied to D:\WINNT.1\system32\DRIVERS\audstub.sys.
+desk.cpl:  Current display device: \\.\DISPLAY1
+desk.cpl:  Using default display settings of 640 x 480, BPP 15, VRefresh 60
+desk.cpl:  DeviceString is VGA, using default display settings
+desk.cpl:  Using default display settings of 640 x 480, BPP 15, VRefresh 60
+desk.cpl:  The color depth of 15 bits is not supported using a resolution of 640 x 480, using 4
+desk.cpl:  The refresh rate of 60 Hz is not supported using a resolution of 640 x 480 and a bit depth of 4, using 1 Hz
+desk.cpl:  Unattended display configured to the following: X 640, Y 480, BPP 4, VRefresh 1
+desk.cpl:  ChangeDisplaySettingsEx returned 0
+NetSetup: Status of InitFromAnswerFile: 0x0

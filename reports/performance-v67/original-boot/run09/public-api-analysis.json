@@ -1,0 +1,115 @@
+{
+  "status": "PARTIAL_NO_ADMISSION",
+  "family": "crypto-public",
+  "stages": [
+    {
+      "number": 1,
+      "phase": 2,
+      "creation": [
+        2804663744,
+        31295345
+      ],
+      "failures": 0,
+      "source_bound": true,
+      "timings": {},
+      "native_restart_receipt": false
+    },
+    {
+      "number": 2,
+      "phase": 6,
+      "creation": [
+        2804663744,
+        31295345
+      ],
+      "failures": 1,
+      "source_bound": true,
+      "timings": {},
+      "native_restart_receipt": false,
+      "functional_pass": false,
+      "raw_failure_checkpoint": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\checkpoint-2.json",
+      "raw_failure_checkpoint_SHA256": "b98b3a9c46bcb5454bafb1519f97a70c378ea5cc0a43587d6c37b7be7d38bcb2",
+      "numerical_admission_attempted": false
+    },
+    {
+      "number": 3,
+      "phase": 4,
+      "creation": [
+        2804663744,
+        31295345
+      ],
+      "failures": 1,
+      "source_bound": true,
+      "timings": {},
+      "native_restart_receipt": false,
+      "functional_pass": false,
+      "raw_failure_checkpoint": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\checkpoint-3.json",
+      "raw_failure_checkpoint_SHA256": "186524294aa24aa993e497df1f1924934d50e57757c0237cff1e07c2d4eaf08c",
+      "numerical_admission_attempted": false
+    },
+    {
+      "number": 4,
+      "phase": 2,
+      "creation": [
+        1970213568,
+        31295347
+      ],
+      "failures": 0,
+      "source_bound": true,
+      "timings": {},
+      "native_restart_receipt": false
+    },
+    {
+      "number": 5,
+      "phase": 6,
+      "creation": [
+        1970213568,
+        31295347
+      ],
+      "failures": 1,
+      "source_bound": true,
+      "timings": {},
+      "native_restart_receipt": false,
+      "functional_pass": false,
+      "raw_failure_checkpoint": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\checkpoint-5.json",
+      "raw_failure_checkpoint_SHA256": "2df1ed917075b48729c700ba8babedc82630d739079b149956c74afbeedffa40",
+      "numerical_admission_attempted": false
+    },
+    {
+      "number": 6,
+      "phase": 3,
+      "creation": [
+        1970213568,
+        31295347
+      ],
+      "failures": 1,
+      "source_bound": true,
+      "timings": {},
+      "native_restart_receipt": true,
+      "functional_pass": false,
+      "raw_failure_checkpoint": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run09\\checkpoint-6.json",
+      "raw_failure_checkpoint_SHA256": "6e70b003a94beef8c24f8e1b85f4c8d9d9a3d88245b31b4dcf5b4d24c594f980",
+      "numerical_admission_attempted": false
+    }
+  ],
+  "system_DLLs_replaced": false,
+  "production_promoted": false,
+  "whole_Windows_savings": null,
+  "new_global_optimization_admitted": false,
+  "host_result": {
+    "status": "DIAGNOSTIC_FAILURE_NATIVE_SHUTDOWN",
+    "checkpoints": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "native_shutdown": true,
+    "forced_owned_close": false,
+    "coverage_misses": [],
+    "consumer_failures": 1,
+    "all_expected_phases_observed": true,
+    "elapsed_host_seconds": 1555.0431151000084
+  }
+}

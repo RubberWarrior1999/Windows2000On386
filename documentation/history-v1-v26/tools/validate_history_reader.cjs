@@ -1,0 +1,25 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const path=require('node:path');
+const dir=path.join(__dirname,'documentation','history-v1-v26');
+const html=fs.readFileSync(path.join(dir,'index.html'),'utf8');
+const script=html.match(/<script>([\s\S]*)<\/script>/)[1];
+new vm.Script(script);
+const nodes=new Map();
+function element(id){if(!nodes.has(id))nodes.set(id,{style:{},value:'',innerHTML:'',textContent:'',options:[],add(x){this.options.push(x)},addEventListener(){}});return nodes.get(id)}
+const context={document:{documentElement:{},querySelector:element,getElementById:id=>element('#'+id)},window:{scrollTo(){}},Option:function(label,value){this.label=label;this.value=value}};
+vm.createContext(context);vm.runInContext(script,context);
+assert(element('#document').innerHTML.includes('<h1>Windows 2000 USP5.1 sobre 80386'));
+assert.equal((element('#document').innerHTML.match(/<h3>v\d+ —/g)||[]).length,26);
+element('#en').onclick();
+assert(element('#document').innerHTML.includes('<h1>Windows 2000 USP5.1 on 80386'));
+assert.equal((element('#document').innerHTML.match(/<h3>v\d+ —/g)||[]).length,26);
+assert(element('#document').innerHTML.includes('<table>'));
+element('#cat').onclick();assert(element('#count').textContent.startsWith('4613 '));
+element('#query').value='0x3b2dd';vm.runInContext('filter()',context);
+assert(element('#sitestable tbody').innerHTML.toLowerCase().includes('shlwapi'));
+element('#query').value='0x45bad';element('#version').value='19';element('#domain').value='driver';vm.runInContext('filter()',context);
+assert(element('#sitestable tbody').innerHTML.toLowerCase().includes('tcpip.sys'));
+element('#query').value='NONEXISTENT-NOT-A-SITE';vm.runInContext('filter()',context);assert(element('#count').textContent.startsWith('0 '));
+assert(!html.includes('cdn.')&&!html.includes('fetch('));
+const report={status:'PASS',method:'Node VM with modeled DOM; syntax, bilingual rendering and filters; not a visual browser screenshot',checks:['26 chapters ES','26 chapters EN','table rendering','4613-site catalog','SHLWAPI RVA search','TCPIP v19 driver filter','empty filter result','no network dependency']};
+fs.writeFileSync(path.join(dir,'reader-validation.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

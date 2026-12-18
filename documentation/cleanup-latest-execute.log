@@ -1,0 +1,25 @@
+REMOVED_RECOVERABLE_RAW v62-native-resume
+REMOVED_RECOVERABLE_RAW v64-profile-b1
+REMOVED_RECOVERABLE_RAW v64-profile-b2
+REMOVED_RECOVERABLE_RAW v65-consumer-b1
+REMOVED_RECOVERABLE_RAW v65-consumer-b2
+REMOVED_RECOVERABLE_RAW v65r2-consumer-b2
+{
+  "removed_this_pass": 6,
+  "deferred": [],
+  "logical_bytes_removed": 13593968640,
+  "allocated_bytes_of_removed_files": 4552347648,
+  "free_before": 85964931072,
+  "free_after": 90249097216,
+  "volume_free_delta_may_include_other_activity": true,
+  "remaining_project_images": [
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm\\disk.img"
+  ],
+  "remaining_Windows2000_ISOs": [
+    "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v43 experimental.iso"
+  ],
+  "one_disk_one_ISO": true,
+  "keep_disk_SHA256": "c6e3ad80ceedc6beda50b472ba9902131463cb8fc48e7d7001699e34ae50c7fb",
+  "keep_ISO_SHA256": "b7b54cff46ba4a757c3f65923e67b9084da9a66931fd0697750c20883269493e",
+  "strict_binaries_sources_CAS_and_other_projects_modified": false
+}

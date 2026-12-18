@@ -1,0 +1,25 @@
+{
+  "status": "LIVE_DESKTOP_HIGH_COLOR_CONFIRMED",
+  "model": "Am386 DX-40; 387; 32 MB; Cirrus GD5434 ISA; 86Box 5.2 build 8000",
+  "normal": {
+    "width": 800,
+    "height": 600,
+    "bits": 16,
+    "hz": 60,
+    "driver": "Cirrus Logic GD5434 ISA"
+  },
+  "prior_negative": {
+    "width": 640,
+    "height": 480,
+    "bits": 4,
+    "driver": "VgaSave"
+  },
+  "original_boot_animation_observed": true,
+  "user_confirmed_desktop": true,
+  "user_observed_slower": true,
+  "controlled_performance_benchmark": false,
+  "fresh_iso_installation_certified": false,
+  "new_full_disk_copies": 0,
+  "protected_references_modified": false,
+  "full_post_graphics_shutdown_restart_persistence_matrix": false
+}

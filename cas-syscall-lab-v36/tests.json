@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "prototype_only": true,
+  "cases": 2772,
+  "by_category": {
+    "kernel_helper": 1152,
+    "gate": 36,
+    "public_gate_equivalence": 1036,
+    "process_selector": 36,
+    "ring3_native_oracle": 512
+  },
+  "kernel_hashes": [
+    {
+      "name": "ntoskrnl.exe",
+      "sha256": "926d3bbc9e59b8bc1463c0087b8797f42f67c3549aa5fd164b999ea59c4a9de8"
+    },
+    {
+      "name": "ntkrnlmp.exe",
+      "sha256": "777c34c4569f65f3207047f0b2bc0ff22317351c7738fc77f8988782abb6dab8"
+    }
+  ],
+  "user_hashes": [
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\cas-syscall-lab-v36\\user\\kernel32.dll",
+      "sha256": "92069f276e05a775403c8188fa5f94f0f2f839012856345ed780aa6a91eb1282"
+    },
+    {
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\cas-syscall-lab-v36\\user\\up-kernel32.dll",
+      "sha256": "29f7b90500df6a4e7e8731e96bb03e88a04d89e7a641f10ac46843ef792ce375"
+    }
+  ],
+  "helper_counts_only": [
+    {
+      "kernel": "ntoskrnl.exe",
+      "base": "0x80400000",
+      "comparison": "failure",
+      "helper_instructions": 78
+    },
+    {
+      "kernel": "ntoskrnl.exe",
+      "base": "0x80400000",
+      "comparison": "success",
+      "helper_instructions": 80
+    },
+    {
+      "kernel": "ntoskrnl.exe",
+      "base": "0x81400000",
+      "comparison": "failure",
+      "helper_instructions": 78
+    },
+    {
+      "kernel": "ntoskrnl.exe",
+      "base": "0x81400000",
+      "comparison": "success",
+      "helper_instructions": 80
+    },
+    {
+      "kernel": "ntkrnlmp.exe",
+      "base": "0x80400000",
+      "comparison": "failure",
+      "helper_instructions": 78
+    },
+    {
+      "kernel": "ntkrnlmp.exe",
+      "base": "0x80400000",
+      "comparison": "success",
+      "helper_instructions": 80
+    },
+    {
+      "kernel": "ntkrnlmp.exe",
+      "base": "0x81400000",
+      "comparison": "failure",
+      "helper_instructions": 78
+    },
+    {
+      "kernel": "ntkrnlmp.exe",
+      "base": "0x81400000",
+      "comparison": "success",
+      "helper_instructions": 80
+    }
+  ],
+  "mm_and_syscall_boundary_modeled": true,
+  "observed_old_values_include_ntstatus_bit_patterns": true,
+  "ordinary_qsi_gate_state_preserved": true,
+  "errors_fall_back_to_original_cmpxchg": true,
+  "vm_modified": false,
+  "live_boot_tested": false,
+  "limitations": [
+    "Identical internal debug PCs or single-step traces",
+    "NMI/DMA/shared-device atomicity",
+    "Live paging/COW integration",
+    "Speed improvement without real 386 benchmark"
+  ]
+}

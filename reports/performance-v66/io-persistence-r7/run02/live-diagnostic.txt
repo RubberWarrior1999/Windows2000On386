@@ -1,0 +1,1790 @@
+{
+  "pid": 16236,
+  "run": 2,
+  "observation_unix": 1796560754.1616201,
+  "guest_written": false,
+  "guest_suspended": false,
+  "full_RAM_capture": false,
+  "model_tsc": 32829324187,
+  "active_guest_CR3": 196608,
+  "CPU_prefix_diagnostic": {
+    "pc": 2153083345,
+    "oldpc": 2153083345,
+    "registers": [
+      3233811908,
+      13904,
+      1168,
+      4095,
+      2152142196,
+      2152142216,
+      2035,
+      3224383492
+    ],
+    "abrt": 0,
+    "layout_scope": "Offsets before any conditional FPU layout, derived from local64-bit cpu_state_t prefix; diagnostic only"
+  },
+  "CPU_segment_diagnostic": {
+    "CS_base": 0,
+    "CS_selector": 8,
+    "CR0": 2147483677,
+    "paging_enabled": true,
+    "linear_PC": 2153083345,
+    "binding": "Exact loadcs and loadcscall functions: selector store10E,real-mode base=selector<<4 store104,CR0PE test194"
+  },
+  "kernel_tick_count": [
+    30,
+    0,
+    0
+  ],
+  "current_PC_module": {
+    "name": "ntoskrnl.exe",
+    "base": 2151677952,
+    "size": 3858688
+  },
+  "loaded_modules_diagnostic": [
+    {
+      "name": "ntoskrnl.exe",
+      "base": 2151677952,
+      "size": 3858688
+    },
+    {
+      "name": "hal.dll",
+      "base": 2147885056,
+      "size": 95456
+    },
+    {
+      "name": "BOOTVID.dll",
+      "base": 4236312576,
+      "size": 12288
+    },
+    {
+      "name": "pci.sys",
+      "base": 4232052736,
+      "size": 61440
+    },
+    {
+      "name": "isapnp.sys",
+      "base": 4232118272,
+      "size": 49152
+    },
+    {
+      "name": "pciide.sys",
+      "base": 4238114816,
+      "size": 4096
+    },
+    {
+      "name": "PCIIDEX.SYS",
+      "base": 4234674176,
+      "size": 24576
+    },
+    {
+      "name": "intelide.sys",
+      "base": 4237295616,
+      "size": 8192
+    },
+    {
+      "name": "MountMgr.sys",
+      "base": 4234706944,
+      "size": 32768
+    },
+    {
+      "name": "ftdisk.sys",
+      "base": 4278013952,
+      "size": 118784
+    },
+    {
+      "name": "Diskperf.sys",
+      "base": 4237303808,
+      "size": 8192
+    },
+    {
+      "name": "WMILIB.SYS",
+      "base": 4238118912,
+      "size": 4096
+    },
+    {
+      "name": "dmload.sys",
+      "base": 4237312000,
+      "size": 8192
+    },
+    {
+      "name": "dmio.sys",
+      "base": 4277874688,
+      "size": 139264
+    },
+    {
+      "name": "PartMgr.sys",
+      "base": 4236328960,
+      "size": 12288
+    },
+    {
+      "name": "atapi.sys",
+      "base": 4277784576,
+      "size": 90112
+    },
+    {
+      "name": "disk.sys",
+      "base": 4234739712,
+      "size": 32768
+    },
+    {
+      "name": "CLASSPNP.SYS",
+      "base": 4232183808,
+      "size": 36864
+    },
+    {
+      "name": "Fastfat.sys",
+      "base": 4277641216,
+      "size": 143360
+    },
+    {
+      "name": "KSecDD.sys",
+      "base": 4277567488,
+      "size": 73728
+    },
+    {
+      "name": "NDIS.sys",
+      "base": 4277399552,
+      "size": 167936
+    },
+    {
+      "name": "Mup.sys",
+      "base": 4277305344,
+      "size": 94208
+    },
+    {
+      "name": "agp440.sys",
+      "base": 4234772480,
+      "size": 24576
+    }
+  ],
+  "current_PC_bytes": "4a75f5c740fcf0ffffffa1f82747804e89701ca1fc2747808b158c1b48808bc8",
+  "stack_diagnostic": {
+    "ESP": 2152142196,
+    "words": [
+      0,
+      4294967295,
+      2152070304,
+      2151702112,
+      4294967295,
+      2152142228,
+      2152091700,
+      8,
+      4279273832,
+      2151999369,
+      4279120419,
+      2153098681,
+      0,
+      2152126912,
+      2152070304,
+      2151703912,
+      4294967295,
+      4279273832,
+      2152601621,
+      0,
+      4279123336,
+      2032639,
+      3774883856,
+      0,
+      0,
+      2152143164,
+      256,
+      2152143164,
+      48,
+      4279120419,
+      2153098681,
+      0,
+      2152142480,
+      0,
+      2151873019,
+      4279238664,
+      66118,
+      2153099719,
+      8,
+      0,
+      0,
+      2148040704,
+      76,
+      0,
+      131076,
+      131083,
+      1179648,
+      2032639,
+      2031647,
+      1,
+      0,
+      0,
+      368,
+      0,
+      0,
+      2152620230,
+      2152619932,
+      0,
+      0,
+      0,
+      0,
+      24,
+      0,
+      0,
+      0,
+      0,
+      0,
+      524294,
+      2153098658,
+      582,
+      251577709,
+      2148040704,
+      2153022197,
+      4043309056,
+      16696684,
+      251577709,
+      0,
+      2152126912,
+      4292866336,
+      0,
+      3,
+      8031,
+      1,
+      159,
+      256,
+      3776,
+      4096,
+      4096,
+      4294967295,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1987208531,
+      543515497,
+      1801675088,
+      13344,
+      1917082674,
+      1919252073,
+      1734433907,
+      808727664,
+      1937339182,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2152209952,
+      0,
+      0,
+      1024,
+      4279282609,
+      5,
+      0,
+      0,
+      32,
+      2,
+      5,
+      0,
+      2152042321,
+      4279282600,
+      32,
+      2,
+      2152209952,
+      3774894080,
+      2152118598,
+      4279281544,
+      6,
+      1,
+      4279275528,
+      1,
+      0,
+      0,
+      1,
+      514,
+      2152121049,
+      19,
+      19632128,
+      0,
+      5,
+      2152143084,
+      2152113648,
+      1,
+      8192,
+      2152113744,
+      2152126912,
+      1,
+      2152126912,
+      4292866336,
+      2151877275,
+      514,
+      2152107297,
+      514,
+      2151866603,
+      4292866336,
+      0,
+      2153064293,
+      2152126912,
+      2153064320,
+      2147707904,
+      2153062680,
+      2152126912,
+      4236378112,
+      0,
+      0,
+      0,
+      0,
+      512,
+      4292866048,
+      0,
+      1,
+      0,
+      2152143104,
+      4294967239,
+      4294967295,
+      2152070304,
+      2151699904,
+      4294967295,
+      0,
+      2153060593,
+      2152126256,
+      2152126912,
+      2152143888,
+      4294967295,
+      514,
+      2152088751,
+      14,
+      0
+    ],
+    "module_address_hints": [
+      {
+        "offset": 8,
+        "value": 2152070304,
+        "module": "ntoskrnl.exe",
+        "RVA": 392352
+      },
+      {
+        "offset": 12,
+        "value": 2151702112,
+        "module": "ntoskrnl.exe",
+        "RVA": 24160
+      },
+      {
+        "offset": 20,
+        "value": 2152142228,
+        "module": "ntoskrnl.exe",
+        "RVA": 464276
+      },
+      {
+        "offset": 24,
+        "value": 2152091700,
+        "module": "ntoskrnl.exe",
+        "RVA": 413748
+      },
+      {
+        "offset": 36,
+        "value": 2151999369,
+        "module": "ntoskrnl.exe",
+        "RVA": 321417
+      },
+      {
+        "offset": 44,
+        "value": 2153098681,
+        "module": "ntoskrnl.exe",
+        "RVA": 1420729
+      },
+      {
+        "offset": 52,
+        "value": 2152126912,
+        "module": "ntoskrnl.exe",
+        "RVA": 448960
+      },
+      {
+        "offset": 56,
+        "value": 2152070304,
+        "module": "ntoskrnl.exe",
+        "RVA": 392352
+      },
+      {
+        "offset": 60,
+        "value": 2151703912,
+        "module": "ntoskrnl.exe",
+        "RVA": 25960
+      },
+      {
+        "offset": 72,
+        "value": 2152601621,
+        "module": "ntoskrnl.exe",
+        "RVA": 923669
+      },
+      {
+        "offset": 100,
+        "value": 2152143164,
+        "module": "ntoskrnl.exe",
+        "RVA": 465212
+      },
+      {
+        "offset": 108,
+        "value": 2152143164,
+        "module": "ntoskrnl.exe",
+        "RVA": 465212
+      },
+      {
+        "offset": 120,
+        "value": 2153098681,
+        "module": "ntoskrnl.exe",
+        "RVA": 1420729
+      },
+      {
+        "offset": 128,
+        "value": 2152142480,
+        "module": "ntoskrnl.exe",
+        "RVA": 464528
+      },
+      {
+        "offset": 136,
+        "value": 2151873019,
+        "module": "ntoskrnl.exe",
+        "RVA": 195067
+      },
+      {
+        "offset": 148,
+        "value": 2153099719,
+        "module": "ntoskrnl.exe",
+        "RVA": 1421767
+      },
+      {
+        "offset": 220,
+        "value": 2152620230,
+        "module": "ntoskrnl.exe",
+        "RVA": 942278
+      },
+      {
+        "offset": 224,
+        "value": 2152619932,
+        "module": "ntoskrnl.exe",
+        "RVA": 941980
+      },
+      {
+        "offset": 272,
+        "value": 2153098658,
+        "module": "ntoskrnl.exe",
+        "RVA": 1420706
+      },
+      {
+        "offset": 288,
+        "value": 2153022197,
+        "module": "ntoskrnl.exe",
+        "RVA": 1344245
+      },
+      {
+        "offset": 308,
+        "value": 2152126912,
+        "module": "ntoskrnl.exe",
+        "RVA": 448960
+      },
+      {
+        "offset": 700,
+        "value": 2152209952,
+        "module": "ntoskrnl.exe",
+        "RVA": 532000
+      },
+      {
+        "offset": 748,
+        "value": 2152042321,
+        "module": "ntoskrnl.exe",
+        "RVA": 364369
+      },
+      {
+        "offset": 764,
+        "value": 2152209952,
+        "module": "ntoskrnl.exe",
+        "RVA": 532000
+      },
+      {
+        "offset": 772,
+        "value": 2152118598,
+        "module": "ntoskrnl.exe",
+        "RVA": 440646
+      },
+      {
+        "offset": 812,
+        "value": 2152121049,
+        "module": "ntoskrnl.exe",
+        "RVA": 443097
+      },
+      {
+        "offset": 832,
+        "value": 2152143084,
+        "module": "ntoskrnl.exe",
+        "RVA": 465132
+      },
+      {
+        "offset": 836,
+        "value": 2152113648,
+        "module": "ntoskrnl.exe",
+        "RVA": 435696
+      },
+      {
+        "offset": 848,
+        "value": 2152113744,
+        "module": "ntoskrnl.exe",
+        "RVA": 435792
+      },
+      {
+        "offset": 852,
+        "value": 2152126912,
+        "module": "ntoskrnl.exe",
+        "RVA": 448960
+      },
+      {
+        "offset": 860,
+        "value": 2152126912,
+        "module": "ntoskrnl.exe",
+        "RVA": 448960
+      },
+      {
+        "offset": 868,
+        "value": 2151877275,
+        "module": "ntoskrnl.exe",
+        "RVA": 199323
+      },
+      {
+        "offset": 876,
+        "value": 2152107297,
+        "module": "ntoskrnl.exe",
+        "RVA": 429345
+      },
+      {
+        "offset": 884,
+        "value": 2151866603,
+        "module": "ntoskrnl.exe",
+        "RVA": 188651
+      },
+      {
+        "offset": 896,
+        "value": 2153064293,
+        "module": "ntoskrnl.exe",
+        "RVA": 1386341
+      },
+      {
+        "offset": 900,
+        "value": 2152126912,
+        "module": "ntoskrnl.exe",
+        "RVA": 448960
+      },
+      {
+        "offset": 904,
+        "value": 2153064320,
+        "module": "ntoskrnl.exe",
+        "RVA": 1386368
+      },
+      {
+        "offset": 912,
+        "value": 2153062680,
+        "module": "ntoskrnl.exe",
+        "RVA": 1384728
+      },
+      {
+        "offset": 916,
+        "value": 2152126912,
+        "module": "ntoskrnl.exe",
+        "RVA": 448960
+      },
+      {
+        "offset": 960,
+        "value": 2152143104,
+        "module": "ntoskrnl.exe",
+        "RVA": 465152
+      },
+      {
+        "offset": 972,
+        "value": 2152070304,
+        "module": "ntoskrnl.exe",
+        "RVA": 392352
+      },
+      {
+        "offset": 976,
+        "value": 2151699904,
+        "module": "ntoskrnl.exe",
+        "RVA": 21952
+      },
+      {
+        "offset": 988,
+        "value": 2153060593,
+        "module": "ntoskrnl.exe",
+        "RVA": 1382641
+      },
+      {
+        "offset": 992,
+        "value": 2152126256,
+        "module": "ntoskrnl.exe",
+        "RVA": 448304
+      },
+      {
+        "offset": 996,
+        "value": 2152126912,
+        "module": "ntoskrnl.exe",
+        "RVA": 448960
+      },
+      {
+        "offset": 1000,
+        "value": 2152143888,
+        "module": "ntoskrnl.exe",
+        "RVA": 465936
+      },
+      {
+        "offset": 1012,
+        "value": 2152088751,
+        "module": "ntoskrnl.exe",
+        "RVA": 410799
+      }
+    ],
+    "scope": "Unwound raw stack hints only; not a certified call stack"
+  },
+  "System_threads_structural_diagnostic": [
+    {
+      "thread": 4279123360,
+      "state_byte": 2,
+      "stack_top": 4236361728,
+      "kernel_stack": 4236361172,
+      "module_address_hints": [
+        {
+          "offset": 0,
+          "value": 2151703976,
+          "module": "ntoskrnl.exe",
+          "RVA": 26024
+        },
+        {
+          "offset": 12,
+          "value": 2152108770,
+          "module": "ntoskrnl.exe",
+          "RVA": 430818
+        },
+        {
+          "offset": 16,
+          "value": 2153022670,
+          "module": "ntoskrnl.exe",
+          "RVA": 1344718
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236358396,
+          "value": 2152669474,
+          "module": "ntoskrnl.exe",
+          "RVA": 991522
+        },
+        {
+          "VA": 4236358460,
+          "value": 2152669879,
+          "module": "ntoskrnl.exe",
+          "RVA": 991927
+        },
+        {
+          "VA": 4236358556,
+          "value": 2152670399,
+          "module": "ntoskrnl.exe",
+          "RVA": 992447
+        },
+        {
+          "VA": 4236358648,
+          "value": 2152038420,
+          "module": "ntoskrnl.exe",
+          "RVA": 360468
+        },
+        {
+          "VA": 4236358656,
+          "value": 2152116185,
+          "module": "ntoskrnl.exe",
+          "RVA": 438233
+        },
+        {
+          "VA": 4236358696,
+          "value": 2152114991,
+          "module": "ntoskrnl.exe",
+          "RVA": 437039
+        },
+        {
+          "VA": 4236358708,
+          "value": 2152039263,
+          "module": "ntoskrnl.exe",
+          "RVA": 361311
+        },
+        {
+          "VA": 4236358720,
+          "value": 2152854367,
+          "module": "ntoskrnl.exe",
+          "RVA": 1176415
+        },
+        {
+          "VA": 4236358736,
+          "value": 2152855288,
+          "module": "ntoskrnl.exe",
+          "RVA": 1177336
+        },
+        {
+          "VA": 4236358788,
+          "value": 2152854116,
+          "module": "ntoskrnl.exe",
+          "RVA": 1176164
+        },
+        {
+          "VA": 4236358820,
+          "value": 2152154464,
+          "module": "ntoskrnl.exe",
+          "RVA": 476512
+        },
+        {
+          "VA": 4236358828,
+          "value": 2152813184,
+          "module": "ntoskrnl.exe",
+          "RVA": 1135232
+        },
+        {
+          "VA": 4236358832,
+          "value": 2152853256,
+          "module": "ntoskrnl.exe",
+          "RVA": 1175304
+        },
+        {
+          "VA": 4236358860,
+          "value": 2152863310,
+          "module": "ntoskrnl.exe",
+          "RVA": 1185358
+        },
+        {
+          "VA": 4236358892,
+          "value": 2152843118,
+          "module": "ntoskrnl.exe",
+          "RVA": 1165166
+        },
+        {
+          "VA": 4236358920,
+          "value": 2152842982,
+          "module": "ntoskrnl.exe",
+          "RVA": 1165030
+        },
+        {
+          "VA": 4236358932,
+          "value": 2152843118,
+          "module": "ntoskrnl.exe",
+          "RVA": 1165166
+        },
+        {
+          "VA": 4236358956,
+          "value": 2152116185,
+          "module": "ntoskrnl.exe",
+          "RVA": 438233
+        },
+        {
+          "VA": 4236358996,
+          "value": 2152114991,
+          "module": "ntoskrnl.exe",
+          "RVA": 437039
+        },
+        {
+          "VA": 4236359008,
+          "value": 2152869646,
+          "module": "ntoskrnl.exe",
+          "RVA": 1191694
+        },
+        {
+          "VA": 4236359016,
+          "value": 2152844007,
+          "module": "ntoskrnl.exe",
+          "RVA": 1166055
+        },
+        {
+          "VA": 4236359076,
+          "value": 2152877462,
+          "module": "ntoskrnl.exe",
+          "RVA": 1199510
+        },
+        {
+          "VA": 4236359084,
+          "value": 2152877529,
+          "module": "ntoskrnl.exe",
+          "RVA": 1199577
+        },
+        {
+          "VA": 4236359108,
+          "value": 2152848069,
+          "module": "ntoskrnl.exe",
+          "RVA": 1170117
+        },
+        {
+          "VA": 4236359124,
+          "value": 2152154208,
+          "module": "ntoskrnl.exe",
+          "RVA": 476256
+        },
+        {
+          "VA": 4236359128,
+          "value": 2152841088,
+          "module": "ntoskrnl.exe",
+          "RVA": 1163136
+        },
+        {
+          "VA": 4236359132,
+          "value": 2152841095,
+          "module": "ntoskrnl.exe",
+          "RVA": 1163143
+        },
+        {
+          "VA": 4236359140,
+          "value": 2152848351,
+          "module": "ntoskrnl.exe",
+          "RVA": 1170399
+        },
+        {
+          "VA": 4236359148,
+          "value": 2152211936,
+          "module": "ntoskrnl.exe",
+          "RVA": 533984
+        },
+        {
+          "VA": 4236359152,
+          "value": 2152846938,
+          "module": "ntoskrnl.exe",
+          "RVA": 1168986
+        },
+        {
+          "VA": 4236359164,
+          "value": 4236312584,
+          "module": "BOOTVID.dll",
+          "RVA": 8
+        },
+        {
+          "VA": 4236359180,
+          "value": 2152262304,
+          "module": "ntoskrnl.exe",
+          "RVA": 584352
+        },
+        {
+          "VA": 4236359184,
+          "value": 2152263945,
+          "module": "ntoskrnl.exe",
+          "RVA": 585993
+        },
+        {
+          "VA": 4236359192,
+          "value": 2152263917,
+          "module": "ntoskrnl.exe",
+          "RVA": 585965
+        },
+        {
+          "VA": 4236359236,
+          "value": 2152070304,
+          "module": "ntoskrnl.exe",
+          "RVA": 392352
+        },
+        {
+          "VA": 4236359240,
+          "value": 2151680256,
+          "module": "ntoskrnl.exe",
+          "RVA": 2304
+        },
+        {
+          "VA": 4236359252,
+          "value": 2152559534,
+          "module": "ntoskrnl.exe",
+          "RVA": 881582
+        },
+        {
+          "VA": 4236359368,
+          "value": 2152669474,
+          "module": "ntoskrnl.exe",
+          "RVA": 991522
+        },
+        {
+          "VA": 4236359392,
+          "value": 2152106251,
+          "module": "ntoskrnl.exe",
+          "RVA": 428299
+        },
+        {
+          "VA": 4236359400,
+          "value": 2152105891,
+          "module": "ntoskrnl.exe",
+          "RVA": 427939
+        },
+        {
+          "VA": 4236359404,
+          "value": 2152105898,
+          "module": "ntoskrnl.exe",
+          "RVA": 427946
+        },
+        {
+          "VA": 4236359416,
+          "value": 2152211648,
+          "module": "ntoskrnl.exe",
+          "RVA": 533696
+        },
+        {
+          "VA": 4236359440,
+          "value": 2152211648,
+          "module": "ntoskrnl.exe",
+          "RVA": 533696
+        },
+        {
+          "VA": 4236359452,
+          "value": 2152211648,
+          "module": "ntoskrnl.exe",
+          "RVA": 533696
+        },
+        {
+          "VA": 4236359476,
+          "value": 2152211648,
+          "module": "ntoskrnl.exe",
+          "RVA": 533696
+        },
+        {
+          "VA": 4236359488,
+          "value": 2151950708,
+          "module": "ntoskrnl.exe",
+          "RVA": 272756
+        },
+        {
+          "VA": 4236359524,
+          "value": 2151945113,
+          "module": "ntoskrnl.exe",
+          "RVA": 267161
+        },
+        {
+          "VA": 4236359552,
+          "value": 2147915232,
+          "module": "hal.dll",
+          "RVA": 30176
+        },
+        {
+          "VA": 4236359564,
+          "value": 2151943468,
+          "module": "ntoskrnl.exe",
+          "RVA": 265516
+        },
+        {
+          "VA": 4236359624,
+          "value": 2151980128,
+          "module": "ntoskrnl.exe",
+          "RVA": 302176
+        },
+        {
+          "VA": 4236359628,
+          "value": 2152211648,
+          "module": "ntoskrnl.exe",
+          "RVA": 533696
+        },
+        {
+          "VA": 4236359636,
+          "value": 2152209952,
+          "module": "ntoskrnl.exe",
+          "RVA": 532000
+        },
+        {
+          "VA": 4236359684,
+          "value": 2152042321,
+          "module": "ntoskrnl.exe",
+          "RVA": 364369
+        },
+        {
+          "VA": 4236359700,
+          "value": 2152209952,
+          "module": "ntoskrnl.exe",
+          "RVA": 532000
+        },
+        {
+          "VA": 4236359708,
+          "value": 2152117436,
+          "module": "ntoskrnl.exe",
+          "RVA": 439484
+        },
+        {
+          "VA": 4236359772,
+          "value": 2152113648,
+          "module": "ntoskrnl.exe",
+          "RVA": 435696
+        },
+        {
+          "VA": 4236359828,
+          "value": 2152869607,
+          "module": "ntoskrnl.exe",
+          "RVA": 1191655
+        },
+        {
+          "VA": 4236359848,
+          "value": 2152873636,
+          "module": "ntoskrnl.exe",
+          "RVA": 1195684
+        },
+        {
+          "VA": 4236359912,
+          "value": 2152846812,
+          "module": "ntoskrnl.exe",
+          "RVA": 1168860
+        },
+        {
+          "VA": 4236360040,
+          "value": 2152856974,
+          "module": "ntoskrnl.exe",
+          "RVA": 1179022
+        },
+        {
+          "VA": 4236360064,
+          "value": 2152869562,
+          "module": "ntoskrnl.exe",
+          "RVA": 1191610
+        },
+        {
+          "VA": 4236360068,
+          "value": 2152869628,
+          "module": "ntoskrnl.exe",
+          "RVA": 1191676
+        },
+        {
+          "VA": 4236360072,
+          "value": 2152860988,
+          "module": "ntoskrnl.exe",
+          "RVA": 1183036
+        },
+        {
+          "VA": 4236360076,
+          "value": 2152870186,
+          "module": "ntoskrnl.exe",
+          "RVA": 1192234
+        },
+        {
+          "VA": 4236360080,
+          "value": 2152869885,
+          "module": "ntoskrnl.exe",
+          "RVA": 1191933
+        },
+        {
+          "VA": 4236360084,
+          "value": 2152870860,
+          "module": "ntoskrnl.exe",
+          "RVA": 1192908
+        },
+        {
+          "VA": 4236360092,
+          "value": 2152989344,
+          "module": "ntoskrnl.exe",
+          "RVA": 1311392
+        },
+        {
+          "VA": 4236360124,
+          "value": 2153141728,
+          "module": "ntoskrnl.exe",
+          "RVA": 1463776
+        },
+        {
+          "VA": 4236360136,
+          "value": 2152662721,
+          "module": "ntoskrnl.exe",
+          "RVA": 984769
+        },
+        {
+          "VA": 4236360148,
+          "value": 2153115304,
+          "module": "ntoskrnl.exe",
+          "RVA": 1437352
+        },
+        {
+          "VA": 4236360188,
+          "value": 2152989344,
+          "module": "ntoskrnl.exe",
+          "RVA": 1311392
+        },
+        {
+          "VA": 4236360220,
+          "value": 2153114098,
+          "module": "ntoskrnl.exe",
+          "RVA": 1436146
+        },
+        {
+          "VA": 4236360228,
+          "value": 2152161184,
+          "module": "ntoskrnl.exe",
+          "RVA": 483232
+        },
+        {
+          "VA": 4236360248,
+          "value": 2152989328,
+          "module": "ntoskrnl.exe",
+          "RVA": 1311376
+        },
+        {
+          "VA": 4236360284,
+          "value": 2153023960,
+          "module": "ntoskrnl.exe",
+          "RVA": 1346008
+        },
+        {
+          "VA": 4236361008,
+          "value": 2153022298,
+          "module": "ntoskrnl.exe",
+          "RVA": 1344346
+        },
+        {
+          "VA": 4236361080,
+          "value": 2153164000,
+          "module": "ntoskrnl.exe",
+          "RVA": 1486048
+        },
+        {
+          "VA": 4236361132,
+          "value": 2152024786,
+          "module": "ntoskrnl.exe",
+          "RVA": 346834
+        },
+        {
+          "VA": 4236361168,
+          "value": 2152070304,
+          "module": "ntoskrnl.exe",
+          "RVA": 392352
+        },
+        {
+          "VA": 4236361172,
+          "value": 2151703976,
+          "module": "ntoskrnl.exe",
+          "RVA": 26024
+        },
+        {
+          "VA": 4236361184,
+          "value": 2152108770,
+          "module": "ntoskrnl.exe",
+          "RVA": 430818
+        },
+        {
+          "VA": 4236361188,
+          "value": 2153022670,
+          "module": "ntoskrnl.exe",
+          "RVA": 1344718
+        }
+      ]
+    },
+    {
+      "thread": 4279115808,
+      "state_byte": 1,
+      "stack_top": 4236394496,
+      "kernel_stack": 4236393940,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236393948,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236393952,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236393956,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ]
+    },
+    {
+      "thread": 4279119264,
+      "state_byte": 1,
+      "stack_top": 4236410880,
+      "kernel_stack": 4236410324,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236410332,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236410336,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236410340,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ]
+    },
+    {
+      "thread": 4279118624,
+      "state_byte": 1,
+      "stack_top": 4236427264,
+      "kernel_stack": 4236426708,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236426716,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236426720,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236426724,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ]
+    },
+    {
+      "thread": 4279117984,
+      "state_byte": 1,
+      "stack_top": 4236443648,
+      "kernel_stack": 4236443092,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236443100,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236443104,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236443108,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ]
+    },
+    {
+      "thread": 4279117344,
+      "state_byte": 1,
+      "stack_top": 4236460032,
+      "kernel_stack": 4236459476,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236459484,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236459488,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236459492,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ]
+    },
+    {
+      "thread": 4279116704,
+      "state_byte": 1,
+      "stack_top": 4236476416,
+      "kernel_stack": 4236475860,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236475868,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236475872,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236475876,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ]
+    },
+    {
+      "thread": 4279111712,
+      "state_byte": 1,
+      "stack_top": 4236492800,
+      "kernel_stack": 4236492244,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236492252,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236492256,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236492260,
+          "value": 2151770960,
+          "module": "ntoskrnl.exe",
+          "RVA": 93008
+        }
+      ]
+    },
+    {
+      "thread": 4279115168,
+      "state_byte": 1,
+      "stack_top": 4236509184,
+      "kernel_stack": 4236508628,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2152285036,
+          "module": "ntoskrnl.exe",
+          "RVA": 607084
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236508636,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236508640,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236508644,
+          "value": 2152285036,
+          "module": "ntoskrnl.exe",
+          "RVA": 607084
+        }
+      ]
+    },
+    {
+      "thread": 4279108512,
+      "state_byte": 1,
+      "stack_top": 4236525568,
+      "kernel_stack": 4236525012,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2151912504,
+          "module": "ntoskrnl.exe",
+          "RVA": 234552
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236525020,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236525024,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236525028,
+          "value": 2151912504,
+          "module": "ntoskrnl.exe",
+          "RVA": 234552
+        }
+      ]
+    },
+    {
+      "thread": 4279103520,
+      "state_byte": 1,
+      "stack_top": 4236541952,
+      "kernel_stack": 4236541396,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2152518924,
+          "module": "ntoskrnl.exe",
+          "RVA": 840972
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236541404,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236541408,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236541412,
+          "value": 2152518924,
+          "module": "ntoskrnl.exe",
+          "RVA": 840972
+        }
+      ]
+    },
+    {
+      "thread": 4279106976,
+      "state_byte": 1,
+      "stack_top": 4236558336,
+      "kernel_stack": 4236557780,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2152085486,
+          "module": "ntoskrnl.exe",
+          "RVA": 407534
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236557788,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236557792,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236557796,
+          "value": 2152085486,
+          "module": "ntoskrnl.exe",
+          "RVA": 407534
+        }
+      ]
+    },
+    {
+      "thread": 4279106336,
+      "state_byte": 1,
+      "stack_top": 4236574720,
+      "kernel_stack": 4236574164,
+      "module_address_hints": [
+        {
+          "offset": 8,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "offset": 12,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "offset": 16,
+          "value": 2152085734,
+          "module": "ntoskrnl.exe",
+          "RVA": 407782
+        }
+      ],
+      "stack_tail_module_hints": [
+        {
+          "VA": 4236574172,
+          "value": 2152108748,
+          "module": "ntoskrnl.exe",
+          "RVA": 430796
+        },
+        {
+          "VA": 4236574176,
+          "value": 2152024702,
+          "module": "ntoskrnl.exe",
+          "RVA": 346750
+        },
+        {
+          "VA": 4236574180,
+          "value": 2152085734,
+          "module": "ntoskrnl.exe",
+          "RVA": 407782
+        }
+      ]
+    }
+  ],
+  "bugcheck": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "kernel_present": true
+}

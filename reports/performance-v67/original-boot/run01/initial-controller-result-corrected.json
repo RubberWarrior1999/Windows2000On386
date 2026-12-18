@@ -1,0 +1,15 @@
+{
+  "status": "HARNESS_EARLY_RAM_INITIALIZATION_FAILURE",
+  "observed_unix": 1796579708.4132817,
+  "expected_disk_SHA256": "2974cc3faa1cc3963de4e8e7ee5e252f88e28a660b4105f69ffbb3eacc336fb0",
+  "after_disk_SHA256": "2974cc3faa1cc3963de4e8e7ee5e252f88e28a660b4105f69ffbb3eacc336fb0",
+  "disk_unchanged": true,
+  "Windows_failure_claimed": false,
+  "emulator_pid": 13648,
+  "emulator_no_longer_running": false,
+  "source_log": "msvcrt/run01-host-log.txt",
+  "initial_non_elevated_visibility_assumption_retracted": true,
+  "corrected_emulator_still_running": true,
+  "correction_unix": 1796580035.6073275,
+  "original_reported_emulator_no_longer_running": true
+}

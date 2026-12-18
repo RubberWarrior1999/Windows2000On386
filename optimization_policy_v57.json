@@ -1,0 +1,25 @@
+{
+  "revision": 57,
+  "parent": "optimization_policy_v55.json",
+  "experimental_component_integration_authorized": true,
+  "strict_reference_modified": false,
+  "active_ISO_modified": false,
+  "specialized_MUL_diagnostic_exception": {
+    "authorized_by": "Explicit user request to reconsider this exact Windows2000 diagnostic for verified Performance Edition profiles",
+    "gate": "select_performance_profile_v57.py",
+    "hardware_identification_D1_is_not_a_qualification": true,
+    "unknown_hardware_and_emulators": "Original diagnostic and preserved source profile",
+    "other_CPU_tests": "No exception",
+    "physical_hardware": "Not qualified by emulator measurements",
+    "accepted_loss": "single-MUL loses later intermittent failures; precomputed and skip-test remove MUL diagnostic coverage"
+  },
+  "generic_method_transfer": {
+    "DIV_IDIV": "Keep the division and its zero/overflow exceptions; use successful quotient/remainder contracts with original SSA operands",
+    "XCHG": "Register-only encodings; preserve live flags and partial register containers; ESP requires its own stack model",
+    "exact_size": "Required for the selected integrations; no executed padding or extra jumps",
+    "memory_faults": "Changed dead temporaries require equal memory events, equal live state and demonstrated transparent retry",
+    "offsets_costs_and_integration_permission_transferred": false
+  },
+  "production_promotion": "Blocked until installation, boot, applications and prolonged stability with reproducible OS performance comparisons",
+  "QEMU_allowed": false
+}

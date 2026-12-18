@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-reference-r3-wait-success-misclassified",
+  "prior_SHA256": "a909b306e92cf7d7ccacf584913430806779179241c557b78a0229ff64c9a68c",
+  "after_SHA256": "e0a86bbe1288b3390dfa2e2fed4c5ae6fdddb1cfc93343896f6f8d1caa2b148c",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-math-finite-cost-native-complete-no-admission",
+  "prior_SHA256": "ddcb2dd394ee345bb1fb4671b6e0093c017f2835f21fe0dd633a316a06a65a76",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

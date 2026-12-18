@@ -1,0 +1,2056 @@
+{
+  "iteration": 43,
+  "status": "OFFLINE_TESTED",
+  "modules": [
+    {
+      "module": "winhttp.dll",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\v14-stage\\winhttp.dll",
+      "original_sha256": "a4317d61d62a9564836aeb25887cc727468e26c174d64da54ed54e3ab9f11b84",
+      "sha256": "8cfda00d389a6f752905da45e8d9f9edeb8e9956a37c68684b0da58f1d5eb54d",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\user\\a78dadbc1411969f-winhttp.dll",
+      "original_base": 1256194048,
+      "selected": [
+        {
+          "rva": 206530,
+          "window_bytes": "ff15bc11e04a",
+          "window_size": 6,
+          "original_base": 1256194048,
+          "relocations": [
+            206532
+          ],
+          "extra_guards": [
+            {
+              "rva": 206536,
+              "window_bytes": "33c0",
+              "window_size": 2,
+              "original_base": 1256194048,
+              "relocations": [],
+              "extra_guards": []
+            }
+          ],
+          "kind": "imported_atomic_discarded",
+          "operation": "InterlockedDecrement",
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              206536
+            ],
+            "instructions": [
+              {
+                "rva": 206536,
+                "bytes": "33c0",
+                "asm": "xor eax, eax"
+              }
+            ],
+            "reasons": []
+          },
+          "inherited": false,
+          "thunk_rva": 357888,
+          "thunk_bytes": "9c50e800000000582d0776050081b8bc110000d4b5577c7563813dd4b5577c8b4c24047557833dd8b5577cb8754e803ddcb5577cff7545813ddeb5577c0fc10148753966813de2b5577cc204752e803de4b5577c007525803dddb5577cf07409803dddb5577c907513589d8b4c2404b8fffffffff0832901f5c204008b80bc1100005189c18b442404894c240459ff7424049dc20400",
+          "replacement_bytes": "e8394f020090",
+          "patches": [
+            {
+              "rva": 206530,
+              "before": "ff15bc11e04a",
+              "after": "e8394f020090",
+              "relocations": [
+                206532
+              ]
+            }
+          ],
+          "import_guards": [
+            {
+              "iat_rva": 4540,
+              "pointer": 2086122964,
+              "implementation_bytes": "8b4c2404b8fffffffff00fc10148c20400",
+              "alternative_bytes": "8b4c2404b8ffffffff900fc10148c20400"
+            }
+          ],
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target"
+        },
+        {
+          "rva": 206563,
+          "window_bytes": "ff15c410e04a",
+          "window_size": 6,
+          "original_base": 1256194048,
+          "relocations": [
+            206565
+          ],
+          "extra_guards": [
+            {
+              "rva": 206569,
+              "window_bytes": "eb06",
+              "window_size": 2,
+              "original_base": 1256194048,
+              "relocations": [],
+              "extra_guards": []
+            },
+            {
+              "rva": 206577,
+              "window_bytes": "33c0",
+              "window_size": 2,
+              "original_base": 1256194048,
+              "relocations": [],
+              "extra_guards": []
+            }
+          ],
+          "kind": "imported_atomic_discarded",
+          "operation": "InterlockedIncrement",
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              206577
+            ],
+            "instructions": [
+              {
+                "rva": 206569,
+                "bytes": "eb06",
+                "asm": "jmp 0x326f1"
+              },
+              {
+                "rva": 206577,
+                "bytes": "33c0",
+                "asm": "xor eax, eax"
+              }
+            ],
+            "reasons": []
+          },
+          "inherited": false,
+          "thunk_rva": 358048,
+          "thunk_bytes": "9c50e800000000582da776050081b8c4100000c0b5577c7564813dc0b5577c8b4c24047558813dc4b5577cb8010000754c803dc8b5577c007543813dcab5577c0fc10140753766813dceb5577cc204752c803dd0b5577c007523803dc9b5577cf07409803dc9b5577c907511589d8b4c2404b801000000f00101c204008b80c41000005189c18b442404894c240459ff7424049dc20400",
+          "replacement_bytes": "e8b84f020090",
+          "patches": [
+            {
+              "rva": 206563,
+              "before": "ff15c410e04a",
+              "after": "e8b84f020090",
+              "relocations": [
+                206565
+              ]
+            }
+          ],
+          "import_guards": [
+            {
+              "iat_rva": 4292,
+              "pointer": 2086122944,
+              "implementation_bytes": "8b4c2404b801000000f00fc10140c20400",
+              "alternative_bytes": "8b4c2404b801000000900fc10140c20400"
+            }
+          ],
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target"
+        },
+        {
+          "rva": 206571,
+          "window_bytes": "ff15bc11e04a",
+          "window_size": 6,
+          "original_base": 1256194048,
+          "relocations": [
+            206573
+          ],
+          "extra_guards": [
+            {
+              "rva": 206577,
+              "window_bytes": "33c0",
+              "window_size": 2,
+              "original_base": 1256194048,
+              "relocations": [],
+              "extra_guards": []
+            }
+          ],
+          "kind": "imported_atomic_discarded",
+          "operation": "InterlockedDecrement",
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              206577
+            ],
+            "instructions": [
+              {
+                "rva": 206577,
+                "bytes": "33c0",
+                "asm": "xor eax, eax"
+              }
+            ],
+            "reasons": []
+          },
+          "inherited": false,
+          "thunk_rva": 357888,
+          "thunk_bytes": "9c50e800000000582d0776050081b8bc110000d4b5577c7563813dd4b5577c8b4c24047557833dd8b5577cb8754e803ddcb5577cff7545813ddeb5577c0fc10148753966813de2b5577cc204752e803de4b5577c007525803dddb5577cf07409803dddb5577c907513589d8b4c2404b8fffffffff0832901f5c204008b80bc1100005189c18b442404894c240459ff7424049dc20400",
+          "replacement_bytes": "e8104f020090",
+          "patches": [
+            {
+              "rva": 206571,
+              "before": "ff15bc11e04a",
+              "after": "e8104f020090",
+              "relocations": [
+                206573
+              ]
+            }
+          ],
+          "import_guards": [
+            {
+              "iat_rva": 4540,
+              "pointer": 2086122964,
+              "implementation_bytes": "8b4c2404b8fffffffff00fc10148c20400",
+              "alternative_bytes": "8b4c2404b8ffffffff900fc10148c20400"
+            }
+          ],
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target"
+        },
+        {
+          "rva": 214671,
+          "window_bytes": "ff15c410e04a",
+          "window_size": 6,
+          "original_base": 1256194048,
+          "relocations": [
+            214673
+          ],
+          "extra_guards": [
+            {
+              "rva": 214677,
+              "window_bytes": "8bc6",
+              "window_size": 2,
+              "original_base": 1256194048,
+              "relocations": [],
+              "extra_guards": []
+            }
+          ],
+          "kind": "imported_atomic_discarded",
+          "operation": "InterlockedIncrement",
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              214677
+            ],
+            "instructions": [
+              {
+                "rva": 214677,
+                "bytes": "8bc6",
+                "asm": "mov eax, esi"
+              }
+            ],
+            "reasons": []
+          },
+          "inherited": false,
+          "thunk_rva": 358048,
+          "thunk_bytes": "9c50e800000000582da776050081b8c4100000c0b5577c7564813dc0b5577c8b4c24047558813dc4b5577cb8010000754c803dc8b5577c007543813dcab5577c0fc10140753766813dceb5577cc204752c803dd0b5577c007523803dc9b5577cf07409803dc9b5577c907511589d8b4c2404b801000000f00101c204008b80c41000005189c18b442404894c240459ff7424049dc20400",
+          "replacement_bytes": "e80c30020090",
+          "patches": [
+            {
+              "rva": 214671,
+              "before": "ff15c410e04a",
+              "after": "e80c30020090",
+              "relocations": [
+                214673
+              ]
+            }
+          ],
+          "import_guards": [
+            {
+              "iat_rva": 4292,
+              "pointer": 2086122944,
+              "implementation_bytes": "8b4c2404b801000000f00fc10140c20400",
+              "alternative_bytes": "8b4c2404b801000000900fc10140c20400"
+            }
+          ],
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target"
+        },
+        {
+          "rva": 270700,
+          "window_bytes": "f00fc10148",
+          "replacement_bytes": "f0832901f5",
+          "window_size": 5,
+          "original_base": 1256194048,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 270695,
+              "window_bytes": "b8ffffffff",
+              "relocations": [],
+              "original_base": 1256194048
+            },
+            {
+              "rva": 270705,
+              "window_bytes": "8d471c",
+              "relocations": [],
+              "original_base": 1256194048
+            }
+          ],
+          "kind": "discarded_incdec",
+          "delta": 4294967295,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              270705
+            ],
+            "instructions": [
+              {
+                "rva": 270705,
+                "bytes": "8d471c",
+                "asm": "lea eax, [edi + 0x1c]"
+              }
+            ],
+            "reasons": []
+          },
+          "operation": "inline_dec",
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target",
+          "patches": [
+            {
+              "rva": 270701,
+              "before": "0fc1",
+              "after": "8329"
+            },
+            {
+              "rva": 270704,
+              "before": "48",
+              "after": "f5"
+            }
+          ],
+          "inherited": false
+        },
+        {
+          "rva": 296493,
+          "window_bytes": "f00fc10140",
+          "replacement_bytes": "f001442100",
+          "window_size": 5,
+          "original_base": 1256194048,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 296488,
+              "window_bytes": "b801000000",
+              "relocations": [],
+              "original_base": 1256194048
+            },
+            {
+              "rva": 296498,
+              "window_bytes": "8d4208",
+              "relocations": [],
+              "original_base": 1256194048
+            }
+          ],
+          "kind": "discarded_incdec",
+          "delta": 1,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              296498
+            ],
+            "instructions": [
+              {
+                "rva": 296498,
+                "bytes": "8d4208",
+                "asm": "lea eax, [edx + 8]"
+              }
+            ],
+            "reasons": []
+          },
+          "operation": "inline_inc",
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target",
+          "inherited": false,
+          "patches": [
+            {
+              "rva": 296494,
+              "before": "0fc10140",
+              "after": "01442100"
+            }
+          ]
+        },
+        {
+          "rva": 297643,
+          "window_bytes": "f00fc10148",
+          "replacement_bytes": "f0832901f5",
+          "window_size": 5,
+          "original_base": 1256194048,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 297638,
+              "window_bytes": "b8ffffffff",
+              "relocations": [],
+              "original_base": 1256194048
+            },
+            {
+              "rva": 297648,
+              "window_bytes": "8d420c",
+              "relocations": [],
+              "original_base": 1256194048
+            }
+          ],
+          "kind": "discarded_incdec",
+          "delta": 4294967295,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              297648
+            ],
+            "instructions": [
+              {
+                "rva": 297648,
+                "bytes": "8d420c",
+                "asm": "lea eax, [edx + 0xc]"
+              }
+            ],
+            "reasons": []
+          },
+          "operation": "inline_dec",
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target",
+          "patches": [
+            {
+              "rva": 297644,
+              "before": "0fc1",
+              "after": "8329"
+            },
+            {
+              "rva": 297647,
+              "before": "48",
+              "after": "f5"
+            }
+          ],
+          "inherited": false
+        },
+        {
+          "rva": 303009,
+          "window_bytes": "f00fc10140",
+          "replacement_bytes": "f001442100",
+          "window_size": 5,
+          "original_base": 1256194048,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 303004,
+              "window_bytes": "b801000000",
+              "relocations": [],
+              "original_base": 1256194048
+            },
+            {
+              "rva": 303014,
+              "window_bytes": "8d4208",
+              "relocations": [],
+              "original_base": 1256194048
+            }
+          ],
+          "kind": "discarded_incdec",
+          "delta": 1,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              303014
+            ],
+            "instructions": [
+              {
+                "rva": 303014,
+                "bytes": "8d4208",
+                "asm": "lea eax, [edx + 8]"
+              }
+            ],
+            "reasons": []
+          },
+          "operation": "inline_inc",
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target",
+          "inherited": false,
+          "patches": [
+            {
+              "rva": 303010,
+              "before": "0fc10140",
+              "after": "01442100"
+            }
+          ]
+        },
+        {
+          "rva": 305168,
+          "window_bytes": "f00fc10140",
+          "replacement_bytes": "f001442100",
+          "window_size": 5,
+          "original_base": 1256194048,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 305163,
+              "window_bytes": "b801000000",
+              "relocations": [],
+              "original_base": 1256194048
+            },
+            {
+              "rva": 305173,
+              "window_bytes": "8d4208",
+              "relocations": [],
+              "original_base": 1256194048
+            }
+          ],
+          "kind": "discarded_incdec",
+          "delta": 1,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              305173
+            ],
+            "instructions": [
+              {
+                "rva": 305173,
+                "bytes": "8d4208",
+                "asm": "lea eax, [edx + 8]"
+              }
+            ],
+            "reasons": []
+          },
+          "operation": "inline_inc",
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target",
+          "inherited": false,
+          "patches": [
+            {
+              "rva": 305169,
+              "before": "0fc10140",
+              "after": "01442100"
+            }
+          ]
+        },
+        {
+          "rva": 305513,
+          "window_bytes": "f00fc10148",
+          "replacement_bytes": "f0832901f5",
+          "window_size": 5,
+          "original_base": 1256194048,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 305508,
+              "window_bytes": "b8ffffffff",
+              "relocations": [],
+              "original_base": 1256194048
+            },
+            {
+              "rva": 305518,
+              "window_bytes": "8d420c",
+              "relocations": [],
+              "original_base": 1256194048
+            }
+          ],
+          "kind": "discarded_incdec",
+          "delta": 4294967295,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              305518
+            ],
+            "instructions": [
+              {
+                "rva": 305518,
+                "bytes": "8d420c",
+                "asm": "lea eax, [edx + 0xc]"
+              }
+            ],
+            "reasons": []
+          },
+          "operation": "inline_dec",
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target",
+          "patches": [
+            {
+              "rva": 305514,
+              "before": "0fc1",
+              "after": "8329"
+            },
+            {
+              "rva": 305517,
+              "before": "48",
+              "after": "f5"
+            }
+          ],
+          "inherited": false
+        },
+        {
+          "rva": 270478,
+          "window_size": 4,
+          "window_bytes": "f00fc101",
+          "replacement_bytes": "f0014100",
+          "patch_rva": 270479,
+          "old_word": 49423,
+          "new_word": 318,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "locked": true,
+          "original_base": 1256194048,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 270482,
+              "window_bytes": "8bc7",
+              "original_base": 1256194048,
+              "relocations": []
+            }
+          ],
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              270482
+            ],
+            "instructions": [
+              {
+                "rva": 270482,
+                "bytes": "8bc7",
+                "asm": "mov eax, edi"
+              }
+            ],
+            "reasons": []
+          },
+          "kind": "v33_native_add",
+          "inherited": true,
+          "operation": "inherited_v33_native_add",
+          "patches": [
+            {
+              "rva": 270479,
+              "before": "0fc101",
+              "after": "014100"
+            }
+          ]
+        },
+        {
+          "rva": 271677,
+          "window_size": 4,
+          "window_bytes": "f00fc101",
+          "replacement_bytes": "f0014100",
+          "patch_rva": 271678,
+          "old_word": 49423,
+          "new_word": 318,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "locked": true,
+          "original_base": 1256194048,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 271681,
+              "window_bytes": "8bc2",
+              "original_base": 1256194048,
+              "relocations": []
+            }
+          ],
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              271681
+            ],
+            "instructions": [
+              {
+                "rva": 271681,
+                "bytes": "8bc2",
+                "asm": "mov eax, edx"
+              }
+            ],
+            "reasons": []
+          },
+          "kind": "v33_native_add",
+          "inherited": true,
+          "operation": "inherited_v33_native_add",
+          "patches": [
+            {
+              "rva": 271678,
+              "before": "0fc101",
+              "after": "014100"
+            }
+          ]
+        }
+      ],
+      "helpers": [
+        {
+          "rva": 357888,
+          "bytes": "9c50e800000000582d0776050081b8bc110000d4b5577c7563813dd4b5577c8b4c24047557833dd8b5577cb8754e803ddcb5577cff7545813ddeb5577c0fc10148753966813de2b5577cc204752e803de4b5577c007525803dddb5577cf07409803dddb5577c907513589d8b4c2404b8fffffffff0832901f5c204008b80bc1100005189c18b442404894c240459ff7424049dc20400",
+          "identity": {
+            "pointer": 2086122964,
+            "implementation_bytes": "8b4c2404b8fffffffff00fc10148c20400",
+            "alternative_bytes": "8b4c2404b8ffffffff900fc10148c20400"
+          },
+          "operation": "InterlockedDecrement",
+          "iat_rva": 4540
+        },
+        {
+          "rva": 358048,
+          "bytes": "9c50e800000000582da776050081b8c4100000c0b5577c7564813dc0b5577c8b4c24047558813dc4b5577cb8010000754c803dc8b5577c007543813dcab5577c0fc10140753766813dceb5577cc204752c803dd0b5577c007523803dc9b5577cf07409803dc9b5577c907511589d8b4c2404b801000000f00101c204008b80c41000005189c18b442404894c240459ff7424049dc20400",
+          "identity": {
+            "pointer": 2086122944,
+            "implementation_bytes": "8b4c2404b801000000f00fc10140c20400",
+            "alternative_bytes": "8b4c2404b801000000900fc10140c20400"
+          },
+          "operation": "InterlockedIncrement",
+          "iat_rva": 4292
+        }
+      ],
+      "original_entry_rva": 272486,
+      "resume_entry_rva": 272486,
+      "entry_rva": 358416,
+      "state_rva": 358200,
+      "status_rva": 358204,
+      "flags_rva": 358208,
+      "ntprotect_iat": 358264,
+      "image_size": 364544,
+      "checksum": 363041,
+      "subsystem": 2,
+      "dll": true,
+      "hook_rva": null,
+      "old_media_sha256": "a46630d19a0038d0948dce861ac8d5080daa21cdb295004e150e4166b5330a02",
+      "normal_contract": "Result is discarded on all proved paths before another possible synchronous fault; other GPRs, flags, memory and argument cleanup preserved",
+      "import_hooks": "Every rewritten call checks IAT and original callee bytes; changed targets/code tail-relay with original incoming GPRs, flags and argument stack",
+      "control_flow_scope": "Static entry/export/relocated-pointer reachability; unknown dynamic indirect destinations not guessed",
+      "source_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v35\\user\\a4317d61d62a9564-winhttp.dll",
+      "source_sha256": "a78dadbc1411969fe0cdc63f1cc5ac2999376ea56b97857824a1e6139f39faf5",
+      "selector_size": 2751,
+      "updates": [
+        {
+          "rva": 296493,
+          "kind": "SIB_zero_disp8_replaces_DS_and_executed_NOP",
+          "old_native_bytes": "f03e010190",
+          "new_native_bytes": "f001442100",
+          "original_bytes": "f00fc10140",
+          "bytes_reused": 2,
+          "NOPs_eliminated": 1,
+          "lock_prefix_retained": true,
+          "effective_segment": "DS via ECX base, identical to previous explicit DS"
+        },
+        {
+          "rva": 303009,
+          "kind": "SIB_zero_disp8_replaces_DS_and_executed_NOP",
+          "old_native_bytes": "f03e010190",
+          "new_native_bytes": "f001442100",
+          "original_bytes": "f00fc10140",
+          "bytes_reused": 2,
+          "NOPs_eliminated": 1,
+          "lock_prefix_retained": true,
+          "effective_segment": "DS via ECX base, identical to previous explicit DS"
+        },
+        {
+          "rva": 305168,
+          "kind": "SIB_zero_disp8_replaces_DS_and_executed_NOP",
+          "old_native_bytes": "f03e010190",
+          "new_native_bytes": "f001442100",
+          "original_bytes": "f00fc10140",
+          "bytes_reused": 2,
+          "NOPs_eliminated": 1,
+          "lock_prefix_retained": true,
+          "effective_segment": "DS via ECX base, identical to previous explicit DS"
+        },
+        {
+          "rva": 270478,
+          "kind": "zero_disp8_replaces_redundant_DS",
+          "old_native_bytes": "f03e0101",
+          "new_native_bytes": "f0014100",
+          "original_bytes": "f00fc101",
+          "bytes_reused": 1,
+          "NOPs_eliminated": 0,
+          "lock_prefix_retained": true,
+          "effective_segment": "DS via ECX base, identical to previous explicit DS"
+        },
+        {
+          "rva": 271677,
+          "kind": "zero_disp8_replaces_redundant_DS",
+          "old_native_bytes": "f03e0101",
+          "new_native_bytes": "f0014100",
+          "original_bytes": "f00fc101",
+          "bytes_reused": 1,
+          "NOPs_eliminated": 0,
+          "lock_prefix_retained": true,
+          "effective_segment": "DS via ECX base, identical to previous explicit DS"
+        }
+      ],
+      "old_selector_entry": 358416,
+      "old_selector_retained_unreached": false,
+      "bytes_reused_in_existing_selector": 2751,
+      "bytes_smaller_than_v42": 3072,
+      "old_selector_reservation": 2759,
+      "unexecuted_tail_not_reused": 8,
+      "file_size_before": 354816,
+      "file_size_after": 354816,
+      "selector_RVA_unchanged": true,
+      "no_new_selector_or_state_allocation": true,
+      "allowed_delta_file_ranges": [
+        [
+          351760,
+          354511
+        ],
+        [
+          320,
+          324
+        ]
+      ],
+      "old_selector_reconstructed_exactly": true
+    },
+    {
+      "module": "imm32.dll",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\v14-stage\\imm32.dll",
+      "original_sha256": "6f13b5022e20705417ab5d5c0890ef19d68cdc467c5238158ff3f637213e1200",
+      "sha256": "26deb10e39a7d2e6d03c34c21aa12eacaa3e69c4e972cc487704367b5ed678de",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\user\\18265ab4d1b5a349-imm32.dll",
+      "original_base": 1978007552,
+      "selected": [
+        {
+          "rva": 32299,
+          "window_bytes": "f00fc10140",
+          "replacement_bytes": "f001442100",
+          "window_size": 5,
+          "original_base": 1978007552,
+          "relocations": [],
+          "extra_guards": [
+            {
+              "rva": 32291,
+              "window_bytes": "b801000000",
+              "relocations": [],
+              "original_base": 1978007552
+            },
+            {
+              "rva": 32296,
+              "window_bytes": "8b4d08",
+              "relocations": [],
+              "original_base": 1978007552
+            },
+            {
+              "rva": 32304,
+              "window_bytes": "8bc6",
+              "relocations": [],
+              "original_base": 1978007552
+            }
+          ],
+          "kind": "discarded_incdec",
+          "delta": 1,
+          "source_register": "eax",
+          "memory": {
+            "kind": "mem",
+            "base": "ecx",
+            "index": "",
+            "scale": 1,
+            "disp": 0,
+            "width": 4,
+            "segment": ""
+          },
+          "proof": {
+            "proved": true,
+            "kind": "all_paths_nonfaulting_full_kill",
+            "source_register": "eax",
+            "kill_rvas": [
+              32304
+            ],
+            "instructions": [
+              {
+                "rva": 32304,
+                "bytes": "8bc6",
+                "asm": "mov eax, esi"
+              }
+            ],
+            "reasons": []
+          },
+          "operation": "inline_inc",
+          "control_flow_evidence": "Reached from PE entry/export/relocated executable pointer roots; no interior known branch target",
+          "inherited": false,
+          "patches": [
+            {
+              "rva": 32300,
+              "before": "0fc10140",
+              "after": "01442100"
+            }
+          ]
+        }
+      ],
+      "helpers": [],
+      "original_entry_rva": 4708,
+      "resume_entry_rva": 4708,
+      "entry_rva": 105952,
+      "state_rva": 105744,
+      "status_rva": 105748,
+      "flags_rva": 105752,
+      "ntprotect_iat": 105800,
+      "image_size": 106496,
+      "checksum": 125425,
+      "subsystem": 2,
+      "dll": true,
+      "hook_rva": null,
+      "old_media_sha256": "6f13b5022e20705417ab5d5c0890ef19d68cdc467c5238158ff3f637213e1200",
+      "normal_contract": "Result is discarded on all proved paths before another possible synchronous fault; other GPRs, flags, memory and argument cleanup preserved",
+      "import_hooks": "Every rewritten call checks IAT and original callee bytes; changed targets/code tail-relay with original incoming GPRs, flags and argument stack",
+      "control_flow_scope": "Static entry/export/relocated-pointer reachability; unknown dynamic indirect destinations not guessed",
+      "source_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v35\\user\\6f13b5022e207054-imm32.dll",
+      "source_sha256": "18265ab4d1b5a349ab7680bec50f3a0b2ae25544e72752caff808e8fa30bd584",
+      "selector_size": 432,
+      "updates": [
+        {
+          "rva": 32299,
+          "kind": "SIB_zero_disp8_replaces_DS_and_executed_NOP",
+          "old_native_bytes": "f03e010190",
+          "new_native_bytes": "f001442100",
+          "original_bytes": "f00fc10140",
+          "bytes_reused": 2,
+          "NOPs_eliminated": 1,
+          "lock_prefix_retained": true,
+          "effective_segment": "DS via ECX base, identical to previous explicit DS"
+        }
+      ],
+      "old_selector_entry": 105952,
+      "old_selector_retained_unreached": false,
+      "bytes_reused_in_existing_selector": 432,
+      "bytes_smaller_than_v42": 512,
+      "old_selector_reservation": 444,
+      "unexecuted_tail_not_reused": 12,
+      "file_size_before": 97280,
+      "file_size_after": 97280,
+      "selector_RVA_unchanged": true,
+      "no_new_selector_or_state_allocation": true,
+      "allowed_delta_file_ranges": [
+        [
+          96736,
+          97168
+        ],
+        [
+          296,
+          300
+        ]
+      ],
+      "old_selector_reconstructed_exactly": true
+    },
+    {
+      "module": "kernel32.dll",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\kernel32.dll",
+      "original_sha256": "52a28a95bf1db9a9cd5638dac050d59dd47ab22d305b7b3d9e742a1f6a227975",
+      "sha256": "8f36bcf59286c8e38ef98d6e86ebde4b66c49c8af3fc8f528030ae2a2d2e962b",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\user\\0a364d7b6b034594-kernel32.dll",
+      "original_base": 2086076416,
+      "original_entry_rva": 31296,
+      "resume_entry_rva": 31296,
+      "entry_rva": 737568,
+      "state_rva": 737552,
+      "status_rva": 737556,
+      "flags_rva": 737560,
+      "ntprotect_iat": 4720,
+      "selected": [
+        {
+          "rva": 46568,
+          "window_bytes": "8b4c24048b5424088b01f00fb11175fac20800",
+          "window_size": 19,
+          "original_base": 2086076416,
+          "relocations": [],
+          "extra_guards": [],
+          "kind": "exchange_function",
+          "replacement_bytes": "8b4c24048b54240889d0f087410039c0c20800",
+          "return_contract": "EAX=old word; EDX=desired; ECX=target; all other GPRs unchanged; flags match the successful CMPXCHG comparison; RET 8",
+          "memory_contract": "One atomic implicit-LOCK XCHG, no read of target after the exchange, full barrier; LockPrefixTable slot preserved for UP loader patching",
+          "fault_contract": "Access fault propagates at the same target without an atomic write; internal PCs and scratch EAX in a write fault are not a bit-identical debug context",
+          "alternative_window_bytes": "8b4c24048b5424088b01900fb11175fac20800",
+          "patches": [
+            {
+              "rva": 46576,
+              "before": "8b01",
+              "after": "89d0"
+            },
+            {
+              "rva": 46579,
+              "before": "0fb11175fa",
+              "after": "87410039c0"
+            }
+          ]
+        }
+      ],
+      "image_size": 741376,
+      "checksum": 727194,
+      "hook_rva": null,
+      "original_prefix": "",
+      "probe_after_popfd_rva": null,
+      "ntprotect_rva": 34780,
+      "mode_rva": null,
+      "source_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v34\\user\\kernel32.dll",
+      "source_sha256": "0a364d7b6b034594b009fdd5149a6a3c082aff08f93e6568b18382dfe7a42e4a",
+      "selector_size": 529,
+      "updates": [
+        {
+          "rva": 46568,
+          "kind": "XCHG_zero_disp8_absorbs_tail_NOP",
+          "old_native_bytes": "8b4c24048b54240889d0f0870139c090c20800",
+          "new_native_bytes": "8b4c24048b54240889d0f087410039c0c20800",
+          "original_bytes": "8b4c24048b5424088b01f00fb11175fac20800",
+          "bytes_reused": 1,
+          "NOPs_eliminated": 1,
+          "lock_prefix_retained": true,
+          "effective_segment": "Existing ECX operand and LockPrefixTable slot preserved"
+        }
+      ],
+      "old_selector_entry": 737568,
+      "old_selector_retained_unreached": false,
+      "bytes_reused_in_existing_selector": 529,
+      "bytes_smaller_than_v42": 1024,
+      "old_selector_reservation": 529,
+      "unexecuted_tail_not_reused": 0,
+      "file_size_before": 713728,
+      "file_size_after": 713728,
+      "selector_RVA_unchanged": true,
+      "no_new_selector_or_state_allocation": true,
+      "allowed_delta_file_ranges": [
+        [
+          712992,
+          713521
+        ],
+        [
+          288,
+          292
+        ]
+      ],
+      "old_selector_reconstructed_exactly": true
+    },
+    {
+      "module": "kernel32.dll",
+      "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\uniproc\\kernel32.dll",
+      "original_sha256": "6b05b0749b5dd86da94cc4acd062ca05472509f70216b56cd4a5b9809c602e73",
+      "sha256": "eedd747a70c0a5096583e78b02a73581b545a8a86e7e57b171f9411ece30b140",
+      "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v43\\user\\a63690598e56407b-kernel32.dll",
+      "original_base": 2086076416,
+      "original_entry_rva": 31296,
+      "resume_entry_rva": 31296,
+      "entry_rva": 737568,
+      "state_rva": 737552,
+      "status_rva": 737556,
+      "flags_rva": 737560,
+      "ntprotect_iat": 4720,
+      "selected": [
+        {
+          "rva": 46568,
+          "window_bytes": "8b4c24048b5424088b01900fb11175fac20800",
+          "window_size": 19,
+          "original_base": 2086076416,
+          "relocations": [],
+          "extra_guards": [],
+          "kind": "exchange_function",
+          "replacement_bytes": "8b4c24048b54240889d09087410039c0c20800",
+          "return_contract": "EAX=old word; EDX=desired; ECX=target; all other GPRs unchanged; flags match the successful CMPXCHG comparison; RET 8",
+          "memory_contract": "One atomic implicit-LOCK XCHG, no read of target after the exchange, full barrier; LockPrefixTable slot preserved for UP loader patching",
+          "fault_contract": "Access fault propagates at the same target without an atomic write; internal PCs and scratch EAX in a write fault are not a bit-identical debug context",
+          "alternative_window_bytes": "8b4c24048b5424088b01f00fb11175fac20800",
+          "patches": [
+            {
+              "rva": 46576,
+              "before": "8b01",
+              "after": "89d0"
+            },
+            {
+              "rva": 46579,
+              "before": "0fb11175fa",
+              "after": "87410039c0"
+            }
+          ]
+        }
+      ],
+      "image_size": 741376,
+      "checksum": 743289,
+      "hook_rva": null,
+      "original_prefix": "",
+      "probe_after_popfd_rva": null,
+      "ntprotect_rva": 34780,
+      "mode_rva": null,
+      "source_path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v34\\user\\up-kernel32.dll",
+      "source_sha256": "a63690598e56407beda2d79311bb9aa4c526c535776d2d495f47c33242c0d2c9",
+      "selector_size": 529,
+      "updates": [
+        {
+          "rva": 46568,
+          "kind": "XCHG_zero_disp8_absorbs_tail_NOP",
+          "old_native_bytes": "8b4c24048b54240889d090870139c090c20800",
+          "new_native_bytes": "8b4c24048b54240889d09087410039c0c20800",
+          "original_bytes": "8b4c24048b5424088b01900fb11175fac20800",
+          "bytes_reused": 1,
+          "NOPs_eliminated": 1,
+          "lock_prefix_retained": true,
+          "effective_segment": "Existing ECX operand and LockPrefixTable slot preserved"
+        }
+      ],
+      "old_selector_entry": 737568,
+      "old_selector_retained_unreached": false,
+      "bytes_reused_in_existing_selector": 529,
+      "bytes_smaller_than_v42": 1024,
+      "old_selector_reservation": 529,
+      "unexecuted_tail_not_reused": 0,
+      "file_size_before": 713728,
+      "file_size_after": 713728,
+      "selector_RVA_unchanged": true,
+      "no_new_selector_or_state_allocation": true,
+      "allowed_delta_file_ranges": [
+        [
+          712992,
+          713521
+        ],
+        [
+          288,
+          292
+        ]
+      ],
+      "old_selector_reconstructed_exactly": true
+    }
+  ],
+  "ntdll_selection": {
+    "module": "ntdll.dll",
+    "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\expanded\\ntdll.dll",
+    "original_sha256": "ed276d6a3ae93c71a6cef73672b82e3808211da1c63bf7d3e23d93294e54813a",
+    "sha256": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+    "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\installer-v34\\user\\ntdll.dll",
+    "original_base": 2012741632,
+    "original_entry_rva": 0,
+    "resume_entry_rva": 0,
+    "entry_rva": 509776,
+    "state_rva": 509752,
+    "status_rva": 509760,
+    "flags_rva": 509764,
+    "ntprotect_iat": null,
+    "selected": [
+      {
+        "rva": 132627,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 132617,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132622,
+            "window_bytes": "b95809fd77",
+            "relocations": [
+              132623
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132632,
+            "window_bytes": "84db",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132634,
+            "window_bytes": "741c",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132636,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132664,
+            "window_bytes": "b8bc0cfa77",
+            "relocations": [
+              132665
+            ],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            132636,
+            132664
+          ],
+          "instructions": [
+            {
+              "rva": 132632,
+              "bytes": "84db",
+              "asm": "test bl, bl"
+            },
+            {
+              "rva": 132634,
+              "bytes": "741c",
+              "asm": "je 0x20638"
+            },
+            {
+              "rva": 132636,
+              "bytes": "b801000000",
+              "asm": "mov eax, 1"
+            },
+            {
+              "rva": 132664,
+              "bytes": "b8bc0cfa77",
+              "asm": "mov eax, 0x77fa0cbc"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 132628,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 132631,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 132701,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 132691,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132696,
+            "window_bytes": "b95809fd77",
+            "relocations": [
+              132697
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132706,
+            "window_bytes": "84db",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132708,
+            "window_bytes": "740f",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132710,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132725,
+            "window_bytes": "8bc2",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            132710,
+            132725
+          ],
+          "instructions": [
+            {
+              "rva": 132706,
+              "bytes": "84db",
+              "asm": "test bl, bl"
+            },
+            {
+              "rva": 132708,
+              "bytes": "740f",
+              "asm": "je 0x20675"
+            },
+            {
+              "rva": 132710,
+              "bytes": "b8ffffffff",
+              "asm": "mov eax, 0xffffffff"
+            },
+            {
+              "rva": 132725,
+              "bytes": "8bc2",
+              "asm": "mov eax, edx"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 132702,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 132705,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 132720,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 132710,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132715,
+            "window_bytes": "b9d408fd77",
+            "relocations": [
+              132716
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 132725,
+            "window_bytes": "8bc2",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            132725
+          ],
+          "instructions": [
+            {
+              "rva": 132725,
+              "bytes": "8bc2",
+              "asm": "mov eax, edx"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 132721,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 132724,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 133561,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 133551,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133556,
+            "window_bytes": "b97c09fd77",
+            "relocations": [
+              133557
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133437,
+            "window_bytes": "8bc3",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133566,
+            "window_bytes": "e97affffff",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            133437
+          ],
+          "instructions": [
+            {
+              "rva": 133437,
+              "bytes": "8bc3",
+              "asm": "mov eax, ebx"
+            },
+            {
+              "rva": 133566,
+              "bytes": "e97affffff",
+              "asm": "jmp 0x2093d"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 133562,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 133565,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 133931,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 133921,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133926,
+            "window_bytes": "b91809fd77",
+            "relocations": [
+              133927
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 133936,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            133936
+          ],
+          "instructions": [
+            {
+              "rva": 133936,
+              "bytes": "b801000000",
+              "asm": "mov eax, 1"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 133932,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 133935,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 134295,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 134285,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 134290,
+            "window_bytes": "b95809fd77",
+            "relocations": [
+              134291
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 134300,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            134300
+          ],
+          "instructions": [
+            {
+              "rva": 134300,
+              "bytes": "b8ffffffff",
+              "asm": "mov eax, 0xffffffff"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 134296,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 134299,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 188617,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 188609,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 188614,
+            "window_bytes": "8b4df4",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 188622,
+            "window_bytes": "8bc7",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            188622
+          ],
+          "instructions": [
+            {
+              "rva": 188622,
+              "bytes": "8bc7",
+              "asm": "mov eax, edi"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 188618,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 188621,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 190270,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 190262,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 190267,
+            "window_bytes": "8b4db4",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 190275,
+            "window_bytes": "8bc7",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            190275
+          ],
+          "instructions": [
+            {
+              "rva": 190275,
+              "bytes": "8bc7",
+              "asm": "mov eax, edi"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 190271,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 190274,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 208461,
+        "window_bytes": "f00fc10140",
+        "replacement_bytes": "f03e010190",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 208451,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 208456,
+            "window_bytes": "b99c01fd77",
+            "relocations": [
+              208457
+            ],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 208466,
+            "window_bytes": "b801000000",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 1,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            208466
+          ],
+          "instructions": [
+            {
+              "rva": 208466,
+              "bytes": "b801000000",
+              "asm": "mov eax, 1"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 208462,
+            "before": "0fc1",
+            "after": "3e01"
+          },
+          {
+            "rva": 208465,
+            "before": "40",
+            "after": "90"
+          }
+        ]
+      },
+      {
+        "rva": 209195,
+        "window_bytes": "f00fc10148",
+        "replacement_bytes": "f0832901f5",
+        "window_size": 5,
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [
+          {
+            "rva": 209187,
+            "window_bytes": "b8ffffffff",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 209192,
+            "window_bytes": "8b4dd4",
+            "relocations": [],
+            "original_base": 2012741632
+          },
+          {
+            "rva": 209200,
+            "window_bytes": "8d849eb4000000",
+            "relocations": [],
+            "original_base": 2012741632
+          }
+        ],
+        "kind": "discarded_incdec",
+        "delta": 4294967295,
+        "source_register": "eax",
+        "memory": {
+          "kind": "mem",
+          "base": "ecx",
+          "index": "",
+          "scale": 1,
+          "disp": 0,
+          "width": 4,
+          "segment": ""
+        },
+        "proof": {
+          "proved": true,
+          "kind": "all_paths_nonfaulting_full_kill",
+          "source_register": "eax",
+          "kill_rvas": [
+            209200
+          ],
+          "instructions": [
+            {
+              "rva": 209200,
+              "bytes": "8d849eb4000000",
+              "asm": "lea eax, [esi + ebx*4 + 0xb4]"
+            }
+          ],
+          "reasons": []
+        },
+        "patches": [
+          {
+            "rva": 209196,
+            "before": "0fc1",
+            "after": "8329"
+          },
+          {
+            "rva": 209199,
+            "before": "48",
+            "after": "f5"
+          }
+        ]
+      },
+      {
+        "rva": 241136,
+        "size": 5,
+        "bytes": "8bc10fc8c3",
+        "window_bytes": "8bc10fc8c3",
+        "window_size": 5,
+        "op": "bswap",
+        "function_template": "RtlUlongByteSwap",
+        "thunk_rva": 509712,
+        "thunk_bytes": "89c89c86e0c1c01086e09dc3",
+        "optimized_instruction_rvas": [
+          241138
+        ],
+        "calling_convention": "Exact original register ABI / near RET",
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [],
+        "kind": "bswap_function",
+        "replacement_bytes": "e91b190400",
+        "patches": [
+          {
+            "rva": 241136,
+            "before": "8bc10fc8c3",
+            "after": "e91b190400"
+          }
+        ]
+      },
+      {
+        "rva": 241152,
+        "size": 9,
+        "bytes": "8bd08bc10fca0fc8c3",
+        "window_bytes": "8bd08bc10fca0fc8c3",
+        "window_size": 9,
+        "op": "bswap",
+        "function_template": "RtlUlonglongByteSwap",
+        "thunk_rva": 509728,
+        "thunk_bytes": "89c289c89c86f2c1c21086f286e0c1c01086e09dc3",
+        "optimized_instruction_rvas": [
+          241156,
+          241158
+        ],
+        "calling_convention": "Exact original register ABI / near RET",
+        "original_base": 2012741632,
+        "relocations": [],
+        "extra_guards": [],
+        "kind": "bswap_function",
+        "replacement_bytes": "e91b19040090909090",
+        "patches": [
+          {
+            "rva": 241152,
+            "before": "8bd08bc10fca0fc8c3",
+            "after": "e91b19040090909090"
+          }
+        ]
+      }
+    ],
+    "image_size": 516096,
+    "checksum": 527294,
+    "hook_rva": 32840,
+    "original_prefix": "8d44241089442404",
+    "probe_after_popfd_rva": 509831,
+    "ntprotect_rva": 34780,
+    "mode_rva": 509756,
+    "selector_rva": 509776
+  },
+  "kernel_changed": false,
+  "NTDLL_changed": false,
+  "sites": 8,
+  "NOPs_eliminated": 6,
+  "bytes_reused": 12,
+  "helpers_reintegrated": 0,
+  "trampolines_eliminated": 0,
+  "CPU_selection": "Once per process/module, existing NTDLL family-3 mode and UP check; original bytes on 486 and above",
+  "original_versions_preserved": true,
+  "VM_modified": false,
+  "live_Windows_boot_tested": false,
+  "rejected_slow_encoding": "67H-prefixed CALL, measured approximately 0.9 clocks slower than CALL+NOP; never applied",
+  "tests": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\reuse-v43\\tests.json",
+  "selector_reservation_bytes_reused": 4241,
+  "total_file_bytes_smaller_than_v42": 5632,
+  "extra_hot_path_branches": 0,
+  "helpers_consolidated": 0,
+  "operation_trampolines_eliminated": 0,
+  "module_selection_RVAs_unchanged": true,
+  "original_486_routes_retained": true
+}

@@ -1,0 +1,26 @@
+Private invisible 86Box process 5388
+Invisible checkpoint intel-dx2-66 30 seconds; [] bugcheck ['0x0']
+Invisible checkpoint intel-dx2-66 60 seconds; [] bugcheck ['0x0']
+{
+  "bugcheck": [
+    "0x0"
+  ],
+  "processes": [],
+  "benchmark_marker": "0x0",
+  "completed_cases": 0,
+  "reset_EDX_signature": "0x0",
+  "exception_cases": [],
+  "fatal_CR2": "0x0",
+  "engine": "86Box 5.2",
+  "cpu": "intel-dx2-66",
+  "invisible": true,
+  "private_desktop_never_activated": true,
+  "gui_input_used": false,
+  "host_screenshots_used": false,
+  "stopped_snapshot": false,
+  "pid": 5388,
+  "elapsed_seconds": 60,
+  "logon_subsystem_started_at_seconds": null,
+  "first_capture_not_before_seconds": 0,
+  "logon_subsystem_observed_seconds": 0
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\observe_video_v67.py", line 12, in <module>
+    target.OUT=OUT;target.main(int(sys.argv[2]))
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\inspect_historical_video_v66.py", line 16, in main
+    raw=probe.read(h,region.BaseAddress,region.RegionSize);scanned+=len(raw)
+  File "C:\Users\user\Downloads\nt4-386-audit\probe_private_guest_v14.py", line 24, in read
+    if not k.ReadProcessMemory(handle,address,buf,size,C.byref(actual)):raise C.WinError(C.get_last_error())
+                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [WinError 299] Solo se completó una parte de una solicitud ReadProcessMemory o WriteProcessMemory.

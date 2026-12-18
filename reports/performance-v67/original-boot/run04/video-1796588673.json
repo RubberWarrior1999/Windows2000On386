@@ -1,0 +1,72 @@
+{
+  "owner": {
+    "pid": 26736,
+    "desktop": "W2KV67MSVCRT5044012e81ee48f1bcc6b12e32f86237",
+    "executable": "C:\\Users\\user\\Downloads\\nt4-386-audit\\emulator52\\86Box.exe",
+    "slot": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm"
+  },
+  "exe_SHA256": "3ad763a69d9bd190266c3c9cc33e67e7e0683dafb4f19a32fb30fce466b9c1f9",
+  "video_SHA256": "d37616089b5c7e6af60d8878d35ff930d18944a2d9d1977e9bba32f3bd3b5c1e",
+  "VRAM_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run04\\video-1796588673.VRAM.gz",
+  "device": {
+    "object": 2179627403888,
+    "vram": 2179627441792,
+    "max": 262144,
+    "mask": 262143,
+    "backpointer_offsets": [
+      104
+    ],
+    "callbacks": [
+      [
+        40,
+        140700882680944
+      ],
+      [
+        64,
+        140700882690016
+      ]
+    ],
+    "field_offsets": {
+      "max": 392,
+      "mask": 396,
+      "vram": 4784
+    }
+  },
+  "planes": [
+    {
+      "stride": 8,
+      "start": 0,
+      "lines": [
+        "Disk I/O error: Status = 00000001",
+        "  multi(0)disk(0)rdisk(0)partition(1)\\WINNT.1\\System32\\V66KRNL.EXE",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "CPU_prefix": "792a4d80e3af0200cbf40000fea00900d0ff0500d4ff0500cbf40000c80040800000000000000000d4d1ea7df77f0000dcff050003000000cbf40000782a4d8001000000b3173000b317300000030000000000000203040000000000d471000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff9bcf080000000000ffffffff0000000000000000ffffffff93cf100000000000ffffffff0000000000000000ffffffff93cf100000000000ffffffff0000000000000000ffffffff93cf100000000000ffffffff0000000000030000ffff0000e210300000000000ffff00000100000000000000ffff0000e210000000000000ffff000001000000f1ffffff8600000000000300000000000000000000000000000000000000000000000000",
+  "guest_memory_written": false,
+  "GUI_activated": false,
+  "layout_scope": "Runtime structural qualification; geometry and palette remain diagnostic pending exact binary derivation"
+}

@@ -1,0 +1,33 @@
+{
+  "status": "FUNCTIONAL_AND_ONE_STEP_DEBUG_PASS_HOST_NATIVE_CERTIFICATE_INCOMPLETE",
+  "functional_analysis_SHA256": "0b60d6401a47b0e9c907c0c5a572be4f1ced25ef60c3caa930454a1a0cdb26a3",
+  "host_result_SHA256": "8b4565aa5b36d209f68836f19df799e443ee7e09fc1376dd915cf727cdff7852",
+  "journal_complete_236_records_114_calls": true,
+  "all_three_variants_pass": true,
+  "post_close_volume_clean": true,
+  "system_DLLs_unchanged": true,
+  "recorded_HALT_samples": [
+    {
+      "unix": 1796882368.0817204,
+      "CPU_PC": 2147904397,
+      "CS_base": 0,
+      "CR0": 4294705137,
+      "IF_enabled": false,
+      "VM": false,
+      "CS_selector": 8,
+      "CR3": 8523776,
+      "linear_PC": 2147904397,
+      "PC_bytes": "f4c3cc833d88b506800056743a0fb605",
+      "kernel_HLT": true,
+      "WIN32K_directory_record": "57494e33324b2020535953201800b3a5283e8a5d0000b3a5283e5d3a102f1900",
+      "WIN32K_file_bytes": 1650448
+    }
+  ],
+  "missing_native_evidence": [
+    "Qualified VGA object/VRAM and safe-poweroff phrase",
+    "Three separately archived native-certificate samples and zero-bugcheck checks"
+  ],
+  "error_chain": "Initial VGA scan aborted with host WinError299. No video metadata was produced; native qualifier later indexed an empty video list. Owned VM closed normally after HLT observation; original result is retained as INCOMPLETE.",
+  "no_retroactive_native_certificate": true,
+  "next": "Archive this exact disk, repair the observer and perform a short original-only native confirmation on the same volume; do not repeat accepted arithmetic cases."
+}

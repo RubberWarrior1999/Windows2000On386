@@ -1,0 +1,24 @@
+{
+  "experiment": "reference-stress",
+  "before_disk": {
+    "FAT_entry1": 65535,
+    "boot25": 0,
+    "latest6005": 74,
+    "latest6006": 75,
+    "events_complete": true
+  },
+  "slot": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm",
+  "disk_SHA256_before": "3b2cf56dd3ba02a174deac36cf191e6328fb6b01eb1be4f7dcf5360428ae57bd",
+  "required_checkpoints": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "observer_only": true,
+  "quiet_measurement_file": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run14\\measurement-quiet.json",
+  "memory_bytes": 134217728,
+  "WIN32K_repair_reference": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\win32k-length-repair.json",
+  "config_SHA256": "d17db5c837d642d5e023818d3b921e22f5bd5c866b563dc6507d9ea4ff43f8d0",
+  "no_large_capture_inside_timing": true
+}

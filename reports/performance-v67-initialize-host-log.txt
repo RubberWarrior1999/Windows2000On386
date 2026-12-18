@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\initialize_v67.py", line 24, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\user\Downloads\win2000-386-plan\initialize_v67.py", line 10, in main
+    check=qualify(BASE/'disk.img',REFERENCE_SHA);(OUT/'reference-gate.json').write_text(json.dumps(check,indent=2));assert check['status']=='PASS_REFERENCE_GATES'
+                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

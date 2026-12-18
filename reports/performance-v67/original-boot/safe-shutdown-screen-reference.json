@@ -1,0 +1,13 @@
+{
+  "source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\run06\\watch-1796571681.VRAM.gz",
+  "source_SHA256": "d8ddb582c5750924f198a6bae48b5db183874470d253be2725da9700340ecee0",
+  "VRAM_SHA256": "2767ce987556ab0151eb13ca850125c1ee5df6b767e9cad75bc8bef65f80c2aa",
+  "region": {
+    "x": 200,
+    "y": 278,
+    "width": 248,
+    "height": 18
+  },
+  "phrase_region_SHA256": "724399caf17e8aeff7148a198f5954524c26570a03031da4483e0256198ab543",
+  "qualification": "Visually reviewed native Windows2000 It is now safe to turn off your computer screen; same fixed640x480 VGA profile"
+}

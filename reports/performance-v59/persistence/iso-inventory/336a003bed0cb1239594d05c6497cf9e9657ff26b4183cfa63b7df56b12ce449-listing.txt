@@ -1,0 +1,10 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\336a003bed0cb1239594d05c6497cf9e9657ff26b4183cfa63b7df56b12ce449-aub4a4~1.cab: d3dx9_42.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\336a003bed0cb1239594d05c6497cf9e9657ff26b4183cfa63b7df56b12ce449-aub4a4~1.cab: d3dx9_42_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\336a003bed0cb1239594d05c6497cf9e9657ff26b4183cfa63b7df56b12ce449-aub4a4~1.cab: d3dx9_42_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\336a003bed0cb1239594d05c6497cf9e9657ff26b4183cfa63b7df56b12ce449-aub4a4~1.cab: d3dx9_42_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\336a003bed0cb1239594d05c6497cf9e9657ff26b4183cfa63b7df56b12ce449-aub4a4~1.cab: AUG2009_d3dx9_42_x86.inf
+
+5 total de archivos.

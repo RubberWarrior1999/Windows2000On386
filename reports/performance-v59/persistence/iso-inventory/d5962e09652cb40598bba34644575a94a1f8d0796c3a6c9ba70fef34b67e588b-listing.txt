@@ -1,0 +1,33 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_adsiisex.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_aqadmin.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_aqueue.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_cdonts.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_dt_ctrl.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_fcachdll.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_mailmsg.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_msvcp50.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_ntfsdrct.h
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_ntfsdrct.ini
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_ntfsdrv.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_regtrace.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_rwnh.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_scripto.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_seo.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_seos.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtp.mib
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpadm.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpapi.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpctrs.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpctrs.h
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpctrs.ini
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpmib.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpsnap.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpsvc.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_snprfdll.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpsnap.cnt
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d5962e09652cb40598bba34644575a94a1f8d0796c3a6c9ba70fef34b67e588b-ims.cab: smtp_smtpsnap.hlp
+
+28 total de archivos.

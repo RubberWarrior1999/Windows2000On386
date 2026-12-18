@@ -1,0 +1,66 @@
+Windows 2000 en 386 - iteracion 9
+
+Dos cambios solicitados, conservando CPU real familia 3 y configuracion:
+
+1. WIN32K: 48 sitios exactos (43 XADD, 2 CMPXCHG, 3 BSWAP) del binario
+instalado, igual al extraido de UNIPROC. SHA256:
+414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92.
+Incluye LOCK XADD [ECX],EAX en RVA 73D63, el fallo inicial de v8.
+Se adapta el metodo de NT4 v8: localizar la base real en la lista de
+modulos y comprobar nombre, checksum, tamano, RVA y bytes. Se conservan
+permisos de pagina, RAM, flags, atomicidad en un solo 386 y #PF nativo.
+No se copian offsets ni binarios de NT4 y no se modifica ese proyecto.
+
+2. CR4 diagnostico: desvios directos en dos lecturas por kernel.
+UP: RVA 21668 (consulta PAE del encabezado de volcado) y 30B8F
+(guardar estado de control). MP: 2289E y 32A07 respectivamente.
+El desvio guarda EFLAGS, consulta KPCR CpuType y devuelve EAX=0 solo
+si la familia es 3. Para las otras familias ejecuta MOV EAX,CR4.
+Restaura EFLAGS, efectua la escritura original del valor leido y
+retoma el flujo original. No usa el manejador #UD para evitar una
+excepcion recursiva al diagnosticar un fallo.
+La lectura de guardar estado ya tenia una guarda de capacidades, que
+se conserva; la nueva guarda de familia es adicional. Ocho lecturas
+operativas y trece escrituras CR4 por kernel quedan intactas.
+
+Validacion: 14484 casos de shim (incluye todos los sitios WIN32K a
+base A0000000 y el operando FF0AD488 del fallo) y 1024 casos CR4.
+CR4 probado en familias 3/4/5/6, dos bases de kernel, varios valores
+y banderas (incluyendo IF=0); comprueba cero accesos CR4 en 386, registros, EFLAGS,
+pila, valor guardado, ruta de retorno y CR4 inalterado. Todo aprobado.
+Informes: iteration9-shim-tests.json e iteration9-cr4-tests.json.
+
+UP SHA256: 74819d7b6c0350a29fed37717987c31f9cdef8810d4168a580223460264cc1b5
+MP SHA256: 1f653d17f99102f141f580a6b003cb9fac51b75845d9f619c9bf0b824a23fe79
+ISO SHA256: 6b2f992fa7ea5f6e267c1ec204996c7bdf22038c514522362b840d697d08bd70
+Se verificaron ambos namespaces, CAB, cargador y payloads preservados.
+
+VM v9: copia offline de v8. Comparacion completa de ambos discos
+principales confirma que solo cambiaron 231946 bytes del archivo
+WINNT.1/SYSTEM32/NTOSKRNL.EXE. WIN32K y KSecDD originales preservados.
+BOOT.INI, logotipo, CPU Am386DX40, 387, 32 MiB y particion 2 GiB se
+conservan. Se conecta ISO v9 y se mantiene v8 como respaldo.
+Prueba real pendiente al crear este documento.
+
+Validacion residente inicial: PID 23280, CPU familia 3 y un
+procesador. Shim completo identico y ambos desvios CR4 comprobados
+en la memoria de la VM. 565 XADD, 194 CMPXCHG, 726 INVLPG, sin
+rechazos #UD, #PF sinteticos ni bugcheck. UI muestra el logotipo.
+La llegada al punto WIN32K previo y la fase grafica aun no estan
+confirmadas. Monitor de solo lectura activo por 3600 s, con captura
+al detectar #UD desconocido, bucle #PF o bugcheck, o al terminar.
+El monitor registra; no realiza correcciones automaticamente.
+Ver iteration9-resident-shim-up.json y v9-installed-watch-23280.
+
+El usuario observo Setup is being restarted tras completarse la
+barra. Captura posterior muestra STOP C0000135, Unable To Locate DLL
+WINSRV. El archivo WINSRV.DLL SI existe en WINNT.1/SYSTEM32.
+El monitor habia capturado el primer #UD a los 687.74 s: KERNEL32 UP
+7C57B609, CMPXCHG [ECX],EDX (0F B1 11). La cobertura actual contiene
+la variante MP LOCK CMPXCHG en 7C57B608 (F0 0F B1 11).
+Variante UP instalada coincide con expanded/uniproc/kernel32.dll.
+Debe corregirse esa cobertura y validar si resuelve la carga WINSRV;
+no se afirma todavia una causalidad completa. El bugcheck actual
+conserva C0000135, con un solo #UD desconocido y sin fallo CR4 extra.
+Informes: v9-setup-restarted-23280/setup-restart-analysis.json.
+VM sin reiniciar durante este diagnostico.

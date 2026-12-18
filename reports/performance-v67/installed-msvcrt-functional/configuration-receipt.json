@@ -1,0 +1,30 @@
+{
+  "before_text_SHA256": "eee42ec307aad8f45d97cdaa8919e0193bbb09332b91e40c97562655f99f7aac",
+  "after_file_SHA256": "bdb692a0ac924c8e274f864832c4eb41ae7a47e4e7fd9046543d1d731e475422",
+  "changed_keys": [
+    "Machine.cpu_waitstates"
+  ],
+  "before_default": 0,
+  "after": 1,
+  "disk_SHA256_unchanged": "3bc37af99a993796d3897c5a3058d87fd8be702fff797fd94741fbe540b623dc",
+  "emulator_SHA256": "3ad763a69d9bd190266c3c9cc33e67e7e0683dafb4f19a32fb30fce466b9c1f9",
+  "emulator_binary_modified": false,
+  "kernel_and_HAL_modified": false,
+  "performance_profile_host_gate": {
+    "selected": "86box52-precomputed",
+    "experimental_components_allowed": true,
+    "reason": "Exact local86Box5.2 interpreter and CPU configuration match the completed tests",
+    "diagnostic_exception_allowed": true,
+    "Windows_D1_identification_used_as_evidence": false,
+    "physical_hardware_qualified": false,
+    "integration_permission_transferred_to_other_projects": false,
+    "scope": "Component selection plan only; no ISO, disk, installation or production promotion is performed"
+  },
+  "profile_gate_is_not_a_new_kernel_selection": true,
+  "intended_prediction": "Use the run16-qualified waitstate profile; the functional follow-up makes no new calibration or profitability claim",
+  "global_optimization_admitted": false,
+  "measurement_profile_qualification": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run16\\waitstate-control-binding-audit.json",
+  "measurement_profile_qualification_SHA256": "73bc70708351c8beee27ef4a823824871c5cd0035a4907c8c51000ba6720180c",
+  "canonical_reference_configuration_not_changed": true,
+  "scope": "Consumer-specific follow-up on the qualified memory-timing profile, not baseline promotion"
+}

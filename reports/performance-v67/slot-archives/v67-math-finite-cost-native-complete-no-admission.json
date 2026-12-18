@@ -1,0 +1,137 @@
+{
+  "label": "v67-math-finite-cost-native-complete-no-admission",
+  "disk_SHA256": "ddcb2dd394ee345bb1fb4671b6e0093c017f2835f21fe0dd633a316a06a65a76",
+  "manifest": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\v67-math-finite-cost-native-complete-no-admission-disk-CAS.json",
+  "manifest_SHA256": "babd8dbbf2242da8ffd936c52447f16e6dc6076053b2df4ba07dbfb33ccee036",
+  "sidecars": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\slot-archives\\v67-math-finite-cost-native-complete-no-admission-sidecars.zip",
+  "sidecar_SHA256": "9cddaa96dabb66ea30cc3ad38c44ff835f702a84999e52cbd0e9566e8f70e56b",
+  "sidecar_files": [
+    {
+      "name": "86box.cfg",
+      "SHA256": "a6d56492a89e75ebc0b5ee9b5257925988683c268d0b3689e3b0d0fc8b73cb35"
+    },
+    {
+      "name": "nvr/486sp3g.bin",
+      "SHA256": "63c8a7cbb21c0d9d3e1799ec7453fac3cfbb31feef31140c93c03ef58833fcc6"
+    },
+    {
+      "name": "nvr/486sp3g.nvr",
+      "SHA256": "28d18a0e5cc26422603166db974bb0a9d1ef5955c21d36d51707918b7be70454"
+    },
+    {
+      "name": "nvr/6gxu.bin",
+      "SHA256": "d712d6894034a0581989e321b46d20e41a82cadae6fe04285585dc6c6dcd452c"
+    },
+    {
+      "name": "nvr/6gxu.nvr",
+      "SHA256": "2616a14089163a1d9d127c09711a523a73d508f69b0bd7f7b52f1e797490c401"
+    },
+    {
+      "name": "nvr/ami495.nvr",
+      "SHA256": "63d01b3581dc6427deb2f9ea34aab054d0070c35b15466d62c374af3fea9fa3d"
+    },
+    {
+      "name": "nvr/ap61.bin",
+      "SHA256": "90eb65c61a5ae04498cc7c15a23f0f5f1f54cf8393f769d4a1214ee4fee3d056"
+    },
+    {
+      "name": "nvr/ap61.nvr",
+      "SHA256": "d1bc7d1f644e4a9635c4eb571b90e571776b01ec91c30f16b332340482db7ef1"
+    },
+    {
+      "name": "nvr/asus386.nvr",
+      "SHA256": "ad7510d1f67db77e7e7d2be807344067f5567c464078955a26d57321f902e829"
+    },
+    {
+      "name": "nvr/atc1762.nvr",
+      "SHA256": "3f8aa7c3ea7a60d5dfc853da3bf6d05d4e629c7c5c695a571a2c41cc20c6c3b5"
+    },
+    {
+      "name": "nvr/c747.nvr",
+      "SHA256": "ef540b4adef9204660ae3f3dafc0e3f1f7d657904946882d0c4adc7f25663259"
+    },
+    {
+      "name": "nvr/exp4349.nvr",
+      "SHA256": "7ab542c55cff216d00adcf5e918a64c095a1307538268d0291a23cc8811db2ef"
+    },
+    {
+      "name": "nvr/m5ata.nvr",
+      "SHA256": "5b032d37bcd25ad5799f832d7e904b3c7bda0127e047d5af9603eda4af0280cf"
+    },
+    {
+      "name": "nvr/mb600n.bin",
+      "SHA256": "79fb2b0389ef2102808012282aac04d4436d5b6bf7d02dc3ecf3e1fac303617b"
+    },
+    {
+      "name": "nvr/mb600n.nvr",
+      "SHA256": "8830e731d864a5d8bca6d04b6f788de81931a21389393ec3a897db6b82b48cbe"
+    },
+    {
+      "name": "nvr/mr495.nvr",
+      "SHA256": "2d77f6151dd11457f0e526c8751bb09b2ffa879c229f267a2cf8ce34798c2d98"
+    },
+    {
+      "name": "nvr/ncr53c810_0.nvr",
+      "SHA256": "e5a00aa9991ac8a5ee3109844d84a55583bd20572ad3ffcd42792f3c36b183ad"
+    },
+    {
+      "name": "nvr/p54tp4xe.bin",
+      "SHA256": "6fc97cfab4c4d4069457612672db2032020b11c6044a694e5ad180ce1529727c"
+    },
+    {
+      "name": "nvr/p54tp4xe.nvr",
+      "SHA256": "e41968f8c9061de08d1148676611daf6cfac9e7f81e2982a521f3ec0125e2817"
+    },
+    {
+      "name": "nvr/p5a.bin",
+      "SHA256": "97879575c3980c594634d28f3c29a17262531d190da9afcf1f1f81950baae6d3"
+    },
+    {
+      "name": "nvr/p5a.nvr",
+      "SHA256": "7d6b144900f7c0336d1d1ba676ae5db14e9b5b72dc73247d3f53b97f0afde08d"
+    },
+    {
+      "name": "nvr/p6bat.bin",
+      "SHA256": "3574895154f9b67c275d29d1ccd4afc124c96bff1d896f3be89ffec251c987f3"
+    },
+    {
+      "name": "nvr/p6bat.nvr",
+      "SHA256": "29c0b2ae96d3fdfcbd5cef1f2cad801a6de1fbad76a24b3df5be8874ebe9b583"
+    },
+    {
+      "name": "nvr/prosignias31x_bx.bin",
+      "SHA256": "ea00be3b6c37f0dd0e1a60cea6a58b2fe9711e75c6dabef000d243d863db6a21"
+    },
+    {
+      "name": "nvr/prosignias31x_bx.nvr",
+      "SHA256": "248b3c237f143b3b21b9383133413e560f5477be45556adc239ac25de5e038a8"
+    },
+    {
+      "name": "nvr/s370slm.bin",
+      "SHA256": "ad8866f475e0c8873dbfcf1a1904a0ef0f210618bb6924cdd1d6b307dd746546"
+    },
+    {
+      "name": "nvr/s370slm.nvr",
+      "SHA256": "7568ca58a1376aadfdab3eb0e3aff2b81376414a4afd8d9f442f3a45b15f9bfb"
+    },
+    {
+      "name": "nvr/v12p.bin",
+      "SHA256": "6331aece2ea3081cd44df9526f56670622c8754915d0974362662ea46e057b3e"
+    },
+    {
+      "name": "nvr/v12p.nvr",
+      "SHA256": "34c61b665ffa82da6be8f1d1f2eef0055bc90e4ba894a5791e7484559f132143"
+    },
+    {
+      "name": "nvr/vpc2007.bin",
+      "SHA256": "970617b6e5ccaf2aa9353ac42c77805254a8d2d43dea48f878e56a7a21676915"
+    },
+    {
+      "name": "nvr/vpc2007.nvr",
+      "SHA256": "967a634f6289e51bf59d8e7c07ca18ccf53060c7101fff659f05dda927aee481"
+    }
+  ],
+  "new_compressed_bytes": 17986758,
+  "roundtrip_verified": true,
+  "additional_full_RAW_created": false
+}

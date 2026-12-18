@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\archive_private_slot_v66.py", line 29, in <module>
+    if __name__=='__main__':main(sys.argv[1])
+                            ~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\archive_private_slot_v66.py", line 19, in main
+    for row in rows:assert hashlib.sha256(z.read(row['name'])).hexdigest()==row['SHA256']
+                                          ~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\zipfile\__init__.py", line 1690, in read
+    with self.open(name, "r", pwd) as fp:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\zipfile\__init__.py", line 1727, in open
+    zinfo = self.getinfo(name)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\zipfile\__init__.py", line 1655, in getinfo
+    raise KeyError(
+        'There is no item named %r in the archive' % name)
+KeyError: "There is no item named 'nvr\\\\486sp3g.nvr' in the archive"

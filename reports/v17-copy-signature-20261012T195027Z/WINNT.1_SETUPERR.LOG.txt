@@ -1,0 +1,114 @@
+Error:
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+
+***
+
+Error:
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+
+***
+
+Error:
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+
+***
+
+Error:
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+
+***
+
+Error:
+Setup encountered the following unhandled exception:
+
+Exception c000001e at address 70AAB2DD with the following parameters: 00000000 00000000
+
+***
+
+Error:
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+
+***
+
+Error:
+Setup encountered an error while trying to set system security.
+
+An exception occurred in the service when handling the control request.
+
+
+
+***
+
+Error:
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+
+***
+
+Error:
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+
+***
+
+Error:
+
+The signature for E:\I386\DTCSETUP.CAT is invalid.  The error code is 800b0110.
+
+The certificate is not valid for the requested usage.
+
+
+***
+
+Error:
+Sub-component Distributed Transaction Coordinator raised an exception while processing the OC_COMPLETE_INSTALLATION setup message. 
+..\cdtccore.cpp (line 611) 
+Error Code = 0xc000001e 
+
+The DTC service could not be installed.
+
+***
+
+Error:
+Sub-component COM+ raised an exception while processing the OC_COMPLETE_INSTALLATION setup message. 
+..\csetuputil.cpp (line 5468) 
+Error Code = 0x80080005 
+
+Server execution failed
+Setup was unable to populate the 'LocalComputer' collection.
+
+***
+
+Error:
+Setup could not register the OLE Control D:\WINNT.1\system32\ir41_32.ax because of the following error:
+DllRegisterServer returned error 2147942414 (8007000e).
+
+
+***
+

@@ -1,0 +1,11 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d1347b929ad4154655c418f8eb1cd6078cab45738a3ee54527ca1f61a053a77b-no00f6~1.cab: d3dx10_40.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d1347b929ad4154655c418f8eb1cd6078cab45738a3ee54527ca1f61a053a77b-no00f6~1.cab: D3DCompiler_40.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d1347b929ad4154655c418f8eb1cd6078cab45738a3ee54527ca1f61a053a77b-no00f6~1.cab: d3dx10_40_x86.cat
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d1347b929ad4154655c418f8eb1cd6078cab45738a3ee54527ca1f61a053a77b-no00f6~1.cab: d3dx10_40_x86.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d1347b929ad4154655c418f8eb1cd6078cab45738a3ee54527ca1f61a053a77b-no00f6~1.cab: d3dx10_40_x86_xp.inf
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\d1347b929ad4154655c418f8eb1cd6078cab45738a3ee54527ca1f61a053a77b-no00f6~1.cab: Nov2008_d3dx10_40_x86.inf
+
+6 total de archivos.

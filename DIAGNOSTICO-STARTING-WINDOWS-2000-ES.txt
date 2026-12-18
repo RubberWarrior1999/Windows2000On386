@@ -1,0 +1,75 @@
+Diagnóstico de la iteración 1 — 7 de octubre de 2026
+
+RESULTADO
+
+El parche de SETUPLDR permite llegar al kernel. El kernel vuelve a rechazar el
+386 y llama a KeBugCheckEx(0x5D, 0x386, 0, 0, 0). El código 0x5D corresponde
+a UNSUPPORTED_PROCESSOR. No se llega a mostrar esa pantalla de error: la RAM
+contiene evidencias de excepciones posteriores y corrupción de código por pila.
+El invitado termina ejecutando HLT en 0x8046AFE0 y la pantalla conserva
+"Setup is starting Windows 2000".
+
+EVIDENCIA DEL ARRANQUE REAL
+
+Se examinó únicamente mediante lecturas la memoria del proceso privado de
+86Box 5.2 build 8000, PID 14476. No se escribió en RAM del emulador/invitado,
+ni se inyectó código. No se reinició la VM ni se cambió la ISO durante el diagnóstico.
+
+Dos sesiones separadas por 372.96 segundos contienen 48 muestras de CPU:
+ todas tienen EIP = ESP = 0x8046AFE0 y los mismos registros;
+ las dos imágenes completas de RAM de 32 MiB tienen el mismo SHA256:
+ 9489adf7c0cc9dba1b2524098ab5f97793378f6dc9a7958b27fb6eec135f0fc6.
+Cada sesión también hizo una segunda lectura de toda la RAM con idéntico hash.
+86Box estaba ejecutándose, sin pausa, durante esas lecturas. La interfaz mostró
+la pantalla indicada y aproximadamente 100% de velocidad de emulación.
+
+Kernel identificado en esta fase: NTKRNLMP.EXE, base cargada 0x80400000.
+Fuente: expanded/ntkrnlmp.exe, versión 5.0.2195.7376.
+SHA256: 0475b4d13494a377af1cbcc6b3a9f20074460424a97c260766b1c8e1effc2c81.
+Que la máquina tenga una CPU no implica que Setup esté usando el archivo UP.
+Las direcciones virtuales se tradujeron con el directorio de páginas en 0x30000.
+
+La estructura PRCB en 0xFFDFF120 conserva tipo de CPU 3 en +0x18.
+La comprobación del kernel, verificada contra los bytes cargados en RAM, es:
+
+ RVA 0x15742A / VA 0x8055742A: CMP BYTE PTR [ESI+0x18], 3
+ RVA 0x15742E / VA 0x8055742E: JNE 0x8055743F   (75 0F)
+ RVA 0x157430: PUSH EBX; PUSH EBX; PUSH EBX
+ RVA 0x157433: PUSH 0x386
+ RVA 0x157438: PUSH 0x5D
+ RVA 0x15743A: CALL KeBugCheckEx
+
+La pila en VA 0x80475ED4 / físico 0x475ED4 conserva exactamente:
+ 0x8055743F, 0x5D, 0x386, 0, 0, 0.
+El primer valor es la dirección de retorno de esa llamada. Esto prueba que el
+rechazo se ejecutó en este arranque; no es solo un candidato de análisis estático.
+
+FALLOS POSTERIORES Y LÍMITES
+
+Los registros de excepción repetidos y la pila invadiendo código explican el
+estado final detenido. El byte F4 (HLT) en EIP es el byte bajo de la palabra
+0x8046AFF4 escrita en esa zona; el archivo original tiene otra instrucción allí.
+Hay muchas referencias a 0x80432A07, donde el archivo original lee CR4 durante
+el guardado de estado. Este es un candidato para explicar las excepciones
+secundarias; requiere una captura anterior para comprobar toda la secuencia.
+No se obtuvo una traza instrucción por instrucción de los fallos intermedios.
+
+SIGUIENTE ITERACIÓN PROPUESTA
+
+Evitar también la llamada de rechazo del kernel, conservando el tipo real de
+CPU 3. Para esta fuente exacta, el candidato es cambiar 75 0F por EB 0F en
+offset de archivo/RVA 0x15742E. NO está aplicado ni validado como solución.
+Preparar una ISO v2 separada y capturar la primera excepción al continuar;
+todavía deben resolverse las instrucciones y diferencias arquitectónicas del 386.
+Este diagnóstico no acredita compatibilidad del kernel ni una instalación completa.
+
+ARCHIVOS
+
+ reports/startup-diagnosis.json: datos y comprobaciones reproducibles.
+ reports/start-live-20261007/: primera RAM y muestras de CPU.
+ reports/start-confirm-20261007/: segunda RAM y muestras de CPU.
+ capture_startup.py: captura de lectura para el binario privado exacto.
+ analyze_startup.py --report: verifica evidencias y escribe el informe JSON.
+
+Referencia del significado del código 0x5D:
+https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x5d--unsupported-processor

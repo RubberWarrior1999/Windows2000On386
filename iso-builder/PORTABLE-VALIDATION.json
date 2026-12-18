@@ -1,0 +1,56 @@
+{
+  "format": "windows2000on386-portable-validation-v2",
+  "version": "1.0.0-experimental-single-iso",
+  "binary": {
+    "name": "Windows2000On386-ISO-Builder.exe",
+    "bytes": 16347689,
+    "sha256": "09ea348dd95597bb24ab255ee2ce53633c31e7216361f53d82a31c4d316215e2",
+    "platform": "Windows 10/11 x64",
+    "external_python_required": false
+  },
+  "patch_embedded": true,
+  "external_patch_package_required": false,
+  "required_GUI_inputs": [
+    "source_ISO"
+  ],
+  "default_output": "Downloads/Windows2000On386/ISO-date-unique/Windows2000On386.iso",
+  "input_untouched": true,
+  "unique_output_each_run": true,
+  "empty_failed_preflight_directories_removed_only_if_created_by_this_run": true,
+  "partial_results_preserved_on_cancel": true,
+  "portable_tests": {
+    "frozen": true,
+    "passed": 17,
+    "failures": 0,
+    "errors": 0,
+    "recipes_verified": 285,
+    "components": 296,
+    "external_python_removed_from_PATH": true,
+    "synthetic_auto_worker_and_GUI_flow_tested": true
+  },
+  "certified_engine_and_profile_unchanged": true,
+  "certified_core_file_hashes": {
+    "w2k386/engine.py": "bf65c9216bbf782944f4b8c678f534dc32b1f265783e3749b0a5be1c66653624",
+    "w2k386/media.py": "d9392a00d61f29f6ab2067e1bd43c289c1b7807bd573b0822311312c2c88fa53",
+    "w2k386/patching.py": "8ca1d2d1339997abfb19a7819e9ed01cc04ed1e28c7c120f663369207eb1487b",
+    "w2k386/recipe.py": "145fd01efd3f2050c75838faf03ea478ea7084114b5846c3775553760d1e2b95",
+    "w2k386/cabinet.py": "d19b01db012805aaa298b4076bdedb40c28e9b1a71960361498dc79deb2b2f55",
+    "w2k386/fdi.py": "c205b50fcc78a01a846ffa5f17b67424a1b5f086deb02b66203c40153c466aa7",
+    "w2k386/fixed_dates.py": "e90e25b504b26894654e1a839a9701bb340f2a9bd44200f7046bacceb00ddcad",
+    "profiles/w2k386.json": "fc0216a538dda491bd94e38180824e4677b5489bd7260056f30c74296baa0625"
+  },
+  "all_285_recipes_match_the_previous_profile": true,
+  "previous_full_Windows_media_validation": {
+    "source_sha256": "75ae5e4980e074377d3f0c2ab2e82dff0e3f80400da13c8e2d5a1479d2ccda1f",
+    "output_sha256": "f8000417914bef0d885c5a4f5f8026a293a22a53b4c07c7217db54c32eb8812e",
+    "output_bytes": 622114816,
+    "namespace_paths_verified": 13614,
+    "all_payloads_verified": true,
+    "original_NT_boot_image_exact": true,
+    "cabinet_members_verified": 3434
+  },
+  "full_Windows_media_build_repeated_for_UI_change": false,
+  "fresh_installation_certified": false,
+  "VM_started": false,
+  "new_full_VM_disk_copies": 0
+}

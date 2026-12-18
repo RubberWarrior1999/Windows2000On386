@@ -1,0 +1,14 @@
+{
+  "status": "QUIET_POLICY_SUPPORTED_BEFORE_LAUNCH",
+  "driver_SHA256": "82aa315ed8c8347fb5132d77ace18e6e01bb7868802314b5eb6f68fd93e276d9",
+  "prior_driver_source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run12\\driver-source.py",
+  "default_unchanged": [
+    2,
+    6
+  ],
+  "qualified_stability_quiet_checkpoint_phases": [],
+  "initial_consumer_acquisition_still_quiet": true,
+  "calibration_precedes_first_ready_phase": true,
+  "boot_video_enabled_after_phase1_and_during_native_restart": true,
+  "hardware_timing_not_changed": true
+}

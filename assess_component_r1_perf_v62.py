@@ -1,0 +1,6 @@
+import json
+from perf_storage_v59 import R,sha
+OUT=R/'reports/performance-v62';case=R/'reports/performance-v59/windows/v62-component-pilot';p=json.loads((case/'component.json').read_text());plan=json.loads((case/'plan.json').read_text());expected=plan['startup_change']['path'];unexpected=[x for x in p['system_binary_changes'] if x['path']!=expected]
+sfc=json.loads((OUT/'native-SFC-perf-v62-component-pilot-r2.json').read_text())
+report=dict(status='NO_COMPONENT_LOG_NOT_A_FUNCTIONAL_PASS_OR_CANDIDATE_REJECTION',raw_report_SHA256=sha(case/'component.json'),expected_startup_replacement=expected,unexpected_binary_changes=unexpected,all_existing_system_DLLs_unchanged=not unexpected,probe_execution_proved=False,SFC_initialization_flag=sfc['globals']['0x10a50'],SFC_code_fingerprints=dict(matches=sfc['matches'],differences=sfc['differences'],unavailable=sfc['unavailable']),long_load_after_SFC_initialization=False,clean_shutdown=False,writer_identified=False,scope='The raw before/after inventory includes the intentionally replaced startup executable. Its difference is not unexplained system-file drift. No result log means the component test is unproven; the loader control follows in separate copies.',production_promoted=False)
+(OUT/'component-pilot/assessment.json').write_text(json.dumps(report,indent=2));print(report['status'])

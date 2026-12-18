@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "optimization_policy_v55.json": "d3c5e1338222b617c25d3941b5de20c8e5948b419f2128568c6d2ce3e7f38dfd",
+    "perf_storage_objects_v59.py": "f80b98562898c703d5b2aeef0ca21d11cc6b4be86470828f819989de796c6d56",
+    "portable_arithmetic_proofs_v56.py": "ee0dff7604d894637caaa4eb06d567ea3e2c627448db3393cfb007009e1a2c26",
+    "recover_windows_v57x.py": "f0c49ccec3d7039e2bc16f2c0b16bb838eccecc2722e8e9a5ddd2883e2592b3f"
+  },
+  "measured_cycles": null,
+  "packages": {
+    "capstone": "5.0.7",
+    "pefile": "2024.8.26",
+    "unicorn": "2.1.4",
+    "z3": "5.4.1"
+  },
+  "pe_bytes_written": 0,
+  "proof_total": 22,
+  "raw_bytes_avoided_vs_naive_lowering": 15,
+  "result": "CONDITIONAL_IN_PLACE_49; EXPLICIT_53_TOO_LARGE",
+  "reusable_bytes": 0,
+  "source_sha256": "7fead7a1d6ec52d873ebb305a0976f369757514116ea7dc391ea041c5cdee257",
+  "total_events_per_variant": 23482,
+  "windows_integrated": false,
+  "windows_live_test": false
+}

@@ -1,0 +1,18 @@
+{
+  "independent_v43_stream_verified": true,
+  "archive_hashes": {
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v26.delta.gz": "b196609b74377d919bf58447765666edf62388e407728d80d56c0f6f8c2722a1",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v31.delta.gz": "910043024d7e14fb4ef1b7a6638eda1a7b61e72876e357f0c9bc061a95f523b7",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v32.delta.gz": "7cda51a3b1e841f1022f6f70b3d838167cd67f3e481eec0a82c87842b4bf689f",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v33.delta.gz": "5f79690e0002558793649e5bb57f16309a95514ff64bea54c881d9dfbc2123ca",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v34.delta.gz": "6ca26168081250e619309130f38395405f9291a8143d0ac3e551d6d1f2bbb282",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v35.delta.gz": "39cb31b020621fee63d25a0c97b8486563fac70f09a9770cd71bbdb5437e9171",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v38.delta.gz": "cc0ca3669f24a7078b202f025f811d0a3f270ecc78956f4823567182006bbacc",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v39.delta.gz": "d1dbb06c81ed294e1382f867b4b2ccd82473d46c824e18f8b93fc72caed53cec",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v40.delta.gz": "a089e69752101ab920ff22f38c1920b72bb71f7616564338438b5c93e417cd25",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v41.delta.gz": "5c9aa6fe8ecab2e33e46b4bb00b904375a90156db2b819a99f7453278dfaa71b",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\v42.delta.gz": "6cc95b77ec461bed8d88ec28bd1eb5170fb911cccb5bb796902d2628c18127c6",
+    "C:\\Users\\user\\Downloads\\win2000-386-plan\\documentation\\maintenance-20261203\\recovery\\base-v43.bin.gz": "1f445f49bbaf4616504ea03bb6dd0714c577f41ac32ef119b71c41301bae74e5"
+  },
+  "recovery_manifest_sha": "42955170ee54a6e33d1d2fb1dbdff42d33549e27e6f47fd94573144d152949a5"
+}

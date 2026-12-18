@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\win2000-386-plan\observe_video_v67.py", line 16, in <module>
+    target.OUT=OUT;target.main(int(sys.argv[2]),10800)
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\win2000-386-plan\watch_historical_boot_v66.py", line 35, in main
+    assert r.nt.NtSuspendProcess(h)==0;paused=True;raw=probe.read(h,base+layout['CPU_state_RVA'],432);d=lambda i:struct.unpack_from('<I',raw,i)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

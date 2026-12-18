@@ -1,0 +1,18 @@
+SHA-256 native-byte vectors PASS
+{"name": "ntoskrnl.exe", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": true, "passed": true, "bytes_read": 3854592}
+{"name": "ntkrnlmp.exe", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 3800384}
+{"name": "lsasrv.dll", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 513808}
+{"name": "syssetup.dll", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 509712}
+{"name": "sfc.dll", "mode": "whitelist_accept", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 111104}
+{"name": "LSASRV.DLL", "mode": "whitelist_accept", "load_base": "0x60000", "catalog": false, "passed": true, "bytes_read": 513808}
+{"name": "sfc.dll", "mode": "whitelist_accept", "load_base": "0x65000000", "catalog": true, "passed": true, "bytes_read": 111104}
+{"name": "lsasrv.dll", "mode": "wrong_size", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "open_failure", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "short_read", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 4095}
+{"name": "lsasrv.dll", "mode": "read_failure", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "wrong_action", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "native_success", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "lsasrv.dll", "mode": "tampered_file", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 513808}
+{"name": "lsasrv.dllx", "mode": "wrong_name", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 0}
+{"name": "sfc.dll", "mode": "tampered_self_hash", "load_base": "0x76980000", "catalog": false, "passed": true, "bytes_read": 102400}
+SFC compatibility policy tests PASS

@@ -1,0 +1,43 @@
+V67_HISTORICAL_VM_STARTED 22412
+V67_RUNNING 4 checkpoints [] owner None free_GB 330.35
+V67_RUNNING 64 checkpoints [] owner None free_GB 330.34
+V67_RUNNING 125 checkpoints [] owner None free_GB 330.33
+V67_RUNNING 185 checkpoints [] owner None free_GB 330.33
+V67_RUNNING 245 checkpoints [] owner None free_GB 330.32
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_RUNNING 305 checkpoints [] owner 744 free_GB 330.32
+V67_MSVCRT_CHECKPOINT 1 phase 6 failures 0
+V67_RUNNING 365 checkpoints [1] owner 744 free_GB 330.29
+V67_RUNNING 425 checkpoints [1] owner 744 free_GB 330.28
+V67_RUNNING 485 checkpoints [1] owner 744 free_GB 330.28
+V67_RUNNING 545 checkpoints [1] owner 744 free_GB 329.83
+V67_RUNNING 606 checkpoints [1] owner 744 free_GB 329.83
+V67_RUNNING 666 checkpoints [1] owner 744 free_GB 329.82
+V67_RUNNING 726 checkpoints [1] owner 744 free_GB 329.8
+V67_RUNNING 786 checkpoints [1] owner 744 free_GB 329.84
+V67_RUNNING 846 checkpoints [1] owner 744 free_GB 329.84
+V67_RUNNING 906 checkpoints [1] owner 744 free_GB 329.85
+V67_MSVCRT_CHECKPOINT 2 phase 1 failures 0
+V67_RUNNING 966 checkpoints [1, 2] owner 744 free_GB 329.81
+V67_MSVCRT_CHECKPOINT 3 phase 2 failures 0
+V67_NONRESIDENT_SAMPLE ValueError('Live page walk points outside configured RAM; process may be exiting or mapping changed')
+V67_RUNNING 1026 checkpoints [1, 2, 3] owner None free_GB 329.78
+V67_RUNNING 1087 checkpoints [1, 2, 3] owner None free_GB 329.78
+V67_RUNNING 1147 checkpoints [1, 2, 3] owner None free_GB 329.77
+V67_RUNNING 1207 checkpoints [1, 2, 3] owner None free_GB 329.76
+V67_RUNNING 1267 checkpoints [1, 2, 3] owner None free_GB 329.75
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_NONRESIDENT_SAMPLE ValueError('PTE nonresident')
+V67_RUNNING 1327 checkpoints [1, 2, 3] owner 732 free_GB 329.51
+V67_MSVCRT_CHECKPOINT 4 phase 6 failures 0
+V67_RUNNING 1387 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.48
+V67_RUNNING 1447 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.48
+V67_RUNNING 1507 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.47
+V67_RUNNING 1567 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.47
+V67_RUNNING 1627 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.46
+V67_RUNNING 1688 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.46
+V67_RUNNING 1748 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.45
+V67_RUNNING 1808 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.45
+V67_RUNNING 1868 checkpoints [1, 2, 3, 4] owner 732 free_GB 329.42

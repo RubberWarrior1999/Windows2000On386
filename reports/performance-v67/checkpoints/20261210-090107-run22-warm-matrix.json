@@ -1,0 +1,16 @@
+{
+  "unix": 1796893267.9204075,
+  "status": "RUN22_COLD_AA_FAILURE_RETAINED_WARM_MATRIX_ACTIVE_XCHG_PARTIAL_SOURCE_AND_SNAPSHOT_BINDING",
+  "current_state_SHA256": "f5d200e908b27a9cf123edb726e583133fcf7faaa9b2a0c2bc86d7af2d3b3932",
+  "prior_archive_SHA256": "b598250e857ba8a2397144c764497bde996e94fc3d93671b135b05421dacfe35",
+  "sources": {
+    "original-boot/run22/cold-matrix-intermediate.json": "dd2ab596230bbeceb578ce8e5c0375ae638c611ff530b1d9c459e790366665b2",
+    "original-boot/run22/checkpoint-4.json": "0f448f0b03775fc5848b1393a12b3f42f50df39c5f2efdc0c94394eb9e605337",
+    "existing-XCHG-NtReadFile-readonly-callee.json": "46b634fae5db07c16553bb00bc583d7f95517e3eb3a4c88c537b82c886ab7a2b",
+    "existing-XCHG-File-type-snapshot-witness.json": "163d25ab2761ce232479f8fcf9caff187e28cc997e55aa1cbcad6e7948c615e6"
+  },
+  "interruptions_SHA256": "ca1c3e8e1f86bc099b71a87b1ed6e3652699bdba9c5135a1f959e109d39133af",
+  "VM_pid": 22412,
+  "exec_session": 1097,
+  "no_new_RAW_or_XCHG_patch": true
+}

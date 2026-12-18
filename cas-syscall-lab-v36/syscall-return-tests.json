@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "cases": 192,
+  "kernels": [
+    {
+      "name": "ntoskrnl.exe",
+      "sha256": "926d3bbc9e59b8bc1463c0087b8797f42f67c3549aa5fd164b999ea59c4a9de8",
+      "entry_rva": 413552,
+      "actual_dispatch_and_return_instruction_counts": {
+        "comparison_failed": 203,
+        "success": 205
+      }
+    },
+    {
+      "name": "ntkrnlmp.exe",
+      "sha256": "777c34c4569f65f3207047f0b2bc0ff22317351c7738fc77f8988782abb6dab8",
+      "entry_rva": 426720,
+      "actual_dispatch_and_return_instruction_counts": {
+        "comparison_failed": 203,
+        "success": 205
+      }
+    }
+  ],
+  "hardware_int_frame_and_boot_tables_are_fixtures": true,
+  "actual_pe_dispatch_copy_gate_helper_iret_and_ntdll_ret_executed": true,
+  "saved_user_carry_channel_survives_real_386_return_path": true,
+  "live_boot_tested": false,
+  "cycle_benchmark": false,
+  "vm_modified": false,
+  "additional_real_error_returns": 8,
+  "error_eax_c0000005_returns_cf1_while_same_valid_data_returns_cf0": true
+}

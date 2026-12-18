@@ -1,0 +1,10 @@
+[
+  {
+    "attempt": 0,
+    "error": "AssertionError()"
+  },
+  {
+    "attempt": 1,
+    "RAM_candidates": 0
+  }
+]

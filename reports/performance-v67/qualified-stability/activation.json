@@ -1,0 +1,15 @@
+{
+  "changes": [
+    {
+      "path": "/DOCUME~1/ALLUSE~1.1/STARTM~1/PROGRAMS/STARTUP/B43PROBE.EXE",
+      "before_sha256": "6102b1fcfeb7cac1e45e60e6408b89c76bd4a35ab3fe0d16470b2c52968a0bcc",
+      "after_sha256": "9c9f2046baf51491ce31d7f7fd8214ff634dc8cc1e8bd8116bb431f6fd9a042a",
+      "before_bytes": 41125,
+      "after_bytes": 44926,
+      "new_clusters": 0
+    }
+  ],
+  "all_other_logical_files_unchanged": true,
+  "reference_unchanged": true,
+  "protected_source_not_attached": true
+}

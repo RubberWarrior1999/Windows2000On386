@@ -1,0 +1,63 @@
+{
+  "protected_source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v62-native-resume\\vm\\disk.img",
+  "private_source": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65r2-consumer-b2\\vm\\disk.img",
+  "compared_common_executables": 3128,
+  "changed": [],
+  "only_protected": [],
+  "only_private": [
+    "/WINNT.1/SYSTEM32/V66KRNL.EXE"
+  ],
+  "key_components": {
+    "/WINNT.1/SYSTEM32/BOOTVID.DLL": {
+      "protected": "01c2b2965418a98758f725c75145088ef94456a85cb91a5d0a3d11efa37efd20",
+      "private": "01c2b2965418a98758f725c75145088ef94456a85cb91a5d0a3d11efa37efd20"
+    },
+    "/WINNT.1/SYSTEM32/NTDLL.DLL": {
+      "protected": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+      "private": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f"
+    },
+    "/WINNT.1/SYSTEM32/SMSS.EXE": {
+      "protected": "58a2f74495826a7210632782cf34142c8c35b15fed6319b3ff3a092a7b471668",
+      "private": "58a2f74495826a7210632782cf34142c8c35b15fed6319b3ff3a092a7b471668"
+    },
+    "/WINNT.1/SYSTEM32/AUTOCHK.EXE": {
+      "protected": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+      "private": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df"
+    }
+  },
+  "source_modified": false,
+  "NVR": [
+    {
+      "name": "asus386.nvr",
+      "protected_SHA256": "633c17c73bf3261d850a4668fff1cf759e398e25e3c490be11b815bca8d7c161",
+      "current_SHA256": "89b848ff3ca6a1836e57aa077827c5eaef71b47da601f0ab5fd8a74133c10164",
+      "differences": [
+        {
+          "offset": 0,
+          "protected": 35,
+          "current": 20
+        },
+        {
+          "offset": 2,
+          "protected": 32,
+          "current": 52
+        },
+        {
+          "offset": 6,
+          "protected": 1,
+          "current": 2
+        },
+        {
+          "offset": 7,
+          "protected": 5,
+          "current": 6
+        },
+        {
+          "offset": 10,
+          "protected": 38,
+          "current": 45
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\97ccd60d14c97da875e6bb91445812b5be94df2490c1b8c298f30e909b6fd2ab-deploy.cab: deptool.chm
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\97ccd60d14c97da875e6bb91445812b5be94df2490c1b8c298f30e909b6fd2ab-deploy.cab: readme.txt
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\97ccd60d14c97da875e6bb91445812b5be94df2490c1b8c298f30e909b6fd2ab-deploy.cab: setupcl.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\97ccd60d14c97da875e6bb91445812b5be94df2490c1b8c298f30e909b6fd2ab-deploy.cab: setupmgr.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\97ccd60d14c97da875e6bb91445812b5be94df2490c1b8c298f30e909b6fd2ab-deploy.cab: setupmgx.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\97ccd60d14c97da875e6bb91445812b5be94df2490c1b8c298f30e909b6fd2ab-deploy.cab: sysprep.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\97ccd60d14c97da875e6bb91445812b5be94df2490c1b8c298f30e909b6fd2ab-deploy.cab: unattend.doc
+
+7 total de archivos.

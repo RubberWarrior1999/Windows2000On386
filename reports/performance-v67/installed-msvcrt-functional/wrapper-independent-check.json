@@ -1,0 +1,164 @@
+{
+  "status": "COMPILED_WRAPPER_MATCHES_INDEPENDENT_DIRECT_STATE_AND_PRESERVES_CALLER",
+  "executable_SHA256": "a8b0c2fa8c5c02a93974d5e3883417cb723fcacd5ab7cf8a4c1df316e4946808",
+  "analysis_source_SHA256": "db29205e9f0a8fdeee7547df61a8836468a8ce7191a790788c50dc4fde1f4db0",
+  "records": [
+    {
+      "variant": 0,
+      "argument": 0,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 1,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 2,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 639,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 895,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 2943,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 3967,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 65535,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 3735879680,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 3735883647,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 0,
+      "argument": 4294967295,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 0,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 1,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 2,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 639,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 895,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 2943,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 3967,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 65535,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 3735879680,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 3735883647,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    },
+    {
+      "variant": 1,
+      "argument": 4294967295,
+      "stack_balanced": true,
+      "caller_registers_flags_restored": true,
+      "capture_matches_direct_state": true
+    }
+  ],
+  "records_completed": 22,
+  "VM_started": false,
+  "not_a_Windows_or_ring3_recovery_certificate": true
+}

@@ -1,0 +1,1230 @@
+{
+  "status": "DIAGNOSTIC_ONLY_INSTRUMENTED_PARTIAL",
+  "functional_passed": true,
+  "failures": 0,
+  "source_payload_SHA256": "c964301575cc9d2109118e7e729bba0b6859f8b18b70e1dfcd24d5a26e0eeacc",
+  "phase": 6,
+  "scope": "Historical private CRT, not installed System32 image",
+  "timing": {
+    "loads": [
+      {
+        "n": 16384,
+        "AA_noise_envelope_ticks_per_call": 3.78546142578125,
+        "AB_interval_ticks_per_call": [
+          0.0048828125,
+          0.62548828125
+        ],
+        "median_saved_ticks_per_call": 0.260986328125,
+        "median_saved_elapsed_QPC_us": 0.21873136547903002,
+        "exceeds_AA_envelope": false,
+        "all_pairs": {
+          "0": [
+            {
+              "row_id": 12,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 318817507,
+                  "end_QPC": 319025000,
+                  "duration": 207493,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 319046520,
+                  "end_QPC": 319254441,
+                  "duration": 207921,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 319268279,
+                  "end_QPC": 319478036,
+                  "duration": 209757,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 319492525,
+                  "end_QPC": 319702878,
+                  "duration": 210353,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.005126953125,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 13,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 319716777,
+                  "end_QPC": 319919120,
+                  "duration": 202343,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 319936343,
+                  "end_QPC": 320141668,
+                  "duration": 205325,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 320155799,
+                  "end_QPC": 320371827,
+                  "duration": 216028,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 320385789,
+                  "end_QPC": 320589143,
+                  "duration": 203354,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.477783203125,
+              "epoch_mask": 2310
+            },
+            {
+              "row_id": 14,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 320603265,
+                  "end_QPC": 320811600,
+                  "duration": 208335,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 320825425,
+                  "end_QPC": 321025747,
+                  "duration": 200322,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 321039561,
+                  "end_QPC": 321242655,
+                  "duration": 203094,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 321256810,
+                  "end_QPC": 321472379,
+                  "duration": 215569,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.625244140625,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 15,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 321486314,
+                  "end_QPC": 321689633,
+                  "duration": 203319,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 321703811,
+                  "end_QPC": 321908968,
+                  "duration": 205157,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 321923304,
+                  "end_QPC": 322131323,
+                  "duration": 208019,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 322145114,
+                  "end_QPC": 322348247,
+                  "duration": 203133,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.2052001953125,
+              "epoch_mask": 2310
+            },
+            {
+              "row_id": 16,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 322362403,
+                  "end_QPC": 322570537,
+                  "duration": 208134,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 322584362,
+                  "end_QPC": 322794200,
+                  "duration": 209838,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 322811063,
+                  "end_QPC": 323011670,
+                  "duration": 200607,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 323025848,
+                  "end_QPC": 323234155,
+                  "duration": 208307,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.1829833984375,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 17,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 323248007,
+                  "end_QPC": 323451077,
+                  "duration": 203070,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 323465252,
+                  "end_QPC": 323670241,
+                  "duration": 204989,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 323687439,
+                  "end_QPC": 323899313,
+                  "duration": 211874,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 323913103,
+                  "end_QPC": 324116516,
+                  "duration": 203413,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.3167724609375,
+              "epoch_mask": 2310
+            }
+          ],
+          "1": [
+            {
+              "row_id": 18,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 324130640,
+                  "end_QPC": 324338919,
+                  "duration": 208279,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 324353255,
+                  "end_QPC": 324558191,
+                  "duration": 204936,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 324575403,
+                  "end_QPC": 324780401,
+                  "duration": 204998,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 324794567,
+                  "end_QPC": 325002707,
+                  "duration": 208140,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.197906494140625,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 19,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 325016875,
+                  "end_QPC": 325343078,
+                  "duration": 326203,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 325357243,
+                  "end_QPC": 325562386,
+                  "duration": 205143,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 325579701,
+                  "end_QPC": 325784687,
+                  "duration": 204986,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 325798877,
+                  "end_QPC": 326006837,
+                  "duration": 207960,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": -3.78521728515625,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 20,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 326021029,
+                  "end_QPC": 326237930,
+                  "duration": 216901,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 326252095,
+                  "end_QPC": 326461172,
+                  "duration": 209077,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 326475303,
+                  "end_QPC": 326680805,
+                  "duration": 205502,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 326698055,
+                  "end_QPC": 326903274,
+                  "duration": 205219,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.230133056640625,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 21,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 326917529,
+                  "end_QPC": 327125743,
+                  "duration": 208214,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 327139909,
+                  "end_QPC": 327348059,
+                  "duration": 208150,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 327362225,
+                  "end_QPC": 327580198,
+                  "duration": 217973,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 327594809,
+                  "end_QPC": 327799960,
+                  "duration": 205151,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.38934326171875,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 22,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 327814093,
+                  "end_QPC": 328022645,
+                  "duration": 208552,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 328036810,
+                  "end_QPC": 328245134,
+                  "duration": 208324,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 328259299,
+                  "end_QPC": 328467509,
+                  "duration": 208210,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 328481761,
+                  "end_QPC": 328698881,
+                  "duration": 217120,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.27886962890625,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 23,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 328713105,
+                  "end_QPC": 328920063,
+                  "duration": 206958,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 328934229,
+                  "end_QPC": 329142945,
+                  "duration": 208716,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 329157076,
+                  "end_QPC": 329365415,
+                  "duration": 208339,
+                  "sum": 1074249728
+                },
+                {
+                  "start_QPC": 329379606,
+                  "end_QPC": 329587757,
+                  "duration": 208151,
+                  "sum": 1074249728
+                }
+              ],
+              "saved_ticks_per_call": 0.05938720703125,
+              "epoch_mask": 15
+            }
+          ]
+        },
+        "quantization_padding_ticks_per_call": 0.000244140625
+      },
+      {
+        "n": 65536,
+        "AA_noise_envelope_ticks_per_call": 0.8343353271484375,
+        "AB_interval_ticks_per_call": [
+          -0.49282073974609375,
+          1.0408401489257812
+        ],
+        "median_saved_ticks_per_call": 0.2054901123046875,
+        "median_saved_elapsed_QPC_us": 0.1722202583551273,
+        "exceeds_AA_envelope": false,
+        "all_pairs": {
+          "0": [
+            {
+              "row_id": 24,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 329601950,
+                  "end_QPC": 330440353,
+                  "duration": 838403,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 330457227,
+                  "end_QPC": 331379364,
+                  "duration": 922137,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 331393143,
+                  "end_QPC": 332200453,
+                  "duration": 807310,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 332217675,
+                  "end_QPC": 333052724,
+                  "duration": 835049,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": -0.42720794677734375,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 25,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 333066623,
+                  "end_QPC": 333884793,
+                  "duration": 818170,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 333898912,
+                  "end_QPC": 334736868,
+                  "duration": 837956,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 334751104,
+                  "end_QPC": 335578803,
+                  "duration": 827699,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 335595677,
+                  "end_QPC": 336422270,
+                  "duration": 826593,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": 0.159393310546875,
+              "epoch_mask": 2310
+            },
+            {
+              "row_id": 26,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 336436493,
+                  "end_QPC": 337360860,
+                  "duration": 924367,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 337374709,
+                  "end_QPC": 338181976,
+                  "duration": 807267,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 338195815,
+                  "end_QPC": 339013317,
+                  "duration": 817502,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 339027496,
+                  "end_QPC": 339864315,
+                  "duration": 836819,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": 1.0407791137695312,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 27,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 339878166,
+                  "end_QPC": 340693886,
+                  "duration": 815720,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 340708065,
+                  "end_QPC": 341538855,
+                  "duration": 830790,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 341553021,
+                  "end_QPC": 342398760,
+                  "duration": 845739,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 342412582,
+                  "end_QPC": 343337978,
+                  "duration": 925396,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": -0.49275970458984375,
+              "epoch_mask": 2310
+            },
+            {
+              "row_id": 28,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 343355633,
+                  "end_QPC": 344191201,
+                  "duration": 835568,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 344204991,
+                  "end_QPC": 345023382,
+                  "duration": 818391,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 345037365,
+                  "end_QPC": 345856377,
+                  "duration": 819012,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 345870601,
+                  "end_QPC": 346705412,
+                  "duration": 834811,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": 0.2515869140625,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 29,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 346719264,
+                  "end_QPC": 347530393,
+                  "duration": 811129,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 347544571,
+                  "end_QPC": 348383092,
+                  "duration": 838521,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 348397282,
+                  "end_QPC": 349312834,
+                  "duration": 915552,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 349328851,
+                  "end_QPC": 350139283,
+                  "duration": 810432,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": 1.010986328125,
+              "epoch_mask": 2310
+            }
+          ],
+          "1": [
+            {
+              "row_id": 30,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 350153467,
+                  "end_QPC": 350993034,
+                  "duration": 839567,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 351007224,
+                  "end_QPC": 351841627,
+                  "duration": 834403,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 351856017,
+                  "end_QPC": 352697257,
+                  "duration": 841240,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 352711422,
+                  "end_QPC": 353542119,
+                  "duration": 830697,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": -0.04103851318359375,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 31,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 353556458,
+                  "end_QPC": 354396465,
+                  "duration": 840007,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 354410655,
+                  "end_QPC": 355353366,
+                  "duration": 942711,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 355367496,
+                  "end_QPC": 356204437,
+                  "duration": 836941,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 356218627,
+                  "end_QPC": 357048922,
+                  "duration": 830295,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": 0.8342742919921875,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 32,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 357063089,
+                  "end_QPC": 357900166,
+                  "duration": 837077,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 357914387,
+                  "end_QPC": 358767858,
+                  "duration": 853471,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 358782024,
+                  "end_QPC": 359609419,
+                  "duration": 827395,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 359623672,
+                  "end_QPC": 360462965,
+                  "duration": 839293,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": -0.0343017578125,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 33,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 360477219,
+                  "end_QPC": 361423256,
+                  "duration": 946037,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 361437626,
+                  "end_QPC": 362293780,
+                  "duration": 856154,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 362307946,
+                  "end_QPC": 363135291,
+                  "duration": 827345,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 363152500,
+                  "end_QPC": 363987402,
+                  "duration": 834902,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": -0.743408203125,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 34,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 364001680,
+                  "end_QPC": 364839963,
+                  "duration": 838283,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 364854152,
+                  "end_QPC": 365686929,
+                  "duration": 832777,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 365701095,
+                  "end_QPC": 366544919,
+                  "duration": 843824,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 366559085,
+                  "end_QPC": 367464835,
+                  "duration": 905750,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": 0.51446533203125,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 35,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 367479023,
+                  "end_QPC": 368316299,
+                  "duration": 837276,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 368330490,
+                  "end_QPC": 369161105,
+                  "duration": 830615,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 369175270,
+                  "end_QPC": 370078830,
+                  "duration": 903560,
+                  "sum": 2031616
+                },
+                {
+                  "start_QPC": 370092960,
+                  "end_QPC": 370927725,
+                  "duration": 834765,
+                  "sum": 2031616
+                }
+              ],
+              "saved_ticks_per_call": 0.4740447998046875,
+              "epoch_mask": 15
+            }
+          ]
+        },
+        "quantization_padding_ticks_per_call": 6.103515625e-05
+      },
+      {
+        "n": 262144,
+        "AA_noise_envelope_ticks_per_call": 0.4021167755126953,
+        "AB_interval_ticks_per_call": [
+          0.1455249786376953,
+          0.5985031127929688
+        ],
+        "median_saved_ticks_per_call": 0.28514766693115234,
+        "median_saved_elapsed_QPC_us": 0.2389808653928339,
+        "exceeds_AA_envelope": false,
+        "all_pairs": {
+          "0": [
+            {
+              "row_id": 36,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 370941968,
+                  "end_QPC": 374345543,
+                  "duration": 3403575,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 374359392,
+                  "end_QPC": 377606505,
+                  "duration": 3247113,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 377620344,
+                  "end_QPC": 380962649,
+                  "duration": 3342305,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 380976828,
+                  "end_QPC": 384309046,
+                  "duration": 3332218,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.2791881561279297,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 37,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 384322945,
+                  "end_QPC": 387648207,
+                  "duration": 3325262,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 387662326,
+                  "end_QPC": 391077031,
+                  "duration": 3414705,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 391091196,
+                  "end_QPC": 394424683,
+                  "duration": 3333487,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 394438533,
+                  "end_QPC": 397785158,
+                  "duration": 3346625,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.1455402374267578,
+              "epoch_mask": 2310
+            },
+            {
+              "row_id": 38,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 397799314,
+                  "end_QPC": 401134010,
+                  "duration": 3334696,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 401147924,
+                  "end_QPC": 404498515,
+                  "duration": 3350591,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 404512417,
+                  "end_QPC": 407764332,
+                  "duration": 3251915,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 407778486,
+                  "end_QPC": 411198920,
+                  "duration": 3420434,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.291107177734375,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 39,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 411212748,
+                  "end_QPC": 414466951,
+                  "duration": 3254203,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 414481106,
+                  "end_QPC": 417932284,
+                  "duration": 3451178,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 417946450,
+                  "end_QPC": 421394867,
+                  "duration": 3448417,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 421410122,
+                  "end_QPC": 424741734,
+                  "duration": 3331612,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.5984878540039062,
+              "epoch_mask": 2310
+            },
+            {
+              "row_id": 40,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 424755855,
+                  "end_QPC": 428204137,
+                  "duration": 3448282,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 428217963,
+                  "end_QPC": 431472040,
+                  "duration": 3254077,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 431485942,
+                  "end_QPC": 434764796,
+                  "duration": 3278854,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 434782035,
+                  "end_QPC": 438139753,
+                  "duration": 3357718,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.5208377838134766,
+              "epoch_mask": 1545
+            },
+            {
+              "row_id": 41,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 438153545,
+                  "end_QPC": 441454127,
+                  "duration": 3300582,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 441468517,
+                  "end_QPC": 444790067,
+                  "duration": 3321550,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 444807435,
+                  "end_QPC": 448210871,
+                  "duration": 3403436,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 448224697,
+                  "end_QPC": 451541159,
+                  "duration": 3316462,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.20588302612304688,
+              "epoch_mask": 2310
+            }
+          ],
+          "1": [
+            {
+              "row_id": 42,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 451555282,
+                  "end_QPC": 454899583,
+                  "duration": 3344301,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 454913748,
+                  "end_QPC": 458339728,
+                  "duration": 3425980,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 458353859,
+                  "end_QPC": 461681275,
+                  "duration": 3327416,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 461698472,
+                  "end_QPC": 465092893,
+                  "duration": 3394421,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": -0.027988433837890625,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 43,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 465107062,
+                  "end_QPC": 468431863,
+                  "duration": 3324801,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 468445993,
+                  "end_QPC": 471852303,
+                  "duration": 3406310,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 471866469,
+                  "end_QPC": 475266457,
+                  "duration": 3399988,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 475280587,
+                  "end_QPC": 478604759,
+                  "duration": 3324172,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.30007362365722656,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 44,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 478621977,
+                  "end_QPC": 482019710,
+                  "duration": 3397733,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 482033930,
+                  "end_QPC": 485363239,
+                  "duration": 3329309,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 485380489,
+                  "end_QPC": 488705531,
+                  "duration": 3325042,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 488719662,
+                  "end_QPC": 492119813,
+                  "duration": 3400151,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.27376747131347656,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 45,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 492133946,
+                  "end_QPC": 495467499,
+                  "duration": 3333553,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 495481629,
+                  "end_QPC": 498895331,
+                  "duration": 3413702,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 498912636,
+                  "end_QPC": 502238644,
+                  "duration": 3326008,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 502253154,
+                  "end_QPC": 505657604,
+                  "duration": 3404450,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": 0.0032558441162109375,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 46,
+              "order": "ABBA",
+              "legs": [
+                {
+                  "start_QPC": 505674819,
+                  "end_QPC": 508999266,
+                  "duration": 3324447,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 509013431,
+                  "end_QPC": 512445561,
+                  "duration": 3432130,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 512459692,
+                  "end_QPC": 515896610,
+                  "duration": 3436918,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 515910776,
+                  "end_QPC": 519244560,
+                  "duration": 3333784,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": -0.4021015167236328,
+              "epoch_mask": 15
+            },
+            {
+              "row_id": 47,
+              "order": "BAAB",
+              "legs": [
+                {
+                  "start_QPC": 519258693,
+                  "end_QPC": 522683803,
+                  "duration": 3425110,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 522701018,
+                  "end_QPC": 526053474,
+                  "duration": 3352456,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 526067664,
+                  "end_QPC": 529422769,
+                  "duration": 3355105,
+                  "sum": 8126464
+                },
+                {
+                  "start_QPC": 529436959,
+                  "end_QPC": 532763818,
+                  "duration": 3326859,
+                  "sum": 8126464
+                }
+              ],
+              "saved_ticks_per_call": -0.0847015380859375,
+              "epoch_mask": 15
+            }
+          ]
+        },
+        "quantization_padding_ticks_per_call": 1.52587890625e-05
+      }
+    ],
+    "QPC_frequency": 1193182,
+    "subject_VA": 2006925678,
+    "x87_control_word": 575,
+    "all_loads_exceed_AA": false,
+    "common_per_call_interval": [
+      0.1455249786376953,
+      0.5985031127929688
+    ],
+    "common_interval_nonempty": true,
+    "scope": "Elapsed QPC, real _controlfp(0,0) query, actual x87 CW; same private loaded DLL mapping and caller,pinned pages; no exclusive cycles or whole-system benefit"
+  },
+  "admission": false,
+  "reason": "First functional checkpoint was missed; video observer had not been suppressed for the entire timed campaign; native restart/shutdown not completed"
+}

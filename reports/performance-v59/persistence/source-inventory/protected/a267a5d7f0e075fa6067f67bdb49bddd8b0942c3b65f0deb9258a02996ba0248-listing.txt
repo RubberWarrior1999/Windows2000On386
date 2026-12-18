@@ -1,0 +1,8 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\source-inventory\protected\a267a5d7f0e075fa6067f67bdb49bddd8b0942c3b65f0deb9258a02996ba0248.cab: dasetup.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\source-inventory\protected\a267a5d7f0e075fa6067f67bdb49bddd8b0942c3b65f0deb9258a02996ba0248.cab: dasetupr.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\source-inventory\protected\a267a5d7f0e075fa6067f67bdb49bddd8b0942c3b65f0deb9258a02996ba0248.cab: dasetup.ini
+
+3 total de archivos.

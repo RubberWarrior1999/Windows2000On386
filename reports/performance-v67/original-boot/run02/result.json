@@ -1,0 +1,6 @@
+{
+  "status": "PREFLIGHT_REJECTED_ACTIVE_DISK_DRIFT",
+  "new_VM_launched": false,
+  "reason": "First owned VM still active; no second VM was started",
+  "Windows_failure_claimed": false
+}

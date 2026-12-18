@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "ep": 4290241600,
+    "pid": 736,
+    "CR3": 9986048,
+    "creation": "c0de3fe03e88dd01",
+    "name": "b43probe.exe"
+  },
+  "exit_time_hex": "00cbb54c3f88dd01",
+  "last_published_phase": null,
+  "no_native_success_claim": true
+}

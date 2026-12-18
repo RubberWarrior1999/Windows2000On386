@@ -1,0 +1,13 @@
+REAL SSA win32k.sys 12 12 0
+REAL SSA gdi32.dll 6 6 0
+REAL SSA user32.dll 9 9 0
+REAL SSA vga.dll 0 0 0
+REAL SSA videoprt.sys 6 4 0
+REAL SSA vga.sys 0 0 0
+REAL SSA ntdll.dll 12 11 0
+REAL SSA kernel32.dll 6 5 0
+REAL SSA kernel32.dll 6 5 0
+REAL SSA msvcrt.dll 9 9 0
+REAL SSA msvcrt.dll 12 12 0
+REAL SSA ntoskrnl.exe 12 10 0
+REAL SSA ntkrnlmp.exe 12 10 0

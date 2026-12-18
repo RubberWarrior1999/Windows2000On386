@@ -1,0 +1,103 @@
+--- a/src/device/serial.c
++++ b/src/device/serial.c
+@@ -154,6 +154,22 @@
+ }
+ 
+ static void
++serial_sync_fifo_receive(serial_t *dev)
++{
++    if (!dev->fifo_enabled)
++        return;
++
++    const int empty = fifo_get_empty(dev->rcvr_fifo);
++    dev->lsr = (dev->lsr & ~0x01) | (empty ? 0 : 0x01);
++    dev->int_status = (dev->int_status & ~SERIAL_INT_RECEIVE) |
++                      ((!empty && fifo_get_ready(dev->rcvr_fifo)) ? SERIAL_INT_RECEIVE : 0);
++    if (empty)
++        serial_clear_timeout(dev);
++    else
++        serial_update_ints(dev);
++}
++
++static void
+ serial_receive_timer(void *priv)
+ {
+     serial_t *dev = (serial_t *) priv;
+@@ -341,6 +357,16 @@
+ 
+     serial_log("serial_timeout_timer()\n");
+ 
++    /* A delayed callback must not invent a byte after reset/mode change. */
++    if (!dev->fifo_enabled) {
++        serial_clear_timeout(dev);
++        return;
++    }
++    if (fifo_get_empty(dev->rcvr_fifo)) {
++        serial_sync_fifo_receive(dev);
++        return;
++    }
++
+     dev->lsr |= 0x01;
+     dev->int_status |= SERIAL_INT_TIMEOUT;
+     serial_update_ints(dev);
+@@ -376,6 +402,7 @@
+ static void
+ serial_reset_fifo(serial_t *dev)
+ {
++    serial_clear_timeout(dev);
+     fifo_reset_evt(dev->xmit_fifo);
+     fifo_reset_evt(dev->rcvr_fifo);
+ 
+@@ -540,6 +567,9 @@
+                 if (!dev->fifo_enabled) {
+                     fifo_reset(dev->xmit_fifo);
+                     fifo_reset(dev->rcvr_fifo);
++                    dev->lsr &= ~0x01;
++                    dev->int_status &= ~SERIAL_INT_RECEIVE;
++                    serial_clear_timeout(dev);
+                     break;
+                 }
+                 if (val & 0x02) {
+@@ -547,6 +577,7 @@
+                         fifo_reset_evt(dev->rcvr_fifo);
+                     else
+                         fifo_reset(dev->rcvr_fifo);
++                    serial_clear_timeout(dev);
+                 }
+                 if (val & 0x04) {
+                     if (dev->fifo_enabled)
+@@ -635,6 +666,7 @@
+                 /* TODO: Why reset the FIFO's here?! */
+                 fifo_reset(dev->xmit_fifo);
+                 fifo_reset(dev->rcvr_fifo);
++                serial_sync_fifo_receive(dev);
+             }
+             break;
+         case 5:
+@@ -687,6 +719,7 @@
+                 /* FIFO mode. */
+                 serial_clear_timeout(dev);
+                 ret = fifo_read_evt(dev->rcvr_fifo);
++                serial_sync_fifo_receive(dev);
+ 
+                 if (dev->lsr & 0x01)
+                     timer_on_auto(&dev->timeout_timer, 4.0 * dev->bits * dev->transmit_period);
+@@ -724,6 +757,7 @@
+             ret = dev->mctrl;
+             break;
+         case 5:
++            serial_sync_fifo_receive(dev);
+             ret = dev->lsr;
+             if (dev->lsr & 0x1f)
+                 dev->lsr &= ~0x1e;
+--- a/src/utils/fifo.c
++++ b/src/utils/fifo.c
+@@ -55,7 +55,7 @@
+     if (fifo->end == fifo->start)
+         ret = fifo->full ? fifo->len : 0;
+     else
+-        ret = abs(fifo->end - fifo->start);
++        ret = (fifo->end - fifo->start + fifo->len) % fifo->len;
+ 
+     return ret;
+ }

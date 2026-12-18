@@ -1,0 +1,1 @@
+push ebp; mov ebp,esp; push ebx; pushfd; call anchor; anchor: pop ebx; sub ebx,111626; push dword ptr [ebp+8]; push dword ptr [ebp-8]; popfd; call dword ptr [ebx+4648]; pushfd; pushad; mov edx,5; call 114688; popad; popfd; lea esp,[esp+4]; pop ebx; pop ebp; ret 4

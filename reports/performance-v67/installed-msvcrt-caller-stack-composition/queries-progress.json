@@ -1,0 +1,22 @@
+[
+  {
+    "name": "valid-frame-domain",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "4f3f635cd98d6b8cc8bdff6937e41b2e3627dfb042822be51829f0adf5f1a855",
+    "model": "[first_helper_entry_SP = 2147483648]"
+  },
+  {
+    "name": "all-memory-equal-outside-one-dead-DWORD",
+    "result": "unsat",
+    "expected": "unsat",
+    "SHA256": "8c69fc275bd6689032f480c1a458d1f95572c8855936a88b1343fc63106e4e20"
+  },
+  {
+    "name": "negative-whole-memory-equality-residual-can-differ",
+    "result": "sat",
+    "expected": "sat",
+    "SHA256": "f6458014a99035a41febd8f3233bc107f155863f73c8b14d74b92a427ee38896",
+    "model": "[equal_input_EBX = 0,\n equal_merged_control_ESI = 0,\n initial_memory = Store(K(BitVec(32), 120), 134217720, 32),\n first_helper_entry_SP = 134217736,\n arbitrary_byte_address = 134217720,\n input_ESI = 2]"
+  }
+]

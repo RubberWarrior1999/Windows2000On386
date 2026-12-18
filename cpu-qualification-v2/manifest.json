@@ -1,0 +1,9 @@
+{
+  "project": "win2000-386-plan",
+  "mandatory_before_accepting_new_86Box_timings": true,
+  "model_sha256": "85cb9017142fbda3c02fbbf5c363bc16dd9bfce76f2fe724abb91d602a1857d0",
+  "actual_CPU_family_speed_bus_multiplier_required": true,
+  "local_symbol_and_ABI_binding_required": true,
+  "NT4_symbol_addresses_not_transferred": true,
+  "foreign_frequencies_or_certificates_not_inherited": true
+}

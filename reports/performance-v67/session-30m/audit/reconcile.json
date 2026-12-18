@@ -1,0 +1,156 @@
+{
+ "by_family": {
+  "bswap": {
+   "cfg": 3,
+   "entry1": 0,
+   "entry2": 0,
+   "no_cfg_no_profile": 0,
+   "profile": 0,
+   "profile_only": 0,
+   "total": 3,
+   "ud1": 0,
+   "ud2": 0
+  },
+  "cmpxchg": {
+   "cfg": 87,
+   "entry1": 587240,
+   "entry2": 576686,
+   "no_cfg_no_profile": 32,
+   "profile": 38,
+   "profile_only": 7,
+   "total": 126,
+   "ud1": 0,
+   "ud2": 0
+  },
+  "invlpg": {
+   "cfg": 35,
+   "entry1": 0,
+   "entry2": 0,
+   "no_cfg_no_profile": 6,
+   "profile": 15,
+   "profile_only": 3,
+   "total": 44,
+   "ud1": 42356,
+   "ud2": 41958
+  },
+  "xadd": {
+   "cfg": 218,
+   "entry1": 931558,
+   "entry2": 909481,
+   "no_cfg_no_profile": 111,
+   "profile": 138,
+   "profile_only": 40,
+   "total": 369,
+   "ud1": 44946,
+   "ud2": 44460
+  }
+ },
+ "control": {
+  "stale_v19": {
+   "correct_RVA": 3800064,
+   "no_expected_inc": true,
+   "stale_RVA": 3795968,
+   "stale_words_zero": 12
+  },
+  "toggle_first_byte_3473E0": "detected_in_local_buffer",
+  "toggle_marker": "detected_in_local_buffer"
+ },
+ "fields": {
+  "bswap": {
+   "RVA": 3800088,
+   "hits": 377,
+   "rva_hash": "03c9be6a53c522030154f9b4764a1ed4415e77ca5cb0d86ee5894248f219b4a3",
+   "shape": "ff8318fc3900"
+  },
+  "cmpxchg": {
+   "RVA": 3800084,
+   "hits": 1009,
+   "rva_hash": "fcdeae3ac969255f944a37f79204913f0c505ea41de44a73813603d2239362f5",
+   "shape": "ff8314fc3900"
+  },
+  "cmpxchg8b": {
+   "RVA": 3800108,
+   "hits": 4,
+   "rva_hash": "cdb72ab73431b47b66d0f088325534f1597ba993453f239f53652f332072b0df",
+   "shape": "ff832cfc3900"
+  },
+  "first_native_eip": {
+   "RVA": 3800100,
+   "hits": 0,
+   "rva_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "shape": "ff8324fc3900"
+  },
+  "first_native_frame": {
+   "RVA": 3800104,
+   "hits": 0,
+   "rva_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "shape": "ff8328fc3900"
+  },
+  "invlpg": {
+   "RVA": 3800092,
+   "hits": 44,
+   "rva_hash": "5fe633d762731aec89f541c2cf8401c14c442357263bc4787860c827955c7709",
+   "shape": "ff831cfc3900"
+  },
+  "last_address": {
+   "RVA": 3800072,
+   "hits": 0,
+   "rva_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "shape": "ff8308fc3900"
+  },
+  "last_eip": {
+   "RVA": 3800068,
+   "hits": 0,
+   "rva_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "shape": "ff8304fc3900"
+  },
+  "native_fallback": {
+   "RVA": 3800076,
+   "hits": 1,
+   "rva_hash": "0ed40b83929b60e8502a8e7a727800d6b08c158030b14b636a882d54816fe4d4",
+   "shape": "ff830cfc3900"
+  },
+  "native_page_fault": {
+   "RVA": 3800096,
+   "hits": 1,
+   "rva_hash": "c70dd5b245ff4e47081cddde291eab7f407f7989935332f3a1b515228d3ef14c",
+   "shape": "ff8320fc3900"
+  },
+  "ud_count": {
+   "RVA": 3800064,
+   "hits": 1,
+   "rva_hash": "590fc4f51af8dba2e91b1134bea5e20f84e57257c6f3e3f2bdc0dca1822fd74d",
+   "shape": "ff8300fc3900"
+  },
+  "xadd": {
+   "RVA": 3800080,
+   "hits": 2789,
+   "rva_hash": "fa9efc02eefb4c4bf207e5808ef31cba6b7f7d1f2e7f3d3618688e6b9762890c",
+   "shape": "ff8310fc3900"
+  }
+ },
+ "inputs": {
+  "SYSTEM32/AUTOCHK.EXE": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+  "SYSTEM32/HAL.DLL": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+  "SYSTEM32/KERNEL32.DLL": "a910aad800e041dd4f25f5838db57de674b4ef449eac79c1b513fe28a0a50ce6",
+  "SYSTEM32/NTDLL.DLL": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+  "SYSTEM32/NTOSKRNL.EXE": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+  "SYSTEM32/V66KRNL.EXE": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+  "SYSTEM32/WIN32K.SYS": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+  "cfg.json": "86b91c28ad845e922dd547129ed891abc69860eea680564ef175ca9c426ad409",
+  "crosscheck.json": "a40d78bf279d4eb12c254bd474bb7766528f520dd1e81574b2b0203f4091afb8",
+  "installer-v19/ntoskrnl.exe.manifest.json": "2d3d2772654a0ac06508c0b1883c0f0323e2c827a188bf38379401cc7a7e1190",
+  "installer-v41/ntoskrnl.exe.manifest.json": "fe852de607d2ac33354897af3ff047bc4cdf9a2a1c8aa4635c05c2644df8fedd",
+  "ram.json": "10eb7d49fd665a51a744d8345eba3cb62d28cdfd2a3ea08d83406b4002cb7735",
+  "reports/performance-v67/original-boot/run13/checkpoint-1-RAM.gz": "762d59b40d71f4c534cdbba0aeb88212212ae9fc21e2ca9698622db0f0d13be0",
+  "reports/performance-v67/original-boot/run13/checkpoint-1.json": "9bf6ad20636057f91d9268ba9e072b81b0551e9151b02946d3408860474f259a",
+  "validation.json": "3c1f934fd20b88417a965d08cc96723e63488f00e658d7984b09edec1c8102e2"
+ },
+ "kernel_profile": {
+  "no_profile_hit": 351,
+  "profile_UD": 15,
+  "profile_both": 1,
+  "profile_helper": 175
+ },
+ "table_SHA256": "9c6ff629dd7560619986874c57f1e958d3ba939471838f7fbfcb68e795ccb13c"
+}

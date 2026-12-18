@@ -1,0 +1,137 @@
+Quiero iniciar una auditoría específica de eliminación del prefijo de tamaño de direccionamiento 0x67 mediante instrucciones y codificaciones semánticamente equivalentes.\
+\
+Esta investigación complementa la auditoría anterior de eliminación del prefijo de tamaño de operando 0x66 y debe aplicarse independientemente a los perfiles del 386 y 486.\
+\
+\*\*1. Inventario de candidatos\*\*\
+\
+Identifica todas las instrucciones que utilizan 0x67 en los binarios pertinentes.\
+\
+Distingue:\
+\
+\- Código con direccionamiento predeterminado de 16 bits.\
+\- Código con direccionamiento predeterminado de 32 bits.\
+\- Modo protegido, modo real y modo virtual 8086.\
+\- Tamaño de direccionamiento frente a tamaño de operando.\
+\- Direccionamiento explícito frente a operandos implícitos.\
+\
+Incluye componentes PE, NE y LE, además de los componentes heredados de 16 bits del medio de instalación.\
+\
+\*\*2. Generación de alternativas\*\*\
+\
+Investiga especialmente:\
+\
+\- Sustitución de BX, SI y DI por EBX, ESI y EDI.\
+\- Sustitución de combinaciones BX+SI, BX+DI, BP+SI y BP+DI por direccionamiento SIB equivalente.\
+\- Codificaciones alternativas ModR/M.\
+\- SIB con y sin índice.\
+\- Desplazamientos explícitos de cero.\
+\- Disp8, disp16 y disp32.\
+\- Direccionamiento absoluto.\
+\- Instrucciones LEA.\
+\- MOV, MOVZX y MOVSX con operandos de memoria.\
+\- Operaciones aritméticas, lógicas y atómicas sobre memoria.\
+\- Prefijos 0x67 realmente redundantes para determinadas instrucciones.\
+\
+Investiga también los casos inversos en componentes de 16 bits.\
+\
+Por ejemplo, en código de 32 bits:\
+\
+MOV EAX,[BX+SI]: 67 8B 00.\
+\
+MOV EAX,[EBX+ESI]: 8B 04 33.\
+\
+Ambas codificaciones ocupan tres bytes, pero requieren demostrar la equivalencia de la dirección efectiva.\
+\
+\*\*3. Instrucciones con direccionamiento implícito\*\*\
+\
+Audita por separado:\
+\
+\- MOVS, STOS, LODS, CMPS y SCAS.\
+\- REP, REPE y REPNE.\
+\- LOOP, LOOPE y LOOPNE.\
+\- JCXZ y JECXZ.\
+\- XLAT.\
+\- Otras instrucciones cuyo comportamiento dependa del tamaño de direccionamiento.\
+\
+Comprueba los efectos sobre SI, DI, CX, ESI, EDI y ECX, incluyendo el truncamiento, los desbordamientos, DF, las interrupciones y la reanudación después de excepciones.\
+\
+No elimines 0x67 únicamente porque los bits superiores de los registros sean inicialmente cero.\
+\
+\*\*4. Verificación formal mediante Z3\*\*\
+\
+Modela las direcciones efectivas mediante vectores de bits de 16 y 32 bits.\
+\
+Demuestra:\
+\
+\- Igualdad de los desplazamientos efectivos.\
+\- Ausencia de diferencias por truncamiento y desbordamiento.\
+\- Validez de los bits superiores de los registros.\
+\- Equivalencia de las escalas y desplazamientos.\
+\- Conservación de los registros completos.\
+\- Conservación de EFLAGS.\
+\- Validez de las precondiciones en todas las entradas alcanzables.\
+\
+Utiliza análisis de bits conocidos, propagación de constantes, análisis de rangos y grafos de flujo de control.\
+\
+Busca contraejemplos y conviértelos en pruebas permanentes de regresión.\
+\
+\*\*5. Segmentación y memoria\*\*\
+\
+Comprueba especialmente:\
+\
+\- Segmentos predeterminados DS y SS.\
+\- Prefijos de segmento CS, DS, ES, SS, FS y GS.\
+\- Bases, límites y atributos de los segmentos.\
+\- Diferencias entre BP, EBP y ESP.\
+\- Límites de páginas y segmentos.\
+\- Anchura y orden de los accesos a memoria.\
+\- Permisos de lectura y escritura.\
+\- COW y ausencia de CR0.WP en el 386.\
+\- Atomicidad cuando exista LOCK.\
+\- Excepciones #PF, #GP y #SS.\
+\- Direcciones, registros y flags observables ante fallos.\
+\
+No presupongas que dos segmentos tienen bases y atributos equivalentes.\
+\
+\*\*6. Equivalencia estricta\*\*\
+\
+Prioriza sustituciones que mantengan exactamente:\
+\
+\- Tamaño de cada instrucción.\
+\- Dirección original.\
+\- Número de instrucciones ejecutadas.\
+\- Registros completos y parciales.\
+\- EFLAGS.\
+\- Puntos de depuración paso a paso.\
+\- Contextos de excepciones.\
+\
+Utiliza codificaciones SIB o desplazamientos explícitos para mantener el tamaño cuando sean rentables.\
+\
+Evita introducir NOP, prefijos redundantes, trampolines o selectores por operación.\
+\
+\*\*7. Mediciones por procesador\*\*\
+\
+Utiliza el catálogo experimental de costes y las ROM de prueba con PIT.\
+\
+Compara:\
+\
+\- AMD Am386 DX-40.\
+\- Intel 486DX2.\
+\- Intel DX4.\
+\- AMD Am5x86.\
+\
+Mide el coste de 0x67 frente al direccionamiento nativo alternativo, incluyendo SIB y desplazamientos.\
+\
+No presupongas que eliminar el prefijo garantiza una mejora.\
+\
+Separa las mediciones del modelo de 86Box, los tiempos documentados por Intel y AMD y el rendimiento observado dentro de Windows.\
+\
+\*\*8. Integración\*\*\
+\
+Prioriza WIN32K, GDI32, VGA.DLL, NTDLL, VIDEOPRT y los componentes gráficos y heredados de 16 bits.\
+\
+Amplía posteriormente la búsqueda al resto del sistema.\
+\
+Documenta las coincidencias, precondiciones demostradas, contraejemplos, sustituciones aprobadas, prefijos eliminados, bytes recuperados y ciclos ahorrados por CPU.\
+\
+Conserva los perfiles originales cuando la alternativa no sea rentable. Mantén las versiones anteriores intactas, realiza las pruebas sin ventanas visibles y no promociones la nueva ISO hasta completar las comprobaciones.

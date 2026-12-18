@@ -1,0 +1,1108 @@
+{
+  "drivers": [
+    {
+      "name": "\\Driver\\AFD",
+      "module": "afd.sys",
+      "physical": "0x13b35d0",
+      "devices": [
+        {
+          "address": "0xfcc6d030",
+          "size": 184,
+          "flags": "0x50",
+          "device_type": "0x11",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcc6d0e8"
+        }
+      ],
+      "first_device": "0xfcc6d030"
+    },
+    {
+      "name": "\\Driver\\atapi",
+      "module": "atapi.sys",
+      "physical": "0x1497c90",
+      "devices": [
+        {
+          "address": "0xfcd50030",
+          "size": 536,
+          "flags": "0x5050",
+          "device_type": "0x2",
+          "extension": "0xfcd500e8",
+          "attached": "0xfcd4c6b0",
+          "object_extension": "0xfcd50248"
+        },
+        {
+          "address": "0xfcd2e510",
+          "size": 536,
+          "flags": "0x5050",
+          "device_type": "0x7",
+          "extension": "0xfcd2e5c8",
+          "attached": "0xfcd50a10",
+          "object_extension": "0xfcd2e728"
+        },
+        {
+          "address": "0xfcd51030",
+          "size": 3460,
+          "flags": "0x40",
+          "device_type": "0x4",
+          "extension": "0xfcd510e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd51db8"
+        },
+        {
+          "address": "0xfcd2f030",
+          "size": 3460,
+          "flags": "0x40",
+          "device_type": "0x4",
+          "extension": "0xfcd2f0e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd2fdb8"
+        },
+        {
+          "address": "0xfcd52030",
+          "size": 3460,
+          "flags": "0x50",
+          "device_type": "0x4",
+          "extension": "0xfcd520e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd52db8"
+        },
+        {
+          "address": "0xfcd30030",
+          "size": 3460,
+          "flags": "0x50",
+          "device_type": "0x4",
+          "extension": "0xfcd300e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd30db8"
+        }
+      ],
+      "first_device": "0xfcd50030"
+    },
+    {
+      "name": "\\Driver\\audstub",
+      "module": "audstub.sys",
+      "physical": "0x148f030",
+      "devices": [
+        {
+          "address": "0xfcd4bb20",
+          "size": 192,
+          "flags": "0x2000",
+          "device_type": "0x22",
+          "extension": "0xfcd4bbd8",
+          "attached": "0x0",
+          "object_extension": "0xfcd4bbe0"
+        },
+        {
+          "address": "0xfcd4bc20",
+          "size": 192,
+          "flags": "0x2000",
+          "device_type": "0x22",
+          "extension": "0xfcd4bcd8",
+          "attached": "0x0",
+          "object_extension": "0xfcd4bce0"
+        },
+        {
+          "address": "0xfcd4bd20",
+          "size": 192,
+          "flags": "0x2000",
+          "device_type": "0x22",
+          "extension": "0xfcd4bdd8",
+          "attached": "0x0",
+          "object_extension": "0xfcd4bde0"
+        },
+        {
+          "address": "0xfcd4be20",
+          "size": 192,
+          "flags": "0x2000",
+          "device_type": "0x22",
+          "extension": "0xfcd4bed8",
+          "attached": "0x0",
+          "object_extension": "0xfcd4bee0"
+        },
+        {
+          "address": "0xfcd4bf20",
+          "size": 192,
+          "flags": "0x2000",
+          "device_type": "0x22",
+          "extension": "0xfcd4bfd8",
+          "attached": "0x0",
+          "object_extension": "0xfcd4bfe0"
+        }
+      ],
+      "first_device": "0xfcd4bb20"
+    },
+    {
+      "name": "\\Driver\\Beep",
+      "module": "Beep.SYS",
+      "physical": "0x14598f0",
+      "devices": [
+        {
+          "address": "0xfcd15790",
+          "size": 272,
+          "flags": "0x44",
+          "device_type": "0x1",
+          "extension": "0xfcd15848",
+          "attached": "0x0",
+          "object_extension": "0xfcd158a0"
+        }
+      ],
+      "first_device": "0xfcd15790"
+    },
+    {
+      "name": "\\Driver\\Cdrom",
+      "module": "cdrom.sys",
+      "physical": "0x1490bf0",
+      "devices": [
+        {
+          "address": "0xfcd4c6b0",
+          "size": 1008,
+          "flags": "0x2050",
+          "device_type": "0x2",
+          "extension": "0xfcd4c768",
+          "attached": "0x0",
+          "object_extension": "0xfcd4caa0"
+        }
+      ],
+      "first_device": "0xfcd4c6b0"
+    },
+    {
+      "name": "\\Driver\\Disk",
+      "module": "disk.sys",
+      "physical": "0x14976f0",
+      "devices": [
+        {
+          "address": "0xfcd4f030",
+          "size": 576,
+          "flags": "0xd0",
+          "device_type": "0x7",
+          "extension": "0xfcd4f0e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd4f270"
+        },
+        {
+          "address": "0xfcd50a10",
+          "size": 1008,
+          "flags": "0x50",
+          "device_type": "0x7",
+          "extension": "0xfcd50ac8",
+          "attached": "0xfcd50860",
+          "object_extension": "0xfcd50e00"
+        }
+      ],
+      "first_device": "0xfcd4f030"
+    },
+    {
+      "name": "\\Driver\\Diskperf",
+      "module": "Diskperf.sys",
+      "physical": "0x14985b0",
+      "devices": [
+        {
+          "address": "0xfcd505a0",
+          "size": 440,
+          "flags": "0x10",
+          "device_type": "0x7",
+          "extension": "0xfcd50658",
+          "attached": "0x0",
+          "object_extension": "0xfcd50758"
+        }
+      ],
+      "first_device": "0xfcd505a0"
+    },
+    {
+      "name": "\\Driver\\dmio",
+      "module": "dmio.sys",
+      "physical": "0x1475030",
+      "devices": [
+        {
+          "address": "0xfcd53ef0",
+          "size": 232,
+          "flags": "0x850",
+          "device_type": "0x12",
+          "extension": "0xfcd53fa8",
+          "attached": "0x0",
+          "object_extension": "0xfcd53fd8"
+        },
+        {
+          "address": "0xfcd319d0",
+          "size": 232,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0xfcd31a88",
+          "attached": "0x0",
+          "object_extension": "0xfcd31ab8"
+        },
+        {
+          "address": "0xfcd31b10",
+          "size": 232,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0xfcd31bc8",
+          "attached": "0x0",
+          "object_extension": "0xfcd31bf8"
+        },
+        {
+          "address": "0xfcd31c50",
+          "size": 232,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0xfcd31d08",
+          "attached": "0x0",
+          "object_extension": "0xfcd31d38"
+        }
+      ],
+      "first_device": "0xfcd53ef0"
+    },
+    {
+      "name": "\\Driver\\dmload",
+      "module": "dmload.sys",
+      "physical": "0x14984b0",
+      "devices": [
+        {
+          "address": "0xfcd54390",
+          "size": 192,
+          "flags": "0x44",
+          "device_type": "0x22",
+          "extension": "0xfcd54448",
+          "attached": "0x0",
+          "object_extension": "0xfcd54450"
+        }
+      ],
+      "first_device": "0xfcd54390"
+    },
+    {
+      "name": "\\Driver\\Fdc",
+      "module": "fdc.sys",
+      "physical": "0x1489db0",
+      "devices": [
+        {
+          "address": "0xfcd22030",
+          "size": 224,
+          "flags": "0x3050",
+          "device_type": "0x2d",
+          "extension": "0xfcd220e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd22110"
+        },
+        {
+          "address": "0xfcd45a10",
+          "size": 776,
+          "flags": "0x2018",
+          "device_type": "0x4",
+          "extension": "0xfcd45ac8",
+          "attached": "0x0",
+          "object_extension": "0xfcd45d18"
+        }
+      ],
+      "first_device": "0xfcd22030"
+    },
+    {
+      "name": "\\Driver\\Fips",
+      "module": "Fips.SYS",
+      "physical": "0x1390d90",
+      "devices": [
+        {
+          "address": "0xfcc4cc70",
+          "size": 196,
+          "flags": "0x44",
+          "device_type": "0x3a",
+          "extension": "0xfcc4cd28",
+          "attached": "0x0",
+          "object_extension": "0xfcc4cd38"
+        }
+      ],
+      "first_device": "0xfcc4cc70"
+    },
+    {
+      "name": "\\Driver\\Ftdisk",
+      "module": "ftdisk.sys",
+      "physical": "0x1498990",
+      "devices": [
+        {
+          "address": "0xfcd2d5b0",
+          "size": 376,
+          "flags": "0x1150",
+          "device_type": "0x7",
+          "extension": "0xfcd2d668",
+          "attached": "0x0",
+          "object_extension": "0xfcd2d728"
+        },
+        {
+          "address": "0xfcd547f0",
+          "size": 320,
+          "flags": "0x840",
+          "device_type": "0x12",
+          "extension": "0xfcd548a8",
+          "attached": "0x0",
+          "object_extension": "0xfcd54930"
+        }
+      ],
+      "first_device": "0xfcd2d5b0"
+    },
+    {
+      "name": "\\Driver\\Gpc",
+      "module": "msgpc.sys",
+      "physical": "0x1411030",
+      "devices": [
+        {
+          "address": "0xfcccda50",
+          "size": 184,
+          "flags": "0x44",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcccdb08"
+        }
+      ],
+      "first_device": "0xfcccda50"
+    },
+    {
+      "name": "\\Driver\\i8042prt",
+      "module": "i8042prt.sys",
+      "physical": "0x146be90",
+      "devices": [
+        {
+          "address": "0xfcd275e0",
+          "size": 816,
+          "flags": "0x2004",
+          "device_type": "0x27",
+          "extension": "0xfcd27698",
+          "attached": "0xfcd273f0",
+          "object_extension": "0xfcd27910"
+        }
+      ],
+      "first_device": "0xfcd275e0"
+    },
+    {
+      "name": "\\Driver\\Inport",
+      "module": "inport.sys",
+      "physical": "0x1488db0",
+      "devices": [
+        {
+          "address": "0xfcd446e0",
+          "size": 544,
+          "flags": "0x2004",
+          "device_type": "0xa",
+          "extension": "0xfcd44798",
+          "attached": "0xfcd44510",
+          "object_extension": "0xfcd44900"
+        }
+      ],
+      "first_device": "0xfcd446e0"
+    },
+    {
+      "name": "\\Driver\\IntelIde",
+      "module": "intelide.sys",
+      "physical": "0x1498e10",
+      "devices": [],
+      "first_device": "0x0"
+    },
+    {
+      "name": "\\Driver\\IPSEC",
+      "module": "ipsec.sys",
+      "physical": "0x13cb030",
+      "devices": [
+        {
+          "address": "0xfcc871b0",
+          "size": 184,
+          "flags": "0x44",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcc87268"
+        }
+      ],
+      "first_device": "0xfcc871b0"
+    },
+    {
+      "name": "\\Driver\\isapnp",
+      "module": "isapnp.sys",
+      "physical": "0x1477430",
+      "devices": [
+        {
+          "address": "0xfcd32dd0",
+          "size": 188,
+          "flags": "0x1040",
+          "device_type": "0x2a",
+          "extension": "0xfcd35008",
+          "attached": "0x0",
+          "object_extension": "0xfcd32e90"
+        },
+        {
+          "address": "0xfcd32ee0",
+          "size": 252,
+          "flags": "0x0",
+          "device_type": "0x2a",
+          "extension": "0xfcd32f98",
+          "attached": "0x0",
+          "object_extension": "0xfcd32fe0"
+        }
+      ],
+      "first_device": "0xfcd32dd0"
+    },
+    {
+      "name": "\\Driver\\Kbdclass",
+      "module": "kbdclass.sys",
+      "physical": "0x146b970",
+      "devices": [
+        {
+          "address": "0xfcd273f0",
+          "size": 424,
+          "flags": "0x2044",
+          "device_type": "0xb",
+          "extension": "0xfcd274a8",
+          "attached": "0x0",
+          "object_extension": "0xfcd27598"
+        }
+      ],
+      "first_device": "0xfcd273f0"
+    },
+    {
+      "name": "\\Driver\\KSecDD",
+      "module": "KSecDD.sys",
+      "physical": "0x14938f0",
+      "devices": [
+        {
+          "address": "0xfcd4f7d0",
+          "size": 184,
+          "flags": "0x40",
+          "device_type": "0x39",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcd4f888"
+        }
+      ],
+      "first_device": "0xfcd4f7d0"
+    },
+    {
+      "name": "\\Driver\\mnmdd",
+      "module": "mnmdd.SYS",
+      "physical": "0x1458ed0",
+      "devices": [
+        {
+          "address": "0xfcd14ac0",
+          "size": 756,
+          "flags": "0x204c",
+          "device_type": "0x23",
+          "extension": "0xfcd14b78",
+          "attached": "0x0",
+          "object_extension": "0xfcd14db8"
+        }
+      ],
+      "first_device": "0xfcd14ac0"
+    },
+    {
+      "name": "\\Driver\\Mouclass",
+      "module": "Mouclass.SYS",
+      "physical": "0x1488950",
+      "devices": [
+        {
+          "address": "0xfcd44510",
+          "size": 400,
+          "flags": "0x2044",
+          "device_type": "0xf",
+          "extension": "0xfcd445c8",
+          "attached": "0x0",
+          "object_extension": "0xfcd446a0"
+        }
+      ],
+      "first_device": "0xfcd44510"
+    },
+    {
+      "name": "\\Driver\\MountMgr",
+      "module": "MountMgr.sys",
+      "physical": "0x1498c30",
+      "devices": [
+        {
+          "address": "0xfcd54a90",
+          "size": 316,
+          "flags": "0x40",
+          "device_type": "0x12",
+          "extension": "0xfcd54b48",
+          "attached": "0x0",
+          "object_extension": "0xfcd54bd0"
+        }
+      ],
+      "first_device": "0xfcd54a90"
+    },
+    {
+      "name": "\\Driver\\NDIS",
+      "module": "NDIS.sys",
+      "physical": "0x14936d0",
+      "devices": [
+        {
+          "address": "0xfcd4f5b0",
+          "size": 184,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcd4f668"
+        }
+      ],
+      "first_device": "0xfcd4f5b0"
+    },
+    {
+      "name": "\\Driver\\NdisTapi",
+      "module": "ndistapi.sys",
+      "physical": "0x148f2d0",
+      "devices": [
+        {
+          "address": "0xfcd4b170",
+          "size": 264,
+          "flags": "0x40",
+          "device_type": "0x8fff",
+          "extension": "0xfcd4b228",
+          "attached": "0x0",
+          "object_extension": "0xfcd4b278"
+        }
+      ],
+      "first_device": "0xfcd4b170"
+    },
+    {
+      "name": "\\Driver\\NdisWan",
+      "module": "ndiswan.sys",
+      "physical": "0x146ec50",
+      "devices": [
+        {
+          "address": "0xfcd21d70",
+          "size": 476,
+          "flags": "0x40",
+          "device_type": "0x12",
+          "extension": "0xfcd21e28",
+          "attached": "0x0",
+          "object_extension": "0xfcd21f50"
+        },
+        {
+          "address": "0xfcd4aa70",
+          "size": 1382,
+          "flags": "0x2050",
+          "device_type": "0x17",
+          "extension": "0xfcd4ab28",
+          "attached": "0x0",
+          "object_extension": "0xfcd4afd8"
+        }
+      ],
+      "first_device": "0xfcd21d70"
+    },
+    {
+      "name": "\\Driver\\NDProxy",
+      "module": "NDProxy.SYS",
+      "physical": "0x1488370",
+      "devices": [
+        {
+          "address": "0xfcd26510",
+          "size": 244,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0xfcd265c8",
+          "attached": "0x0",
+          "object_extension": "0xfcd26608"
+        }
+      ],
+      "first_device": "0xfcd26510"
+    },
+    {
+      "name": "\\Driver\\NetBT",
+      "module": "netbt.sys",
+      "physical": "0x1457d70",
+      "devices": [
+        {
+          "address": "0xfcccb610",
+          "size": 640,
+          "flags": "0x40",
+          "device_type": "0x12",
+          "extension": "0xfcccb6c8",
+          "attached": "0x0",
+          "object_extension": "0xfcccb890"
+        },
+        {
+          "address": "0xfcccb8f0",
+          "size": 640,
+          "flags": "0x40",
+          "device_type": "0x12",
+          "extension": "0xfcccb9a8",
+          "attached": "0x0",
+          "object_extension": "0xfcccbb70"
+        }
+      ],
+      "first_device": "0xfcccb610"
+    },
+    {
+      "name": "\\Driver\\Null",
+      "module": "Null.SYS",
+      "physical": "0x145a030",
+      "devices": [
+        {
+          "address": "0xfcd15d90",
+          "size": 184,
+          "flags": "0x40",
+          "device_type": "0x15",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcd15e48"
+        }
+      ],
+      "first_device": "0xfcd15d90"
+    },
+    {
+      "name": "\\Driver\\Parallel",
+      "module": "parallel.sys",
+      "physical": "0x148cc90",
+      "devices": [
+        {
+          "address": "0xfcd18a60",
+          "size": 1384,
+          "flags": "0x4c",
+          "device_type": "0x16",
+          "extension": "0xfcd18b18",
+          "attached": "0x0",
+          "object_extension": "0xfcd18fc8"
+        },
+        {
+          "address": "0xfcd486d0",
+          "size": 1384,
+          "flags": "0xc",
+          "device_type": "0x16",
+          "extension": "0xfcd48788",
+          "attached": "0x0",
+          "object_extension": "0xfcd48c38"
+        }
+      ],
+      "first_device": "0xfcd18a60"
+    },
+    {
+      "name": "\\Driver\\Parport",
+      "module": "parport.sys",
+      "physical": "0x148be70",
+      "devices": [
+        {
+          "address": "0xfcd47b90",
+          "size": 632,
+          "flags": "0x40",
+          "device_type": "0x16",
+          "extension": "0xfcd47c48",
+          "attached": "0x0",
+          "object_extension": "0xfcd47e08"
+        }
+      ],
+      "first_device": "0xfcd47b90"
+    },
+    {
+      "name": "\\Driver\\PartMgr",
+      "module": "PartMgr.sys",
+      "physical": "0x1497df0",
+      "devices": [
+        {
+          "address": "0xfcd50860",
+          "size": 240,
+          "flags": "0x10",
+          "device_type": "0x7",
+          "extension": "0xfcd50918",
+          "attached": "0xfcd505a0",
+          "object_extension": "0xfcd50950"
+        }
+      ],
+      "first_device": "0xfcd50860"
+    },
+    {
+      "name": "\\Driver\\ParVdm",
+      "module": "ParVdm.SYS",
+      "physical": "0x1394730",
+      "devices": [
+        {
+          "address": "0xfcc505d0",
+          "size": 248,
+          "flags": "0x44",
+          "device_type": "0x16",
+          "extension": "0xfcc50688",
+          "attached": "0x0",
+          "object_extension": "0xfcc506c8"
+        }
+      ],
+      "first_device": "0xfcc505d0"
+    },
+    {
+      "name": "\\Driver\\PCI",
+      "module": "PCI.sys",
+      "physical": "0x149a250",
+      "devices": [
+        {
+          "address": "0xfcd32020",
+          "size": 392,
+          "flags": "0x0",
+          "device_type": "0x2a",
+          "extension": "0xfcd320d8",
+          "attached": "0x0",
+          "object_extension": "0xfcd321a8"
+        },
+        {
+          "address": "0xfcd33930",
+          "size": 392,
+          "flags": "0x1040",
+          "device_type": "0x22",
+          "extension": "0xfcd339e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd33ab8"
+        },
+        {
+          "address": "0xfcd33c70",
+          "size": 392,
+          "flags": "0x1040",
+          "device_type": "0x4",
+          "extension": "0xfcd33d28",
+          "attached": "0xfcd32670",
+          "object_extension": "0xfcd33df8"
+        },
+        {
+          "address": "0xfcd33e50",
+          "size": 392,
+          "flags": "0x1040",
+          "device_type": "0x22",
+          "extension": "0xfcd33f08",
+          "attached": "0xfcd32ee0",
+          "object_extension": "0xfcd33fd8"
+        },
+        {
+          "address": "0xfcd558f0",
+          "size": 392,
+          "flags": "0x1040",
+          "device_type": "0x22",
+          "extension": "0xfcd559a8",
+          "attached": "0xfcd32020",
+          "object_extension": "0xfcd55a78"
+        },
+        {
+          "address": "0xfcd55ad0",
+          "size": 392,
+          "flags": "0x1040",
+          "device_type": "0x22",
+          "extension": "0xfcd55b88",
+          "attached": "0x0",
+          "object_extension": "0xfcd55c58"
+        },
+        {
+          "address": "0xfcd55e40",
+          "size": 392,
+          "flags": "0x0",
+          "device_type": "0x2a",
+          "extension": "0xfcd55ef8",
+          "attached": "0x0",
+          "object_extension": "0xfcd55fc8"
+        }
+      ],
+      "first_device": "0xfcd32020"
+    },
+    {
+      "name": "\\Driver\\PCIIde",
+      "module": "pciide.sys",
+      "physical": "0x1476cd0",
+      "devices": [
+        {
+          "address": "0xfcd54030",
+          "size": 368,
+          "flags": "0x1040",
+          "device_type": "0x4",
+          "extension": "0xfcd540e8",
+          "attached": "0xfcd51030",
+          "object_extension": "0xfcd541a0"
+        },
+        {
+          "address": "0xfcd32310",
+          "size": 368,
+          "flags": "0x1040",
+          "device_type": "0x4",
+          "extension": "0xfcd323c8",
+          "attached": "0xfcd2f030",
+          "object_extension": "0xfcd32480"
+        },
+        {
+          "address": "0xfcd32670",
+          "size": 1552,
+          "flags": "0x40",
+          "device_type": "0x2a",
+          "extension": "0xfcd32728",
+          "attached": "0x0",
+          "object_extension": "0xfcd32c80"
+        }
+      ],
+      "first_device": "0xfcd54030"
+    },
+    {
+      "name": "\\Driver\\PptpMiniport",
+      "module": "raspptp.sys",
+      "physical": "0x148dc90",
+      "devices": [
+        {
+          "address": "0xfcd49450",
+          "size": 1440,
+          "flags": "0x2050",
+          "device_type": "0x17",
+          "extension": "0xfcd49508",
+          "attached": "0x0",
+          "object_extension": "0xfcd499f0"
+        }
+      ],
+      "first_device": "0xfcd49450"
+    },
+    {
+      "name": "\\Driver\\Ptilink",
+      "module": "ptilink.sys",
+      "physical": "0x146d030",
+      "devices": [
+        {
+          "address": "0xfcd29850",
+          "size": 568,
+          "flags": "0x50",
+          "device_type": "0x16",
+          "extension": "0xfcd29908",
+          "attached": "0x0",
+          "object_extension": "0xfcd29a88"
+        },
+        {
+          "address": "0xfcd29af0",
+          "size": 568,
+          "flags": "0x50",
+          "device_type": "0x16",
+          "extension": "0xfcd29ba8",
+          "attached": "0x0",
+          "object_extension": "0xfcd29d28"
+        },
+        {
+          "address": "0xfcd29d90",
+          "size": 568,
+          "flags": "0x50",
+          "device_type": "0x16",
+          "extension": "0xfcd29e48",
+          "attached": "0x0",
+          "object_extension": "0xfcd29fc8"
+        }
+      ],
+      "first_device": "0xfcd29850"
+    },
+    {
+      "name": "\\Driver\\RasAcd",
+      "module": "rasacd.sys",
+      "physical": "0x1456570",
+      "devices": [
+        {
+          "address": "0xfcd12450",
+          "size": 184,
+          "flags": "0x40",
+          "device_type": "0xf1",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcd12508"
+        }
+      ],
+      "first_device": "0xfcd12450"
+    },
+    {
+      "name": "\\Driver\\Rasl2tp",
+      "module": "rasl2tp.sys",
+      "physical": "0x148f7d0",
+      "devices": [
+        {
+          "address": "0xfcd2a030",
+          "size": 1440,
+          "flags": "0x2050",
+          "device_type": "0x17",
+          "extension": "0xfcd2a0e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd2a5d0"
+        }
+      ],
+      "first_device": "0xfcd2a030"
+    },
+    {
+      "name": "\\Driver\\Raspti",
+      "module": "raspti.sys",
+      "physical": "0x146d3d0",
+      "devices": [
+        {
+          "address": "0xfcd48030",
+          "size": 1440,
+          "flags": "0x2050",
+          "device_type": "0x17",
+          "extension": "0xfcd480e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd485d0"
+        }
+      ],
+      "first_device": "0xfcd48030"
+    },
+    {
+      "name": "\\Driver\\serenum",
+      "module": "serenum.sys",
+      "physical": "0x148ae90",
+      "devices": [
+        {
+          "address": "0xfcd46210",
+          "size": 504,
+          "flags": "0x200c",
+          "device_type": "0x2a",
+          "extension": "0xfcd462c8",
+          "attached": "0x0",
+          "object_extension": "0xfcd46408"
+        },
+        {
+          "address": "0xfcd464b0",
+          "size": 504,
+          "flags": "0x200c",
+          "device_type": "0x2a",
+          "extension": "0xfcd46568",
+          "attached": "0x0",
+          "object_extension": "0xfcd466a8"
+        }
+      ],
+      "first_device": "0xfcd46210"
+    },
+    {
+      "name": "\\Driver\\Serial",
+      "module": "serial.sys",
+      "physical": "0x148b770",
+      "devices": [
+        {
+          "address": "0xfcd45040",
+          "size": 1800,
+          "flags": "0x204c",
+          "device_type": "0x1b",
+          "extension": "0xfcd450f8",
+          "attached": "0xfcd46210",
+          "object_extension": "0xfcd45748"
+        },
+        {
+          "address": "0xfcd46720",
+          "size": 1800,
+          "flags": "0x204c",
+          "device_type": "0x1b",
+          "extension": "0xfcd467d8",
+          "attached": "0xfcd464b0",
+          "object_extension": "0xfcd46e28"
+        }
+      ],
+      "first_device": "0xfcd45040"
+    },
+    {
+      "name": "\\Driver\\swenum",
+      "module": "swenum.sys",
+      "physical": "0x146ca50",
+      "devices": [
+        {
+          "address": "0xfcd28940",
+          "size": 188,
+          "flags": "0x2000",
+          "device_type": "0x2a",
+          "extension": "0xfcd289f8",
+          "attached": "0x0",
+          "object_extension": "0xfcd28a00"
+        }
+      ],
+      "first_device": "0xfcd28940"
+    },
+    {
+      "name": "\\Driver\\Tcpip",
+      "module": "tcpip.sys",
+      "physical": "0x1451e70",
+      "devices": [
+        {
+          "address": "0xfcce25f0",
+          "size": 184,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcce26a8"
+        },
+        {
+          "address": "0xfcce2710",
+          "size": 184,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcce27c8"
+        },
+        {
+          "address": "0xfcce2830",
+          "size": 184,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcce28e8"
+        },
+        {
+          "address": "0xfcce2950",
+          "size": 184,
+          "flags": "0x40",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcce2a08"
+        },
+        {
+          "address": "0xfcd0dd30",
+          "size": 184,
+          "flags": "0x50",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfcd0dde8"
+        }
+      ],
+      "first_device": "0xfcce25f0"
+    },
+    {
+      "name": "\\Driver\\Update",
+      "module": "update.sys",
+      "physical": "0x146c450",
+      "devices": [
+        {
+          "address": "0xfcd28330",
+          "size": 200,
+          "flags": "0x2040",
+          "device_type": "0x22",
+          "extension": "0xfcd283e8",
+          "attached": "0x0",
+          "object_extension": "0xfcd283f8"
+        }
+      ],
+      "first_device": "0xfcd28330"
+    },
+    {
+      "name": "\\Driver\\VgaSave",
+      "module": "vga.sys",
+      "physical": "0x1459370",
+      "devices": [
+        {
+          "address": "0xfcd173a0",
+          "size": 2016,
+          "flags": "0x204c",
+          "device_type": "0x23",
+          "extension": "0xfcd17458",
+          "attached": "0x0",
+          "object_extension": "0xfcd17b80"
+        }
+      ],
+      "first_device": "0xfcd173a0"
+    },
+    {
+      "name": "\\Driver\\Wanarp",
+      "module": "wanarp.sys",
+      "physical": "0x140d1b0",
+      "devices": [
+        {
+          "address": "0xfccc8f10",
+          "size": 184,
+          "flags": "0x40",
+          "device_type": "0x12",
+          "extension": "0x0",
+          "attached": "0x0",
+          "object_extension": "0xfccc8fc8"
+        }
+      ],
+      "first_device": "0xfccc8f10"
+    }
+  ]
+}

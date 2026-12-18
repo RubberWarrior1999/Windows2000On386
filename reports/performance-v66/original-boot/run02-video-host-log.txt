@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "pid": 31820,
+    "desktop": "W2KV66Originale6e5271264f34abe93b814b9fe009b23",
+    "executable": "C:\\Users\\user\\Downloads\\nt4-386-audit\\emulator52\\86Box.exe",
+    "slot": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v65r2-consumer-b2\\vm"
+  },
+  "exe_SHA256": "3ad763a69d9bd190266c3c9cc33e67e7e0683dafb4f19a32fb30fce466b9c1f9",
+  "video_SHA256": "5d671afe00f9efcb31b812ced9b65cc44eb2d965dd0b814737f92ebb621d6125",
+  "VRAM_archive": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\run02\\video-1796563138.VRAM.gz",
+  "device": {
+    "object": 3032558482688,
+    "vram": 3032558520592,
+    "max": 262144,
+    "mask": 262143,
+    "backpointer_offsets": [
+      104
+    ],
+    "callbacks": [
+      [
+        40,
+        140694882794608
+      ],
+      [
+        64,
+        140694882803680
+      ]
+    ],
+    "field_offsets": {
+      "max": 392,
+      "mask": 396,
+      "vram": 4784
+    }
+  },
+  "planes": [],
+  "CPU_prefix": "016547804000000017fe81fc24000000c4fd81fc4cfe81fc04a5f0fe580100000303030303030303d4d14b18f67f000017fe81fc01000000010000001301000001000000091181fc071181fc00030000000000000200010000000000be7b00000000000000007f030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffff9bcf080000000000ffffffff0000000000000000fffffffff3cf230000000000ffffffff0000000000000000fffffffff3cf230000000000ffffffff0000000000000000ffffffff93cf100000000000ffffffff0100000000f0dfffff1f000093c0300000000000ff1f000000000000ffffffffffff00008010000000000000ffff000001000000fbfffbff82020000000003007d0500000000000000000000000000000000000000000000",
+  "guest_memory_written": false,
+  "GUI_activated": false,
+  "layout_scope": "Runtime structural qualification; geometry and palette remain diagnostic pending exact binary derivation"
+}

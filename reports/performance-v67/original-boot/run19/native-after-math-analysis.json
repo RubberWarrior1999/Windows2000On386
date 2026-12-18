@@ -1,0 +1,298 @@
+{
+  "status": "NATIVE_FOLLOWUP_PASS_RETAINED_FUNCTIONAL_EVIDENCE",
+  "stages": [
+    {
+      "phase": 1,
+      "failures": 0,
+      "source_bound": true,
+      "native_Autochk": true,
+      "stored48_exact": true,
+      "SHA256": "d91f1c3d48458a8ace31e1194374625682ddc027dea5d986e9ef8486d95eda74"
+    },
+    {
+      "phase": 3,
+      "failures": 0,
+      "source_bound": true,
+      "native_Autochk": true,
+      "stored48_exact": true,
+      "SHA256": "d2fc1c37b38d255be5a8bfcca6532b93d80073e95c7568abd4b3e95e37dc39db"
+    }
+  ],
+  "parent_functional_evidence_SHA256": "a5f856b4b70c120af8389c1384181b41d6248aa945b44d698f112c4c30a89246",
+  "original_run17_host_result_SHA256": "8b4565aa5b36d209f68836f19df799e443ee7e09fc1376dd915cf727cdff7852",
+  "original_run17_host_status_retained": "INCOMPLETE",
+  "no_retroactive_run17_native_certificate": true,
+  "KERNEL32_candidate_cases_repeated": false,
+  "global_optimization_admitted": false,
+  "host_result": {
+    "status": "COMPLETED_NATIVE_SHUTDOWN",
+    "checkpoints": [
+      1,
+      2
+    ],
+    "native_shutdown": true,
+    "forced_owned_close": false,
+    "coverage_misses": [],
+    "consumer_failures": 0,
+    "all_expected_phases_observed": true,
+    "elapsed_host_seconds": 483.6896304000402
+  },
+  "post_close_storage": {
+    "status": "PASS_REFERENCE_GATES",
+    "path": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm\\disk.img",
+    "disk_SHA256": null,
+    "gates": {
+      "FAT_copies_equal": true,
+      "no_crosslinks": true,
+      "no_short_chains": true,
+      "no_orphans": true,
+      "no_owned_free_clusters": true,
+      "no_invalid_links": true,
+      "hives_valid": true,
+      "core_identity": true,
+      "clean_volume": true,
+      "native_Autochk": true,
+      "SFC_enabled": true,
+      "animation_enabled": true,
+      "WIN32K_regression_rejected": true,
+      "core_chains_match_file_sizes": true
+    },
+    "ownership": {
+      "files": 9432,
+      "directories": 427,
+      "crosslinked_clusters": {},
+      "short_chains": [],
+      "FAT_copies_equal": true,
+      "logical_file_SHA256": {},
+      "volume_data_cluster_count": 32765,
+      "orphan_allocated_clusters": [],
+      "owned_clusters_marked_free": [],
+      "invalid_cluster_links": {},
+      "marked_bad_clusters": [],
+      "all_file_and_directory_owners_included": true,
+      "dot_directory_aliases_excluded": true
+    },
+    "hives": {
+      "SYSTEM": {
+        "signature": "regf",
+        "sequence": [
+          582,
+          582
+        ],
+        "checksum_stored": "0x66079515",
+        "checksum_expected": "0x66079515",
+        "valid_header": true,
+        "bins_bytes": 2158592,
+        "bytes": 2162688,
+        "root_cell": 32,
+        "bins_scanned": 502,
+        "all_bins_contiguous": true,
+        "first_bad_offset": null
+      },
+      "SOFTWARE": {
+        "signature": "regf",
+        "sequence": [
+          792,
+          792
+        ],
+        "checksum_stored": "0xe93ea0a3",
+        "checksum_expected": "0xe93ea0a3",
+        "valid_header": true,
+        "bins_bytes": 6967296,
+        "bytes": 6971392,
+        "root_cell": 32,
+        "bins_scanned": 1675,
+        "all_bins_contiguous": true,
+        "first_bad_offset": null
+      },
+      "DEFAULT": {
+        "signature": "regf",
+        "sequence": [
+          10,
+          10
+        ],
+        "checksum_stored": "0xab6a17bb",
+        "checksum_expected": "0xab6a17bb",
+        "valid_header": true,
+        "bins_bytes": 122880,
+        "bytes": 126976,
+        "root_cell": 32,
+        "bins_scanned": 30,
+        "all_bins_contiguous": true,
+        "first_bad_offset": null
+      },
+      "SAM": {
+        "signature": "regf",
+        "sequence": [
+          99,
+          99
+        ],
+        "checksum_stored": "0x6a5d7d5",
+        "checksum_expected": "0x6a5d7d5",
+        "valid_header": true,
+        "bins_bytes": 16384,
+        "bytes": 20480,
+        "root_cell": 32,
+        "bins_scanned": 4,
+        "all_bins_contiguous": true,
+        "first_bad_offset": null
+      },
+      "SECURITY": {
+        "signature": "regf",
+        "sequence": [
+          287,
+          287
+        ],
+        "checksum_stored": "0x35fdc5e6",
+        "checksum_expected": "0x35fdc5e6",
+        "valid_header": true,
+        "bins_bytes": 16384,
+        "bytes": 20480,
+        "root_cell": 32,
+        "bins_scanned": 4,
+        "all_bins_contiguous": true,
+        "first_bad_offset": null
+      }
+    },
+    "components": {
+      "NTOSKRNL.EXE": {
+        "bytes": 3858688,
+        "SHA256": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+        "expected_SHA256": "edab541dd609761620ae407d0275887203c9ea0a12f02e410ea77e6799dfa48e",
+        "valid": true,
+        "FAT_allocation": {
+          "clusters": 59,
+          "required_clusters": 59,
+          "cluster_bytes": 65536,
+          "matches_EOF": true
+        }
+      },
+      "V66KRNL.EXE": {
+        "bytes": 3858688,
+        "SHA256": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+        "expected_SHA256": "cbfcd8b7d0d4c2843a875af359810a2b414e4828cb067a34dc09aee3724c1f6c",
+        "valid": true,
+        "FAT_allocation": {
+          "clusters": 59,
+          "required_clusters": 59,
+          "cluster_bytes": 65536,
+          "matches_EOF": true
+        }
+      },
+      "HAL.DLL": {
+        "bytes": 95456,
+        "SHA256": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+        "expected_SHA256": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a",
+        "valid": true,
+        "FAT_allocation": {
+          "clusters": 2,
+          "required_clusters": 2,
+          "cluster_bytes": 65536,
+          "matches_EOF": true
+        }
+      },
+      "WIN32K.SYS": {
+        "bytes": 1650448,
+        "SHA256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+        "expected_SHA256": "414cc2568ba7f11fa58490060c947477f44d6218e6c52e01deea1bbe8a364a92",
+        "valid": true,
+        "FAT_allocation": {
+          "clusters": 26,
+          "required_clusters": 26,
+          "cluster_bytes": 65536,
+          "matches_EOF": true
+        }
+      },
+      "BOOTVID.DLL": {
+        "bytes": 10784,
+        "SHA256": "01c2b2965418a98758f725c75145088ef94456a85cb91a5d0a3d11efa37efd20",
+        "expected_SHA256": "01c2b2965418a98758f725c75145088ef94456a85cb91a5d0a3d11efa37efd20",
+        "valid": true,
+        "FAT_allocation": {
+          "clusters": 1,
+          "required_clusters": 1,
+          "cluster_bytes": 65536,
+          "matches_EOF": true
+        }
+      },
+      "NTDLL.DLL": {
+        "bytes": 487424,
+        "SHA256": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+        "expected_SHA256": "6ae6e14a32055a951e687afbf55478da3c8cb9ced95850186132e6247b898e5f",
+        "valid": true,
+        "FAT_allocation": {
+          "clusters": 8,
+          "required_clusters": 8,
+          "cluster_bytes": 65536,
+          "matches_EOF": true
+        }
+      },
+      "SMSS.EXE": {
+        "bytes": 45840,
+        "SHA256": "58a2f74495826a7210632782cf34142c8c35b15fed6319b3ff3a092a7b471668",
+        "expected_SHA256": "58a2f74495826a7210632782cf34142c8c35b15fed6319b3ff3a092a7b471668",
+        "valid": true,
+        "FAT_allocation": {
+          "clusters": 1,
+          "required_clusters": 1,
+          "cluster_bytes": 65536,
+          "matches_EOF": true
+        }
+      },
+      "AUTOCHK.EXE": {
+        "bytes": 579856,
+        "SHA256": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+        "expected_SHA256": "9c20742e1a5818023180175134b2efa27f968d2b995d3519907b2f3c2aa739df",
+        "valid": true,
+        "FAT_allocation": {
+          "clusters": 9,
+          "required_clusters": 9,
+          "cluster_bytes": 65536,
+          "matches_EOF": true
+        }
+      }
+    },
+    "volume_flags": {
+      "FAT_entry1": 65535,
+      "BPB25": 0
+    },
+    "BootExecute": {
+      "type": 7,
+      "value": [
+        "autocheck autochk *",
+        "",
+        ""
+      ],
+      "raw_hex": "6100750074006f0063006800650063006b0020006100750074006f00630068006b0020002a0000000000"
+    },
+    "SFCDisable": 0,
+    "boot_ini": "[boot loader]\r\ntimeout=0\r\ndefault=multi(0)disk(0)rdisk(0)partition(1)\\WINNT.1\r\n[operating systems]\r\nmulti(0)disk(0)rdisk(0)partition(1)\\WINNT.1=\"Windows 2000 386-compatible\" /fastdetect /BASEVIDEO /SOS /KERNEL=V66KRNL.EXE\r\n",
+    "WIN32K_regression": {
+      "historical_padded_length": 1769472,
+      "correct_length": 1650448,
+      "padded_variant_rejected": true
+    },
+    "source_modified": false,
+    "require_clean": true
+  },
+  "persistent_file_SHA256": {
+    "/B67R002.BIN": "2877a706ddfd4c114da2a8c04b8f6452408f33616447840d66c548ede17ed561",
+    "/B67R003.BIN": "b9db106b7f5f2eb6148750ccbd8ef3fc3ef73f83af9761090195426b1e005107",
+    "/B67SIO.BIN": "3f9df8c3c784ac7330ba7d0e999a337dbe94afdeb4f0cc91961d708e143426b7",
+    "/B67MFUNC.BIN": "90a21989824650e47b615aecf3295ad894a32219ae86eeea28b714c6df7fe0ed"
+  },
+  "all_expected_persistent_hashes_exact": true,
+  "new_marker_valid": true,
+  "separate_native_certificate_valid": true,
+  "Event6006_required_by_existing_certificate": false,
+  "fresh_Event6006_observed": false,
+  "native_certificate_SHA256": "83f20b650e6acd9eb2c999d33ebe1d5febc81f6b180c3410d83aa1f9c82958a8",
+  "observer_preflight": {
+    "inspect_exit_code": 0,
+    "metadata_files": [
+      "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run19\\video-1796884127.json"
+    ],
+    "observer_source_SHA256": "86958f3529503f9cefd79d0ef9f5a7fe3ecc70e72db32baac524590db5959933",
+    "watcher_started_only_after_metadata": true
+  }
+}

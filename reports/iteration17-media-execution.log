@@ -1,0 +1,63 @@
+{
+  "output_iso": "C:\\Users\\user\\Downloads\\Windows 2000 - 386 installer v17 experimental.iso",
+  "output_iso_sha256": "2d74057d489acb51ce9a49b19f7345b8f33b103d9b27f4320da5d7f8c42f03cb",
+  "source_iso_sha256": "c47fa0dd49689064ebd959e876660b4cd446c46640182e8ca3ff15f78a29882c",
+  "bytes": 603162624,
+  "cabinets": [
+    {
+      "cabinet": "ntkrnlmp.ex_",
+      "lba": 293596,
+      "size": 938949,
+      "directory_fields": [
+        186458,
+        876714
+      ]
+    },
+    {
+      "cabinet": "ntoskrnl.ex_",
+      "lba": 294055,
+      "size": 936867,
+      "directory_fields": [
+        187118,
+        877544
+      ]
+    }
+  ],
+  "changed_original_bytes": 40,
+  "all_prior_payloads_and_boot_lbas_preserved": true,
+  "iso_and_joliet_verified": true,
+  "cab_roundtrips_verified": true,
+  "tests": [
+    {
+      "kernel": "ntkrnlmp.exe",
+      "sites": 3899,
+      "cases": 32414,
+      "passed": true,
+      "kernel_sha256": "b511dbacff5f29d2e465222517d6491343b745af7fd4251cc3c6fbd752371479",
+      "shim_size": 1294702,
+      "site_counts": {
+        "xadd": 2642,
+        "cmpxchg": 872,
+        "invlpg": 4,
+        "bswap": 377,
+        "cmpxchg8b": 4
+      }
+    },
+    {
+      "kernel": "ntoskrnl.exe",
+      "sites": 4051,
+      "cases": 33622,
+      "passed": true,
+      "kernel_sha256": "ad2416f1614d351e068e35334fe64288326cf02cb4e794ee293fd194b8d09f14",
+      "shim_size": 1238206,
+      "site_counts": {
+        "xadd": 2655,
+        "cmpxchg": 971,
+        "invlpg": 44,
+        "bswap": 377,
+        "cmpxchg8b": 4
+      }
+    }
+  ]
+}
+V17 ISO and regression reports ready

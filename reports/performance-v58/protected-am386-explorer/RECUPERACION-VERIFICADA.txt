@@ -1,0 +1,3 @@
+La comprobación simultánea pendiente en checkpoint.json queda resuelta por MILESTONE-VERIFIED.json y VGA-verified-RAM-pagefile.json. El registro de creación original se conserva intacto. El mismo disco y la misma captura congelada acreditan Explorer, [1,1,3,1] y los trece sitios VGA activos. El estado paginado se recuperó del PAGEFILE.SYS de ese disco mediante el PTE software; no se ejecutó ni modificó código para forzar residencia.
+
+Seguir RECUPERACION.txt para copiar y arrancar una copia independiente. El disco protegido no se adjunta nunca. La captura equivale a una parada del emulador, no a un apagado limpio ni a una suspensión reanudable. No acredita estabilidad prolongada.

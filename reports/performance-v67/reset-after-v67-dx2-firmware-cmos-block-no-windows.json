@@ -1,0 +1,8 @@
+{
+  "prior_archive": "v67-dx2-firmware-cmos-block-no-windows",
+  "prior_SHA256": "3b2cf56dd3ba02a174deac36cf191e6328fb6b01eb1be4f7dcf5360428ae57bd",
+  "after_SHA256": "6bd3e45f15b5b9c783780dcdfd7a22d838772188804f3fbbf405b28485d1fc35",
+  "source_reference_unchanged": true,
+  "no_new_RAW": true,
+  "in_place_replay_verified": true
+}

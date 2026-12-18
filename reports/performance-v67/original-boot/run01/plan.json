@@ -1,0 +1,25 @@
+{
+  "experiment": "MSVCRT public_controlfp_and_control87",
+  "before_disk": {
+    "FAT_entry1": 65535,
+    "boot25": 0,
+    "latest6005": 66,
+    "latest6006": 67,
+    "events_complete": true
+  },
+  "slot": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v59\\windows\\v67-working\\vm",
+  "disk_SHA256_before": "2974cc3faa1cc3963de4e8e7ee5e252f88e28a660b4105f69ffbb3eacc336fb0",
+  "required_checkpoints": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "observer_only": true,
+  "quiet_measurement_file": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v67\\original-boot\\run01\\measurement-quiet.json",
+  "WIN32K_repair_reference": "C:\\Users\\user\\Downloads\\win2000-386-plan\\reports\\performance-v66\\original-boot\\win32k-length-repair.json",
+  "config_SHA256": "7c32f833f52af929cd6711197137430cd96001567c188e6f9f8dc3ec4043337b",
+  "no_large_capture_inside_timing": true
+}

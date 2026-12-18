@@ -1,0 +1,1 @@
+V67_ARCHIVE_VERIFIED v67-remainder-consumer-exit-before-checkpoint 8904eaf36bb76f094bd9de5f761b3ce8244b19f42ada38bc563387c37acecd02

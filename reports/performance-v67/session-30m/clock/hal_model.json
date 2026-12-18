@@ -1,0 +1,1186 @@
+{
+  "sources": {
+    "win2000-386-plan/reports/performance-v62/active/hal.dll": "7c040e3792dbbbccab173e845da9a86bb8e753f2de07f007efba625a18be0d1a"
+  },
+  "z3": "5.4.1",
+  "proofs": [
+    {
+      "name": "valid-latch-is-carry",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "hal-valid-latch-is-carry.smt2",
+      "SHA256": "e0d8026a7906b71021d12ac11c56900a147585c35e94156f5f7218550a438c29"
+    },
+    {
+      "name": "do-not-ignore-zero",
+      "domain": "sat",
+      "status": "sat",
+      "query": "hal-do-not-ignore-zero.smt2",
+      "SHA256": "d9322b476bf929167c3c2624de7be0517e63c954aa1b0a1d16e2fcbc41795d52",
+      "witness": {
+        "count": "0",
+        "period": "2"
+      }
+    },
+    {
+      "name": "offset-in-period",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "hal-offset-in-period.smt2",
+      "SHA256": "6c3fb8071ab3a52139d6885a2d8b976a0a9d1ea6994f415b7c613ef86af27173"
+    },
+    {
+      "name": "ADD-ADC",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "hal-ADD-ADC.smt2",
+      "SHA256": "1d1c2929a930d50f81bc8fa270a540ce67e6551b2e7823e180c55322df8d5f0f"
+    },
+    {
+      "name": "missing-carry",
+      "domain": "sat",
+      "status": "sat",
+      "query": "hal-missing-carry.smt2",
+      "SHA256": "f291b817e3aafda0bf3eade103b5317b2b03261404ef0a88722671f49f735c08",
+      "witness": {
+        "clock_base": "18438337358127431679",
+        "count": "1508",
+        "period": "17892"
+      }
+    },
+    {
+      "name": "high-low-order",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "hal-high-low-order.smt2",
+      "SHA256": "75e15a0065a8e2805fe205d89f34a69fa01c9e075df922778f1f60b87f70fdd0"
+    },
+    {
+      "name": "descending-within-one-period",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "hal-descending-within-one-period.smt2",
+      "SHA256": "3c662edfb26d6e7147c438cb31147bfc2ef5d95236d884cc3db112b386a26569"
+    },
+    {
+      "name": "one-base-advance",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "hal-one-base-advance.smt2",
+      "SHA256": "d9804f45573ebb5e3ed3e2f6015abc7ca3fe1852a4e46accb4a9a4b88fd44780"
+    },
+    {
+      "name": "uncounted-reload",
+      "domain": "sat",
+      "status": "sat",
+      "query": "hal-uncounted-reload.smt2",
+      "SHA256": "61e5e647955c6ff23c93366f736e3df0f8113ae7ab464bd57f8365f36f27893a",
+      "witness": {
+        "count1": "1",
+        "count2": "17892",
+        "pulses": "0"
+      }
+    },
+    {
+      "name": "unguarded-u64-wrap",
+      "domain": "sat",
+      "status": "sat",
+      "query": "hal-unguarded-u64-wrap.smt2",
+      "SHA256": "5bdcd09496ac9010ec951f4b3521536fdc0cd0cb3013d7ff5c1f9375ae34b3c9",
+      "witness": {
+        "clock_base": "18446744073709551615",
+        "count": "1509",
+        "period": "17892"
+      }
+    },
+    {
+      "name": "short-32-delta",
+      "domain": "sat",
+      "status": "unsat",
+      "query": "hal-short-32-delta.smt2",
+      "SHA256": "8c6ce3a18cca152b35c40d870411ada808016ac55fa100cd7b46e7b7acba3301"
+    },
+    {
+      "name": "long-32-delta",
+      "domain": "sat",
+      "status": "sat",
+      "query": "hal-long-32-delta.smt2",
+      "SHA256": "0c53951db52806cdb6d80b6a63f687e44f34203bd8708cf9cd51a4d50f65134a",
+      "witness": {
+        "ticks64": "4294967296"
+      }
+    },
+    {
+      "name": "IF0-no-blind-monotonicity",
+      "domain": "sat",
+      "status": "sat",
+      "query": "hal-IF0-no-blind-monotonicity.smt2",
+      "SHA256": "680e9138b66ac6b6ea164e6d2fe9df229462fbe8728f86ff44e437ed870f6a2f",
+      "witness": {
+        "clock_base": "35784",
+        "count": "17892",
+        "period": "17892",
+        "previous": "35785"
+      }
+    }
+  ],
+  "tests": {
+    "active_bytes": "c7d53346312c4430b8b93938374c06f3783c675b6a02f911911a6f50897dd1da",
+    "unicorn": "2.1.4",
+    "normal": [
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 0,
+        "result": 17891,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 1,
+        "result": 17891,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 0,
+        "result": 17890,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 1,
+        "result": 17890,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 0,
+        "result": 8946,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 1,
+        "result": 8946,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 0,
+        "result": 1,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 1,
+        "result": 1,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 0,
+        "result": 0,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 1,
+        "result": 0,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 0,
+        "result": 53675,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 1,
+        "result": 53675,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 0,
+        "result": 53674,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 1,
+        "result": 53674,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 0,
+        "result": 44730,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 1,
+        "result": 44730,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 0,
+        "result": 35785,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 1,
+        "result": 35785,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 0,
+        "result": 35784,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 1,
+        "result": 35784,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 0,
+        "result": 4294985186,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 1,
+        "result": 4294985186,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 0,
+        "result": 4294985185,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 1,
+        "result": 4294985185,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 0,
+        "result": 4294976241,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 1,
+        "result": 4294976241,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 0,
+        "result": 4294967296,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 1,
+        "result": 4294967296,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 0,
+        "result": 4294967295,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967295,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 1,
+        "result": 4294967295,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 0,
+        "result": 4294985187,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 1,
+        "result": 4294985187,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 0,
+        "result": 4294985186,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 1,
+        "result": 4294985186,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 0,
+        "result": 4294976242,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 1,
+        "result": 4294976242,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 0,
+        "result": 4294967297,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 1,
+        "result": 4294967297,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 0,
+        "result": 4294967296,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 4294967296,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 1,
+        "result": 4294967296,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 0,
+        "result": 9223372036854793698,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 1,
+        "result": 9223372036854793698,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 0,
+        "result": 9223372036854793697,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 1,
+        "result": 9223372036854793697,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 0,
+        "result": 9223372036854784753,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 1,
+        "result": 9223372036854784753,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 0,
+        "result": 9223372036854775808,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 1,
+        "result": 9223372036854775808,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 0,
+        "result": 9223372036854775807,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 9223372036854775807,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 1,
+        "result": 9223372036854775807,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 0,
+        "result": 17890,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          1
+        ],
+        "IF": 1,
+        "result": 17890,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 0,
+        "result": 17889,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          2
+        ],
+        "IF": 1,
+        "result": 17889,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 0,
+        "result": 8945,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          8946
+        ],
+        "IF": 1,
+        "result": 8945,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 0,
+        "result": 0,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17891
+        ],
+        "IF": 1,
+        "result": 0,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 48,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 0,
+        "result": 18446744073709551615,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      },
+      {
+        "base": 18446744073709551615,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17892
+        ],
+        "IF": 1,
+        "result": 18446744073709551615,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 46,
+        "changed_branch_points": []
+      }
+    ],
+    "special": [
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 123,
+        "counts": [],
+        "IF": 0,
+        "result": 0,
+        "period": 0,
+        "freq_out": 12297829382473034410,
+        "retired_in_fixture": 5,
+        "changed_branch_points": [
+          "0x80ad"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          0
+        ],
+        "IF": 0,
+        "result": 53676,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 55,
+        "changed_branch_points": [
+          "0x80ba"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17893
+        ],
+        "IF": 0,
+        "result": 53676,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 55,
+        "changed_branch_points": [
+          "0x80ba"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          65535
+        ],
+        "IF": 0,
+        "result": 53676,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 55,
+        "changed_branch_points": [
+          "0x80ba"
+        ]
+      },
+      {
+        "base": 0,
+        "base_after": null,
+        "prev": 123,
+        "counts": [],
+        "IF": 1,
+        "result": 0,
+        "period": 0,
+        "freq_out": 12297829382473034410,
+        "retired_in_fixture": 5,
+        "changed_branch_points": [
+          "0x80ad"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          0,
+          1
+        ],
+        "IF": 1,
+        "result": 53675,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 79,
+        "changed_branch_points": [
+          "0x80ba"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          17893,
+          1
+        ],
+        "IF": 1,
+        "result": 53675,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 79,
+        "changed_branch_points": [
+          "0x80ba"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 0,
+        "counts": [
+          65535,
+          1
+        ],
+        "IF": 1,
+        "result": 53675,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 79,
+        "changed_branch_points": [
+          "0x80ba"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 35785,
+        "counts": [
+          17892
+        ],
+        "IF": 0,
+        "result": 35783,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 66,
+        "changed_branch_points": [
+          "0x80d3",
+          "0x80f3"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 35785,
+        "counts": [
+          17892,
+          17891
+        ],
+        "IF": 1,
+        "result": 35785,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 97,
+        "changed_branch_points": [
+          "0x80d3",
+          "0x80f3"
+        ]
+      },
+      {
+        "base": 35784,
+        "base_after": 53676,
+        "prev": 0,
+        "counts": [
+          17892,
+          1
+        ],
+        "IF": 1,
+        "result": 71567,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 67,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": 4295003080,
+        "prev": 0,
+        "counts": [
+          17892,
+          1
+        ],
+        "IF": 1,
+        "result": 4295020971,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 67,
+        "changed_branch_points": []
+      },
+      {
+        "base": 35784,
+        "base_after": null,
+        "prev": 71568,
+        "counts": [
+          17892,
+          17892
+        ],
+        "IF": 1,
+        "result": 35784,
+        "period": 17892,
+        "freq_out": 1193182,
+        "retired_in_fixture": 96,
+        "changed_branch_points": [
+          "0x80d3",
+          "0x810d"
+        ]
+      }
+    ]
+  },
+  "scope": "Fixed, simulated latches. Synthetic state injections and wrap controls are not observed guest regressions. No IO hardware or OS executed."
+}

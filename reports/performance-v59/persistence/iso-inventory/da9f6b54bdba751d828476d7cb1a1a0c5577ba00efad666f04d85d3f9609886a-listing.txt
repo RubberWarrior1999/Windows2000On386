@@ -1,0 +1,14 @@
+Microsoft (R) Utilidad de expansi¢n de archivos versi¢n
+Copyright (c) Microsoft Corporation. Todos los derechos reservados.
+
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Wmsset32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Mapi32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Mapisrvr.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Mdisp32.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Mdisp32.tlb
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Mspst32.dll
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Newprof.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Scanpst.exe
+c:\users\user\downloads\win2000-386-plan\reports\performance-v59\persistence\iso-inventory\da9f6b54bdba751d828476d7cb1a1a0c5577ba00efad666f04d85d3f9609886a-80.cab: Scanpst.hlp
+
+9 total de archivos.
